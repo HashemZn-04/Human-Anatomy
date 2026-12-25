@@ -1,6 +1,6 @@
 // Boot: knowledge base → atlas (with progress) → UI → URL parameters → self-test.
 // URL parameters (handy for sharing a view, and used by the automated screenshot checks):
-//   ?study=muscles|deep|nerves|tendons|organs|atlas    ?rig=legacy   old procedural rig
+//   ?study=combined|muscles|deep|nerves|tendons|organs|skeletal|circulation|atlas    ?rig=legacy   old procedural rig
 //   ?focus=<id>[&side=L|R][&isolate=1]   select & frame a structure or group
 //   ?view=front|back|left|right|top       camera direction        ?solo=<layer>     solo one layer
 //   ?layers=2,6                           visible layers           ?op=1:40,2:100    layer opacity (%)
@@ -25,9 +25,11 @@ addEventListener('unhandledrejection', e => errors.push(String(e.reason?.stack |
 const loading = document.getElementById('loading'), bar = loading.querySelector('.bar i'), text = document.getElementById('loading-text');
 
 let rigReport = null;
-async function loadRig() {
+async function loadRig(legacy = q.get('rig') === 'legacy') {
   loading.classList.remove('done');
-  if (q.get('rig') !== 'legacy') {
+  text.textContent = legacy ? 'Building procedural body…' : 'Loading anatomy atlas…';
+  bar.style.width = '0%';
+  if (!legacy) {
     rigReport = await loadAtlas((fraction, msg) => { bar.style.width = Math.round(fraction*100)+'%'; text.textContent=msg+'…'; },q.get('parts')?.split(','));
     onModel();
     loading.classList.add('done');
@@ -40,18 +42,37 @@ async function loadRig() {
   rigReport = report;
   return report;
 }
-async function loadModel(url, name = decodeURIComponent(String(url).split(/[\\/?#]/).filter(Boolean).pop() || 'model')) {
-  toast(`Loading ${name}…`, 0);
+async function loadModel(url, name) {
+  name ??= String(url).split(/[?#]/)[0].split('/').pop() || 'model';
+  const startup = !loading.classList.contains('done');
+  const progress = fraction => {
+    if (startup) {
+      text.textContent = 'Loading external model…';
+      bar.style.width = Math.round(fraction * 100) + '%';
+    } else toast(`Loading ${name}… ${Math.round(fraction * 100)}%`, 0);
+  };
+  progress(0);
   try {
-    const root = await loadGltf(url, f => toast(`Loading ${name}… ${Math.round(f * 100)}%`, 0));
+    const root = await loadGltf(url, progress);
     setModel(root, name, resolveMeshName);
+    // A file containing only a layer disabled in the previous study would
+    // otherwise appear empty. Explicit URL overrides are applied afterwards.
+    if (!app.meshes.some(m => m.visible)) {
+      app.state.solo = null;
+      for (const {userData} of app.meshes) {
+        Object.assign(app.LAYERS[userData.layer], {on:true, opacity:1, peel:0});
+      }
+    }
     onModel();
     const matched = app.meshes.filter(m => m.userData.id), unmatched = app.meshes.filter(m => !m.userData.id).map(m => m.userData.label);
     if (unmatched.length) console.info(`[anatomy] ${unmatched.length} meshes not in the knowledge base (map them with a resolver):`, [...new Set(unmatched)]);
     toast(`${name}: ${matched.length} of ${app.meshes.length} meshes matched to ${new Set(matched.map(m => m.userData.id)).size} structures`, 7000);
     app.resetCamera();
+    loading.classList.add('done');
+    return true;
   } catch (err) {
     toast(`Could not load ${name}: ${err.message || err}. Use a self-contained .glb.`, 9000);
+    return false;
   }
 }
 const loadFile = file => { const url = URL.createObjectURL(file); loadModel(url, file.name).finally(() => URL.revokeObjectURL(url)); };
@@ -102,7 +123,6 @@ function applyParams() {
     app.camera.position.set(ex, ey, ez);
     app.controls.target.set(tx, ty, tz);
   }, q.has('focus') || q.has('view') ? 2200 : 0);
-  if (q.has('model')) loadModel(q.get('model'));
 }
 
 function fail(err) {
@@ -114,10 +134,11 @@ function fail(err) {
   throw err;
 }
 await loadData().catch(fail);
-initUI({ loadFile, loadRig: () => { loadRig().then(() => app.resetCamera()); } });
+initUI({ loadFile, loadRig: () => loadRig(false).then(() => app.resetCamera()).catch(fail) });
 app.fitBody();
 app.camera.position.copy(app.HOME.eye);
-await loadRig().catch(fail);
+// A standalone model does not need any of the six bundled layers.
+if (!q.get('model') || !await loadModel(q.get('model'))) await loadRig().catch(fail);
 const test = selfTest();
 applyParams();
 window.anatomy = { ...app, get pickables(){return app.pickables;}, DATA, setModel, loadModel, loadRig, parseName, resolveByKnowledge, resolveMeshName, selfTest, outsideSkin };

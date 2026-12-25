@@ -1,5 +1,5 @@
 // Launch a fresh local server and headless Chromium. Run from any directory with Node 22+.
-import { spawn } from 'node:child_process';
+import { spawn, execFileSync } from 'node:child_process';
 import { createServer } from 'node:http';
 import { createReadStream, existsSync, mkdirSync, mkdtempSync, writeFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -7,12 +7,29 @@ import { resolve, join, sep, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { setTimeout as delay } from 'node:timers/promises';
 const root=fileURLToPath(new URL('..',import.meta.url));
+const bench=process.argv[2]==='--bench';
+// Compare an earlier viewer against the same local vendor files and atlas data.
+const baseline = new Map();
+if (bench && process.argv[3]) {
+  const ref = process.argv[3];
+  if (!/^[0-9a-f]{7,40}$/i.test(ref)) throw Error('Use a commit hash for the comparison');
+  for (const file of ['index.html','css/app.css','js/adapter.js','js/app.js','js/atlas.js','js/data.js','js/main.js','js/ui.js']) {
+    baseline.set(join(root,file), execFileSync('git',['show',ref+':'+file],{cwd:root,windowsHide:true}));
+  }
+}
 const shots=join(root,'tools','previews');
 mkdirSync(shots,{recursive:true});
 const server=createServer((req,res)=>{
-  const path=resolve(root,'.'+new URL(req.url,'http://localhost').pathname);
+  const pathname=new URL(req.url,'http://localhost').pathname;
+  if(pathname==='/sample.glb'){
+    res.writeHead(200,{'Content-Type':'model/gltf-binary','Content-Encoding':'gzip'});
+    createReadStream(join(root,'models','skin.glb.gz')).pipe(res);
+    return;
+  }
+  const path=resolve(root,'.'+pathname);
   if(!path.startsWith(root)||!existsSync(path)||path.endsWith(sep)){res.writeHead(404).end();return;}
   res.setHeader('Content-Type',({'.js':'text/javascript','.html':'text/html','.json':'application/json','.css':'text/css','.wasm':'application/wasm'})[extname(path)]||'application/octet-stream');
+  if (baseline.has(path)) return res.end(baseline.get(path));
   createReadStream(path).pipe(res);
 });
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
@@ -55,7 +72,19 @@ try{
   const {targetId}=await send('Target.createTarget',{url:'about:blank'});
   ({sessionId}=await send('Target.attachToTarget',{targetId,flatten:true}));
   await send('Runtime.enable');await send('Page.enable');await send('Network.enable');
-  await send('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+'/index.html?'+(process.argv[2]||'')});
+  if(bench)await send('Page.addScriptToEvaluateOnNewDocument',{source:`
+    Object.defineProperty(window, 'anatomy', {
+      configurable: true,
+      set(app) {
+        Object.defineProperty(window, 'anatomy', { value: app });
+        window.readyMs = Math.round(performance.now());
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          window.drawnMs = Math.round(performance.now());
+        }));
+      }
+    });
+  `});
+  await send('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+'/index.html?'+(bench?'':process.argv[2]||'')});
   const start=Date.now();
   while(!await evaluate('!!window.anatomy')){
     if(errors.length||Date.now()-start>30000)throw Error('Boot failed: '+await evaluate('document.body.innerText.slice(-350)'));
@@ -64,8 +93,35 @@ try{
   console.log('boot ms',Date.now()-start,await evaluate('anatomy.meshes.length'));
   const fails=await evaluate('anatomy.selfTest().fails');
   if(fails.length)throw Error(fails.join(', '));
-  await shot('front');
-  if(!process.argv[2])await (await import('./views.mjs')).default(evaluate,shot,send,delay);
+  if(bench){
+    while(!await evaluate('!!window.drawnMs'))await delay(100);
+    await delay(800);
+    console.log('Benchmark',await evaluate(`(async () => {
+      const a = window.anatomy, nextFrame = () => new Promise(requestAnimationFrame);
+      const measure = (n, fn) => {
+        const start = performance.now();
+        for(let i=0; i<n; i++) fn(i);
+        return +((performance.now()-start)/n).toFixed(2);
+      };
+      const before = a.frame.count;
+      for (let i=0; i<12; i++) {
+        a.canvas.dispatchEvent(new PointerEvent('pointermove', {clientX:innerWidth-64-i,clientY:100}));
+        await nextFrame();
+      }
+      const backgroundFrames = a.frame.count-before;
+      const lookup200Ms = measure(1, () => { for (let i=0; i<200; i++) a.meshesOf({id:'biceps_brachii',side:'R'}); });
+      const indexed = a.meshes.filter(m => m.geometry.boundsTree).length;
+      const times = Array.from({length:5}, () => measure(1, () => {a.goTo('biceps_brachii','R'); a.finishTween()}));
+      const selectMs = +(times.reduce((n,t) => n+t, 0)/times.length).toFixed(2);
+      const clipMs = measure(20, i => {
+        Object.assign(a.clip,{on:true,scope:'body',pos:.4+i/100}); a.updateClip();
+      });
+      return {readyMs, drawnMs, backgroundFrames, lookup200Ms, indexed, times, selectMs, clipMs};
+    })()`));
+  }else{
+    await shot('front');
+    if(!process.argv[2])await (await import('./views.mjs')).default(evaluate,shot,send,delay);
+  }
   if(errors.length)throw Error(errors.join(', '));
 }finally{
   clearTimeout(timer);

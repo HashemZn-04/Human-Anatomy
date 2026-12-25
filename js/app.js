@@ -8,7 +8,7 @@ import { OutlinePass } from 'three/addons/postprocessing/OutlinePass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { computeBoundsTree, disposeBoundsTree, acceleratedRaycast } from 'three-mesh-bvh';
-import { DATA, descendants } from './data.js';
+import { DATA, ancestors, descendants } from './data.js';
 
 THREE.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree; // fast raycasts over ~2000 meshes
 THREE.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
@@ -16,17 +16,18 @@ THREE.Mesh.prototype.raycast = acceleratedRaycast;
 
 /* ── Config ── */
 export const LAYERS = {
-  1: { name: 'Integumentary', detail: 'Skin', color: '#e4b89e', on: false, opacity: 1, peel: 0 },
-  2: { name: 'Muscular', detail: 'Muscle, tendon, ligament', color: '#c94a44', on: true, opacity: 1, peel: 0 },
-  3: { name: 'Organs', detail: 'Viscera, glands, senses', color: '#d9907e', on: true, opacity: 1, peel: 0 },
-  4: { name: 'Cardiovascular', detail: 'Arteries, veins, lymph', color: '#d1394a', on: true, opacity: 1, peel: 0 },
-  5: { name: 'Nervous', detail: 'Brain, cord, nerves', color: '#f4d548', on: true, opacity: 1, peel: 0 },
-  6: { name: 'Skeletal', detail: 'Bones, cartilage, teeth', color: '#eee5d3', on: true, opacity: 1, peel: 0 },
+  1: { name: 'Skin', detail: 'Integumentary system', color: '#C4A48A', on: false, opacity: 1, peel: 0 },
+  2: { name: 'Muscular', detail: 'Muscle and connective tissue', color: '#A64B4B', on: true, opacity: 1, peel: 0 },
+  3: { name: 'Organs & senses', detail: 'Viscera, glands and senses', color: '#8C6B9E', on: true, opacity: 1, peel: 0 },
+  4: { name: 'Cardiovascular', detail: 'Cardiovascular and lymphatic systems', color: '#B84A5E', on: true, opacity: 1, peel: 0 },
+  5: { name: 'Nervous', detail: 'Brain, spinal cord and nerves', color: '#D4A24C', on: true, opacity: 1, peel: 0 },
+  6: { name: 'Skeletal', detail: 'Bones, cartilage and teeth', color: '#C9C4B5', on: true, opacity: 1, peel: 0 },
 };
 export const PICK_MIN = 0.35; // layers fainter than this are click-through
 const GHOST = 0.08; // opacity of meshes auto-faded because they block the focused part
 export const HOME = { eye: new THREE.Vector3(0.29, 0.96, 2.71), target: new THREE.Vector3(0, 0.859, 0) };
-const SELECT_COLOR = new THREE.Color('#22d3ee');
+const SELECT_COLOR = new THREE.Color('#4E85C5');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const UP = new THREE.Vector3(0, 1, 0);
 export const hooks = { select() {}, layers() {}, buttons() {} }; // filled by ui.js
 
@@ -38,8 +39,15 @@ renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.localClippingEnabled = true;
 
 export const scene = new THREE.Scene();
-scene.background = new THREE.Color('#0a0f1c');
-scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+const background = new THREE.Color('#111317');
+// The outline pass tone maps its clear color through ACES too. These linear
+// values map to the same #111317 as the direct render at the default exposure.
+const outlineBackground = new THREE.Color(0.016847, 0.018699, 0.022657);
+scene.background = background;
+const environment = new RoomEnvironment(), pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(environment, 0.04).texture;
+environment.dispose();
+pmrem.dispose();
 scene.environmentIntensity = 0.55;
 scene.add(new THREE.HemisphereLight('#dbe7ff', '#3a2a24', 0.9));
 const keyLight = new THREE.DirectionalLight('#ffffff', 1.8);
@@ -54,25 +62,12 @@ export const controls = new OrbitControls(camera, canvas);
 Object.assign(controls, { enableDamping: true, dampingFactor: 0.08, minDistance: 0.03, maxDistance: 7 });
 controls.target.copy(HOME.target);
 
-{ // soft floor glow
-  const c = document.createElement('canvas');
-  c.width = c.height = 256;
-  const g = c.getContext('2d'), grd = g.createRadialGradient(128, 128, 0, 128, 128, 128);
-  grd.addColorStop(0, 'rgba(56,189,248,0.28)');
-  grd.addColorStop(1, 'rgba(56,189,248,0)');
-  g.fillStyle = grd;
-  g.fillRect(0, 0, 256, 256);
-  const floor = new THREE.Mesh(new THREE.CircleGeometry(1.1, 64), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false }));
-  floor.rotation.x = -Math.PI / 2;
-  scene.add(floor);
-}
-
 const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: 4 }));
 composer.addPass(new RenderPass(scene, camera));
 export const outline = new OutlinePass(new THREE.Vector2(1, 1), scene, camera);
-Object.assign(outline, { edgeStrength: 5, edgeGlow: 0.5, edgeThickness: 1.5 });
-outline.visibleEdgeColor.set('#38e1ff');
-outline.hiddenEdgeColor.set('#38e1ff'); // faint skin and ghosts write depth too, so "hidden" would apply to almost every selection
+Object.assign(outline, { edgeStrength: 3.5, edgeGlow: 0, edgeThickness: 1.25 });
+outline.visibleEdgeColor.copy(SELECT_COLOR);
+outline.hiddenEdgeColor.copy(SELECT_COLOR);
 composer.addPass(outline);
 composer.addPass(new OutputPass());
 
@@ -90,21 +85,34 @@ const CLIP_PLANES = [clipPlane];
 const inScope = m => clip.scope === 'body' || m.userData.head;
 export let pickables = [];
 let presentIds = new Set();
+const bySelection = new Map();
+const scopeBounds = { head: new THREE.Box3(), body: new THREE.Box3() };
+const atlasBounds = new WeakMap();
 export const present = m => (!m.userData.sex || m.userData.sex === state.sex) && (state.schematics || m.userData.source!=='schematic');
 export const presentIdSet = () => presentIds;
 
 // Called after meshes change (model load, sex switch): which ids are present, and the depth range per layer.
 export function indexMeshes() {
-  presentIds = new Set();
+  bySelection.clear();
+  scopeBounds.head.makeEmpty();
+  scopeBounds.body.makeEmpty();
   for (const L of Object.values(LAYERS)) L.maxDepth = 1;
   for (const m of meshes) {
     if (!present(m)) continue;
-    if (m.userData.id) presentIds.add(m.userData.id);
+    const { id, head } = m.userData;
+    if (id) {
+      for (const key of [id, ...ancestors(id)]) {
+        if (!bySelection.has(key)) bySelection.set(key, []);
+        bySelection.get(key).push(m);
+      }
+    }
+    const bounds = atlasBounds.get(m) ?? new THREE.Box3().setFromObject(m);
+    scopeBounds.body.union(bounds);
+    if (head) scopeBounds.head.union(bounds);
     const L = LAYERS[m.userData.layer];
     if (L && m.userData.depth) L.maxDepth = Math.max(L.maxDepth, m.userData.depth);
   }
-  // a group is present when any descendant is
-  for (const id of Object.keys(DATA)) if (!presentIds.has(id) && [...descendants(id)].some(c => presentIds.has(c))) presentIds.add(id);
+  presentIds = new Set(bySelection.keys());
 }
 
 // The selection a picked mesh stands for: its structure on its side.
@@ -117,11 +125,11 @@ export function meshesOf(sel) {
     const nerve=DATA[sel.id].layer===5?sel.id:sel.partner;
     const muscle=nerve===sel.id?sel.partner:sel.id;
     const muscleMeshes=meshesOf({id:muscle,side:sel.side});
-    const trunk=meshes.filter(m=>present(m)&&m.userData.id===nerve && (!sel.side||!m.userData.side||sel.side===m.userData.side));
+    const trunk=meshesOf({id:nerve,side:sel.side}).filter(m=>m.userData.id===nerve);
     return [...muscleMeshes,...trunk];
   }
-  const ids = new Set([sel.id, ...descendants(sel.id)]);
-  return meshes.filter(m => ids.has(m.userData.id) && present(m) && (!sel.side || !m.userData.side || m.userData.side === sel.side));
+  const members = bySelection.get(sel.id) ?? [];
+  return sel.side ? members.filter(m => !m.userData.side || m.userData.side === sel.side) : members.slice();
 }
 
 // Cut face: the clipped mesh's back faces drawn flat — reads as a solid section without stencils.
@@ -175,6 +183,14 @@ let tween = null;
 const _q = new THREE.Quaternion();
 // Orbit (slerp the view direction) rather than lerp the position, so the camera swings around the body, not through it.
 export function flyTo(eye, target, ms = 1000) {
+  if (reducedMotion.matches) {
+    tween = null;
+    camera.position.copy(eye);
+    controls.target.copy(target);
+    setHover(null);
+    needsRender = true;
+    return;
+  }
   const o0 = camera.position.clone().sub(controls.target), o1 = eye.clone().sub(target), d0 = o0.clone().normalize();
   tween = { t0: controls.target.clone(), t1: target.clone(), d0, q: new THREE.Quaternion().setFromUnitVectors(d0, o1.clone().normalize()), l0: o0.length(), l1: o1.length(), start: performance.now(), ms };
   setHover(null);
@@ -198,27 +214,45 @@ export function fitDistance(radius, margin = 1.25) {
 
 const DIRS = [[0, 0, 1], [1, 0, 0], [-1, 0, 0], [0, 0, -1], [1, 0, 1], [-1, 0, 1], [1, 0, -1], [-1, 0, -1], [0, 1, 0.3], [0, 0.6, 1], [0.7, 0.6, 0.7], [-0.7, 0.6, 0.7]].map(a => new THREE.Vector3(...a).normalize());
 const raycaster = new THREE.Raycaster();
-raycaster.firstHitOnly = false;
+const boxHit = new THREE.Vector3();
 
 // Ray hits (raycaster already aimed) as meshes, nearest first; ignores geometry the clip plane removed; a cap counts as its mesh.
 export const clippedAway = h => !!h.object.material.clippingPlanes && clipPlane.distanceToPoint(h.point) < 0;
 function castHits(candidates) {
-  const caps = clip.on ? candidates.map(m => m.userData.cap).filter(c => c?.visible) : [];
-  return raycaster.intersectObjects(caps.length ? [...candidates, ...caps] : candidates, false)
+  // Only the nearest hit per mesh matters unless a cut could remove that face.
+  raycaster.firstHitOnly = !clip.on;
+  const possible = [];
+  for (const m of candidates) {
+    const box = atlasBounds.get(m);
+    if (box && !box.containsPoint(raycaster.ray.origin) &&
+        (!raycaster.ray.intersectBox(box, boxHit) || boxHit.distanceToSquared(raycaster.ray.origin) > raycaster.far ** 2)) continue;
+    const g = m.geometry;
+    if (box && g.index?.count > 3000 && !g.boundsTree) g.computeBoundsTree({ indirect: true });
+    possible.push(m);
+    if (clip.on && m.userData.cap?.visible) possible.push(m.userData.cap);
+  }
+  return raycaster.intersectObjects(possible, false)
     .filter(h => !clippedAway(h)).map(h => h.object.userData.capOf ?? h.object);
 }
 // Pickable meshes hit before the target along 5 rays from eye.
-function occluders(eye, center, radius, group) {
+function occluders(eye, center, radius, group, candidates, limit) {
   const found = new Set(), view = center.clone().sub(eye).normalize();
   const right = new THREE.Vector3().crossVectors(view, UP);
   if (right.lengthSq() < 1e-6) right.set(1, 0, 0);
   right.normalize();
-  const up = new THREE.Vector3().crossVectors(right, view).normalize(), candidates = [...group, ...pickables.filter(m => !group.has(m))];
+  const up = new THREE.Vector3().crossVectors(right, view).normalize();
+  // The five rays all lie in the box covering their endpoints and eye.
+  const region = new THREE.Box3().setFromCenterAndSize(center, new THREE.Vector3().setScalar(radius)).expandByPoint(eye);
+  const nearby = candidates.filter(m => {
+    const bounds = atlasBounds.get(m);
+    return !bounds || region.intersectsBox(bounds);
+  });
   for (const [a, b] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]) {
     const pt = center.clone().addScaledVector(right, a * radius * 0.5).addScaledVector(up, b * radius * 0.5);
     raycaster.set(eye, pt.clone().sub(eye).normalize());
     raycaster.far = eye.distanceTo(pt);
-    for (const o of castHits(candidates)) { if (group.has(o)) break; found.add(o); }
+    for (const o of castHits(nearby)) { if (group.has(o)) break; found.add(o); }
+    if (found.size >= limit) break; // Further hits can only make this direction worse.
   }
   raycaster.far = Infinity;
   return found;
@@ -233,10 +267,14 @@ export function focusOn(sel) {
   group.forEach(m => box.expandByObject(m));
   const sphere = box.getBoundingSphere(new THREE.Sphere()), dist = fitDistance(sphere.radius);
   const current = camera.position.clone().sub(controls.target).normalize();
+  const candidates = [...group, ...pickables.filter(m => !group.has(m))];
   let best = null;
   for (const d of [current, ...DIRS]) {
-    const eye = sphere.center.clone().addScaledVector(d, dist), occ = occluders(eye, sphere.center, sphere.radius, group);
-    const score = occ.size + (1 - d.dot(current)) * 0.4; // fewer occluders wins; ties stay near the current view
+    const penalty = (1 - d.dot(current)) * 0.4;
+    if (best && best.score <= penalty) continue;
+    const eye = sphere.center.clone().addScaledVector(d, dist);
+    const occ = occluders(eye, sphere.center, sphere.radius, group, candidates, (best?.score ?? Infinity) - penalty);
+    const score = occ.size + penalty;
     if (!best || score < best.score) best = { eye, occ, score };
     if (score<1e-5) break;
   }
@@ -364,21 +402,25 @@ export function goTo(id, side = null) {
 export function setSex(sex) {
   if (sex === state.sex) return;
   state.sex = sex;
-  if (state.sel && !meshesOf(state.sel).length) select(null);
   indexMeshes();
-  refresh();
+  if (state.sel) select(meshesOf(state.sel).length ? state.sel : null, false);
+  updateClip();
   hooks.sex?.(sex);
 }
 
 /* ── Cross-section ── one plane on a body axis, swept across the scope's box; keeps the side the camera looks into. */
 const AXES = { x: new THREE.Vector3(1, 0, 0), y: new THREE.Vector3(0, 1, 0), z: new THREE.Vector3(0, 0, 1) };
-const clipFrame = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(1, 1)), new THREE.LineBasicMaterial({ color: '#22d3ee', transparent: true, opacity: 0.7 }));
+const clipFrame = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(1, 1)), new THREE.LineBasicMaterial({ color: '#4E85C5', transparent: true, opacity: 0.7 }));
 clipFrame.visible = false;
 scene.add(clipFrame);
 export function updateClip(viewCut = false) {
-  const box = new THREE.Box3();
-  meshes.filter(m => inScope(m) && present(m)).forEach(m => box.expandByObject(m));
-  if (box.isEmpty()) clip.on = false;
+  const box = clip.scope === 'body' ? scopeBounds.body : scopeBounds.head;
+  if (box.isEmpty()) {
+    clip.on = clipFrame.visible = false;
+    refresh();
+    hooks.clip?.();
+    return;
+  }
   const i = 'xyz'.indexOf(clip.axis), axis = AXES[clip.axis];
   const p = THREE.MathUtils.lerp(box.min.getComponent(i), box.max.getComponent(i), clip.pos);
   clipPlane.normal.copy(axis).multiplyScalar(clip.flip ? 1 : -1);
@@ -401,6 +443,22 @@ export function updateClip(viewCut = false) {
 /* ── Model ── */
 let modelRoot = null;
 export const model = { name: '' };
+// Warm large static meshes between interactions. A pick can always build its
+// own tree first. Stop scheduling if the user imports another model.
+function warmPicking(root, pending) {
+  if (!window.requestIdleCallback || !pending.length) return;
+  pending.sort((a,b) => a.index.count - b.index.count);
+  function warm(deadline) {
+    if (root !== modelRoot) return;
+    const start = performance.now();
+    while (pending.length && deadline.timeRemaining() > 2 && performance.now() - start < 7) {
+      const g = pending.pop();
+      if (!g.boundsTree) g.computeBoundsTree({ indirect: true });
+    }
+    if (pending.length) requestIdleCallback(warm);
+  }
+  requestIdleCallback(warm);
+}
 // Replace the whole model; adopt(root) must fill each mesh's userData (see adapter.js).
 export function setModelRoot(root, name, adopt) {
   select(null);
@@ -414,13 +472,21 @@ export function setModelRoot(root, name, adopt) {
   modelRoot = root;
   model.name = name;
   meshes.push(...adopt(root));
+  const pending = [];
   for (const m of meshes) {
-    m.geometry.computeBoundingSphere();
-    if(m.geometry.index?.count>3000)m.geometry.computeBoundsTree();
+    const g = m.geometry;
+    if (!g.boundingSphere) g.computeBoundingSphere();
+    // The six atlas layers are static. Use their world-space bounds as a cheap
+    // first pass, then build triangle trees only for meshes reached by a ray.
+    if (m.userData.sectionColor && g.boundingBox) {
+      atlasBounds.set(m, g.boundingBox.clone().applyMatrix4(m.matrixWorld));
+      if (g.index?.count > 3000) pending.push(g);
+    }
+    else if (g.index?.count > 3000) g.computeBoundsTree();
   }
   scene.add(root);
+  warmPicking(root, pending);
   indexMeshes();
-  refresh();
   updateClip();
 }
 
@@ -448,17 +514,27 @@ renderer.setAnimationLoop(now => {
   const f = hud.rect();
   const x=f.w/2-(f.left+f.right)/2,y=f.h/2-(f.top+f.bottom)/2;
   const shifted=Math.abs(x-viewShift.x)+Math.abs(y-viewShift.y)>.05;
-  if (!needsRender&&!moving&&!changed&&!shifted&&!pointer.dirty) return;
-  needsRender=false;
-  viewShift.lerp({x,y},frame.count?0.22:1);
-  camera.setViewOffset(f.w, f.h, viewShift.x, viewShift.y, f.w, f.h);
+  const motion = moving || changed || shifted;
+  if (motion || needsRender) {
+    viewShift.lerp({x,y},frame.count && !reducedMotion.matches ? 0.28 : 1);
+    camera.setViewOffset(f.w, f.h, viewShift.x, viewShift.y, f.w, f.h);
+  }
   if (pointer.dirty && !tween) { pointer.dirty = false; setHover(pick()); }
-  const glow = state.sel?.partner ? 0 : 0.23;
+  if (!needsRender && !motion) return;
+  // During camera movement the emissive selection is enough. Draw the full
+  // multi-pass outline once the camera comes to rest.
+  const outlined = state.sel && !state.sel.partner;
+  needsRender = !!outlined && motion;
+  const glow = state.sel?.partner ? 0 : 0.14;
   for (const m of state.group) {
     if(!state.sel?.partner)m.material.emissive.copy(SELECT_COLOR).multiplyScalar(glow);
     else m.material.emissive.copy(m.userData.baseEmissive);
   }
-  if(state.sel&&!state.sel.partner)composer.render(); else renderer.render(scene,camera);
+  if (outlined && !motion) {
+    scene.background = outlineBackground;
+    composer.render();
+    scene.background = background;
+  } else renderer.render(scene,camera);
   frame.count++;
 });
 // Jump straight to the end of any camera move (used by ?report runs and screenshots).

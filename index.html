@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:,">
 <title>Human Anatomy Explorer</title>
-<link rel="stylesheet" href="css/app.css" />
+<link rel="stylesheet" href="css/app.css">
 <script type="importmap">
 {
   "imports": {
@@ -17,133 +17,181 @@
 </script>
 <script type="module" src="js/main.js"></script>
 </head>
-<body>
+<body class="viewer">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="rail-icon" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></symbol>
+  <symbol id="search-icon" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.75"/><path d="m13 13 4.5 4.5"/></symbol>
+  <symbol id="close-icon" viewBox="0 0 20 20"><path d="m5 5 10 10M5 15 15 5"/></symbol>
+  <symbol id="layers-icon" viewBox="0 0 20 20"><path d="m2 6 8-4 8 4-8 4zM2 10l8 4 8-4M2 14l8 4 8-4"/></symbol>
+  <symbol id="view-icon" viewBox="0 0 20 20"><path d="m10 1.5 7.5 4.2v8.6L10 18.5l-7.5-4.2V5.7zM2.5 5.7 10 10l7.5-4.3M10 10v8.5"/></symbol>
+  <symbol id="reset-icon" viewBox="0 0 20 20"><path d="M3 4v5h5M3 9a7 7 0 1 1 1.8 6"/></symbol>
+  <symbol id="eye" viewBox="0 0 20 20"><path d="M1.5 10s3-6 8.5-6 8.5 6 8.5 6-3 6-8.5 6-8.5-6-8.5-6Z"/><circle cx="10" cy="10" r="2.5"/></symbol>
+  <symbol id="eye-off" viewBox="0 0 20 20"><path d="M2 2 18 18M7.5 4.5 10 4c5.5 0 8.5 6 8.5 6l-2.4 3.2M4 6.5 1.5 10s3 6 8.5 6l2.5-.5"/></symbol>
+</svg>
 <canvas id="scene" aria-label="Interactive 3D anatomy model"></canvas>
-
-<aside id="panel" class="glass thin-scroll">
+<header id="mobile-bar">
+  <strong>Human Anatomy Explorer</strong>
+  <button id="mobile-search" aria-label="Search structures"><svg><use href="#search-icon"/></svg></button>
+  <button id="mobile-layers" aria-label="Layers and controls" aria-controls="panel"><svg><use href="#layers-icon"/></svg></button>
+  <button id="mobile-inspect" aria-label="Inspector" aria-controls="drawer"><svg class="mirror"><use href="#rail-icon"/></svg></button>
+</header>
+<button id="open-panel" class="reopen" aria-label="Show controls" aria-controls="panel" title="Show controls">
+  <svg><use href="#rail-icon"/></svg> Layers
+</button>
+<aside id="panel" aria-label="Dissection controls">
   <details id="panel-details" open>
-    <summary>
-      <div class="grow">
-        <h1>Human Anatomy Explorer</h1>
-        <p class="sub"><span id="count">0</span> structures · <span id="model-name">Z-Anatomy</span></p>
-      </div>
-      <span class="caret" aria-hidden="true">▾</span>
+    <summary title="Collapse controls">
+      <h1>Human Anatomy Explorer</h1>
+      <a href="models/index.html" target="_blank" rel="noopener">Coverage</a>
+      <svg><use href="#rail-icon"/></svg>
     </summary>
-
-    <form id="search-form" autocomplete="off">
-      <label for="search" class="sr-only">Search anatomical structures</label>
-      <input id="search" class="field" list="parts" type="search" placeholder="Find a muscle, nerve or bone…" />
-      <datalist id="parts"></datalist>
+    <form id="search-form" autocomplete="off" role="search">
+      <svg><use href="#search-icon"/></svg>
+      <input id="search" type="search" placeholder="Search muscles, nerves, tendons..." aria-label="Search anatomical structures" role="combobox" aria-autocomplete="list" aria-controls="parts" aria-expanded="false" spellcheck="false">
+      <kbd>/</kbd>
+      <div id="parts" role="listbox" aria-label="Matching structures" hidden></div>
     </form>
-    <div id="study">
-      <div class="section-label">Study views</div>
-      <div id="presets" class="presets">
-        <button type="button" data-study="muscles"><i></i>Muscles</button>
-        <button type="button" data-study="nerves"><i></i>Nerves</button>
-        <button type="button" data-study="tendons"><i></i>Tendons</button>
-        <button type="button" data-study="deep"><i></i>Deep muscle</button>
-        <button type="button" data-study="organs"><i></i>Organs</button>
-        <button type="button" data-study="atlas"><i></i>All layers</button>
-      </div>
-      <details id="tissue-menu">
+    <div class="rail-scroll">
+      <section id="study">
+        <h2>Study views</h2>
+        <div id="presets">
+          <button data-study="combined">Combined</button>
+          <button data-study="muscles">Muscles</button>
+          <button data-study="nerves">Nerves</button>
+          <button data-study="tendons">Tendons</button>
+          <button data-study="deep">Deep muscle</button>
+          <button data-study="organs">Organs</button>
+          <button data-study="skeletal">Skeletal</button>
+          <button data-study="circulation">Circulation</button>
+          <button data-study="atlas">All layers</button>
+        </div>
+      </section>
+      <section class="layers-section">
+        <h2>Anatomical layers <span id="layer-status"></span></h2>
+        <div id="layers"></div>
+      </section>
+      <details id="tissue-menu" class="fold">
         <summary>Fine controls <span id="filter-status"></span></summary>
         <div id="tissues"></div>
-        <label><input type="checkbox" id="schematics" checked> Include schematic additions</label>
+        <label class="schematic-setting"><input type="checkbox" id="schematics" checked>
+          <span>Include schematic additions<small id="estimate"></small></span>
+        </label>
       </details>
-    </div>
-    <div id="featured" class="chips" hidden></div>
-
-    <h2 class="eyebrow">Anatomical layers</h2>
-    <div id="layers"></div>
-    <p class="hint">Layers below 35% opacity are click-through. <b>Peel</b> strips muscles from the surface inwards.</p>
-    <div class="row" style="margin-top:10px">
-      <span class="grow" style="font-size:12px;color:var(--text-2)">Reproductive anatomy</span>
-      <div id="sex" class="seg" role="group" aria-label="Sex">
-        <button type="button" class="btn sm" data-sex="M" aria-pressed="true">Male</button>
-        <button type="button" class="btn sm" data-sex="F" aria-pressed="false">Female</button>
-      </div>
-    </div>
-
-    <p class="hint" id="origin">Adult male reference · Z-Anatomy &amp; BodyParts3D<br><a href="models/index.html" target="_blank" rel="noopener">Coverage &amp; credits · CC BY-SA 4.0</a></p>
-    <h2 class="eyebrow">Structures</h2>
-    <div id="tree" class="tree thin-scroll"></div>
-
-    <h2 class="eyebrow">Cross-section</h2>
-    <div class="card" style="display:grid;gap:10px">
-      <div class="row">
-        <input id="clip-on" type="checkbox" aria-label="Enable cross-section" />
-        <label for="clip-scope" style="font-weight:500">Slice</label>
-        <select id="clip-scope" class="grow">
-          <option value="head">head &amp; brain</option>
-          <option value="body">whole body</option>
+      <details id="section-menu" class="fold">
+        <summary>Cross-section <span id="cut-status"></span></summary>
+        <div class="row">
+          <label><input id="clip-on" type="checkbox"> Enable cut</label>
+          <button id="clip-reset" class="clear">Reset cut</button>
+        </div>
+        <select id="clip-scope" aria-label="Section scope" hidden>
+          <option value="body">Whole body</option><option value="head">Head</option>
         </select>
+        <div class="seg" role="group" aria-label="Section scope">
+          <button data-scope="body">Whole body</button><button data-scope="head">Head</button>
+        </div>
+        <div id="clip-axis" role="group" aria-label="Section plane"></div>
+        <button id="clip-flip" aria-pressed="false">Flip cut direction</button>
+      </details>
+      <details id="structure-menu" class="fold">
+        <summary>Structures <span id="count"></span></summary>
+        <div id="tree"></div>
+      </details>
+      <details id="external" class="fold">
+        <summary>External model</summary>
+        <label class="file-target">Drop or choose a .glb file
+          <input id="model-file" type="file" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" class="sr-only">
+        </label>
+        <p id="model-name"></p>
+        <button id="btn-rig" disabled>Restore atlas</button>
+      </details>
+      <div hidden>
+        <div id="sex"><button data-sex="M">Male</button><button data-sex="F">Female</button></div>
       </div>
-      <div id="clip-axis" class="grid3" role="group" aria-label="Section plane">
-        <button type="button" data-axis="x" class="btn" aria-pressed="false">Sagittal</button>
-        <button type="button" data-axis="z" class="btn" aria-pressed="false">Coronal</button>
-        <button type="button" data-axis="y" class="btn" aria-pressed="false">Axial</button>
-      </div>
-      <div class="row">
-        <input id="clip-pos" class="grow" type="range" min="0" max="1000" value="500" aria-label="Section position" />
-        <button id="clip-flip" type="button" class="btn sm" aria-pressed="false">Flip</button>
-      </div>
+      <footer id="origin">Adult male reference · Educational use only
+        <a href="models/index.html" target="_blank" rel="noopener">Z-Anatomy · CC BY-SA 4.0</a>
+      </footer>
     </div>
-
-    <h2 class="eyebrow">View</h2>
-    <div id="views" class="grid5">
-      <button type="button" class="btn sm" data-view="front">Front</button>
-      <button type="button" class="btn sm" data-view="back">Back</button>
-      <button type="button" class="btn sm" data-view="left">Left</button>
-      <button type="button" class="btn sm" data-view="right">Right</button>
-      <button type="button" class="btn sm" data-view="top">Top</button>
-    </div>
-    <div class="grid2" style="margin-top:8px">
-      <button id="btn-reset" type="button" class="btn">Reset camera</button>
-      <button id="btn-isolate" type="button" class="btn" disabled>Isolate selected</button>
-    </div>
-    <button id="btn-unhide" type="button" class="btn" style="width:100%;margin-top:8px" hidden>Show hidden</button>
-
-    <h2 class="eyebrow">Model</h2>
-    <div class="grid2">
-      <label class="btn">Load .glb…<input id="model-file" type="file" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" class="sr-only" /></label>
-      <button id="btn-rig" type="button" class="btn" disabled>Restore atlas</button>
-    </div>
-    <p class="hint">Or drop a .glb anywhere, or open with <code>?model=URL</code>. Meshes are matched to the knowledge base by name.</p>
-    <p class="hint">Drag to orbit · right-drag to pan · scroll to zoom · click to inspect<br />Keys: <b>F</b> focus · <b>I</b> isolate · <b>H</b> hide · <b>U</b> unhide all · <b>R</b> reset · <b>1–6</b> layers · <b>Esc</b> clear</p>
   </details>
 </aside>
 
-<aside id="drawer" class="glass closed" aria-label="Structure inspector">
-  <div class="drawer-head">
-    <div class="grow">
-      <div id="d-badges" class="chips"></div>
-      <div id="d-path" class="chips"></div>
+<div id="inspector-tools">
+  <button id="btn-isolate" disabled>Isolate</button>
+  <button id="open-drawer" aria-label="Open inspector" aria-controls="drawer">Inspector <svg class="mirror"><use href="#rail-icon"/></svg></button>
+</div>
+<aside id="drawer" class="closed" aria-label="Structure inspector" inert>
+  <header class="rail-head">
+    <button id="collapse-drawer" title="Collapse inspector" aria-label="Collapse inspector"><svg class="mirror"><use href="#rail-icon"/></svg></button>
+    <strong>Inspector</strong>
+    <button id="d-close" title="Clear selection (Esc)" aria-label="Clear selection"><svg><use href="#close-icon"/></svg></button>
+  </header>
+  <div id="empty">
+    <h2 id="specimen">Adult male reference</h2>
+    <p class="mouse-hint">Drag to orbit · Right-drag to pan · Scroll to zoom</p>
+    <p class="touch-hint">Drag to orbit · Two fingers to pan · Pinch to zoom</p>
+    <h3>Inspect a structure</h3>
+    <div id="featured"></div>
+  </div>
+  <div id="selection" hidden>
+    <header class="identity">
+      <div id="d-path"></div>
       <h2 id="d-name"></h2>
       <p id="d-latin"></p>
+      <div id="d-badges"></div>
+    </header>
+    <div id="d-body">
+      <div id="d-side"></div>
+      <div id="d-warning"></div>
+      <div class="seg actions">
+        <button id="d-focus">Focus <kbd>F</kbd></button>
+        <button id="d-isolate"><span>Isolate</span> <kbd>I</kbd></button>
+        <button id="d-hide">Hide <kbd>H</kbd></button>
+      </div>
+      <div id="notes"></div>
     </div>
-    <button id="d-close" type="button" class="btn" aria-label="Close inspector">✕</button>
-  </div>
-  <div id="d-body" class="thin-scroll"></div>
-  <div class="drawer-foot">
-    <button id="d-focus" type="button" class="btn">Focus</button>
-    <button id="d-isolate" type="button" class="btn">Isolate</button>
-    <button id="d-hide" type="button" class="btn">Hide</button>
   </div>
 </aside>
 
 <div id="tip" hidden></div>
-<nav id="camera-tools" class="glass" aria-label="Camera controls">
-  <button data-look="front">Front</button><button data-look="back">Back</button>
-  <button data-look="left">Left</button><button data-look="right">Right</button>
-  <button data-look="reset">Reset view</button>
+<nav id="camera-tools" aria-label="Viewport controls">
+  <div class="tool">
+    <button id="view-toggle" aria-controls="views" aria-expanded="false"><svg><use href="#view-icon"/></svg><span>Views</span><i class="chevron"></i></button>
+    <div id="views" class="popover" hidden>
+      <h3>Camera view</h3>
+      <button data-look="front" data-view="front">Front</button><button data-look="back" data-view="back">Back</button>
+      <button data-look="left" data-view="left">Left</button><button data-look="right" data-view="right">Right</button>
+      <button data-look="top" data-view="top">Top</button>
+    </div>
+  </div>
+  <button id="btn-reset" data-look="reset" title="Reset camera (R)"><svg><use href="#reset-icon"/></svg>Reset <kbd>R</kbd></button>
+  <button id="btn-unhide" title="Show hidden (U)" disabled><svg><use href="#eye"/></svg><span>Show hidden</span><b hidden></b><kbd>U</kbd></button>
+  <button id="clip-indicator" title="Disable cross-section" hidden></button>
+  <div class="tool">
+    <button id="help-toggle" aria-label="Keyboard shortcuts and navigation" aria-controls="shortcuts" aria-expanded="false">?</button>
+    <div id="shortcuts" class="popover" hidden>
+      <h3>Navigation</h3>
+      <p>Drag to orbit, right-drag to pan and scroll to zoom. On touchscreens, use two fingers to pan or pinch to zoom.</p>
+      <h3>Keyboard shortcuts</h3>
+      <dl>
+        <dt><kbd>/</kbd></dt><dd>Search structures</dd>
+        <dt><kbd>F</kbd></dt><dd>Focus selection</dd>
+        <dt><kbd>I</kbd></dt><dd>Toggle isolation</dd>
+        <dt><kbd>H</kbd></dt><dd>Hide selection</dd>
+        <dt><kbd>U</kbd></dt><dd>Show hidden</dd>
+        <dt><kbd>1–6</kbd></dt><dd>Toggle layers</dd>
+        <dt><kbd>R</kbd></dt><dd>Reset camera</dd>
+        <dt><kbd>Esc</kbd></dt><dd>Clear selection</dd>
+      </dl>
+      <p>Below 35% opacity, clicks pass through a layer. Peel depth uncovers deeper muscles.</p>
+    </div>
+  </div>
 </nav>
 <div id="toast" hidden role="status"></div>
-<div id="drop" hidden>Drop a .glb model to load it</div>
+<div id="drop" hidden>Drop self-contained .glb model to inspect</div>
 <div id="loading" role="status" aria-live="polite">
   <div class="bar"><i></i></div>
-  <p id="loading-text">Loading…</p>
-  <p id="file-hint" hidden>Browsers block ES modules on <code>file://</code>. Double-click <b>start.cmd</b>, or run <code>python -m http.server 8000</code> in this folder and open <code>http://localhost:8000</code>.</p>
+  <p id="loading-text">Loading anatomy atlas…</p>
+  <p id="file-hint" hidden>Browsers block ES modules on <code>file://</code>. Double-click <b>start.cmd</b>, or run <code>python3 tools/serve.py</code> in this folder.</p>
 </div>
-<script>if (location.protocol === 'file:') setTimeout(() => { const l = document.getElementById('loading'); if (!l.classList.contains('done')) document.getElementById('file-hint').hidden = false; }, 2500);</script>
+<script>if (location.protocol === 'file:') document.getElementById('file-hint').hidden = false;</script>
 </body>
 </html>

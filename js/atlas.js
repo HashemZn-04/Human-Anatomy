@@ -39,6 +39,27 @@ function enhanceNerves(shader){
     'transformed += normal * smoothstep(.65,2.6,distanceToEye)*.00066;'
   ].join('\n'));
 }
+
+// atlas-pack stores each blend as one normalized byte. Reuse the 256 possible
+// weights instead of applying a power function per vertex.
+const weights=Float64Array.from({length:256},(_,i)=>(i/255)**1.25);
+const meat=new THREE.Color(colors.muscle), collagen=new THREE.Color(colors.tendon);
+function shadeColors({ _shade:shade, _blend:blend }, color, tissue) {
+  const rgb=new Uint8Array(3*shade.count);
+  const start=blend && tissue!=='muscle' ? meat : color;
+  const end=tissue==='muscle' ? collagen : color;
+  const dr=end.r-start.r, dg=end.g-start.g, db=end.b-start.b;
+  const bytes=blend?.normalized && blend.array instanceof Uint8Array ? blend.array : null;
+  for(let i=0,j=0;i<shade.count;i++){
+    const light=shade.array[i];
+    const weight=bytes ? weights[bytes[i]] : blend ? blend.getX(i)**1.25 : 0;
+    rgb[j++]=Math.round(light*(start.r+dr*weight));
+    rgb[j++]=Math.round(light*(start.g+dg*weight));
+    rgb[j++]=Math.round(light*(start.b+db*weight));
+  }
+  return new THREE.BufferAttribute(rgb,3,true);
+}
+
 function finish(m){
   const u=m.userData, d=DATA[u.id], g=m.geometry, {tissue,id}=u;
   if(!d||!colors[tissue])throw Error('Unknown atlas structure '+id);
@@ -55,21 +76,8 @@ function finish(m){
   }
   u.sectionColor=mat.color.clone();
   if(g.attributes._shade){
-    const shade=g.attributes._shade, blend=g.attributes._blend;
-    const rgb=new Uint8Array(3*shade.count);
-    const meat=new THREE.Color(colors.muscle), collagen=new THREE.Color(colors.tendon), tone=new THREE.Color();
-    const own=mat.color.clone();
-    for(let i=0;i<shade.count;i++){
-      const mix=blend?.getX(i)??0;
-      tone.copy(own);
-      if(blend){
-        if(tissue==='muscle')tone.lerp(collagen,Math.pow(mix,1.25));
-        else tone.copy(meat).lerp(own,Math.pow(mix,1.25));
-      }
-      for(let k=0;k<3;k++)rgb[i*3+k]=Math.round(shade.array[i]*tone['rgb'[k]]);
-    }
+    g.setAttribute('color',shadeColors(g.attributes,mat.color,tissue));
     mat.color.set(0xffffff);
-    g.setAttribute('color',new THREE.BufferAttribute(rgb,3,true));
     g.deleteAttribute('_shade');
     g.deleteAttribute('_blend');
     mat.vertexColors=true;
@@ -82,18 +90,80 @@ function finish(m){
   m.renderOrder=10-d.layer;
 }
 
+// Inspect the first chunk because some static hosts decode .gz automatically.
+// Start inflating while the rest arrives, without buffering a separate Blob.
+async function layerBuffer(response) {
+  if(!response.body)throw Error('Empty atlas layer');
+  const stream=response.body, reader=stream.getReader();
+  const {value:first}=await reader.read();
+  reader.releaseLock();
+  if(!first)throw Error('Empty atlas layer');
+  const body=stream.pipeThrough(new TransformStream({start(c){c.enqueue(first);}}));
+  return new Response(first[0]===31 ? body.pipeThrough(new DecompressionStream('gzip')) : body).arrayBuffer();
+}
+
+// Fast path for tools/atlas-pack.mjs only. Each mesh has one untransformed
+// triangle primitive and each attribute occupies a distinct, tightly packed
+// buffer view. Retain views into the layer instead of copying its binary chunk
+// and then copying each view again. Other layouts go through GLTFLoader.
+const types={5121:Uint8Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array};
+const attributes=new Set(['POSITION','NORMAL','_FIBER','_BLEND','_SHADE']);
+function unpackLayer(buffer,only) {
+  if(buffer.byteLength<28)return null;
+  const header=new DataView(buffer), word=offset=>header.getUint32(offset,true);
+  if(word(0)!==0x46546c67 || word(4)!==2 || word(8)!==buffer.byteLength || word(16)!==0x4e4f534a)return null;
+  const base=28+word(12);
+  if(base>buffer.byteLength || word(base-4)!==0x004e4942 || word(base-8)!==buffer.byteLength-base)return null;
+  const doc=JSON.parse(new TextDecoder().decode(new Uint8Array(buffer,20,word(12))));
+  if(doc.asset?.generator!=='Human Anatomy Explorer' || doc.extensionsUsed || doc.scene!==0 ||
+     doc.scenes?.length!==1 || doc.scenes[0].nodes?.length!==doc.nodes?.length || doc.buffers?.length!==1 ||
+     doc.buffers[0].uri || doc.buffers[0].byteLength!==buffer.byteLength-base)return null;
+  const attrs=[];
+  for(const a of doc.accessors ?? []){
+    const view=doc.bufferViews?.[a.bufferView], Type=types[a.componentType];
+    const size=a.type==='VEC3'?3:a.type==='SCALAR'?1:0;
+    const offset=base+(view?.byteOffset??0);
+    if(!Type || !size || a.sparse || a.byteOffset || !view || view.buffer!==0 || view.byteStride ||
+       offset<base || offset%Type.BYTES_PER_ELEMENT || offset+view.byteLength>buffer.byteLength ||
+       view.byteLength!==a.count*size*Type.BYTES_PER_ELEMENT)return null;
+    const array=new Type(buffer,offset,a.count*size);
+    attrs.push(new THREE.BufferAttribute(array,size,!!a.normalized));
+  }
+  const scene=new THREE.Group(), names=new Map();
+  for(const [i,node] of doc.nodes.entries()){
+    const mesh=doc.meshes?.[node.mesh], prim=mesh?.primitives[0];
+    if(doc.scenes[0].nodes[i]!==i || node.mesh!==i || !node.name || !node.extras || Object.keys(node).length!==3 ||
+       mesh?.primitives.length!==1 || !prim.attributes || prim.indices==null || Object.keys(prim).length!==2)return null;
+    const {min,max,normalized}=doc.accessors?.[prim.attributes.POSITION]??{};
+    if(!min || !max || normalized || !attrs[prim.indices] || !attrs[prim.attributes.NORMAL])return null;
+    const name=THREE.PropertyBinding.sanitizeNodeName(node.name), count=names.get(name)??0;
+    names.set(name,count+1);
+    if(only && !only.includes(DATA[node.extras.id]?.part))continue;
+    const geometry=new THREE.BufferGeometry().setIndex(attrs[prim.indices]);
+    for(const [key,index] of Object.entries(prim.attributes)){
+      if(!attributes.has(key) || !attrs[index])return null;
+      geometry.setAttribute(key.toLowerCase(),attrs[index]);
+    }
+    geometry.boundingBox=new THREE.Box3(new THREE.Vector3().fromArray(min),new THREE.Vector3().fromArray(max));
+    geometry.boundingSphere=geometry.boundingBox.getBoundingSphere(new THREE.Sphere());
+    const m=new THREE.Mesh(geometry,null); // finish() assigns the tissue material
+    m.name=count ? name+'_'+count : name;
+    m.userData={name:node.name,...node.extras};
+    scene.add(m);
+  }
+  return scene;
+}
+
 export async function loadAtlas(progress, only){
-  const root=new THREE.Group(), parts={}, meshes=[], loader=new GLTFLoader();
+  const root=new THREE.Group(), parts={}, meshes=[];
+  const requested=only && new Set(Object.values(DATA).filter(d=>only.includes(d.part)).map(d=>d.layer));
+  const layers=files.filter((_,index)=>!requested || requested.has(index+1));
   let done=0;
-  await Promise.all(files.map(async file=>{
+  await Promise.all(layers.map(async file=>{
     const res=await fetch('models/'+file+'.glb.gz');
     if(!res.ok)throw Error(file+' returned '+res.status);
-    // A static server may already have applied Content-Encoding: gzip.
-    const bin=await res.arrayBuffer();
-    const uncompressed=new Uint8Array(bin,0,1)[0]===31
-      ? await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer()
-      : bin;
-    const {scene}=await loader.parseAsync(uncompressed,'');
+    const buffer=await layerBuffer(res);
+    const scene=unpackLayer(buffer,only) ?? (await new GLTFLoader().parseAsync(buffer,'')).scene;
     root.add(scene);
     for(const m of scene.children){
       const d=DATA[m.userData.id];
@@ -104,12 +174,12 @@ export async function loadAtlas(progress, only){
       part.triangles+=m.geometry.index.count/3;
       meshes.push(m);
     }
-    progress(++done/7,'Loaded '+file);
+    progress(++done/(layers.length+1),'Loaded '+file);
   }));
   if(!meshes.length)throw Error('No matching atlas regions');
   root.position.y=.0026;
   root.updateMatrixWorld(true);
-  progress(6/7,'Indexing structures');
+  progress(done/(layers.length+1),'Indexing structures');
   await new Promise(r=>requestAnimationFrame(r));
   setModelRoot(root,'Z-Anatomy',()=>meshes);
   return {parts};

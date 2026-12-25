@@ -5,9 +5,6 @@
 //      "Long head of biceps brachii.r", "Right lung", "Humerus.001"                                  (resolveByKnowledge)
 // Unmatched meshes stay interactive with a layer guessed from their name.
 import * as THREE from 'three';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
-import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { DATA } from './data.js';
 import { setModelRoot } from './app.js';
 
@@ -95,9 +92,17 @@ export function adopt(root, resolve = resolveMeshName) {
 export const setModel = (root, name, resolve = resolveMeshName) => setModelRoot(root, name, r => adopt(r, resolve));
 
 // ── glTF loading ──
-const gltfLoader = new GLTFLoader()
-  .setDRACOLoader(new DRACOLoader().setDecoderPath('./vendor/addons/libs/draco/gltf/'))
-  .setMeshoptDecoder(MeshoptDecoder);
+let gltfLoader;
+async function externalLoader() {
+  const [{ GLTFLoader }, { DRACOLoader }, { MeshoptDecoder }] = await Promise.all([
+    import('three/addons/loaders/GLTFLoader.js'),
+    import('three/addons/loaders/DRACOLoader.js'),
+    import('three/addons/libs/meshopt_decoder.module.js'),
+  ]);
+  return new GLTFLoader()
+    .setDRACOLoader(new DRACOLoader().setDecoderPath('./vendor/addons/libs/draco/gltf/'))
+    .setMeshoptDecoder(MeshoptDecoder);
+}
 // Stand the model on the floor at human scale (glTF is Y-up).
 // ponytail: assumes a full standing body; a lone organ is scaled up to 1.75 m.
 export function fitToFloor(object, height = 1.75) {
@@ -109,6 +114,7 @@ export function fitToFloor(object, height = 1.75) {
   return wrap;
 }
 export async function loadGltf(url, onProgress) {
-  const gltf = await gltfLoader.loadAsync(url, e => e.lengthComputable && onProgress?.(e.loaded / e.total));
+  const loader = await (gltfLoader ??= externalLoader());
+  const gltf = await loader.loadAsync(url, e => e.lengthComputable && onProgress?.(e.loaded / e.total));
   return fitToFloor(gltf.scene);
 }
