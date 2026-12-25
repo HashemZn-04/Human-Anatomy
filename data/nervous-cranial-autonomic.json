@@ -1,0 +1,56 @@
+[
+ {
+  "id": "vagus_nerve",
+  "name": "Vagus Nerve",
+  "latin": "Nervus vagus",
+  "layer": 5,
+  "system": "Peripheral Nervous System - Cranial Nerve X",
+  "region": "Brainstem, Neck, Thorax and Abdomen",
+  "aliases": [
+   "vagus",
+   "cn x",
+   "vagal tone",
+   "hrv",
+   "cranial nerve 10",
+   "wandering nerve"
+  ],
+  "function": "The longest cranial nerve leaves the medulla through the jugular foramen and descends in the carotid sheath into the thorax and abdomen. It carries parasympathetic output that slows the heart and drives gut motility and secretion, motor fibres to the soft palate, pharynx and larynx (pharyngeal, superior and recurrent laryngeal branches), and about 80% afferent fibres relaying visceral, baroreceptor and immune signals to the brainstem. Cardiac vagal activity drives high-frequency heart-rate variability, a useful but imperfect parasympathetic marker that also depends on breathing rate and depth.",
+  "activation": [
+   "Slow paced breathing at about 6 breaths/min (e.g. 4-5 s in, 5-6 s out) for 5-20 min acutely raises HRV, partly through breathing mechanics rather than vagal tone alone.",
+   "Regular aerobic training is associated with higher resting HRV, a lower resting heart rate (partly from intrinsic sinus node adaptation) and faster heart-rate recovery after exercise.",
+   "Vagal manoeuvres such as Valsalva or cold-water face immersion (diving reflex) briefly slow heart rate; use them for arrhythmias only on clinical advice.",
+   "Gag reflex (glossopharyngeal in, vagus out), palate elevation on saying 'ah', voice quality and cough test the pharyngeal and laryngeal branches.",
+   "Track multi-day trends in morning HRV (e.g. RMSSD) rather than single readings; implanted VNS is a specialist therapy, but evidence for consumer stimulators and 'vagus hacks' is limited."
+  ],
+  "pathology": {
+   "injuries": [
+    "Vasovagal syncope: emotional stress, pain, prolonged standing or heat trigger a reflex that withdraws sympathetic tone (vasodilation) and boosts vagal output (slow heart), causing a brief faint.",
+    "Recurrent laryngeal nerve injury: thyroid or neck surgery, or tumours or aneurysm near the aortic arch around which the left branch loops, cause hoarseness and a weak voice.",
+    "Gastroparesis: vagal and enteric nerve dysfunction (e.g. diabetic neuropathy or after surgery) slows stomach emptying, causing nausea and early fullness.",
+    "Athlete's bradycardia: endurance training lowers resting heart rate through higher vagal tone and sinus node remodelling; usually benign, but occasionally symptomatic bradyarrhythmia or heart block."
+   ],
+   "warningSigns": [
+    "Fainting during exercise, as opposed to after stopping, or with chest pain or palpitations, is not typical vasovagal syncope: urgent cardiac assessment.",
+    "Hoarseness lasting more than 3 weeks or persistent difficulty swallowing needs medical review; noisy breathing (stridor) after neck surgery is an emergency.",
+    "Sudden hoarseness or swallowing difficulty with facial droop, arm weakness or slurred speech (stroke FAST signs): call emergency services.",
+    "Persistent vomiting of undigested food, early fullness and weight loss: prompt medical review."
+   ],
+   "prevention": [
+    "For vasovagal syncope: use counter-pressure manoeuvres at the first warning signs (leg crossing, muscle tensing, hand gripping), keep fluid intake adequate, and lie down with legs raised.",
+    "Resonance-frequency breathing (about 6 breaths/min, 10-20 min daily) as HRV biofeedback has modest evidence, from studies of mixed quality, for reducing stress and anxiety.",
+    "Aerobic training of 30-60 min at moderate intensity, 3-5 sessions/week, modestly improves resting HRV over 8-12 weeks in previously sedentary adults.",
+    "Sleep 7-9 hours, limit alcohol and manage training load; several days of falling HRV with rising resting heart rate can flag incomplete recovery."
+   ]
+  },
+  "related": [
+   "brainstem",
+   "heart",
+   "lungs",
+   "stomach",
+   "intestines",
+   "esophagus"
+  ],
+  "sided": true,
+  "parent": "cranial_nerves"
+ }
+]

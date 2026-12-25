@@ -1,0 +1,1452 @@
+[
+ {
+  "id": "heart",
+  "name": "Heart",
+  "latin": "Cor",
+  "layer": 3,
+  "system": "Cardiovascular System",
+  "region": "Thorax (Mediastinum)",
+  "sided": false,
+  "facts": {
+   "Location": "Middle mediastinum behind the sternum and costal cartilages 2-6, about two-thirds left of the midline; apex at the left 5th intercostal space, midclavicular line",
+   "Size": "About 12 x 8.5 x 6 cm (roughly a clenched fist); 250-350 g in adults",
+   "Chambers and valves": "Right and left atria and ventricles; tricuspid, pulmonary, mitral and aortic valves",
+   "Wall layers": "Epicardium (visceral serous pericardium), myocardium, endocardium",
+   "Blood supply": "Right and left coronary arteries arising from the aortic sinuses",
+   "Venous drainage": "Great, middle and small cardiac veins to the coronary sinus (right atrium); anterior and smallest cardiac veins directly into chambers",
+   "Innervation": "Cardiac plexus: sympathetic T1-T4 (rate, force, visceral pain) and vagal parasympathetic (slows rate and AV conduction)",
+   "Lymphatic drainage": "Tracheobronchial and brachiocephalic (anterior mediastinal) nodes"
+  },
+  "aliases": [
+   "cardiac",
+   "myocardium",
+   "heart muscle",
+   "ticker",
+   "cardio"
+  ],
+  "function": "A four-chambered muscular pump in the middle mediastinum: the right side drives the pulmonary circulation and the left side the systemic circulation. The sinoatrial node sets the intrinsic rhythm; sympathetic cardiac nerves (T1-T4) raise heart rate and contractility, while the vagus nerve mainly slows the rate and atrioventricular conduction. Cardiac output (heart rate x stroke volume) rises from about 5 L/min at rest to 20-35 L/min in maximal exercise, helped by the Frank-Starling mechanism and greater venous return.",
+  "activation": [
+   "Zone 2 aerobic training (conversational pace, roughly 60-70% HRmax), building gradually toward 150-300 min/week, raises stroke volume and lowers resting heart rate.",
+   "Once an aerobic base is built, high-intensity intervals such as the Norwegian 4x4 (4 min at 85-95% HRmax, 3 min active recovery), 1-2x/week, raise VO2max.",
+   "Resistance training on 2 or more days/week helps control blood pressure; cue: exhale during the effort and avoid long breath-holds on heavy lifts.",
+   "Gauge intensity with the talk test or RPE 12-14 (Borg 6-20); anyone with heart disease or exertional symptoms needs medical clearance before vigorous training."
+  ],
+  "pathology": {
+   "injuries": [
+    "Myocardial infarction: a ruptured or eroded atherosclerotic plaque triggers a clot that blocks a coronary artery, and the heart muscle beyond it dies from ischaemia.",
+    "Sudden cardiac arrest in athletes: a ventricular arrhythmia from underlying heart disease (cardiomyopathy, coronary anomaly or channelopathy when young; coronary artery disease over 35), often during exertion.",
+    "Commotio cordis: a blunt blow to the chest (ball, puck, strike) during the vulnerable repolarisation window triggers ventricular fibrillation.",
+    "Myocarditis: viral or immune inflammation of heart muscle; exercising hard during or soon after the acute illness raises the risk of arrhythmia."
+   ],
+   "warningSigns": [
+    "Chest pain, pressure or tightness spreading to the arm, jaw or back, with sweating, nausea or breathlessness: call emergency services immediately.",
+    "Fainting or near-fainting during exercise: stop and seek urgent cardiac evaluation; collapse without normal breathing needs CPR and an AED.",
+    "Palpitations with dizziness, or a heart rate far out of proportion to effort, especially with chest discomfort: stop exercising and get prompt medical assessment.",
+    "New breathlessness on mild exertion or when lying flat, or ankle swelling, which can point to heart failure: see a doctor promptly."
+   ],
+   "prevention": [
+    "Pre-participation screening before competitive sport (personal and family history of sudden death, physical exam, and ECG where the sport's governing body requires it).",
+    "No vigorous exercise during fever or systemic viral illness; return after myocarditis typically waits 3-6 months and needs cardiology clearance.",
+    "Cardiac rehabilitation after a heart attack or cardiac surgery: supervised aerobic and resistance training, typically 3 sessions/week for about 12 weeks.",
+    "Control risk factors (no smoking; regular checks of blood pressure, lipids and glucose); put AEDs and CPR-trained staff at venues, and use certified chest protectors in high-risk sports."
+   ]
+  },
+  "related": [
+   "aorta",
+   "lungs",
+   "rib_cage",
+   "vagus_nerve",
+   "diaphragm",
+   "brainstem"
+  ]
+ },
+ {
+  "id": "lungs",
+  "name": "Lungs",
+  "latin": "Pulmones",
+  "layer": 3,
+  "system": "Respiratory System",
+  "region": "Thorax (Pleural Cavities)",
+  "sided": true,
+  "facts": {
+   "Location": "Pleural cavities either side of the mediastinum; apex 2-3 cm above the medial third of the clavicle, base on the diaphragm",
+   "Size": "Right about 600-650 g, left about 550 g; total lung capacity about 6 L in adults",
+   "Lobes and fissures": "Right: superior, middle, inferior (oblique and horizontal fissures); left: superior with lingula, inferior (oblique fissure)",
+   "Lower border (surface marking)": "6th rib midclavicular line, 8th rib midaxillary line, 10th rib beside the spine",
+   "Blood supply": "Pulmonary arteries (deoxygenated blood for gas exchange); bronchial arteries from the aorta (nutrition)",
+   "Venous drainage": "Pulmonary veins to the left atrium; bronchial veins to the azygos and hemiazygos veins",
+   "Innervation": "Pulmonary plexus: vagus (bronchoconstriction, secretion, cough and stretch reflexes) and sympathetic T2-T5",
+   "Lymphatic drainage": "Pulmonary to bronchopulmonary (hilar) to tracheobronchial nodes, then bronchomediastinal trunks"
+  },
+  "aliases": [
+   "lung",
+   "pulmonary",
+   "alveoli",
+   "airways",
+   "breathing"
+  ],
+  "function": "Paired organs in the pleural cavities: the right lung has three lobes and the left has two, with a cardiac notch for the heart. Roughly 300-500 million alveoli give a 50-100 m2 surface for exchanging oxygen and carbon dioxide across a very thin blood-gas barrier. The diaphragm (phrenic nerve, C3-C5) and intercostals drive ventilation from about 6 L/min at rest to over 100 L/min in maximal exercise, and clearing CO2 helps regulate blood pH.",
+  "activation": [
+   "Aerobic training (running, cycling, swimming) improves breathing efficiency and respiratory muscle endurance, though lung volumes change little in healthy adults.",
+   "Diaphragmatic breathing: hand on belly, inhale through the nose so the abdomen rises, exhale slowly; 5-10 min daily for recovery and dysfunctional breathing.",
+   "Inspiratory muscle training with a threshold device, about 30 breaths at roughly 50% of maximal inspiratory pressure twice daily, strengthens inspiratory muscles; avoid soon after a pneumothorax.",
+   "Spirometry (FEV1, FVC) and exercise or hyperpnoea challenge tests show lung function and screen for exercise-induced bronchoconstriction."
+  ],
+  "pathology": {
+   "injuries": [
+    "Exercise-induced bronchoconstriction: heavy breathing of cold, dry air dries out the airway lining and narrows the airways; common in endurance and winter athletes.",
+    "Pneumothorax: a ruptured apical bleb (spontaneous, often in tall, thin young men) or a rib fracture lets air into the pleural space and the lung collapses.",
+    "Pulmonary embolism: a clot from a deep vein thrombosis (after immobility, long travel or surgery) lodges in the pulmonary arteries.",
+    "Pneumonia: infection fills alveoli with fluid and inflammatory cells, impairing gas exchange."
+   ],
+   "warningSigns": [
+    "Sudden sharp chest pain with breathlessness, especially after chest trauma or in tall young adults (possible pneumothorax): seek emergency care.",
+    "Sudden breathlessness, pleuritic chest pain, coughing blood or a swollen, painful calf (possible pulmonary embolism): emergency.",
+    "Wheeze, chest tightness or cough peaking 5-15 minutes after stopping exercise should be assessed for bronchoconstriction.",
+    "Blue lips, inability to speak in full sentences, or breathlessness that does not settle with rest: call emergency services."
+   ],
+   "prevention": [
+    "A 10-15 min warm-up with short higher-intensity bursts, plus a buff or mask in cold dry air, reduces exercise-induced bronchoconstriction.",
+    "Avoid smoking and vaping; check the air-quality index and move outdoor training away from heavy-traffic times, high-pollution days and wildfire smoke.",
+    "After a pneumothorax, no flying until a clinician confirms resolution on imaging; scuba diving is generally ruled out unless definitive surgery is done, and contact sport needs specialist clearance.",
+    "Pulmonary rehabilitation for chronic lung disease: supervised aerobic and strength training, typically 2-3 sessions/week for 6-12 weeks plus breathing education."
+   ]
+  },
+  "related": [
+   "trachea",
+   "heart",
+   "rib_cage",
+   "diaphragm",
+   "phrenic_nerve",
+   "vagus_nerve"
+  ]
+ },
+ {
+  "id": "esophagus",
+  "name": "Esophagus (Oesophagus)",
+  "latin": "Oesophagus",
+  "layer": 3,
+  "system": "Digestive System",
+  "region": "Neck, Thorax and Upper Abdomen",
+  "sided": false,
+  "facts": {
+   "Location": "From the pharynx at C6 (lower border of the cricoid) to the cardia of the stomach at about T11; passes the diaphragm at T10",
+   "Size": "About 25 cm long and 2 cm wide; runs from 15 cm to 40 cm from the incisor teeth",
+   "Constrictions": "Cricopharyngeus (15 cm), aortic arch and left main bronchus (about 25 cm), diaphragmatic hiatus (about 40 cm from the incisors)",
+   "Wall": "Non-keratinised stratified squamous mucosa, submucosa, muscularis (upper third striated, lower third smooth), adventitia",
+   "Blood supply": "Inferior thyroid arteries (cervical), oesophageal branches of the aorta (thoracic), left gastric artery (abdominal)",
+   "Venous drainage": "Inferior thyroid, azygos and hemiazygos, and left gastric veins (a portosystemic anastomosis at the lower end)",
+   "Innervation": "Recurrent laryngeal nerves and both vagus nerves via the oesophageal plexus; sympathetic trunk",
+   "Lymphatic drainage": "Deep cervical, posterior mediastinal and left gastric (coeliac) nodes"
+  },
+  "aliases": [
+   "esophagus",
+   "oesophagus",
+   "food pipe",
+   "gullet",
+   "acid reflux",
+   "gerd"
+  ],
+  "function": "The oesophagus is a 25-centimetre muscular tube running from the pharynx at C6, through the superior and posterior mediastinum and the diaphragmatic hiatus (T10), to the stomach. The upper oesophageal sphincter (cricopharyngeus) opens during swallowing and otherwise blocks air entry, while vagally coordinated peristalsis, in striated muscle above and smooth muscle below, propels the food bolus. The lower oesophageal sphincter, reinforced by the crural diaphragm, relaxes to admit food and otherwise prevents gastric reflux.",
+  "activation": [
+   "Swallowing triggers primary peristalsis; a bolus travels from pharynx to stomach in about 6-10 seconds, aided by upright posture.",
+   "Distension of the oesophageal wall by residual food or refluxed acid triggers secondary peristalsis that clears the lumen.",
+   "Diaphragmatic breathing training, thought to reinforce the crural diaphragm around the lower sphincter, has reduced reflux symptoms in small trials.",
+   "Chewing gum after meals increases saliva and swallowing frequency, helping neutralise and clear refluxed acid."
+  ],
+  "pathology": {
+   "injuries": [
+    "Gastro-oesophageal reflux disease from transient lower sphincter relaxation or hiatal hernia, causing heartburn and oesophagitis; chronic reflux can lead to Barrett oesophagus.",
+    "Food bolus impaction at narrow points, often associated with eosinophilic oesophagitis or strictures.",
+    "Mallory-Weiss tear or, rarely, Boerhaave full-thickness rupture from forceful vomiting raising intra-oesophageal pressure.",
+    "Oesophageal cancer (squamous cell or adenocarcinoma), linked to smoking, alcohol, obesity and chronic reflux."
+   ],
+   "warningSigns": [
+    "Food stuck with inability to swallow saliva, or severe chest pain after forceful vomiting: seek emergency care (impaction or perforation).",
+    "Progressive difficulty swallowing, painful swallowing, unintended weight loss or vomiting blood need urgent medical evaluation.",
+    "Chest pain on exertion or with sweating and breathlessness may be cardiac rather than reflux: call emergency services.",
+    "Black tarry stools need urgent same-day assessment; new persistent heartburn after age 55 warrants prompt medical review."
+   ],
+   "prevention": [
+    "Avoid large meals within 2-3 hours of lying down and raise the head of the bed about 15-20 centimetres for night-time reflux.",
+    "Maintain a healthy weight, stop smoking and limit alcohol to reduce reflux and oesophageal cancer risk.",
+    "Diaphragmatic breathing exercises, about 10-15 minutes daily, may reduce reflux symptoms, although supporting trials are small.",
+    "Chew thoroughly, eat slowly and take smaller bites, particularly with known strictures or eosinophilic oesophagitis."
+   ]
+  },
+  "related": [
+   "stomach",
+   "diaphragm",
+   "vagus_nerve",
+   "trachea",
+   "aorta",
+   "heart"
+  ]
+ },
+ {
+  "id": "trachea",
+  "name": "Trachea",
+  "latin": "Trachea",
+  "layer": 3,
+  "system": "Respiratory System",
+  "region": "Neck and Upper Thorax",
+  "parent": "tracheobronchial_tree",
+  "sided": false,
+  "facts": {
+   "Location": "Midline, from the cricoid cartilage (C6) to the carina at about T4-T5 (sternal angle), directly in front of the oesophagus",
+   "Size": "10-12 cm long and about 2 cm wide in adults",
+   "Structure": "16-20 C-shaped hyaline cartilage rings, posterior trachealis smooth muscle, and the carina ridge at the bifurcation",
+   "Relations": "Thyroid isthmus over rings 2-4; brachiocephalic artery and aortic arch in front of the lower trachea; recurrent laryngeal nerves alongside",
+   "Blood supply": "Inferior thyroid arteries (cervical part) and bronchial arteries (thoracic part)",
+   "Venous drainage": "Inferior thyroid veins to the brachiocephalic veins",
+   "Innervation": "Vagus and recurrent laryngeal nerves (sensory, secretomotor, trachealis) and sympathetic trunk",
+   "Lymphatic drainage": "Pretracheal and paratracheal nodes"
+  },
+  "aliases": [
+   "trachea",
+   "windpipe",
+   "airway",
+   "carina",
+   "tracheostomy"
+  ],
+  "function": "The trachea is a 10-12 centimetre airway extending from the cricoid cartilage at C6 to the carina at about T4-T5, where it divides into the main bronchi. Sixteen to twenty C-shaped hyaline cartilage rings keep it open, while the posterior trachealis muscle adjusts its diameter. Its ciliated pseudostratified epithelium and mucus-secreting goblet cells form the mucociliary escalator, trapping inhaled particles and moving them upward, and its sensitive mucosa triggers the protective cough reflex.",
+  "activation": [
+   "Huffing (forced expiration technique): after a medium breath, exhale forcefully through an open mouth as if fogging a mirror, mobilising mucus up the trachea.",
+   "Voluntary coughing generates high-velocity tracheal airflow to clear secretions; trachealis contraction narrows the lumen and boosts flow velocity.",
+   "Adequate hydration and humidified air keep airway mucus thin and support mucociliary clearance.",
+   "Aerobic exercise raises ventilation and airflow through the trachea and has been shown to enhance mucus clearance."
+  ],
+  "pathology": {
+   "injuries": [
+    "Foreign body aspiration, especially in young children and older adults, obstructing the airway.",
+    "Croup and bacterial tracheitis: viral or bacterial inflammation narrowing the subglottic airway in children.",
+    "Tracheal stenosis or tracheomalacia after prolonged intubation or tracheostomy, from cuff-pressure scarring or cartilage weakening.",
+    "Blunt or penetrating neck trauma, such as clothesline or stick injuries in sport, causing laryngotracheal fracture or disruption."
+   ],
+   "warningSigns": [
+    "Choking with inability to speak, cough or breathe is an emergency: call emergency services and give back blows and abdominal thrusts (chest thrusts in infants).",
+    "Stridor (high-pitched noisy breathing), drooling or severe breathlessness requires emergency care.",
+    "Hoarseness, crackling under the skin, coughing blood or breathing difficulty after a blow to the neck needs emergency assessment.",
+    "Progressive noisy breathing or exertional breathlessness weeks to months after intubation needs urgent review for stenosis."
+   ],
+   "prevention": [
+    "Supervise young children while eating, cut grapes and similar round foods lengthwise, avoid whole nuts under age 5 and keep small objects out of reach.",
+    "Avoid smoking and vaping, which impair ciliary function and mucus clearance.",
+    "Airway clearance for chronic sputum: active cycle of breathing (breathing control, 3-4 deep breaths, 1-2 huffs) repeated for 10-20 minutes.",
+    "Use throat protectors in sports where they are standard, such as ice hockey goaltending, lacrosse goalkeeping and fencing."
+   ]
+  },
+  "related": [
+   "lungs",
+   "esophagus",
+   "thyroid_gland",
+   "aorta",
+   "vagus_nerve",
+   "left_main_bronchus",
+   "right_main_bronchus"
+  ]
+ },
+ {
+  "id": "right_atrium",
+  "name": "Right Atrium",
+  "latin": "Atrium dextrum",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Chamber",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "RA",
+   "right upper chamber",
+   "crista terminalis",
+   "pectinate muscles",
+   "sinus venarum",
+   "Eustachian valve"
+  ],
+  "facts": {
+   "Location": "Forms the right border of the cardiac silhouette between the openings of the superior and inferior venae cavae",
+   "Inflow": "Superior vena cava, inferior vena cava (guarded by the Eustachian valve) and coronary sinus (Thebesian valve)",
+   "Outflow": "Right ventricle through the tricuspid valve",
+   "Key features": "Smooth sinus venarum and ridged pectinate wall divided by the crista terminalis; fossa ovalis on the septal wall",
+   "Contains": "Sinoatrial node (at the SVC junction) and atrioventricular node (in the triangle of Koch)",
+   "Blood supply": "Right coronary artery; sinoatrial nodal artery from the RCA in about 60%, circumflex in about 40%"
+  },
+  "function": "The right atrium receives deoxygenated systemic blood from the superior and inferior venae cavae and cardiac venous blood from the coronary sinus, and passes it through the tricuspid valve to the right ventricle. Its smooth posterior part (sinus venarum) derives from the embryonic sinus venosus and is separated from the ridged, pectinate anterior wall and auricle by the crista terminalis. It houses the sinoatrial node, the natural pacemaker, and the atrioventricular node in the triangle of Koch, and its contraction (the atrial kick) tops up ventricular filling, which matters most at high heart rates. Stretch of its wall releases atrial natriuretic peptide, which promotes sodium and water excretion.",
+  "activation": [
+   "Jugular venous pressure: with the patient reclined at 45 degrees, the height of the internal jugular pulsation above the sternal angle (normally under 3-4 cm) reflects right atrial pressure.",
+   "Hepatojugular reflux test: firm pressure over the abdomen for 10-15 seconds; a sustained rise in the neck veins suggests the right heart cannot accept extra venous return.",
+   "ECG: a tall, peaked P wave over 2.5 mm in lead II (P pulmonale) suggests right atrial enlargement.",
+   "Echocardiography measures right atrial size and estimates its pressure from the diameter of the inferior vena cava and how much it collapses with a sniff."
+  ],
+  "pathology": {
+   "injuries": [
+    "Atrial flutter: a re-entrant circuit around the tricuspid annulus through the cavotricuspid isthmus, typically giving a regular rate of about 150 beats/min.",
+    "Right atrial enlargement: chronic pressure or volume overload from pulmonary hypertension, tricuspid regurgitation or chronic lung disease.",
+    "Atrial septal defect or patent foramen ovale opening from this chamber, causing a shunt or paradoxical embolism.",
+    "Device complications: perforation or thrombus where central venous catheters and pacing leads enter the atrium."
+   ],
+   "warningSigns": [
+    "Sustained fast palpitations with dizziness, breathlessness or chest pain need urgent medical assessment; fainting or collapse needs emergency services.",
+    "Swollen ankles, visibly distended neck veins, abdominal swelling and fatigue suggest right heart failure: see a doctor promptly.",
+    "Sudden facial droop, arm weakness or speech difficulty (stroke, including paradoxical embolism): call emergency services immediately."
+   ],
+   "prevention": [
+    "Treat obstructive sleep apnoea, high blood pressure and obesity and keep alcohol intake low to reduce atrial arrhythmias.",
+    "Aim for about 150 min/week of moderate aerobic exercise; veteran endurance athletes with very high lifetime training volumes should report palpitations, as atrial arrhythmias are more common in this group.",
+    "Early treatment of chronic lung disease and sleep apnoea limits pulmonary hypertension and right atrial strain."
+   ]
+  },
+  "related": [
+   "superior_vena_cava",
+   "inferior_vena_cava",
+   "coronary_sinus",
+   "tricuspid_valve",
+   "right_coronary_artery"
+  ]
+ },
+ {
+  "id": "right_auricle",
+  "name": "Right Auricle (Right Atrial Appendage)",
+  "latin": "Auricula dextra",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Chamber",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "right atrial appendage",
+   "RAA",
+   "right auricular appendage"
+  ],
+  "facts": {
+   "Location": "Broad, triangular pouch of the right atrium overlapping the root of the ascending aorta and the right coronary artery",
+   "Structure": "Wall ridged internally by pectinate muscles; wide neck joining the atrium",
+   "Blood supply": "Right coronary artery",
+   "Clinical use": "Common site for venous cannulation in cardiopulmonary bypass and for anchoring atrial pacing leads"
+  },
+  "function": "The right auricle (right atrial appendage) is a broad, triangular muscular pouch of the right atrium that projects forward and overlaps the root of the ascending aorta and the right coronary artery in the coronary groove. Derived from the embryonic primitive atrium, its inner wall is ridged by pectinate muscles, and it adds a little reservoir volume and contractile reserve to the atrium. Surgeons often cannulate it for cardiopulmonary bypass, and atrial pacing leads are commonly anchored among its trabeculae.",
+  "related": [
+   "right_atrium",
+   "ascending_aorta",
+   "right_coronary_artery",
+   "pericardium"
+  ]
+ },
+ {
+  "id": "left_atrium",
+  "name": "Left Atrium",
+  "latin": "Atrium sinistrum",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Chamber",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "LA",
+   "left upper chamber",
+   "pulmonary venous atrium",
+   "left atrial enlargement"
+  ],
+  "facts": {
+   "Location": "The most posterior chamber, forming most of the base of the heart; lies directly in front of the oesophagus",
+   "Inflow": "Four pulmonary veins (two right, two left), which have no valves",
+   "Outflow": "Left ventricle through the mitral valve",
+   "Key features": "Smooth wall except in the pectinate auricle; valve of the foramen ovale on its septal side",
+   "Blood supply": "Circumflex branch of the left coronary artery, with contributions from the right coronary artery",
+   "Normal size": "Indexed volume up to about 34 mL/m2 on echocardiography"
+  },
+  "function": "The left atrium receives oxygenated blood from the four pulmonary veins and delivers it through the mitral valve to the left ventricle, acting as a reservoir during ventricular systole, a conduit in early diastole and a booster pump in late diastole that provides roughly 15-30% of left ventricular filling. Its smooth wall derives largely from incorporated pulmonary veins, and muscular sleeves that extend into those veins are the usual trigger sites of atrial fibrillation. Because it lies directly in front of the oesophagus, an enlarged left atrium can indent the oesophagus, and transoesophageal echocardiography gives close-up views of it.",
+  "activation": [
+   "ECG: a broad, notched P wave over 120 ms in lead II (P mitrale) or a deep negative terminal P wave in V1 suggests left atrial enlargement.",
+   "Transthoracic echocardiography measures left atrial volume, a marker of long-standing raised filling pressure.",
+   "Transoesophageal echocardiography, with the probe in the oesophagus just behind the atrium, gives detailed views of the atrium, its appendage and the mitral valve.",
+   "Regular moderate aerobic training (about 150-300 min/week) improves diastolic function and helps limit the rise in atrial pressure with age and hypertension."
+  ],
+  "pathology": {
+   "injuries": [
+    "Atrial fibrillation: ectopic firing from pulmonary vein muscle sleeves plus atrial fibrosis produce chaotic atrial activity and an irregularly irregular pulse.",
+    "Left atrial enlargement: raised filling pressure from mitral valve disease, hypertension or heart failure stretches the chamber.",
+    "Atrial myxoma: the commonest primary heart tumour, usually attached to the interatrial septum, which can obstruct the mitral valve or embolise.",
+    "Atrio-oesophageal fistula: a rare but serious complication of catheter ablation in which heat injures the neighbouring oesophagus."
+   ],
+   "warningSigns": [
+    "An irregular pulse with palpitations, breathlessness or reduced exercise tolerance needs prompt medical assessment with an ECG.",
+    "Sudden facial droop, arm weakness or speech difficulty (stroke from an atrial clot): call emergency services immediately.",
+    "Fever, chest pain or painful swallowing in the weeks after atrial fibrillation ablation: emergency assessment."
+   ],
+   "prevention": [
+    "Control blood pressure, weight, alcohol and sleep apnoea; structured weight loss of 10% or more has reduced atrial fibrillation burden in trials.",
+    "In atrial fibrillation, a stroke risk score (for example CHA2DS2-VASc) guides anticoagulation, which markedly reduces stroke risk.",
+    "Moderate aerobic exercise of about 150-300 min/week is linked to lower atrial fibrillation risk than either inactivity or extreme endurance volumes."
+   ]
+  },
+  "related": [
+   "mitral_valve",
+   "left_auricle",
+   "esophagus",
+   "circumflex_artery_of_heart",
+   "left_ventricle"
+  ]
+ },
+ {
+  "id": "left_auricle",
+  "name": "Left Auricle (Left Atrial Appendage)",
+  "latin": "Auricula sinistra",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Chamber",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "left atrial appendage",
+   "LAA",
+   "LAA occlusion",
+   "appendage clot"
+  ],
+  "facts": {
+   "Location": "Narrow, hooked pouch of the left atrium curling around the left side of the pulmonary trunk, over the circumflex artery",
+   "Structure": "Trabeculated by pectinate muscles; often multilobed (described as chicken-wing, windsock, cactus or cauliflower shapes)",
+   "Blood supply": "Circumflex branch of the left coronary artery",
+   "Clinical significance": "Source of about 90% of thrombi in non-valvular atrial fibrillation"
+  },
+  "function": "The left auricle (left atrial appendage) is a long, narrow, hooked muscular pouch of the left atrium that curls around the left side of the pulmonary trunk, lying over the circumflex branch of the left coronary artery. It is trabeculated by pectinate muscles, often has several lobes, acts as a compliant reservoir and releases natriuretic peptide when stretched. In atrial fibrillation blood stagnates in its recesses, making it the site of about nine in ten clots in non-valvular atrial fibrillation.",
+  "activation": [
+   "Transoesophageal echocardiography is the standard test to exclude appendage thrombus before cardioversion or ablation; emptying velocities below about 20 cm/s indicate stasis.",
+   "Cardiac CT with delayed images shows appendage shape and any filling defect.",
+   "Electrophysiology studies map its electrical activity when it harbours arrhythmia triggers."
+  ],
+  "pathology": {
+   "injuries": [
+    "Left atrial appendage thrombus: blood stasis in atrial fibrillation or mitral stenosis forms clots in the appendage.",
+    "Cardioembolic stroke: a fragment of appendage thrombus travels to a cerebral artery.",
+    "Complications after appendage occlusion: a leak around the device or clot forming on it."
+   ],
+   "warningSigns": [
+    "Sudden facial droop, arm weakness, speech difficulty or loss of vision in someone with atrial fibrillation: call emergency services (stroke).",
+    "A suddenly cold, pale, painful limb (arterial embolism): emergency care.",
+    "New irregular palpitations or breathlessness: prompt ECG assessment."
+   ],
+   "prevention": [
+    "Anticoagulation in atrial fibrillation according to stroke risk score, taken consistently as prescribed.",
+    "Percutaneous left atrial appendage occlusion is an option when long-term anticoagulation is unsafe.",
+    "Surgical exclusion of the appendage is often added to other cardiac surgery in people with atrial fibrillation."
+   ]
+  },
+  "related": [
+   "left_atrium",
+   "pulmonary_trunk",
+   "circumflex_artery_of_heart",
+   "mitral_valve"
+  ]
+ },
+ {
+  "id": "right_ventricle",
+  "name": "Right Ventricle",
+  "latin": "Ventriculus dexter",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Chamber",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "RV",
+   "right lower chamber",
+   "conus arteriosus",
+   "infundibulum",
+   "right ventricular outflow tract"
+  ],
+  "facts": {
+   "Location": "Forms most of the anterior (sternocostal) surface and the inferior border of the heart",
+   "Wall thickness": "3-5 mm, about one-third of the left ventricle",
+   "Inflow and outflow": "Tricuspid valve in; pulmonary valve out via the smooth conus arteriosus (infundibulum)",
+   "Key features": "Coarse trabeculae carneae, anterior, posterior and septal papillary muscles, septomarginal trabecula, supraventricular crest",
+   "Blood supply": "Right coronary artery (acute marginal branches); left anterior descending artery to the septal wall",
+   "Pressure": "About 25/0-5 mmHg"
+  },
+  "function": "The right ventricle pumps deoxygenated blood through the pulmonary valve into the low-resistance pulmonary circulation, generating only about 25 mmHg systolic pressure with a thin, crescent-shaped wall wrapped around the septum. Its rough inflow part, crowded with trabeculae carneae and papillary muscles, is separated from the smooth outflow tract (conus arteriosus) by the supraventricular crest, and the septomarginal trabecula carries the right bundle branch to the anterior papillary muscle. Its output must match the left ventricle beat for beat, and it tolerates volume loads well but fails quickly with sudden rises in pulmonary pressure.",
+  "activation": [
+   "Echocardiographic TAPSE (tricuspid annular plane systolic excursion), normally over 17 mm, is a quick measure of right ventricular function.",
+   "Palpate for a left parasternal heave with the heel of the hand, a sign of right ventricular hypertrophy.",
+   "Cardiopulmonary exercise testing and exercise echocardiography reveal right ventricular reserve in pulmonary hypertension.",
+   "Regular endurance training enlarges the right ventricle in proportion to the left (athlete's heart), a normal adaptation."
+  ],
+  "pathology": {
+   "injuries": [
+    "Arrhythmogenic right ventricular cardiomyopathy: an inherited desmosome disorder in which muscle is replaced by fat and scar, causing ventricular arrhythmias and sudden death in young athletes.",
+    "Acute right ventricular strain from massive pulmonary embolism: an abrupt pressure load dilates the ventricle and can cause shock.",
+    "Cor pulmonale: chronic lung disease or pulmonary hypertension leads to right ventricular hypertrophy and failure.",
+    "Right ventricular infarction: proximal right coronary artery occlusion, usually with an inferior infarction, causing low blood pressure."
+   ],
+   "warningSigns": [
+    "Sudden breathlessness, chest pain or collapse, especially after immobility or with a swollen calf (possible pulmonary embolism): call emergency services.",
+    "Fainting or palpitations during exercise, or a family history of sudden death under 40: stop sport and seek urgent cardiology review.",
+    "Progressive ankle swelling, abdominal bloating and breathlessness on exertion: prompt assessment for right heart failure."
+   ],
+   "prevention": [
+    "Family screening (ECG, echocardiogram, genetic testing) for relatives of anyone with arrhythmogenic cardiomyopathy; affected people are usually advised against competitive and high-intensity endurance sport.",
+    "Prevent venous thromboembolism: early mobilisation after surgery, calf exercises and hydration on long journeys, and prophylaxis when prescribed.",
+    "Stop smoking and treat chronic lung disease and sleep apnoea to prevent pulmonary hypertension."
+   ]
+  },
+  "related": [
+   "tricuspid_valve",
+   "pulmonary_valve",
+   "pulmonary_trunk",
+   "septomarginal_trabecula",
+   "right_coronary_artery",
+   "interventricular_septum"
+  ]
+ },
+ {
+  "id": "left_ventricle",
+  "name": "Left Ventricle",
+  "latin": "Ventriculus sinister",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Chamber",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "LV",
+   "left lower chamber",
+   "main pumping chamber",
+   "apex of the heart",
+   "ejection fraction"
+  ],
+  "facts": {
+   "Location": "Forms the apex, most of the left border and much of the diaphragmatic surface of the heart",
+   "Wall thickness": "About 8-12 mm, roughly three times the right ventricle",
+   "Inflow and outflow": "Mitral valve in; aortic valve out via the smooth aortic vestibule",
+   "Key features": "Fine trabeculae carneae; anterolateral and posteromedial papillary muscles; conical cavity",
+   "Blood supply": "Left anterior descending and circumflex arteries; posterior descending artery to the inferior wall",
+   "Pressure and output": "About 120/5-12 mmHg; ejection fraction normally 55-70%"
+  },
+  "function": "The left ventricle is the heart's main pump: its thick, conical, spirally arranged myocardium twists and shortens to eject blood through the aortic valve into the systemic circulation at about 120 mmHg. It fills through the mitral valve, whose leaflets are tethered by chordae tendineae to two papillary muscles that stop them everting in systole, and its smooth outflow vestibule leads up to the aortic valve. Normal ejection fraction is 55-70%, and with training its cavity enlarges (endurance) or its wall thickens modestly (strength) as part of the athlete's heart.",
+  "activation": [
+   "Palpate the apex beat at the left 5th intercostal space, midclavicular line; a displaced, diffuse beat suggests enlargement.",
+   "Echocardiography measures ejection fraction, wall thickness (normally 12 mm or less) and diastolic function.",
+   "Endurance training, for example 3-5 sessions/week of 30-60 min at 60-80% HRmax, increases left ventricular volume and stroke volume over months.",
+   "Exercise stress testing (treadmill ECG or stress echocardiography) reveals ischaemic wall motion abnormalities under load."
+  ],
+  "pathology": {
+   "injuries": [
+    "Hypertrophic cardiomyopathy: an inherited sarcomere disorder causing unexplained wall thickening of 15 mm or more and outflow obstruction, and a leading cause of sudden death in young athletes.",
+    "Myocardial infarction: coronary occlusion kills a segment of left ventricular muscle, which can lead to scarring, aneurysm or rupture.",
+    "Heart failure with reduced or preserved ejection fraction: weakened contraction or stiffened walls after infarction, hypertension, valve disease or cardiomyopathy.",
+    "Left ventricular hypertrophy from long-standing high blood pressure or aortic stenosis."
+   ],
+   "warningSigns": [
+    "Crushing chest pain spreading to the arm or jaw, with sweating or breathlessness: call emergency services.",
+    "Breathlessness lying flat, waking at night gasping, or rapid weight gain with leg swelling: see a doctor promptly (possible heart failure).",
+    "Fainting during exertion or a family history of unexplained sudden death: stop sport and get urgent cardiology review."
+   ],
+   "prevention": [
+    "Keep blood pressure in the target range (often below about 130/80 mmHg) with low salt intake, weight control, regular exercise and medication when prescribed.",
+    "Pre-participation and family screening for hypertrophic cardiomyopathy in young competitive athletes.",
+    "Cardiac rehabilitation after infarction or a heart failure diagnosis: supervised aerobic and resistance training about 3 times/week for 8-12 weeks."
+   ]
+  },
+  "related": [
+   "mitral_valve",
+   "aortic_valve",
+   "papillary_muscles",
+   "aorta",
+   "anterior_interventricular_artery",
+   "interventricular_septum"
+  ]
+ },
+ {
+  "id": "interatrial_septum",
+  "name": "Interatrial Septum",
+  "latin": "Septum interatriale",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "atrial septum",
+   "fossa ovalis",
+   "foramen ovale",
+   "PFO",
+   "patent foramen ovale",
+   "ASD",
+   "hole in the heart"
+  ],
+  "facts": {
+   "Location": "Partition between the atria, facing forwards and to the right",
+   "Key landmarks": "Fossa ovalis bounded by the limbus (rim), the remnant of the fetal foramen ovale",
+   "Development": "Septum primum and septum secundum; the foramen ovale closes functionally at birth and usually fuses later",
+   "Prevalence": "Patent foramen ovale persists in about 25% of adults",
+   "Blood supply": "Branches of the right and left coronary arteries"
+  },
+  "function": "The interatrial septum separates the right and left atria; on its right face lies the fossa ovalis, an oval hollow bounded by a muscular rim (limbus) that marks the fetal foramen ovale. Before birth the foramen ovale lets oxygenated placental blood pass from the right to the left atrium, bypassing the lungs; at birth the rise in left atrial pressure presses the flap of septum primum against septum secundum, and in most people the two fuse. The septum is the route for transseptal puncture during catheter procedures on the left heart.",
+  "activation": [
+   "Bubble contrast echocardiography: agitated saline is injected into an arm vein and the patient releases a Valsalva strain; bubbles reaching the left atrium within 3-5 beats indicate a shunt.",
+   "Transoesophageal echocardiography defines the size and rims of a septal defect before device closure.",
+   "Auscultation: an atrial septal defect gives a fixed, widely split second heart sound and a soft pulmonary flow murmur."
+  ],
+  "pathology": {
+   "injuries": [
+    "Atrial septal defect (secundum, primum or sinus venosus): a left-to-right shunt that overloads the right heart over decades.",
+    "Patent foramen ovale: incomplete fusion lets venous clots or gas bubbles cross to the arterial side (paradoxical embolism, decompression illness in divers).",
+    "Atrial septal aneurysm: a floppy, mobile septum associated with patent foramen ovale and embolic risk."
+   ],
+   "warningSigns": [
+    "Sudden stroke symptoms (facial droop, arm weakness, speech difficulty), particularly in a young person: call emergency services.",
+    "Joint pain, rash, confusion or weakness after scuba diving: emergency treatment for decompression illness.",
+    "Gradually reducing exercise tolerance, palpitations or breathlessness in a young adult can reflect an undiagnosed septal defect: arrange a medical review."
+   ],
+   "prevention": [
+    "Divers with a known patent foramen ovale should discuss conservative dive profiles or closure with a diving medicine specialist.",
+    "Device closure of a patent foramen ovale reduces recurrent stroke after an otherwise unexplained stroke in selected adults under about 60.",
+    "Significant atrial septal defects are closed when detected, before right heart and pulmonary vascular damage develop."
+   ]
+  },
+  "related": [
+   "right_atrium",
+   "left_atrium",
+   "inferior_vena_cava",
+   "interventricular_septum"
+  ]
+ },
+ {
+  "id": "interventricular_septum",
+  "name": "Interventricular Septum",
+  "latin": "Septum interventriculare",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "IVS",
+   "ventricular septum",
+   "VSD",
+   "ventricular septal defect",
+   "septal wall"
+  ],
+  "facts": {
+   "Location": "Partition between the ventricles, bulging into the right ventricle; marked externally by the anterior and posterior interventricular grooves",
+   "Parts": "Thick muscular part (most of the septum) and a small, thin membranous part just below the aortic valve",
+   "Thickness": "Normally about 6-11 mm in adults",
+   "Blood supply": "Septal branches of the left anterior descending artery (anterior two-thirds) and posterior descending artery (posterior third)",
+   "Conduction": "Carries the atrioventricular bundle and the right and left bundle branches"
+  },
+  "function": "The interventricular septum is the wall between the two ventricles: a large muscular part that contracts with the left ventricle, and a small, thin membranous part just below the aortic valve that forms last in development and is the commonest site of septal defects. Because left ventricular pressure is higher, the septum curves into the right ventricle, making the left ventricle round and the right ventricle crescent-shaped in cross-section. It carries the atrioventricular bundle and the bundle branches, so septal infarction or surgery can cause heart block.",
+  "activation": [
+   "Echocardiography measures septal thickness in diastole; more than 15 mm (or 13 mm with a family history) raises suspicion of hypertrophic cardiomyopathy.",
+   "A harsh pansystolic murmur at the left lower sternal edge, often with a palpable thrill, suggests a ventricular septal defect.",
+   "ECG Q waves in V1-V2 or a new bundle branch block can point to septal infarction or conduction disease."
+  ],
+  "pathology": {
+   "injuries": [
+    "Ventricular septal defect: the commonest congenital heart defect, usually perimembranous; small ones often close by themselves, large ones cause heart failure in infancy.",
+    "Asymmetric septal hypertrophy in hypertrophic cardiomyopathy, which can obstruct the left ventricular outflow tract during exercise.",
+    "Post-infarction septal rupture: a rare, life-threatening complication typically 3-5 days after a large heart attack."
+   ],
+   "warningSigns": [
+    "Poor feeding, sweating during feeds, fast breathing or poor weight gain in an infant: urgent paediatric review.",
+    "Sudden breathlessness, low blood pressure and a new loud murmur in the days after a heart attack: emergency.",
+    "Chest pain, breathlessness or fainting during exertion in a young athlete: stop and seek urgent cardiology assessment."
+   ],
+   "prevention": [
+    "Routine newborn and infant examination with pulse oximetry screening detects significant septal defects early.",
+    "Rapid reperfusion (primary angioplasty) for heart attacks reduces the risk of septal rupture.",
+    "People with obstructive hypertrophic cardiomyopathy should avoid dehydration and get individual exercise advice from a cardiologist."
+   ]
+  },
+  "related": [
+   "left_ventricle",
+   "right_ventricle",
+   "anterior_interventricular_artery",
+   "aortic_valve"
+  ]
+ },
+ {
+  "id": "heart_valves",
+  "name": "Heart Valves",
+  "latin": "Valvae cordis",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Valve",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "cardiac valves",
+   "valve disease",
+   "heart murmur",
+   "valvular heart disease"
+  ],
+  "facts": {
+   "Location": "Anchored in the fibrous skeleton at the base of the heart, behind the sternum at the level of the 3rd-4th costal cartilages",
+   "Types": "Atrioventricular valves (tricuspid, mitral) with chordae tendineae; semilunar valves (pulmonary, aortic) without",
+   "Heart sounds": "S1 = closure of the mitral and tricuspid valves; S2 = closure of the aortic and pulmonary valves",
+   "Auscultation areas": "Aortic (right 2nd intercostal space), pulmonary (left 2nd), tricuspid (left lower sternal edge), mitral (apex)",
+   "Blood supply": "Leaflets are largely avascular and nourished by diffusion from the blood"
+  },
+  "function": "The four heart valves keep blood moving in one direction: the atrioventricular valves (tricuspid on the right, mitral on the left) open in diastole to let the ventricles fill and close at the start of systole, while the semilunar valves (pulmonary and aortic) open during ejection and close as the ventricles relax. They move passively with pressure differences, and their closure produces the first (S1) and second (S2) heart sounds. All four are anchored to the fibrous skeleton of the heart, which also insulates the atria electrically from the ventricles.",
+  "activation": [
+   "Auscultation: listen with the diaphragm over the four classic areas, then with the bell at the apex in the left lateral position for mitral stenosis, and with the patient sitting forward in held expiration for aortic regurgitation.",
+   "Dynamic manoeuvres: squatting louder for most murmurs, while standing up or a Valsalva strain makes the murmur of obstructive hypertrophic cardiomyopathy louder.",
+   "Transthoracic echocardiography with Doppler measures valve area, pressure gradients and leak severity, with follow-up intervals set by severity."
+  ],
+  "pathology": {
+   "injuries": [
+    "Valve stenosis: calcific degeneration or rheumatic scarring narrows the opening and pressure-loads the chamber upstream.",
+    "Valve regurgitation: leaflet prolapse, annular dilation or damaged chordae let blood leak backwards and volume-load the heart.",
+    "Infective endocarditis: bacteria (often streptococci or staphylococci) colonise damaged or prosthetic valves, forming vegetations that destroy leaflets and embolise.",
+    "Rheumatic heart disease: autoimmune damage after untreated streptococcal throat infection, mainly of the mitral valve."
+   ],
+   "warningSigns": [
+    "Chest pain, fainting or breathlessness on exertion with a known murmur (possible severe aortic stenosis): urgent cardiology review; collapse needs emergency services.",
+    "Fever, night sweats and a new murmur, especially with a prosthetic valve or after injecting drugs: urgent same-day assessment.",
+    "Sudden severe breathlessness or frothy pink sputum (acute valve failure with pulmonary oedema): call emergency services."
+   ],
+   "prevention": [
+    "Treat group A streptococcal sore throats with antibiotics to prevent rheumatic fever.",
+    "Keep good dental hygiene with regular check-ups; people with prosthetic valves or previous endocarditis may need antibiotic cover for some dental procedures.",
+    "Regular echocardiographic surveillance of known valve disease so repair or replacement (surgical or transcatheter) happens before the heart muscle is damaged."
+   ]
+  },
+  "related": [
+   "tricuspid_valve",
+   "pulmonary_valve",
+   "mitral_valve",
+   "aortic_valve",
+   "fibrous_skeleton_of_heart",
+   "chordae_tendineae"
+  ]
+ },
+ {
+  "id": "tricuspid_valve",
+  "name": "Tricuspid Valve",
+  "latin": "Valva atrioventricularis dextra (valva tricuspidalis)",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Valve",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart_valves",
+  "sided": false,
+  "aliases": [
+   "right atrioventricular valve",
+   "TV",
+   "tricuspid regurgitation",
+   "Ebstein anomaly"
+  ],
+  "facts": {
+   "Location": "Between the right atrium and right ventricle, behind the right half of the sternum at the 4th intercostal space",
+   "Structure": "Anterior, posterior and septal cusps; chordae tendineae to three papillary muscles",
+   "Area": "About 7-9 cm2, the largest valve",
+   "Auscultation": "Left lower sternal edge; right-sided murmurs grow louder on inspiration (Carvallo sign)",
+   "Closes": "At the start of ventricular systole (part of S1)"
+  },
+  "function": "The tricuspid valve guards the right atrioventricular orifice with three cusps (anterior, posterior and septal), tethered by chordae tendineae to the anterior, posterior and septal papillary muscles. It opens in diastole to let the right ventricle fill and closes at the onset of systole, contributing to the first heart sound. Its septal cusp lies close to the atrioventricular node and the membranous septum, so tricuspid surgery carries a risk of heart block.",
+  "activation": [
+   "Auscultate at the left lower sternal edge; a pansystolic murmur that increases with inspiration suggests tricuspid regurgitation.",
+   "Look for large v waves in the jugular venous pulse and a pulsatile liver in severe regurgitation.",
+   "Doppler of the regurgitant jet on echocardiography estimates pulmonary artery systolic pressure (4 x peak velocity squared, plus right atrial pressure)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Functional tricuspid regurgitation: annular dilation from pulmonary hypertension, left heart disease or atrial fibrillation.",
+    "Tricuspid endocarditis: typical in people who inject drugs, often due to Staphylococcus aureus, with septic emboli to the lungs.",
+    "Regurgitation caused by a pacemaker or defibrillator lead interfering with leaflet closure.",
+    "Ebstein anomaly: congenital downward displacement of the septal and posterior leaflets into the right ventricle."
+   ],
+   "warningSigns": [
+    "Fever, cough and chest pain in someone who injects drugs: urgent same-day assessment for endocarditis.",
+    "Increasing leg and abdominal swelling, fatigue and visible neck pulsation: prompt medical review.",
+    "Palpitations or fainting in someone with a known Ebstein anomaly: urgent cardiology review."
+   ],
+   "prevention": [
+    "Harm-reduction services (sterile injecting equipment, opioid substitution) reduce endocarditis risk.",
+    "Early treatment of left heart disease and pulmonary hypertension limits functional regurgitation.",
+    "Echocardiographic review after lead implantation if a new murmur or signs of right heart failure appear."
+   ]
+  },
+  "related": [
+   "right_atrium",
+   "right_ventricle",
+   "papillary_muscles",
+   "chordae_tendineae"
+  ]
+ },
+ {
+  "id": "pulmonary_valve",
+  "name": "Pulmonary Valve",
+  "latin": "Valva trunci pulmonalis",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Valve",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart_valves",
+  "sided": false,
+  "aliases": [
+   "pulmonic valve",
+   "PV",
+   "pulmonary stenosis",
+   "pulmonary regurgitation"
+  ],
+  "facts": {
+   "Location": "At the top of the conus arteriosus, behind the left 3rd costal cartilage; the most anterior and superior valve",
+   "Structure": "Three semilunar cusps (anterior, right, left), each with a central nodule and thin lunules",
+   "Area": "About 4 cm2",
+   "Auscultation": "Left 2nd intercostal space; produces the P2 component of S2",
+   "Closes": "At the end of right ventricular ejection"
+  },
+  "function": "The pulmonary valve sits where the right ventricular outflow tract joins the pulmonary trunk and has three semilunar cusps. It opens during right ventricular ejection and closes at the end of systole as blood falls back into its cusps, producing the pulmonary component (P2) of the second heart sound, which normally separates from the aortic component during inspiration. It is the most anterior and superior of the four valves.",
+  "activation": [
+   "Auscultate at the left 2nd intercostal space; normal splitting of S2 widens on inspiration.",
+   "An ejection systolic murmur with a click at the upper left sternal edge suggests pulmonary stenosis.",
+   "Echocardiography measures the peak gradient across the valve; more than about 64 mmHg indicates severe stenosis."
+  ],
+  "pathology": {
+   "injuries": [
+    "Congenital pulmonary stenosis: fused or dysplastic cusps, alone or with tetralogy of Fallot or Noonan syndrome.",
+    "Pulmonary regurgitation after tetralogy of Fallot repair, leading to right ventricular dilation in adulthood.",
+    "Carcinoid heart disease: serotonin from metastatic carcinoid tumours thickens and stiffens right-sided valves."
+   ],
+   "warningSigns": [
+    "Breathlessness, chest pain or fainting on exertion with known pulmonary stenosis: urgent cardiology review.",
+    "Episodes of deep blue colour, rapid breathing or limpness in an infant (cyanotic spells): emergency care.",
+    "Adults with repaired congenital heart disease who develop palpitations or reduced exercise tolerance: prompt specialist review."
+   ],
+   "prevention": [
+    "Lifelong follow-up in an adult congenital heart disease clinic after childhood repair.",
+    "Balloon valvuloplasty for significant pulmonary stenosis before the right ventricle is damaged.",
+    "Timely pulmonary valve replacement (surgical or transcatheter) for severe regurgitation, guided by MRI of right ventricular volumes."
+   ]
+  },
+  "related": [
+   "right_ventricle",
+   "pulmonary_trunk",
+   "aortic_valve",
+   "fibrous_skeleton_of_heart"
+  ]
+ },
+ {
+  "id": "mitral_valve",
+  "name": "Mitral Valve",
+  "latin": "Valva atrioventricularis sinistra (valva mitralis)",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Valve",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart_valves",
+  "sided": false,
+  "aliases": [
+   "bicuspid valve",
+   "left atrioventricular valve",
+   "MV",
+   "mitral valve prolapse",
+   "mitral regurgitation",
+   "mitral stenosis"
+  ],
+  "facts": {
+   "Location": "Between the left atrium and left ventricle, behind the left half of the sternum at the 4th costal cartilage",
+   "Structure": "Anterior (aortic) and posterior (mural) leaflets on a saddle-shaped annulus; chordae to anterolateral and posteromedial papillary muscles",
+   "Area": "About 4-6 cm2",
+   "Auscultation": "Apex (left 5th intercostal space, midclavicular line), radiating to the axilla",
+   "Closes": "At the start of left ventricular systole (main component of S1)"
+  },
+  "function": "The mitral valve guards the left atrioventricular orifice with two leaflets: a large anterior leaflet in fibrous continuity with the aortic valve, and a longer, scalloped posterior leaflet. Chordae tendineae anchor both leaflets to the anterolateral and posteromedial papillary muscles, which tense in systole so the leaflets meet and do not prolapse under left ventricular pressure. It opens in diastole for ventricular filling, and its closure is the loudest part of the first heart sound.",
+  "activation": [
+   "Auscultate at the apex; roll the patient into the left lateral position and use the bell to hear the low diastolic rumble of mitral stenosis.",
+   "A mid-systolic click followed by a late systolic murmur that comes earlier on standing suggests mitral valve prolapse.",
+   "Echocardiography grades regurgitation or stenosis and shows whether the leaflets are suitable for repair."
+  ],
+  "pathology": {
+   "injuries": [
+    "Mitral valve prolapse: myxomatous thickening lets the leaflets billow into the atrium; it affects about 2-3% of people and can cause regurgitation.",
+    "Mitral regurgitation from ruptured chordae, papillary muscle dysfunction after infarction, or ventricular dilation.",
+    "Rheumatic mitral stenosis: fused commissures narrow the valve, raising left atrial pressure and triggering atrial fibrillation.",
+    "Mitral annular calcification with ageing and chronic kidney disease."
+   ],
+   "warningSigns": [
+    "Sudden severe breathlessness with pink frothy sputum (acute regurgitation): call emergency services.",
+    "Progressive breathlessness on exertion, new palpitations or an irregular pulse with a known mitral murmur: prompt cardiology review.",
+    "Fever with a new or changing murmur: urgent same-day assessment for endocarditis."
+   ],
+   "prevention": [
+    "Regular echocardiographic follow-up of significant regurgitation; repair before the ventricle dilates or its function falls gives the best long-term results.",
+    "Antibiotic treatment of streptococcal sore throat, and long-term prophylaxis after rheumatic fever where advised.",
+    "Good dental hygiene to lower endocarditis risk."
+   ]
+  },
+  "related": [
+   "left_atrium",
+   "left_ventricle",
+   "papillary_muscles",
+   "chordae_tendineae",
+   "aortic_valve"
+  ]
+ },
+ {
+  "id": "aortic_valve",
+  "name": "Aortic Valve",
+  "latin": "Valva aortae",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Valve",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart_valves",
+  "sided": false,
+  "aliases": [
+   "AV",
+   "aortic stenosis",
+   "aortic regurgitation",
+   "bicuspid aortic valve",
+   "TAVI",
+   "TAVR"
+  ],
+  "facts": {
+   "Location": "Between the left ventricular outflow tract and the ascending aorta, behind the left half of the sternum at the 3rd intercostal space",
+   "Structure": "Right, left and non-coronary semilunar cusps; the coronary arteries arise from the aortic sinuses behind the right and left cusps",
+   "Area": "About 3-4 cm2; severe stenosis below 1 cm2",
+   "Auscultation": "Right 2nd intercostal space, radiating to the carotid arteries",
+   "Closes": "At the end of left ventricular ejection (A2 component of S2)"
+  },
+  "function": "The aortic valve has three semilunar cusps (right, left and non-coronary) between the left ventricle and the ascending aorta, and the right and left coronary arteries arise from the aortic sinuses behind the matching cusps. It opens during left ventricular ejection and closes as pressure falls, producing the aortic component (A2) of the second heart sound, after which recoil of the aortic root drives coronary filling in diastole. About 1-2% of people have a congenitally bicuspid valve, which tends to degenerate earlier.",
+  "activation": [
+   "Auscultate at the right 2nd intercostal space; a crescendo-decrescendo ejection systolic murmur radiating to the carotids suggests aortic stenosis.",
+   "An early diastolic murmur at the left sternal edge, loudest sitting forward in held expiration, suggests aortic regurgitation.",
+   "Echocardiography: a peak velocity over 4 m/s or mean gradient over 40 mmHg defines severe aortic stenosis.",
+   "Supervised exercise testing can unmask symptoms in apparently symptom-free severe stenosis; people with severe stenosis should avoid unsupervised maximal exertion."
+  ],
+  "pathology": {
+   "injuries": [
+    "Calcific aortic stenosis: age-related, atherosclerosis-like calcification of the cusps and the commonest valve disease needing intervention in older adults.",
+    "Bicuspid aortic valve: congenital fusion of two cusps, with earlier stenosis or regurgitation and associated aortic dilation.",
+    "Aortic regurgitation from aortic root dilation (Marfan syndrome, hypertension), endocarditis or dissection.",
+    "Endocarditis with an aortic root abscess, which can spread into the conduction system."
+   ],
+   "warningSigns": [
+    "Chest pain, breathlessness or fainting on exertion with known aortic stenosis: urgent cardiology review; collapse needs emergency services.",
+    "Sudden tearing chest or back pain (possible aortic dissection with acute regurgitation): call emergency services.",
+    "Fever with a new diastolic murmur: urgent same-day assessment."
+   ],
+   "prevention": [
+    "Echocardiographic surveillance (for example every 1-2 years for moderate and every 6-12 months for severe symptom-free stenosis) to time valve replacement.",
+    "First-degree relatives of people with a bicuspid valve should be offered echocardiographic screening.",
+    "Control blood pressure and avoid smoking; people with a bicuspid valve and dilated aorta need individual limits on heavy isometric lifting."
+   ]
+  },
+  "related": [
+   "left_ventricle",
+   "ascending_aorta",
+   "right_coronary_artery",
+   "left_coronary_artery",
+   "mitral_valve"
+  ]
+ },
+ {
+  "id": "papillary_muscles",
+  "name": "Papillary Muscles",
+  "latin": "Musculi papillares",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "papillary muscle",
+   "papillary muscle rupture",
+   "anterolateral papillary muscle",
+   "posteromedial papillary muscle"
+  ],
+  "facts": {
+   "Location": "Conical projections of ventricular muscle: anterior, posterior and septal in the right ventricle; anterolateral and posteromedial in the left",
+   "Attachments": "Base on the ventricular wall; tip gives rise to the chordae tendineae of the atrioventricular valves",
+   "Blood supply": "Left anterolateral: dual (LAD and circumflex); left posteromedial: usually single, from the posterior descending artery",
+   "Activation": "Excited early by Purkinje fibres, contracting just before the rest of the ventricular wall",
+   "Action": "Tense the chordae in systole so the valve leaflets meet and do not prolapse"
+  },
+  "function": "Papillary muscles are cone-shaped projections of ventricular myocardium whose tips give rise to the chordae tendineae of the tricuspid and mitral valves. They are activated early by the conduction system and contract just before the main ventricular wall, tensing the chordae so the leaflets meet and do not evert into the atria under systolic pressure. Each muscle sends chordae to two adjacent leaflets, and the left posteromedial muscle, with its usually single coronary supply, is the one most likely to rupture after a heart attack.",
+  "activation": [
+   "Echocardiography assesses papillary muscle position and motion when investigating mitral or tricuspid regurgitation.",
+   "A new apical pansystolic murmur after a heart attack prompts urgent echocardiography for papillary muscle dysfunction or rupture."
+  ],
+  "pathology": {
+   "injuries": [
+    "Papillary muscle rupture: necrosis 2-7 days after an inferior or posterior infarction, causing sudden severe mitral regurgitation.",
+    "Ischaemic papillary muscle dysfunction: poor blood flow or ventricular remodelling displaces the muscle and causes functional regurgitation.",
+    "Hypertrophied or abnormally inserted papillary muscles contributing to outflow obstruction in hypertrophic cardiomyopathy."
+   ],
+   "warningSigns": [
+    "Sudden severe breathlessness, low blood pressure or frothy sputum in the days after a heart attack: call emergency services.",
+    "New or worsening breathlessness on exertion after a heart attack: prompt cardiology review."
+   ],
+   "prevention": [
+    "Call emergency services immediately for suspected heart attack; rapid reperfusion limits muscle necrosis.",
+    "Secondary prevention after infarction: antiplatelet and statin therapy as prescribed, blood pressure control and cardiac rehabilitation."
+   ]
+  },
+  "related": [
+   "chordae_tendineae",
+   "mitral_valve",
+   "tricuspid_valve",
+   "left_ventricle",
+   "right_ventricle"
+  ]
+ },
+ {
+  "id": "chordae_tendineae",
+  "name": "Chordae Tendineae",
+  "latin": "Chordae tendineae",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "heart strings",
+   "chordae",
+   "ruptured chorda",
+   "flail leaflet"
+  ],
+  "facts": {
+   "Structure": "Fibrous cords of collagen and elastin covered by endocardium",
+   "Attachments": "From papillary muscle tips (and some directly from the wall) to the free edges and ventricular surfaces of tricuspid and mitral leaflets",
+   "Orders": "Primary (free edge), secondary or strut (ventricular surface), tertiary (leaflet base, from the wall)",
+   "Function": "Limit leaflet excursion, keep the leaflets meeting and help maintain ventricular shape"
+  },
+  "function": "The chordae tendineae are fine, strong fibrous cords that link the papillary muscles to the cusps of the tricuspid and mitral valves, much like the rigging of a parachute. Primary chordae attach to the free edges and stop the leaflets prolapsing, while thicker secondary (strut) chordae attach to the ventricular surface and help preserve left ventricular shape and function. Because each papillary muscle sends chordae to two neighbouring leaflets, its contraction draws the leaflets together rather than apart.",
+  "activation": [
+   "Echocardiography shows chordal integrity; a flail leaflet with a mobile chordal tip confirms rupture.",
+   "The chordae are tensioned passively by papillary muscle contraction in every heartbeat; they cannot be trained voluntarily."
+  ],
+  "pathology": {
+   "injuries": [
+    "Chordal rupture from myxomatous degeneration, endocarditis or chest trauma, producing a flail leaflet and acute regurgitation.",
+    "Chordal elongation in mitral valve prolapse.",
+    "Rheumatic thickening, shortening and fusion of chordae, contributing to mitral stenosis."
+   ],
+   "warningSigns": [
+    "Abrupt severe breathlessness, sometimes after a sensation of something giving way in the chest: emergency care.",
+    "Increasing breathlessness or palpitations in someone with known mitral valve prolapse: prompt review."
+   ],
+   "prevention": [
+    "Echocardiographic surveillance of mitral valve prolapse with regurgitation, with early repair if a flail segment develops.",
+    "Good dental hygiene and prompt treatment of infections to reduce endocarditis risk."
+   ]
+  },
+  "related": [
+   "papillary_muscles",
+   "mitral_valve",
+   "tricuspid_valve",
+   "left_ventricle"
+  ]
+ },
+ {
+  "id": "septomarginal_trabecula",
+  "name": "Septomarginal Trabecula (Moderator Band)",
+  "latin": "Trabecula septomarginalis",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "moderator band",
+   "band of Leonardo da Vinci"
+  ],
+  "facts": {
+   "Location": "Muscular bridge in the right ventricle from the lower interventricular septum to the base of the anterior papillary muscle",
+   "Contains": "Part of the right bundle branch",
+   "Blood supply": "A septal branch of the left anterior descending artery",
+   "Function": "Conduction shortcut to the anterior papillary muscle; may help limit overdistension"
+  },
+  "function": "The septomarginal trabecula, or moderator band, is a muscular bridge across the right ventricular cavity from the lower interventricular septum to the base of the anterior papillary muscle. It carries part of the right bundle branch, a conduction shortcut that makes the anterior papillary muscle contract in time to tense the tricuspid chordae. It is a useful landmark on echocardiography and in surgery, identifying the morphological right ventricle in complex congenital heart disease, and it can occasionally be the source of ventricular ectopic beats.",
+  "related": [
+   "right_ventricle",
+   "papillary_muscles",
+   "interventricular_septum",
+   "tricuspid_valve"
+  ]
+ },
+ {
+  "id": "fibrous_skeleton_of_heart",
+  "name": "Fibrous Skeleton of the Heart",
+  "latin": "Skeleton cordis",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "cardiac skeleton",
+   "fibrous rings",
+   "anuli fibrosi",
+   "central fibrous body",
+   "fibrous trigones"
+  ],
+  "facts": {
+   "Structure": "Dense collagen: four fibrous rings around the valves, right and left fibrous trigones, conus tendon and membranous septum",
+   "Function": "Anchors valve leaflets and myocardium and electrically insulates the atria from the ventricles",
+   "Pierced by": "The atrioventricular bundle, through the central fibrous body (right fibrous trigone)",
+   "Ageing": "May calcify with age, for example mitral annular calcification"
+  },
+  "function": "The fibrous skeleton of the heart is a framework of dense collagen formed by four fibrous rings around the valve openings, joined by the right and left fibrous trigones and the membranous part of the interventricular septum. It anchors the valve leaflets, gives attachment to atrial and ventricular muscle and stops the valve openings from overstretching. It is also an electrical insulator: the only normal path for the impulse from atria to ventricles is the atrioventricular bundle passing through the central fibrous body, which allows the nodal delay that lets the ventricles fill before they contract.",
+  "activation": [
+   "A 12-lead ECG shows a short PR interval and a slurred delta wave when an accessory pathway crosses the fibrous rings.",
+   "Electrophysiology studies map conduction across the atrioventricular rings before ablation."
+  ],
+  "pathology": {
+   "injuries": [
+    "Accessory pathways (for example Wolff-Parkinson-White syndrome): muscle strands that cross the fibrous rings bypass the AV node and cause re-entrant tachycardia.",
+    "Calcification of the mitral and aortic rings with ageing and chronic kidney disease, which can extend into the conduction system.",
+    "Aortic root abscess in endocarditis eroding the fibrous skeleton and causing heart block."
+   ],
+   "warningSigns": [
+    "Regular racing palpitations that start and stop abruptly, especially with dizziness: prompt medical review with an ECG; fainting needs emergency care.",
+    "A slow pulse with dizziness or fainting in someone with endocarditis or after valve surgery: emergency assessment for heart block."
+   ],
+   "prevention": [
+    "Catheter ablation of an accessory pathway is usually curative and is advised for symptomatic or high-risk pathways, including in athletes.",
+    "Modified Valsalva manoeuvre for known re-entrant tachycardia: strain against resistance for 15 seconds, then lie flat with the legs raised for 15 seconds."
+   ]
+  },
+  "related": [
+   "heart_valves",
+   "mitral_valve",
+   "aortic_valve",
+   "tricuspid_valve"
+  ]
+ },
+ {
+  "id": "pericardium",
+  "name": "Pericardium",
+  "latin": "Pericardium",
+  "layer": 3,
+  "system": "Cardiovascular System - Pericardium",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "pericardial sac",
+   "heart sac",
+   "pericarditis",
+   "pericardial effusion",
+   "cardiac tamponade",
+   "pericardial rub"
+  ],
+  "facts": {
+   "Location": "Double-walled sac enclosing the heart and the roots of the great vessels in the middle mediastinum; its base is fused to the central tendon of the diaphragm",
+   "Layers": "Tough outer fibrous pericardium; inner serous pericardium with a parietal layer and a visceral layer (epicardium)",
+   "Contents": "Pericardial cavity holding 15-50 mL of serous fluid, with the transverse and oblique pericardial sinuses",
+   "Attachments": "Sternopericardial ligaments to the back of the sternum; blends with the adventitia of the great vessels above",
+   "Blood supply": "Pericardiacophrenic arteries (from the internal thoracic), with musculophrenic, bronchial, oesophageal and superior phrenic branches",
+   "Venous drainage": "Pericardiacophrenic veins to the brachiocephalic veins, and tributaries of the azygos system",
+   "Innervation": "Phrenic nerves C3-C5 (pain from fibrous and parietal layers, referred to the shoulder tip); vagal and sympathetic fibres"
+  },
+  "function": "The pericardium is a fibroserous sac around the heart: a tough, barely stretchy fibrous outer layer and a delicate serous inner sac whose parietal layer lines the fibrous pericardium and whose visceral layer (epicardium) covers the heart. The fibrous layer anchors the heart to the diaphragm and sternum and limits sudden overdistension, while the thin film of serous fluid lets the heart beat with almost no friction. Pain from the parietal layer travels in the phrenic nerves, so pericarditis is felt behind the sternum and often at the shoulder tip or trapezius ridge, and is typically eased by sitting forward. Because the fibrous layer cannot stretch quickly, as little as 100-200 mL of fluid or blood gathering rapidly can compress the heart (tamponade), whereas slowly growing effusions may exceed a litre.",
+  "activation": [
+   "Listen for a pericardial friction rub: a scratchy, often three-part sound best heard with the diaphragm at the left lower sternal edge, patient sitting forward in held expiration.",
+   "ECG: widespread concave (saddle-shaped) ST elevation with PR depression suggests acute pericarditis.",
+   "Echocardiography detects effusion and signs of tamponade (diastolic collapse of the right atrium and ventricle); a fall in systolic pressure of more than 10 mmHg on inspiration (pulsus paradoxus) is the bedside sign.",
+   "Pericardiocentesis: echo-guided needle drainage, usually from below the xiphoid aimed toward the left shoulder, relieves tamponade."
+  ],
+  "pathology": {
+   "injuries": [
+    "Acute pericarditis: viral, post-heart attack, autoimmune, uraemic or post-cardiac-surgery inflammation of the serous layers, causing sharp chest pain that worsens lying flat.",
+    "Cardiac tamponade: rapid accumulation of fluid or blood (penetrating chest trauma, aortic dissection, cardiac rupture, cancer) compresses the chambers and drops cardiac output.",
+    "Constrictive pericarditis: a scarred, sometimes calcified pericardium after tuberculosis, radiotherapy or heart surgery restricts filling.",
+    "Pericardial effusion from cancer, kidney failure, hypothyroidism or infection."
+   ],
+   "warningSigns": [
+    "Sharp chest pain that worsens lying down or breathing in and eases leaning forward, especially with fever: same-day medical assessment.",
+    "Chest pain with faintness, low blood pressure, distended neck veins or breathlessness, particularly after chest trauma or a cardiac procedure: call emergency services (possible tamponade).",
+    "Increasing leg and abdominal swelling with fatigue in the months after pericarditis, heart surgery or chest radiotherapy: prompt review for constriction."
+   ],
+   "prevention": [
+    "Rest from strenuous exercise until symptoms and inflammatory markers settle; European guidance advises competitive athletes to wait at least 3 months after acute pericarditis.",
+    "Complete the prescribed anti-inflammatory course: colchicine for about 3 months alongside an anti-inflammatory roughly halves the chance of recurrence.",
+    "Prompt treatment of underlying causes such as tuberculosis, kidney failure and hypothyroidism prevents chronic effusion and constriction."
+   ]
+  },
+  "related": [
+   "fibrous_pericardium",
+   "serous_pericardium",
+   "pericardial_cavity",
+   "phrenic_nerve",
+   "diaphragm"
+  ]
+ },
+ {
+  "id": "fibrous_pericardium",
+  "name": "Fibrous Pericardium",
+  "latin": "Pericardium fibrosum",
+  "layer": 3,
+  "system": "Cardiovascular System - Pericardium",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "pericardium",
+  "sided": false,
+  "aliases": [
+   "outer pericardium",
+   "pericardial sac wall"
+  ],
+  "facts": {
+   "Structure": "Cone of tough, inelastic dense collagenous connective tissue",
+   "Attachments": "Base fused to the central tendon of the diaphragm; apex blends with the adventitia of the aorta, pulmonary trunk and venae cavae; sternopericardial ligaments to the sternum",
+   "Relations": "Phrenic nerves and pericardiacophrenic vessels descend on each side between it and the mediastinal pleura",
+   "Innervation": "Phrenic nerves (C3-C5)"
+  },
+  "function": "The fibrous pericardium is the strong outer bag of the pericardium, fused below to the central tendon of the diaphragm and above to the outer coats of the great vessels, so it holds the heart in position and moves it with the diaphragm during breathing. Its inelastic collagen stops the heart from overfilling suddenly, which is why rapid effusions cause tamponade, although it can slowly stretch over weeks with gradual effusions. The phrenic nerves run down its sides and are at risk during cardiac and pericardial surgery.",
+  "related": [
+   "pericardium",
+   "serous_pericardium",
+   "diaphragm",
+   "phrenic_nerve",
+   "sternum"
+  ]
+ },
+ {
+  "id": "serous_pericardium",
+  "name": "Serous Pericardium (Parietal Layer)",
+  "latin": "Lamina parietalis pericardii serosi",
+  "layer": 3,
+  "system": "Cardiovascular System - Pericardium",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "pericardium",
+  "sided": false,
+  "aliases": [
+   "parietal pericardium",
+   "serous pericardium",
+   "parietal serous pericardium"
+  ],
+  "facts": {
+   "Structure": "Single layer of mesothelium on thin connective tissue, fused to the inner surface of the fibrous pericardium",
+   "Continuity": "Reflects onto the heart as the visceral layer (epicardium) around the roots of the great vessels",
+   "Reflections": "Arterial reflection around the aorta and pulmonary trunk; venous reflection around the venae cavae and pulmonary veins",
+   "Innervation": "Phrenic nerves; pain-sensitive"
+  },
+  "function": "The parietal layer of serous pericardium lines the inside of the fibrous pericardium and, together with the visceral layer, secretes and reabsorbs the pericardial fluid that lubricates each heartbeat. It turns back on itself around the great vessels in two sleeves, one around the arteries and one around the veins, and the gaps between these reflections form the transverse and oblique pericardial sinuses. Unlike the visceral layer it is pain-sensitive through the phrenic nerves, which accounts for the sharp, positional pain of pericarditis.",
+  "related": [
+   "pericardium",
+   "epicardium",
+   "pericardial_cavity",
+   "fibrous_pericardium",
+   "transverse_pericardial_sinus"
+  ]
+ },
+ {
+  "id": "epicardium",
+  "name": "Epicardium (Visceral Serous Pericardium)",
+  "latin": "Epicardium (lamina visceralis pericardii serosi)",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Wall",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "pericardium",
+  "sided": false,
+  "aliases": [
+   "visceral pericardium",
+   "epicardial fat",
+   "subepicardial fat"
+  ],
+  "facts": {
+   "Structure": "Mesothelium over a subepicardial layer of fat that carries the coronary arteries, cardiac veins and nerves",
+   "Location": "Covers the outer surface of the heart and the roots of the great vessels",
+   "Development": "Embryonic epicardium gives rise to coronary vascular smooth muscle and cardiac fibroblasts",
+   "Innervation": "Autonomic visceral afferents; largely insensitive to touch and pain",
+   "Clinical note": "Epicardial fat thickens with obesity and is linked to atrial fibrillation and coronary disease"
+  },
+  "function": "The epicardium is the visceral layer of serous pericardium and the outermost layer of the heart wall, a smooth mesothelial surface that glides against the parietal layer. Beneath it lies subepicardial fat in which the coronary arteries and cardiac veins run in the coronary and interventricular grooves, cushioned and supported. In the embryo it supplies the cells that build the coronary vessel walls and cardiac fibroblasts, and in adults excess epicardial fat acts as a metabolically active depot associated with atrial fibrillation and coronary disease.",
+  "related": [
+   "pericardium",
+   "serous_pericardium",
+   "myocardium",
+   "right_coronary_artery",
+   "left_coronary_artery"
+  ]
+ },
+ {
+  "id": "pericardial_cavity",
+  "name": "Pericardial Cavity",
+  "latin": "Cavitas pericardiaca",
+  "layer": 3,
+  "system": "Cardiovascular System - Pericardium",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "pericardium",
+  "sided": false,
+  "aliases": [
+   "pericardial space",
+   "pericardial fluid",
+   "haemopericardium"
+  ],
+  "facts": {
+   "Location": "Potential space between the parietal and visceral layers of serous pericardium",
+   "Contents": "15-50 mL of clear plasma ultrafiltrate in health",
+   "Recesses": "Transverse and oblique pericardial sinuses plus small recesses around the pulmonary veins and venae cavae",
+   "Access": "Subxiphoid or left parasternal needle approach for pericardiocentesis"
+  },
+  "function": "The pericardial cavity is the slit-like space between the two serous layers, normally holding only a thin film of fluid that lets the heart change shape and position freely with each beat. Fluid, pus or blood can collect here: effusions show on echocardiography as an echo-free space around the heart, and when pressure in the cavity exceeds filling pressure the right-sided chambers collapse in diastole (tamponade). It is entered surgically at every open-heart operation and by needle for pericardiocentesis.",
+  "related": [
+   "pericardium",
+   "transverse_pericardial_sinus",
+   "oblique_pericardial_sinus",
+   "serous_pericardium",
+   "epicardium"
+  ]
+ },
+ {
+  "id": "transverse_pericardial_sinus",
+  "name": "Transverse Pericardial Sinus",
+  "latin": "Sinus transversus pericardii",
+  "layer": 3,
+  "system": "Cardiovascular System - Pericardium",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "pericardium",
+  "sided": false,
+  "aliases": [
+   "transverse sinus"
+  ],
+  "facts": {
+   "Location": "Passage behind the ascending aorta and pulmonary trunk, in front of the superior vena cava and above the left atrium",
+   "Formation": "Gap between the arterial and venous reflections of serous pericardium, left by breakdown of the embryonic dorsal mesocardium",
+   "Clinical use": "Surgeons pass a finger, tape or clamp through it to encircle the aorta and pulmonary trunk during cardiopulmonary bypass"
+  },
+  "function": "The transverse pericardial sinus is a tunnel within the pericardial cavity that separates the arterial outflow (ascending aorta and pulmonary trunk) in front from the venous inflow (superior vena cava and atria) behind. It forms as the heart tube folds and its dorsal mesocardium breaks down in the embryo. In cardiac surgery it lets the surgeon pass a clamp or ligature around both great arteries to place the aortic cross-clamp and divert blood to the bypass machine.",
+  "related": [
+   "pericardium",
+   "ascending_aorta",
+   "pulmonary_trunk",
+   "superior_vena_cava",
+   "oblique_pericardial_sinus"
+  ]
+ },
+ {
+  "id": "oblique_pericardial_sinus",
+  "name": "Oblique Pericardial Sinus",
+  "latin": "Sinus obliquus pericardii",
+  "layer": 3,
+  "system": "Cardiovascular System - Pericardium",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "pericardium",
+  "sided": false,
+  "aliases": [
+   "oblique sinus"
+  ],
+  "facts": {
+   "Location": "Blind-ended recess behind the left atrium, bounded by the venous reflection around the four pulmonary veins and the inferior vena cava",
+   "Relations": "Separated from the oesophagus behind by the fibrous pericardium",
+   "Clinical note": "Posterior effusions and post-operative clots can collect here and compress the left atrium"
+  },
+  "function": "The oblique pericardial sinus is an inverted-J-shaped cul-de-sac of the pericardial cavity lying behind the left atrium, closed off by the pericardial sleeves around the pulmonary veins and inferior vena cava. It allows the left atrium to expand backward as it fills. Loculated fluid or clot collecting here after heart surgery can compress the left atrium and cause a localised tamponade that is easily missed on transthoracic echocardiography.",
+  "related": [
+   "pericardium",
+   "left_atrium",
+   "inferior_vena_cava",
+   "esophagus"
+  ]
+ },
+ {
+  "id": "myocardium",
+  "name": "Myocardium (Heart Muscle)",
+  "latin": "Myocardium",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Wall",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "heart muscle",
+   "cardiac muscle",
+   "cardiomyocytes",
+   "cardiomyopathy",
+   "myocarditis"
+  ],
+  "facts": {
+   "Structure": "Branching striated cardiomyocytes joined end to end by intercalated discs (desmosomes and gap junctions)",
+   "Thickness": "Atria about 2 mm; right ventricle 3-5 mm; left ventricle 8-12 mm",
+   "Fibre arrangement": "Helical layers: right-handed subendocardial and left-handed subepicardial helices with a circumferential mid-wall in the left ventricle",
+   "Blood supply": "Coronary arteries, filling mainly in diastole; the subendocardium is the most vulnerable to ischaemia",
+   "Metabolism": "Almost entirely aerobic, with mitochondria making up about a third of cell volume; fatty acids are the main fuel at rest",
+   "Regeneration": "Very limited; lost muscle is replaced by scar"
+  },
+  "function": "The myocardium is the thick contractile middle layer of the heart wall, made of branching cardiomyocytes linked by intercalated discs whose gap junctions let excitation spread from cell to cell so each chamber contracts as one unit. Calcium entering during the long action potential triggers further calcium release from the sarcoplasmic reticulum to drive contraction, and the long refractory period prevents sustained (tetanic) contraction. Its helical fibre layers make the left ventricle twist and shorten as it ejects, force rises with stretch (Frank-Starling) and with sympathetic stimulation, and because cardiomyocytes barely regenerate, muscle lost to infarction is replaced by scar.",
+  "activation": [
+   "Aerobic endurance training, for example 30-60 min at 60-80% HRmax 3-5 times/week for 3 or more months, enlarges the cavity and raises stroke volume (eccentric remodelling).",
+   "High-sensitivity troponin blood tests detect myocardial injury; a rising and falling pattern with symptoms defines infarction.",
+   "Cardiac MRI with late gadolinium enhancement shows scar, inflammation or infiltration and helps separate athlete's heart from cardiomyopathy.",
+   "Exercise ECG or stress perfusion imaging reveals myocardium that becomes ischaemic under load."
+  ],
+  "pathology": {
+   "injuries": [
+    "Myocardial infarction: coronary occlusion causes necrosis that spreads from the subendocardium toward the epicardium over hours.",
+    "Myocarditis: viral, toxic or autoimmune inflammation of heart muscle causing chest pain, arrhythmia or heart failure.",
+    "Cardiomyopathies: hypertrophic, dilated, arrhythmogenic and restrictive (for example amyloid) diseases of the muscle itself.",
+    "Myocardial contusion from blunt chest trauma such as a steering-wheel impact."
+   ],
+   "warningSigns": [
+    "Chest pain or pressure lasting more than a few minutes, especially with sweating, nausea or breathlessness: call emergency services.",
+    "Chest pain, palpitations or breathlessness in the weeks after a viral illness: same-day medical assessment, and no exercise until reviewed.",
+    "Fainting or palpitations with exertion, or a family history of cardiomyopathy or sudden death under 40: urgent cardiology review."
+   ],
+   "prevention": [
+    "Avoid strenuous exercise during febrile illness; after confirmed myocarditis, competitive sport typically stops for 3-6 months with reassessment before return.",
+    "Control blood pressure, lipids, diabetes and smoking to protect the myocardium from ischaemia.",
+    "Avoid anabolic steroids, stimulant drugs and heavy alcohol use, all of which can cause cardiomyopathy.",
+    "Cascade family screening (ECG, echocardiogram, genetic testing) for relatives of people with inherited cardiomyopathy."
+   ]
+  },
+  "related": [
+   "heart",
+   "left_ventricle",
+   "endocardium",
+   "epicardium",
+   "left_coronary_artery",
+   "right_coronary_artery"
+  ]
+ },
+ {
+  "id": "endocardium",
+  "name": "Endocardium",
+  "latin": "Endocardium",
+  "layer": 3,
+  "system": "Cardiovascular System - Heart Wall",
+  "region": "Thorax (Middle Mediastinum)",
+  "parent": "heart",
+  "sided": false,
+  "aliases": [
+   "inner lining of the heart",
+   "endocarditis",
+   "infective endocarditis",
+   "mural thrombus"
+  ],
+  "facts": {
+   "Structure": "Endothelium on a thin subendothelial connective tissue layer; the subendocardial layer carries Purkinje fibres, small vessels and nerves",
+   "Continuity": "Continuous with the endothelium of the great vessels; covers the valve leaflets, chordae and papillary muscles",
+   "Function": "Smooth, non-thrombogenic blood-contact surface; releases nitric oxide and endothelin",
+   "Clinical note": "Site of infective endocarditis vegetations and mural thrombus"
+  },
+  "function": "The endocardium is the thin inner lining of the heart chambers, an endothelium continuous with that of the blood vessels that also covers the valves, chordae tendineae and papillary muscles. Its smooth surface keeps blood flowing without clotting, and its endothelial cells release mediators such as nitric oxide and endothelin that fine-tune the underlying muscle. The subendocardial layer carries the Purkinje network, and where the endocardium is damaged, over an infarct, an aneurysm or a diseased valve, clots and infected vegetations can form.",
+  "activation": [
+   "Suspected endocarditis: take at least 2-3 sets of blood cultures from separate sites before antibiotics, plus echocardiography, assessed against the modified Duke criteria.",
+   "Transoesophageal echocardiography detects small vegetations, abscesses and prosthetic valve infection missed by transthoracic imaging.",
+   "Examine for peripheral signs of endocarditis: splinter haemorrhages, Janeway lesions, Osler nodes and Roth spots."
+  ],
+  "pathology": {
+   "injuries": [
+    "Infective endocarditis: bacteria entering the blood (dental sources, injecting drug use, intravascular devices) settle on damaged endocardium, usually on valves.",
+    "Mural thrombus: clot forming on endocardium over an infarcted or aneurysmal left ventricular wall, risking stroke.",
+    "Non-bacterial thrombotic endocarditis: sterile vegetations in cancer, lupus (Libman-Sacks) or antiphospholipid syndrome.",
+    "Endomyocardial fibrosis: thickening of the endocardium that restricts filling, mainly in tropical regions."
+   ],
+   "warningSigns": [
+    "Fever lasting more than a few days in someone with a heart murmur, prosthetic valve, cardiac device or who injects drugs: urgent same-day assessment.",
+    "Sudden stroke symptoms or a cold, painful limb in someone with fever or a recent heart attack: call emergency services.",
+    "Unexplained weight loss, night sweats and fatigue with known valve disease: prompt medical review."
+   ],
+   "prevention": [
+    "Brush twice daily, attend regular dental check-ups and avoid unregulated tattooing or piercing if you have valve disease.",
+    "Antibiotic prophylaxis before dental procedures for the highest-risk patients (prosthetic valves, previous endocarditis, some congenital heart disease), following local guidance.",
+    "Strict aseptic care of central lines and devices, and harm-reduction services for people who inject drugs.",
+    "Anticoagulation when imaging shows a left ventricular thrombus after a large heart attack."
+   ]
+  },
+  "related": [
+   "heart",
+   "myocardium",
+   "heart_valves",
+   "mitral_valve",
+   "aortic_valve"
+  ]
+ }
+]

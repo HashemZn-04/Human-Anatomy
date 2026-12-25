@@ -1,0 +1,2548 @@
+[
+ {
+  "id": "lower_limb_bones",
+  "name": "Bones of the Lower Limb",
+  "latin": "Ossa membri inferioris",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Lower Limb",
+  "sided": true,
+  "aliases": [
+   "leg bones",
+   "lower extremity skeleton",
+   "skeleton of the leg",
+   "lower limb skeleton",
+   "bones of the leg and foot"
+  ],
+  "facts": {
+   "Count": "31 per side: hip bone, femur, patella, tibia, fibula, 7 tarsals, 5 metatarsals and 14 phalanges, plus 2 constant hallux sesamoids",
+   "Major joints": "Sacroiliac, pubic symphysis, hip, knee (tibiofemoral and patellofemoral), proximal and distal tibiofibular, ankle, subtalar, transverse tarsal, tarsometatarsal, metatarsophalangeal and interphalangeal joints",
+   "Link to axial skeleton": "Sacroiliac joints, bound by some of the strongest ligaments in the body, so trunk weight passes through the pelvic ring to the femoral heads",
+   "Ossification": "The femoral shaft is among the first long bones to ossify (about week 7); the iliac crest apophysis is among the last centres to fuse (early to mid twenties)",
+   "Cartilages": "Acetabular labrum, interpubic disc and the medial and lateral menisci of the knee are grouped with the skeleton here"
+  },
+  "function": "Each lower limb has 31 bones: the hip bone of the pelvic girdle, the femur of the thigh, the patella, the tibia and fibula of the leg and the 26 bones of the foot, with two constant sesamoids beneath the big toe. Unlike the mobile shoulder girdle, the pelvic girdle is locked to the sacrum at the sacroiliac joints and to its partner at the pubic symphysis, trading range of motion for the stability needed to carry body weight in standing, walking and running. The limb works as a chain of levers in which the deep hip socket, the meniscus-cushioned knee and the arched foot absorb landing forces of two to three times body weight in running, while its bones anchor the gluteal, thigh and leg muscles and guide the lumbosacral plexus and the femoral-popliteal-tibial arterial tree down to the foot.",
+  "activation": [
+   "Squat pattern (goblet squat progressing to barbell back squat), 3x6-12: sit the hips back and down with the knees tracking over the second toe and the heels planted, loading every segment from pelvis to foot.",
+   "Single-leg Romanian deadlift or step-up, 3x8-10 per side: keep the pelvis level and the knee aligned over the foot to train limb alignment under load.",
+   "Progressive impact: skipping, then pogo hops and multidirectional hops, 3-5x10 contacts on 3 days a week, the brief varied loading to which lower-limb bone responds best.",
+   "Clinical screen: observe gait and single-leg stance, compare hip, knee and ankle range side to side, and palpate the subcutaneous landmarks (iliac crest, ASIS, greater trochanter, patella, tibial tuberosity, malleoli, fifth metatarsal base)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Fragility fractures: the femoral neck and pubic rami are key osteoporotic fracture sites, usually after a simple fall in older adults.",
+    "Bone stress injuries of the tibia, metatarsals, navicular, femoral neck and pubic rami in runners and recruits who increase load too quickly or have low energy availability.",
+    "Twisting and landing trauma: inversion ankle sprains and malleolar fractures, and pivoting knee injuries that tear the menisci and cruciate ligaments.",
+    "Growth-related conditions in children: developmental dysplasia of the hip, Perthes disease, slipped capital femoral epiphysis and traction apophysitis (Osgood-Schlatter, Sever)."
+   ],
+   "warningSigns": [
+    "Inability to bear weight, a shortened and outwardly rotated leg, visible deformity or bone through the skin after injury: emergency department.",
+    "Severe, escalating leg pain with tense swelling, numbness or pain on passive toe stretch after a fracture or crush: emergency (compartment syndrome).",
+    "A child with a new limp or hip, thigh or knee pain needs same-day assessment; with fever or refusal to bear weight, emergency assessment to exclude a septic joint.",
+    "Night bone pain, an unexplained lump or a fracture from trivial force needs prompt medical assessment for bone disease or tumour."
+   ],
+   "prevention": [
+    "Progressive resistance and impact training 2-3 times weekly builds and maintains bone strength throughout the lower limb.",
+    "Increase running, marching or jumping volume gradually and meet energy, calcium and vitamin D needs.",
+    "Neuromuscular warm-ups such as FIFA 11+, 2-3 times weekly, reduce knee and ankle injuries in field and court sports.",
+    "Older adults: balance training (Otago programme or tai chi) at least 3 times weekly, home hazard review and osteoporosis screening."
+   ]
+  },
+  "related": [
+   "pelvis",
+   "femur",
+   "tibia",
+   "foot_bones",
+   "lumbosacral_plexus",
+   "femoral_artery"
+  ]
+ },
+ {
+  "id": "pelvis",
+  "name": "Pelvis",
+  "latin": "Pelvis; Cingulum pelvicum (pelvic girdle)",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Pelvis",
+  "parent": "lower_limb_bones",
+  "sided": false,
+  "aliases": [
+   "pelvis",
+   "pelvic girdle",
+   "bony pelvis",
+   "pelvic ring",
+   "hips",
+   "si joint"
+  ],
+  "facts": {
+   "Type": "Bony ring of the two hip bones with the sacrum and coccyx (sacrum and coccyx are listed with the axial skeleton)",
+   "Articulations": "Sacroiliac joints (posterior), pubic symphysis (anterior), hip joints at the two acetabula, lumbosacral joint",
+   "Key landmarks": "Pelvic brim (inlet), pelvic outlet, greater and lesser pelvis, subpubic angle (about 50-60 degrees male, 80-90 degrees female), obturator foramina, greater and lesser sciatic foramina",
+   "Ossification": "Each hip bone from three primary centres meeting at the Y-shaped triradiate cartilage, which fuses at about 15-17 years",
+   "Attachments": "Gluteals, hip flexors, adductors, hamstrings, abdominal wall, pelvic floor, inguinal and sacrotuberous ligaments"
+  },
+  "function": "The pelvic girdle consists of two hip bones, each a fusion of ilium, ischium and pubis at the acetabulum, joined anteriorly at the pubic symphysis and posteriorly to the sacrum at the sacroiliac joints to form a ring. It transfers upper-body weight to the lower limbs in standing and to the ischial tuberosities in sitting. It houses the acetabulum for the femoral head, protects pelvic organs, and anchors the gluteals, hamstrings, adductors, hip flexors and abdominal wall.",
+  "activation": [
+   "Hip thrust or trap-bar deadlift, 3x8-10 leaving 2-3 reps in reserve: brace the trunk and drive through the heels to full hip extension without arching the lower back, loading the pelvis through gluteal and hamstring pull.",
+   "Multidirectional hops (forward, sideways, diagonal), landing softly with the knee over the toes, 3-5x10 contacts on 3 days a week, progressed gradually: brief, varied impact is associated with bone gains in the pelvis and proximal femur.",
+   "Step-ups or split squats, 3x8-12 per side: keep the pelvis level and the knee over the second toe, loading each hemipelvis and training frontal-plane control.",
+   "Gluteus medius activation: side-lying hip abduction 3x12-15 and side-plank holds stabilize the pelvis in single-leg stance and gait."
+  ],
+  "pathology": {
+   "injuries": [
+    "Pelvic ring fracture: high-energy trauma (vehicle crash, fall from height) disrupting the ring, with risk of major internal bleeding.",
+    "Apophyseal avulsion fracture (ASIS, AIIS, ischial tuberosity): forceful sartorius, rectus femoris or hamstring contraction in adolescent sprinters and kickers.",
+    "Pubic ramus or sacral stress fracture: repetitive loading in distance runners, especially with low energy availability.",
+    "Hip pointer: iliac crest contusion from a direct blow in contact sports."
+   ],
+   "warningSigns": [
+    "After major trauma, pelvic pain with dizziness, pallor or blood at the urethral opening suggests unstable pelvic fracture: emergency.",
+    "Groin or buttock pain in a runner that worsens each run, hurts at rest or on hopping: stop running and get imaging.",
+    "Sudden severe pain and inability to bear weight after an explosive sprint or kick in an adolescent suggests avulsion fracture: prompt X-ray.",
+    "Groin or hip pain and inability to bear weight after a minor fall in an older adult: same-day emergency assessment and X-ray for hip or pubic ramus fracture."
+   ],
+   "prevention": [
+    "Runners: increase weekly mileage gradually, ensure adequate energy intake, and screen for RED-S (menstrual disturbance, low bone density).",
+    "Copenhagen adductor program: 2-3x/week preseason then 1x/week in season, reducing groin problems in footballers by about 40%.",
+    "Adolescent athletes: progress sprinting and kicking volume gradually with a thorough warm-up to reduce apophyseal avulsions.",
+    "Older adults: balance and strength training (Otago, Tai Chi) plus osteoporosis screening to prevent fragility fractures."
+   ]
+  },
+  "related": [
+   "vertebral_column",
+   "femur",
+   "gluteus_maximus",
+   "iliopsoas",
+   "rectus_abdominis",
+   "sciatic_nerve"
+  ]
+ },
+ {
+  "id": "femur",
+  "name": "Femur",
+  "latin": "Femur (Os femoris)",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Thigh",
+  "parent": "lower_limb_bones",
+  "sided": true,
+  "aliases": [
+   "thigh bone",
+   "thighbone",
+   "femur",
+   "femoral neck",
+   "broken hip"
+  ],
+  "facts": {
+   "Type": "Long bone; longest and strongest in the body, about a quarter of standing height",
+   "Articulations": "Acetabulum (hip joint), tibia (tibiofemoral joint), patella (patellofemoral joint)",
+   "Key landmarks": "Head with fovea, neck (neck-shaft angle about 125 degrees, anteversion about 10-15 degrees), greater and lesser trochanters, intertrochanteric line and crest, linea aspera, medial and lateral condyles and epicondyles, adductor tubercle, intercondylar fossa",
+   "Ossification": "Shaft centre about 7th fetal week; distal epiphysis present at birth (a sign of a term fetus); head about 4-8 months (absent at birth, so infant hips are imaged by ultrasound); epiphyses fuse about 14-19 years",
+   "Attachments": "Gluteus medius, minimus and deep rotators (greater trochanter), iliopsoas (lesser trochanter), gluteus maximus (gluteal tuberosity), adductors and vasti (linea aspera), gastrocnemius and plantaris (above the condyles), popliteus (lateral condyle), cruciate and collateral ligaments"
+  },
+  "function": "The femur is the longest and strongest bone in the body, transmitting body weight from the acetabulum to the tibia. Its head forms the ball of the hip joint, the neck meets the shaft at about 125 degrees to offset the limb from the pelvis, the greater trochanter anchors gluteus medius, gluteus minimus and the deep rotators, and the lesser trochanter anchors iliopsoas. Distally, the condyles articulate with the tibia and the patellar surface with the patella, and the linea aspera anchors the adductors and vasti. The femoral head is supplied mainly by retinacular branches of the medial circumflex femoral artery running up the neck, so displaced intracapsular neck fractures risk avascular necrosis.",
+  "activation": [
+   "Supervised heavy compound lifts (back squat, deadlift) at about 80-85% 1RM, 5x5, twice weekly after technique training strongly load the femur (LIFTMOR protocol).",
+   "Brief jump sessions (e.g., 10-50 jumps most days) increase femoral neck bone density in children and premenopausal adults; effects alone are small after menopause.",
+   "Multidirectional hops and cutting drills, 3-5x10 contacts landing softly with the knees over the toes: varied-direction impact sports such as football and basketball are associated with stronger femoral necks than cycling or swimming.",
+   "Jump squats or drop landings split into two short bouts a day (for example 2x20 jumps 4-8 h apart) rather than one long session, because bone responds best to brief, intermittent, varied impact."
+  ],
+  "pathology": {
+   "injuries": [
+    "Femoral neck (hip) fracture: low-energy fall in older adults with osteoporosis.",
+    "Femoral shaft fracture: high-energy trauma such as vehicle crashes, with potential for major blood loss into the thigh.",
+    "Femoral neck stress fracture: repetitive loading in runners and military recruits, especially with low energy availability.",
+    "Slipped capital femoral epiphysis: growth-plate slippage in adolescents, often presenting as knee or thigh pain with a limp."
+   ],
+   "warningSigns": [
+    "After a fall, inability to bear weight with a shortened, outwardly rotated leg suggests hip fracture: emergency.",
+    "Groin pain in a runner that worsens with activity or persists at night: stop running and get urgent imaging, as neck stress fractures can displace.",
+    "An adolescent with a limp and hip, thigh or knee pain needs same-day evaluation for slipped capital femoral epiphysis.",
+    "Thigh pain with an unexplained mass, night pain or fever needs prompt assessment."
+   ],
+   "prevention": [
+    "Progressive resistance and impact training 2-3x/week to build and maintain femoral bone strength across the lifespan.",
+    "Runners: increase mileage gradually, meet energy, calcium and vitamin D needs through diet, and investigate menstrual disturbance.",
+    "Older adults: Otago or Tai Chi balance programs, home hazard removal and DXA screening.",
+    "Hip protectors for high-risk nursing-home residents can reduce hip fractures when worn consistently."
+   ]
+  },
+  "related": [
+   "pelvis",
+   "tibia",
+   "patella",
+   "quadriceps_femoris",
+   "hamstrings",
+   "gluteus_maximus"
+  ]
+ },
+ {
+  "id": "tibia",
+  "name": "Tibia",
+  "latin": "Tibia",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Lower Leg",
+  "parent": "lower_limb_bones",
+  "sided": true,
+  "aliases": [
+   "shin bone",
+   "shinbone",
+   "tibia",
+   "shin",
+   "shin splints"
+  ],
+  "facts": {
+   "Type": "Long bone; the medial, main weight-bearing bone of the leg",
+   "Articulations": "Femur (knee joint), fibula (proximal and distal tibiofibular joints), talus (ankle joint)",
+   "Key landmarks": "Medial and lateral condyles (tibial plateau), intercondylar eminence, tibial tuberosity, Gerdy tubercle, soleal line, anterior border (shin), medial malleolus, fibular notch",
+   "Ossification": "Shaft about 7th fetal week; proximal epiphysis around birth; distal epiphysis in the first year; epiphyses fuse about 14-18 years",
+   "Attachments": "Patellar ligament (tuberosity), iliotibial tract (Gerdy tubercle), pes anserinus (sartorius, gracilis, semitendinosus), semimembranosus, popliteus, soleus, tibialis anterior and posterior, flexor digitorum longus, medial (tibial) collateral ligament, cruciate ligaments, menisci"
+  },
+  "function": "The tibia is the medial, weight-bearing bone of the leg, carrying about 85-90% of the load transmitted from the femur to the talus. Its plateau, cushioned by the menisci, forms the lower surface of the knee joint, the tibial tuberosity receives the patellar ligament, and the medial malleolus forms the inner ankle. Its anteromedial surface lies directly beneath the skin; tibialis anterior, tibialis posterior and soleus attach to it to control the ankle and support the arch, while popliteus attaches proximally to unlock the knee.",
+  "activation": [
+   "Graded running, for example run-walk intervals 3 times weekly with total running time raised in small steps: high-strain impact is associated with thicker tibial cortices when volume builds progressively.",
+   "Low-volume plyometrics (pogo hops, box jumps, 3x10) deliver a strong osteogenic stimulus in few repetitions.",
+   "Calf raises (3x15-20) build calf endurance; fatigued calf muscles are linked to higher tibial strain during running.",
+   "Split hopping into short bouts (for example 2x20 pogo hops 4-8 h apart) with quick, quiet ground contacts: rest between bouts restores bone mechanosensitivity better than one long session."
+  ],
+  "pathology": {
+   "injuries": [
+    "Medial tibial stress syndrome (shin splints): repetitive loading irritating the posteromedial tibial border in runners and dancers.",
+    "Tibial stress fracture: cumulative microdamage outpacing repair, often after a sudden increase in training.",
+    "Tibial shaft fracture: direct blow or twisting fall (skiing, football), frequently open because soft-tissue cover is thin.",
+    "Osgood-Schlatter disease: repetitive patellar tendon traction on the tibial tuberosity in growing adolescents."
+   ],
+   "warningSigns": [
+    "Focal pinpoint shin tenderness, pain at rest or at night, or pain hopping on one leg suggests stress fracture: stop impact and get imaging.",
+    "Pain over the front of the mid-shin in jumping athletes is a high-risk stress fracture site: urgent assessment.",
+    "Severe leg pain with tense swelling, numbness or pain on passive toe stretch after injury: compartment syndrome emergency.",
+    "Visible deformity or bone through the skin after a leg injury: emergency."
+   ],
+   "prevention": [
+    "Increase running volume gradually, avoiding large week-to-week spikes, and vary running surfaces.",
+    "Calf strengthening: single-leg calf raises 3x15-25, 3x/week, to improve fatigue resistance.",
+    "Gait retraining: increase step rate by 5-10% to reduce stride length and impact loading.",
+    "Maintain energy availability and screen at-risk athletes for RED-S, prior stress fractures and low bone density."
+   ]
+  },
+  "related": [
+   "femur",
+   "fibula",
+   "foot_bones",
+   "patellar_ligament",
+   "tibialis_anterior",
+   "anterior_cruciate_ligament"
+  ]
+ },
+ {
+  "id": "fibula",
+  "name": "Fibula",
+  "latin": "Fibula",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Lower Leg",
+  "parent": "lower_limb_bones",
+  "sided": true,
+  "aliases": [
+   "fibula",
+   "calf bone",
+   "outer leg bone",
+   "lateral malleolus",
+   "outer ankle bone"
+  ],
+  "facts": {
+   "Type": "Long bone; the slender lateral bone of the leg",
+   "Articulations": "Tibia (proximal and distal tibiofibular joints), talus (lateral malleolus in the ankle mortise)",
+   "Key landmarks": "Head with apex (styloid process), neck (common fibular nerve), shaft with interosseous border, lateral malleolus with malleolar fossa",
+   "Ossification": "Shaft about 8th fetal week; distal epiphysis about 1 year; proximal epiphysis about 3-4 years; the classic exception where the first epiphysis to appear (distal) is also the first to fuse",
+   "Attachments": "Biceps femoris and fibular collateral ligament (head), fibularis longus, brevis and tertius, extensor digitorum and hallucis longus, tibialis posterior, soleus, flexor hallucis longus, talofibular and calcaneofibular ligaments"
+  },
+  "function": "The fibula is the slender lateral bone of the leg, bearing only about 10-15% of body weight but forming the lateral malleolus that stabilises the ankle mortise. It is bound to the tibia by the proximal and distal tibiofibular joints, the syndesmotic ligaments and the interosseous membrane. It anchors the fibular (peroneal) muscles that evert the foot and protect the lateral ankle, and its head receives biceps femoris and the fibular collateral ligament; the common fibular nerve wraps around its neck.",
+  "activation": [
+   "Single-leg balance, 3x30-60 s per side, progressing to eyes closed or a wobble board: keep the knee soft and the arch lifted to train fibularis control of the ankle.",
+   "Resisted eversion with an elastic band, 3x15, strengthens fibularis longus and brevis, which originate on the fibula.",
+   "Cone or ladder cutting drills, 3-4 sets of 20-30 s: plant with the foot under the hip and push off, applying bending and torsional loads to the fibula; increase volume gradually.",
+   "Lateral bounds and skater hops, 3x8 per side, challenge the lateral malleolus and syndesmosis under control."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lateral malleolus (Weber) fracture: inversion or external-rotation twisting injury of the ankle.",
+    "High ankle sprain (syndesmosis injury): forced external rotation of a dorsiflexed foot, common in football and skiing.",
+    "Fibular stress fracture: repetitive loading in runners, typically a few centimetres above the ankle.",
+    "Maisonneuve fracture: proximal fibular fracture with syndesmotic and medial ankle injury from external rotation."
+   ],
+   "warningSigns": [
+    "Inability to take four steps, or bony tenderness at the back edge or tip of the lateral malleolus after an ankle injury, warrants X-ray (Ottawa ankle rules).",
+    "Foot drop or numbness over the top of the foot after a blow or fracture near the fibular head suggests common fibular nerve injury: urgent.",
+    "Pain above the ankle when the calf is squeezed after a sprain suggests syndesmosis injury needing assessment.",
+    "Rapidly increasing calf pain with tense swelling: emergency evaluation for compartment syndrome."
+   ],
+   "prevention": [
+    "Balance training (single-leg stance, wobble board) about 10-30 min, 3x/week for at least 6-8 weeks reduces recurrent ankle sprains.",
+    "Bracing or taping during high-risk sports for athletes with a previous ankle sprain.",
+    "Fibular muscle strengthening: banded eversion 3x15 daily during rehab, progressing to hops and cutting drills.",
+    "Avoid prolonged leg crossing or pressure on the outer knee to protect the common fibular nerve."
+   ]
+  },
+  "related": [
+   "tibia",
+   "foot_bones",
+   "common_fibular_nerve",
+   "fibularis_longus",
+   "hamstrings",
+   "soleus"
+  ]
+ },
+ {
+  "id": "foot_bones",
+  "name": "Bones of the Foot",
+  "latin": "Ossa pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Foot and Ankle",
+  "parent": "lower_limb_bones",
+  "sided": true,
+  "aliases": [
+   "foot bones",
+   "bones of the foot",
+   "foot skeleton",
+   "ossa pedis",
+   "arches of the foot",
+   "foot arch"
+  ],
+  "facts": {
+   "Type": "26 bones per foot: 7 tarsals, 5 metatarsals and 14 phalanges, plus 2 hallux sesamoids",
+   "Articulations": "Ankle (talocrural), subtalar, transverse tarsal (Chopart), tarsometatarsal (Lisfranc), metatarsophalangeal and interphalangeal joints",
+   "Key landmarks": "Hindfoot (talus, calcaneus), midfoot (navicular, cuboid, cuneiforms), forefoot (metatarsals, phalanges); medial and lateral longitudinal arches and transverse arch",
+   "Ossification": "Calcaneus and talus centres before birth, cuboid around birth, cuneiforms 1-3 years, navicular last at about 2-5 years",
+   "Attachments": "Calcaneal tendon, plantar fascia, tibialis anterior and posterior, fibular muscles, long toe flexors and extensors, intrinsic foot muscles"
+  },
+  "function": "Each foot contains 26 bones: 7 tarsals (talus, calcaneus, navicular, cuboid and three cuneiforms), 5 metatarsals and 14 phalanges, plus sesamoids beneath the first metatarsal head. The talus transfers body weight from the tibia to the calcaneus and, via the navicular, to the forefoot. The medial and lateral longitudinal arches and the transverse arch, supported by plantar ligaments, the plantar fascia and foot muscles, absorb shock on landing and stiffen into a rigid lever for push-off through the windlass mechanism.",
+  "activation": [
+   "Barefoot or minimalist-shoe walking on safe surfaces, starting at about 10-15 minutes and building over months: let the toes spread and the arch work; avoid it with diabetes or reduced foot sensation.",
+   "Short-foot exercise: dome the arch without curling the toes, 3x10 with 5-s holds, daily.",
+   "Heel raises (3x15, pressing through the big toe) progressing to skipping and low hops (2-3x20 contacts) build forefoot and metatarsal loading from a low starting volume.",
+   "Toe yoga and towel curls, 3x10, train intrinsic muscles that support the arches."
+  ],
+  "pathology": {
+   "injuries": [
+    "Metatarsal stress fracture (march fracture): repetitive loading after sudden increases in running or marching volume.",
+    "Fifth metatarsal fracture: inversion avulsion at the base or Jones fracture at the metaphyseal-diaphyseal junction, which heals poorly.",
+    "Lisfranc injury: twisting or axial load on a plantarflexed foot disrupting the tarsometatarsal joints; easily missed.",
+    "Calcaneal fracture: axial load from a fall from height onto the heels, often with associated spinal injury."
+   ],
+   "warningSigns": [
+    "Midfoot pain with bruising on the sole and inability to bear weight after a twist suggests Lisfranc injury: urgent imaging.",
+    "Focal tenderness over a metatarsal or the navicular that worsens with activity: stop impact and seek imaging.",
+    "In diabetes, a hot, red, swollen foot, even if painless, may be Charcot neuroarthropathy: same-day assessment.",
+    "After a fall onto the heels, heel swelling or back pain warrants emergency evaluation of the calcaneus and spine."
+   ],
+   "prevention": [
+    "Increase running load gradually and replace running shoes when cushioning is visibly worn (commonly advised every 500-800 km, though evidence is limited).",
+    "Foot intrinsic strengthening: short-foot exercise and toe spreading, 3x10, at least 3x/week for 8 weeks.",
+    "Transition to minimalist footwear slowly over several months, starting with short distances.",
+    "People with diabetes or reduced sensation: daily foot inspection and properly fitted protective footwear."
+   ]
+  },
+  "related": [
+   "tibia",
+   "fibula",
+   "calcaneal_tendon",
+   "plantar_fascia",
+   "tibialis_anterior",
+   "gastrocnemius"
+  ]
+ },
+ {
+  "id": "patella",
+  "name": "Patella",
+  "latin": "Patella",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Sesamoid Bone)",
+  "region": "Anterior Knee",
+  "parent": "lower_limb_bones",
+  "sided": true,
+  "aliases": [
+   "kneecap",
+   "knee cap",
+   "patella",
+   "dislocated kneecap",
+   "runner's knee"
+  ],
+  "facts": {
+   "Type": "Sesamoid bone; the largest in the body, within the quadriceps tendon",
+   "Articulations": "Femoral trochlea (patellofemoral joint); lateral facet larger than medial, plus a small odd facet",
+   "Key landmarks": "Base (superior), apex (inferior), medial, lateral and odd facets, anterior surface",
+   "Ossification": "Cartilaginous at birth; ossifies from one or more centres at about 3-5 years; bipartite patella, usually superolateral, in about 1-2%",
+   "Attachments": "Quadriceps tendon (base), patellar ligament (apex), medial patellofemoral ligament and patellar retinacula (borders)"
+  },
+  "function": "The patella is the largest sesamoid bone, a triangular bone within the quadriceps tendon whose base receives the quadriceps femoris and whose apex gives rise to the patellar ligament. Its posterior surface, covered by the thickest articular cartilage in the body, articulates with the femoral trochlea at the patellofemoral joint. By displacing the quadriceps line of pull forward it lengthens the extensor moment arm, protects the anterior knee and reduces tendon friction; it is stabilised by the trochlear groove, medial patellofemoral ligament, retinacula and vastus medialis.",
+  "activation": [
+   "Quadriceps setting: sit with the leg straight and tighten the thigh so the kneecap glides upward; hold 5-10 s for 10 repetitions several times daily, cue 'pull the kneecap up'.",
+   "Progressive knee loading with box squats, step-ups and leg press, 3x10-15 with the knees tracking over the second toe and pain kept at or below about 3-4/10, builds quadriceps strength and patellofemoral load tolerance.",
+   "Patellar mobilisation: with the thigh relaxed, gently glide the kneecap up, down and side to side for 1-2 minutes, as used after knee surgery to limit stiffness.",
+   "Clinical tests: the patellar apprehension test and J-sign observation assess patellar instability and tracking."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lateral patellar dislocation: twisting on a planted, slightly flexed knee or a direct blow displaces the patella laterally, often tearing the medial patellofemoral ligament.",
+    "Patellar fracture: a fall onto the knee, dashboard impact or violent quadriceps contraction fractures the bone and may disrupt the extensor mechanism.",
+    "Patellofemoral pain syndrome (runner's knee): joint overload from running, squatting and stairs causes diffuse anterior knee pain.",
+    "Chondromalacia patellae: softening and breakdown of retropatellar cartilage from maltracking or overload."
+   ],
+   "warningSigns": [
+    "A visibly displaced kneecap, or inability to straighten the leg after a fall or blow, needs emergency assessment.",
+    "Rapid knee swelling within hours of injury warrants prompt assessment for fracture, dislocation or ligament injury.",
+    "Red, hot swelling over the kneecap with fever needs urgent same-day assessment for infected bursitis or joint infection.",
+    "Recurrent giving way or episodes of the kneecap slipping warrant specialist review for instability."
+   ],
+   "prevention": [
+    "Combined hip and knee strengthening: hip abductor, external rotator and quadriceps exercises, 3 sets of 10-15 reps, 3 times weekly for at least 6 weeks.",
+    "Load modification: temporarily reduce deep squatting, stairs and downhill running, then reintroduce progressively.",
+    "Quadriceps, hamstring and calf stretches, 30 s x 3, where flexibility deficits are present, as these are linked with patellofemoral pain.",
+    "Knee pads for kneeling sports and occupations protect against direct-blow fracture and prepatellar bursitis."
+   ]
+  },
+  "related": [
+   "femur",
+   "tibia",
+   "quadriceps_femoris",
+   "patellar_ligament",
+   "femoral_nerve",
+   "gluteus_medius"
+  ]
+ },
+ {
+  "id": "hip_bone",
+  "name": "Hip Bone (Os Coxae)",
+  "latin": "Os coxae",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Pelvis",
+  "parent": "pelvis",
+  "sided": true,
+  "aliases": [
+   "hip bone",
+   "innominate bone",
+   "coxal bone",
+   "os coxae",
+   "pelvic bone",
+   "acetabulum",
+   "hip socket"
+  ],
+  "facts": {
+   "Type": "Irregular bone formed by fusion of the ilium, ischium and pubis",
+   "Articulations": "Sacrum (sacroiliac joint), opposite hip bone (pubic symphysis), femoral head (hip joint)",
+   "Key landmarks": "Acetabulum (lunate surface, acetabular fossa and notch), obturator foramen, greater and lesser sciatic notches, iliac crest, ischial tuberosity, pubic tubercle",
+   "Ossification": "Three primary centres (ilium about 8th fetal week, ischium about 4th month, pubis about 5th month); the Y-shaped triradiate cartilage in the acetabulum fuses at about 15-17 years",
+   "Attachments": "Gluteal muscles, hip flexors, adductors, hamstrings, abdominal wall, pelvic floor, inguinal, sacrotuberous and sacrospinous ligaments"
+  },
+  "function": "Each hip bone (os coxae) forms one half of the pelvic girdle and is created by the fusion of the ilium, ischium and pubis, whose bodies meet in the cup-shaped acetabulum. The acetabulum receives the femoral head; its horseshoe-shaped lunate surface carries the load and is deepened by the acetabular labrum, while the non-articular fossa holds a fat pad and the ligament of the head of the femur. Broad areas of the bone anchor the gluteal, adductor, hamstring and abdominal muscles, and the obturator foramen, closed by the obturator membrane, transmits the obturator nerve and vessels through the obturator canal.",
+  "activation": [
+   "Single-leg Romanian deadlift: hinge at the hip with a neutral spine and level pelvis, 3x8 per side, loading the ilium and ischium through gluteal and hamstring pull.",
+   "Hip thrust: drive through the heels and finish with a slight posterior pelvic tilt rather than arching the back, 3x10, strongly loading the ilium via gluteus maximus.",
+   "Clinical tests: FABER (Patrick) and FADIR stress the hip joint and sacroiliac region; pain on pelvic compression or distraction suggests pelvic ring or sacroiliac pathology.",
+   "Multidirectional hopping, for example 3x10 hops in different directions 3 days per week, provides brief impact loading that is associated with maintained or improved hip bone density."
+  ],
+  "pathology": {
+   "injuries": [
+    "Acetabular fracture: high-energy axial load through the femur (dashboard injury, fall onto the side), or low-energy falls in osteoporotic older adults.",
+    "Pelvic ring fracture: high-energy crush or fall from height; isolated pubic rami fractures after simple falls in older adults.",
+    "Pincer femoroacetabular impingement: acetabular over-coverage pinching the labrum during hip flexion and rotation.",
+    "Developmental dysplasia of the hip: a shallow, under-covering acetabulum in infancy that predisposes to instability and early osteoarthritis."
+   ],
+   "warningSigns": [
+    "Pelvic or hip pain with inability to bear weight after a fall or crash needs emergency imaging.",
+    "An infant with asymmetric thigh creases, limited hip abduction, a leg-length difference or a clunk on examination needs prompt referral for hip ultrasound.",
+    "Deep groin pain with clicking, locking or catching on hip flexion and rotation warrants sports-medicine or orthopaedic review."
+   ],
+   "prevention": [
+    "Hip abductor and extensor strengthening (side-lying abduction, glute bridges, 3x12-15, 3 times weekly) to control the pelvis in single-leg stance.",
+    "Older adults: balance and strength training (Otago, Tai Chi) and osteoporosis screening to prevent fragility fractures of the pelvis.",
+    "Hip-healthy swaddling of infants: wrap loosely so the hips can bend up and out.",
+    "Avoid sudden spikes in running or jumping volume; build weekly load in small steps."
+   ]
+  },
+  "related": [
+   "pelvis",
+   "femur",
+   "acetabular_labrum",
+   "sacrum",
+   "gluteus_medius",
+   "obturator_nerve"
+  ]
+ },
+ {
+  "id": "ilium",
+  "name": "Ilium",
+  "latin": "Ilium (Os ilii)",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Pelvis (Iliac Region)",
+  "parent": "hip_bone",
+  "sided": true,
+  "aliases": [
+   "iliac bone",
+   "iliac crest",
+   "hip crest",
+   "ASIS",
+   "anterior superior iliac spine",
+   "PSIS",
+   "iliac fossa",
+   "hip pointer"
+  ],
+  "facts": {
+   "Type": "Flat bone; the largest, uppermost part of the hip bone",
+   "Articulations": "Sacrum (sacroiliac joint via the auricular surface); forms about two fifths of the acetabulum",
+   "Key landmarks": "Iliac crest and tubercle, ASIS, AIIS, PSIS, PIIS, iliac fossa, anterior, posterior and inferior gluteal lines, auricular surface, arcuate line, greater sciatic notch",
+   "Ossification": "Primary centre about 8th fetal week; iliac crest apophysis appears around puberty and fuses in the early to mid twenties (graded by the Risser sign)",
+   "Attachments": "Iliacus, sartorius (ASIS), rectus femoris (AIIS), gluteus maximus, medius and minimus, tensor fasciae latae, abdominal obliques, transversus abdominis, latissimus dorsi, quadratus lumborum, inguinal ligament"
+  },
+  "function": "The ilium is the broad, fan-shaped upper part of the hip bone. Its thick body forms the upper acetabulum, and the strong bar of bone along the arcuate line carries weight from the sacroiliac joint to the hip, while its wing (ala) gives a large surface for the gluteal muscles externally and iliacus internally. The palpable iliac crest, running from the anterior to the posterior superior iliac spine, anchors the abdominal wall, latissimus dorsi and quadratus lumborum, and a line joining the tops of the crests (Tuffier line) crosses the spine at about L4, the landmark for lumbar puncture.",
+  "activation": [
+   "Landmarking: place your hands on your hips with thumbs pointing back to feel the iliac crests; the dimples over the PSIS mark the sacroiliac joints.",
+   "Side plank: stack the hips and keep the pelvis level, 3x20-40 s per side, loading gluteus medius and the abdominal attachments on the iliac crest.",
+   "Banded lateral walks (monster walks): small steps with a band above the knees, 3x15 steps each way, train the gluteal attachments on the iliac wing."
+  ],
+  "pathology": {
+   "injuries": [
+    "Hip pointer: direct blow to the iliac crest causing a painful bone bruise and haematoma of the attached muscles.",
+    "ASIS avulsion fracture (sartorius or tensor fasciae latae pull) in adolescent sprinters; AIIS avulsion (rectus femoris pull) during kicking.",
+    "Iliac crest apophysitis: repetitive traction from the abdominal muscles in adolescent distance runners.",
+    "Iliac wing (Duverney) fracture: direct lateral impact; usually stable because the pelvic ring stays intact."
+   ],
+   "warningSigns": [
+    "Sudden pain and a pop at the front of the hip during a sprint or kick in a teenager suggests avulsion fracture: stop sport and get an X-ray.",
+    "A blow to the iliac crest followed by worsening abdominal pain, dizziness or blood in the urine needs emergency assessment for internal injury.",
+    "Persistent pain over the ilium with night pain, fever or weight loss needs prompt medical review."
+   ],
+   "prevention": [
+    "Wear hip and girdle padding in collision sports such as rugby league, American football and ice hockey.",
+    "Adolescent athletes: build sprint and kick volume gradually with a dynamic warm-up and hip flexor strengthening.",
+    "Avoid abrupt increases in running mileage during growth spurts to limit apophyseal traction injuries."
+   ]
+  },
+  "related": [
+   "hip_bone",
+   "sacrum",
+   "gluteus_medius",
+   "iliopsoas",
+   "sartorius",
+   "lateral_femoral_cutaneous_nerve"
+  ]
+ },
+ {
+  "id": "ischium",
+  "name": "Ischium",
+  "latin": "Os ischii",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Pelvis (Ischial Region)",
+  "parent": "hip_bone",
+  "sided": true,
+  "aliases": [
+   "sit bone",
+   "sitting bone",
+   "sitz bone",
+   "seat bone",
+   "ischial tuberosity",
+   "ischial spine"
+  ],
+  "facts": {
+   "Type": "Irregular bone; the posteroinferior part of the hip bone",
+   "Articulations": "Forms about two fifths of the acetabulum; fused to the pubis by the ischiopubic ramus",
+   "Key landmarks": "Body, ischial ramus, ischial tuberosity, ischial spine, lesser sciatic notch",
+   "Ossification": "Primary centre about 4th fetal month; tuberosity apophysis appears around puberty and fuses at about 20-25 years",
+   "Attachments": "Hamstrings and adductor magnus (tuberosity), quadratus femoris, gemellus superior (spine) and inferior (tuberosity), sacrotuberous ligament (tuberosity), sacrospinous ligament and coccygeus (spine), obturator internus"
+  },
+  "function": "The ischium forms the posteroinferior part of the hip bone. Its body contributes to the acetabulum, and its ramus joins the inferior pubic ramus to complete the ring around the obturator foramen. The ischial tuberosities carry body weight in sitting and give origin to the hamstrings and the hamstring part of adductor magnus, while the ischial spine separates the greater and lesser sciatic notches, anchors the sacrospinous ligament and marks the site for a pudendal nerve block.",
+  "activation": [
+   "Nordic hamstring curl: kneel with the ankles held and lower the trunk slowly over 3-5 s, 2-3x5, strongly loading the hamstring origin on the ischial tuberosity.",
+   "Romanian deadlift: push the hips back with soft knees until a hamstring stretch is felt, 3x8, tensioning the tuberosity attachments.",
+   "Palpation: sitting on your hands lets you feel the two ischial tuberosities that carry body weight when seated."
+  ],
+  "pathology": {
+   "injuries": [
+    "Ischial tuberosity avulsion fracture: forceful hamstring contraction with the hip flexed and knee extended (hurdling, splits) in adolescents.",
+    "Proximal hamstring tendinopathy: repetitive loading at the tuberosity in runners, causing deep buttock pain when sitting or running uphill.",
+    "Ischial (ischiogluteal) bursitis, or weaver's bottom: prolonged sitting on hard surfaces.",
+    "Ischial pressure ulcer: sustained sitting pressure in wheelchair users with reduced sensation."
+   ],
+   "warningSigns": [
+    "A pop with sudden buttock pain and bruising down the back of the thigh after a sprint or split suggests proximal hamstring avulsion: early surgical assessment is time-sensitive.",
+    "Buttock pain with numbness, tingling or weakness down the leg needs assessment for sciatic nerve involvement.",
+    "A non-blanching red or broken area over the sitting bones in someone with limited mobility or sensation needs prompt wound-care review."
+   ],
+   "prevention": [
+    "Nordic hamstring programmes (2-3 sessions weekly in preseason, then about 1 weekly in season) roughly halve hamstring injury rates.",
+    "Break up prolonged sitting and use a cushion on hard seats.",
+    "Wheelchair users: pressure relief every 15-30 minutes and a properly prescribed pressure-redistributing cushion."
+   ]
+  },
+  "related": [
+   "hip_bone",
+   "hamstrings",
+   "adductor_magnus",
+   "sciatic_nerve",
+   "sacrotuberous_ligament",
+   "pudendal_nerve"
+  ]
+ },
+ {
+  "id": "pubis",
+  "name": "Pubis",
+  "latin": "Os pubis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Pelvis (Pubic Region)",
+  "parent": "hip_bone",
+  "sided": true,
+  "aliases": [
+   "pubic bone",
+   "pubic ramus",
+   "pubic rami",
+   "pubic tubercle",
+   "pubic crest",
+   "pelvic bone"
+  ],
+  "facts": {
+   "Type": "Irregular bone; the anterior part of the hip bone",
+   "Articulations": "Opposite pubis (pubic symphysis via the interpubic disc); forms about one fifth of the acetabulum",
+   "Key landmarks": "Body, superior and inferior pubic rami, pubic crest, pubic tubercle, pecten pubis (pectineal line), obturator crest and groove, symphyseal surface",
+   "Ossification": "Primary centre about 5th fetal month; the ischiopubic ramus fuses at about 4-8 years",
+   "Attachments": "Rectus abdominis and pyramidalis (crest), inguinal ligament (tubercle), pectineus (pecten), adductor longus, brevis and magnus (inferior ramus), gracilis, obturator externus and internus, levator ani"
+  },
+  "function": "The pubis forms the anterior part of the hip bone. Its body meets the opposite pubis at the pubic symphysis, its superior ramus runs back to the acetabulum, and its inferior ramus joins the ischium below the obturator foramen. The pubic crest and tubercle anchor rectus abdominis and the inguinal ligament, while the body and rami give origin to the adductors and gracilis, so the pubis is where abdominal and adductor forces meet in the groin; the femoral vessels pass over the superior ramus beneath the inguinal ligament, and the obturator groove on its underside forms the roof of the obturator canal.",
+  "activation": [
+   "Copenhagen adduction plank: side-lie with the top leg on a bench and lift the hips, 2-3x6-10 per side, loading the adductor origins on the pubis.",
+   "Adductor squeeze test: squeezing a ball or the examiner's fist between the knees with the hips flexed reproduces pubic or adductor pain in groin injury and tracks recovery.",
+   "Palpation: the pubic tubercle lies about 2-3 cm from the midline at the top of the pubic bone and marks the superficial inguinal ring."
+  ],
+  "pathology": {
+   "injuries": [
+    "Pubic ramus fracture: low-energy falls in osteoporotic older adults, or part of high-energy pelvic ring trauma.",
+    "Pubic ramus stress fracture: repetitive loading in distance runners and military recruits, more common in women.",
+    "Osteitis pubis and pubic-related groin pain: repetitive kicking, twisting and adductor-abdominal imbalance in football and rugby.",
+    "Adductor longus avulsion or pubic apophysitis in adolescents from forceful adduction."
+   ],
+   "warningSigns": [
+    "An older adult with groin pain and inability to walk after a fall needs same-day emergency assessment; if the first X-ray looks normal, an occult hip or pubic ramus fracture may need MRI or CT.",
+    "Groin pain that worsens with each run and is present at rest suggests a stress fracture: stop running and get imaging.",
+    "Groin pain with fever and pain on walking needs urgent assessment for infection of the bone or symphysis."
+   ],
+   "prevention": [
+    "Copenhagen adductor programme 2-3 times weekly in preseason, then once weekly, reducing groin problems in footballers by about 40%.",
+    "Balanced adductor and lower abdominal strengthening with gradual increases in kicking and change-of-direction volume.",
+    "Older adults: strength and balance training, home hazard reduction and osteoporosis management."
+   ]
+  },
+  "related": [
+   "hip_bone",
+   "interpubic_disc",
+   "hip_adductors",
+   "rectus_abdominis",
+   "inguinal_ligament",
+   "obturator_nerve"
+  ]
+ },
+ {
+  "id": "interpubic_disc",
+  "name": "Interpubic Disc (Pubic Symphysis)",
+  "latin": "Discus interpubicus",
+  "layer": 6,
+  "system": "Skeletal System - Cartilage",
+  "region": "Anterior Pelvis",
+  "parent": "pelvis",
+  "sided": false,
+  "aliases": [
+   "pubic symphysis",
+   "symphysis pubis",
+   "interpubic fibrocartilage",
+   "pubic joint",
+   "SPD",
+   "symphysis pubis dysfunction"
+  ],
+  "facts": {
+   "Type": "Fibrocartilaginous disc of a secondary cartilaginous joint (symphysis)",
+   "Articulations": "Unites the hyaline-covered symphyseal surfaces of the left and right pubic bones",
+   "Key landmarks": "Thicker anteriorly; often a small central cleft in adults; normal joint gap about 4-6 mm, widening a few millimetres in pregnancy",
+   "Attachments": "Superior and inferior (arcuate) pubic ligaments, anterior pubic ligament blended with rectus abdominis and adductor longus aponeuroses"
+  },
+  "function": "The interpubic disc is the fibrocartilage pad that unites the two pubic bones at the pubic symphysis, a secondary cartilaginous joint in the anterior midline of the pelvic ring. Reinforced by the superior and inferior (arcuate) pubic ligaments and by the aponeuroses of rectus abdominis and the adductors, it resists shear and tension so the ring stays stable in single-leg stance while allowing only about 1-2 mm of movement. In pregnancy, hormonal changes including relaxin soften the disc and ligaments, widening the joint slightly to help accommodate childbirth.",
+  "activation": [
+   "Single-leg balance, 3x30 s per side, trains the hip and trunk muscles that control the alternating shear across the symphysis in walking.",
+   "Adductor squeeze with a ball between the knees at about 45 degrees hip flexion, 3x10 s holds, both tests and progressively strengthens the tissues around the symphysis.",
+   "In pregnancy-related pelvic girdle pain, keeping the knees together when rolling in bed and getting in and out of a car reduces painful shear."
+  ],
+  "pathology": {
+   "injuries": [
+    "Symphysis pubis dysfunction (pregnancy-related pelvic girdle pain): hormonal laxity and altered loading during pregnancy.",
+    "Symphyseal diastasis: separation beyond about 10 mm during childbirth or from an anteroposterior compression ('open book') pelvic injury.",
+    "Osteitis pubis: chronic overload in kicking and twisting sports causing bone stress and degeneration either side of the joint.",
+    "Septic arthritis or osteomyelitis of the symphysis: rare infection associated with athletic overuse, pelvic or urological surgery, pelvic malignancy and injection drug use."
+   ],
+   "warningSigns": [
+    "Severe pubic pain with inability to walk after childbirth, or a palpable gap at the symphysis, needs prompt obstetric review.",
+    "After high-energy trauma, pelvic pain with signs of shock is an emergency (possible unstable open-book pelvis).",
+    "Pubic pain with fever and severe pain on walking needs urgent same-day assessment for infection."
+   ],
+   "prevention": [
+    "Pregnancy: physiotherapy-guided pelvic stability exercises, a pelvic support belt if helpful, and avoiding asymmetric loads such as standing on one leg to dress.",
+    "Athletes: Copenhagen adductor and core programmes with gradual increases in kicking load.",
+    "Return to sport after osteitis pubis through a staged programme over about 6-12 weeks guided by pain on the squeeze test."
+   ]
+  },
+  "related": [
+   "pubis",
+   "pelvis",
+   "hip_adductors",
+   "rectus_abdominis",
+   "levator_ani"
+  ]
+ },
+ {
+  "id": "acetabular_labrum",
+  "name": "Acetabular Labrum",
+  "latin": "Labrum acetabuli",
+  "layer": 6,
+  "system": "Skeletal System - Cartilage",
+  "region": "Hip Joint",
+  "parent": "hip_bone",
+  "sided": true,
+  "aliases": [
+   "hip labrum",
+   "labrum",
+   "labral tear",
+   "hip labral tear",
+   "acetabular rim cartilage"
+  ],
+  "facts": {
+   "Type": "Fibrocartilaginous ring, triangular in cross-section",
+   "Articulations": "Contacts the femoral head at the hip joint, extending the lunate surface of the acetabulum",
+   "Key landmarks": "Thickest superiorly and posteriorly; tears most often anterosuperiorly; outer capsular third vascular, inner articular edge largely avascular",
+   "Attachments": "Bony rim of the acetabulum; continuous across the acetabular notch with the transverse acetabular ligament; hip capsule attaches just outside it"
+  },
+  "function": "The acetabular labrum is a ring of fibrocartilage attached to the acetabular rim, continuous across the acetabular notch with the transverse acetabular ligament. It deepens the socket and increases coverage of the femoral head, and it acts as a suction seal that keeps a pressurised film of synovial fluid between the cartilage surfaces, improving stability and spreading load. Its outer, capsular side receives blood vessels while its inner edge is largely avascular, and its free nerve endings make it a source of deep groin pain when torn.",
+  "activation": [
+   "FADIR test: with the person lying on their back, flex the hip to 90 degrees, then adduct and internally rotate it; reproduction of deep groin pain suggests labral or impingement pathology.",
+   "Hip-friendly strengthening after a labral tear: glute bridges, side-lying abduction and hip-hinge drills, 3x10-15, kept within pain-free flexion range.",
+   "When symptomatic, avoid repeatedly forcing end-range hip flexion with rotation (for example deep squats with the knees collapsing inward), which compresses the anterosuperior labrum."
+  ],
+  "pathology": {
+   "injuries": [
+    "Labral tear: repetitive hip flexion with rotation (football, ice hockey, dance, martial arts) or a twisting fall.",
+    "Femoroacetabular impingement: cam or pincer bone shapes pinching and tearing the labrum during flexion and internal rotation.",
+    "Labral overload in hip dysplasia: an under-covered femoral head loads the labrum at the rim.",
+    "Labral tear after hip dislocation or subluxation, often with cartilage injury."
+   ],
+   "warningSigns": [
+    "Deep groin pain with clicking, locking, catching or giving way warrants sports-medicine or orthopaedic review.",
+    "Hip pain with inability to bear weight, or a fixed, shortened and rotated leg, after a fall or collision needs emergency assessment to exclude fracture or dislocation.",
+    "A hot, very painful hip with fever needs emergency assessment for joint infection."
+   ],
+   "prevention": [
+    "Progressive hip and core strengthening 2-3 times weekly to improve pelvic control during cutting and kicking.",
+    "Respect individual hip shape: adjust squat stance width, toe-out and depth so deep flexion does not pinch the front of the hip.",
+    "Graduated return to sport after labral injury, usually over several months, with physiotherapy-led progression."
+   ]
+  },
+  "related": [
+   "hip_bone",
+   "femur",
+   "transverse_acetabular_ligament",
+   "iliofemoral_ligament",
+   "iliopsoas",
+   "obturator_nerve"
+  ]
+ },
+ {
+  "id": "medial_meniscus",
+  "name": "Medial Meniscus",
+  "latin": "Meniscus medialis",
+  "layer": 6,
+  "system": "Skeletal System - Cartilage",
+  "region": "Knee Joint",
+  "parent": "lower_limb_bones",
+  "sided": true,
+  "aliases": [
+   "medial meniscus",
+   "inner meniscus",
+   "knee cartilage",
+   "torn cartilage",
+   "meniscal tear",
+   "bucket handle tear"
+  ],
+  "facts": {
+   "Type": "C-shaped (semilunar) wedge of fibrocartilage",
+   "Articulations": "Between the medial femoral condyle and the medial tibial plateau",
+   "Key landmarks": "Wider posteriorly; posterior horn is the most commonly torn part; peripheral red zone vascular (genicular arteries), inner white zone avascular",
+   "Attachments": "Anterior and posterior horns to the tibial intercondylar area; periphery to the joint capsule, coronary ligaments and deep medial collateral ligament; semimembranosus fibres posteriorly"
+  },
+  "function": "The medial meniscus is a C-shaped wedge of fibrocartilage between the medial femoral condyle and the medial tibial plateau. By deepening the plateau it spreads load over a larger area, transmitting roughly half of medial compartment load, while also absorbing shock, aiding lubrication and acting as a secondary restraint to anterior tibial translation. It is anchored to the capsule and deep medial collateral ligament, so it is less mobile than the lateral meniscus and more prone to tearing; only its outer 10-30% (red zone) receives blood from the genicular arteries, so inner tears heal poorly.",
+  "activation": [
+   "McMurray test: flex the knee fully, externally rotate the tibia and extend the knee while palpating the medial joint line; a painful click suggests a medial meniscal tear.",
+   "Thessaly test: stand on the affected leg with the knee bent 20 degrees and rotate the body three times each way; joint-line pain or catching suggests a tear.",
+   "Exercise therapy for degenerative tears: progressive quadriceps and hip strengthening (leg press, step-ups, 3x10-15, 2-3 times weekly for 12 weeks) gave outcomes comparable to arthroscopic partial meniscectomy in middle-aged adults in randomised trials."
+  ],
+  "pathology": {
+   "injuries": [
+    "Acute meniscal tear: twisting on a planted, flexed knee, often with ACL injury (O'Donoghue 'unhappy triad' of ACL, MCL and medial meniscus, although acute ACL ruptures more often tear the lateral meniscus, while medial tears accumulate in chronically unstable knees).",
+    "Degenerative tear: age-related weakening, typically after about 40, sometimes from minor actions such as rising from a squat.",
+    "Bucket-handle tear: a displaced longitudinal fragment that flips into the intercondylar notch and locks the knee.",
+    "Posterior root tear: detachment of the root causes meniscal extrusion, loss of hoop function and rapid medial compartment arthritis."
+   ],
+   "warningSigns": [
+    "A knee that locks and cannot fully straighten after a twist suggests a displaced bucket-handle tear: urgent orthopaedic review.",
+    "Swelling within a few hours of a twisting injury suggests bleeding into the joint (ACL tear or fracture): prompt assessment.",
+    "Joint-line pain, catching or giving way persisting beyond a few weeks warrants clinical assessment and possibly MRI."
+   ],
+   "prevention": [
+    "Neuromuscular warm-up programmes such as FIFA 11+, 2-3 times weekly, improve landing and cutting mechanics and reduce knee injuries.",
+    "Strengthen quadriceps, hamstrings and hip abductors 2-3 times weekly to control knee valgus and rotation.",
+    "With degenerative knees, limit repeated deep squatting with twisting under load and manage body weight to reduce compartment load.",
+    "Treat ACL instability promptly, since recurrent giving way causes secondary meniscal tears."
+   ]
+  },
+  "related": [
+   "lateral_meniscus",
+   "femur",
+   "tibia",
+   "medial_collateral_ligament",
+   "anterior_cruciate_ligament",
+   "semimembranosus"
+  ]
+ },
+ {
+  "id": "lateral_meniscus",
+  "name": "Lateral Meniscus",
+  "latin": "Meniscus lateralis",
+  "layer": 6,
+  "system": "Skeletal System - Cartilage",
+  "region": "Knee Joint",
+  "parent": "lower_limb_bones",
+  "sided": true,
+  "aliases": [
+   "lateral meniscus",
+   "outer meniscus",
+   "discoid meniscus",
+   "knee cartilage",
+   "meniscal tear"
+  ],
+  "facts": {
+   "Type": "Nearly circular (O-shaped) wedge of fibrocartilage of uniform width",
+   "Articulations": "Between the lateral femoral condyle and the lateral tibial plateau",
+   "Key landmarks": "Covers more of its plateau than the medial meniscus; popliteal hiatus where the popliteus tendon passes; discoid variant in roughly 1-5% (more common in East Asian populations)",
+   "Attachments": "Anterior and posterior horns to the tibial intercondylar area; meniscofemoral ligaments (Humphrey anterior, Wrisberg posterior) to the medial femoral condyle; popliteus via the popliteomeniscal fascicles; not attached to the fibular collateral ligament"
+  },
+  "function": "The lateral meniscus is a nearly circular, uniformly wide disc of fibrocartilage between the lateral femoral condyle and the lateral tibial plateau, where it carries most of the lateral compartment load, about 70%. It is separated from the fibular collateral ligament by the popliteus tendon, and popliteus draws it backward during knee flexion, so it is much more mobile than the medial meniscus and is torn less often in isolation. Its posterior horn is tethered to the medial femoral condyle by the meniscofemoral ligaments.",
+  "activation": [
+   "McMurray test with internal rotation: flex the knee, internally rotate the tibia and extend while palpating the lateral joint line for a painful click.",
+   "Joint-line tenderness: with the knee bent to 90 degrees, press along the lateral joint line; focal tenderness is one of the most sensitive signs of meniscal tear.",
+   "After meniscal repair, rehabilitation typically protects the repair with restricted deep flexion and graded weight bearing for about 4-6 weeks before progressive loading."
+  ],
+  "pathology": {
+   "injuries": [
+    "Acute lateral meniscal tear: frequently accompanies ACL rupture during pivoting, landing or cutting.",
+    "Discoid meniscus tear: an abnormally thick, disc-shaped meniscus that tears easily in children, causing snapping or clicking.",
+    "Posterior root tear: often with ACL injury, causing extrusion and loss of load distribution.",
+    "Parameniscal cyst: fluid collection at the lateral joint line associated with horizontal cleavage tears."
+   ],
+   "warningSigns": [
+    "A child with a snapping or clicking knee or loss of full extension should be assessed for a discoid meniscus.",
+    "Knee locking, or sudden inability to straighten the knee fully, needs urgent orthopaedic assessment.",
+    "Rapid swelling after a pivoting injury suggests haemarthrosis and needs prompt assessment."
+   ],
+   "prevention": [
+    "Injury-prevention warm-ups (FIFA 11+, PEP programme) including landing, cutting and balance drills 2-3 times weekly.",
+    "Teach soft landings with hips and knees bent and knees tracking over the toes in jumping sports.",
+    "Timely ACL reconstruction in unstable knees of active people reduces later meniscal damage."
+   ]
+  },
+  "related": [
+   "medial_meniscus",
+   "femur",
+   "tibia",
+   "popliteus",
+   "anterior_cruciate_ligament",
+   "lateral_collateral_ligament"
+  ]
+ },
+ {
+  "id": "tarsal_bones",
+  "name": "Tarsal Bones",
+  "latin": "Ossa tarsi",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Hindfoot and Midfoot",
+  "parent": "foot_bones",
+  "sided": true,
+  "aliases": [
+   "tarsals",
+   "tarsus",
+   "ankle bones",
+   "hindfoot bones",
+   "midfoot bones",
+   "Chopart joint"
+  ],
+  "facts": {
+   "Type": "Seven short bones: talus, calcaneus, navicular, cuboid, and medial, intermediate and lateral cuneiforms",
+   "Articulations": "Talocrural, subtalar, talocalcaneonavicular, calcaneocuboid, cuneonavicular, intercuneiform and tarsometatarsal joints",
+   "Key landmarks": "Hindfoot (talus, calcaneus) and midfoot (navicular, cuboid, cuneiforms), separated by the transverse tarsal (Chopart) joint line",
+   "Ossification": "Calcaneus and talus in fetal life, cuboid around birth, lateral, medial and intermediate cuneiforms at about 1, 2 and 3 years, navicular last at about 2-5 years",
+   "Attachments": "Calcaneal tendon, plantar fascia, tibialis anterior and posterior, fibularis longus, short plantar muscles, deltoid, lateral collateral, spring, bifurcate and long plantar ligaments"
+  },
+  "function": "The seven tarsal bones form the hindfoot and midfoot. The talus and calcaneus receive body weight from the tibia and pass it to the heel and, through the transverse tarsal (Chopart) joint, to the navicular and cuboid; the three cuneiforms and the cuboid then articulate with the metatarsals at the tarsometatarsal (Lisfranc) joint. The subtalar and transverse tarsal joints together produce inversion and eversion, letting the foot unlock to adapt to uneven ground and absorb shock early in stance, then lock into a rigid lever for push-off.",
+  "activation": [
+   "Single-leg balance on a firm then an unstable surface, 3x30-60 s per side, trains control of the subtalar and midtarsal joints.",
+   "Heel raises keeping weight toward the big toe, 3x15, train tibialis posterior and fibularis longus to lock the midfoot for push-off.",
+   "Ankle alphabet and banded inversion and eversion, 2-3x15, restore tarsal joint mobility and strength after sprains."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lateral ankle sprain with associated talar dome or anterior calcaneal process injury: inversion of a plantarflexed foot.",
+    "Navicular stress fracture: repetitive sprinting and jumping loads; a high-risk fracture that is easily missed.",
+    "Tarsal coalition: a congenital bony or fibrous bar (calcaneonavicular or talocalcaneal) causing a rigid flat foot and recurrent sprains in adolescents.",
+    "Chopart and Lisfranc fracture-dislocations: high-energy or twisting midfoot injuries."
+   ],
+   "warningSigns": [
+    "Midfoot pain, bruising on the sole or inability to bear weight after a twist needs urgent imaging.",
+    "An adolescent with a stiff, painful flat foot or repeated ankle sprains should be assessed for tarsal coalition.",
+    "In diabetes, a warm, swollen, red midfoot, even if painless, needs same-day assessment for Charcot foot."
+   ],
+   "prevention": [
+    "Balance and proprioception training for at least 6-8 weeks after an ankle sprain reduces the risk of recurrence by roughly a third to a half.",
+    "Increase sprinting and jumping volume gradually, with planned rest days.",
+    "Early assessment and supportive footwear or orthoses for painful, rigid flat feet."
+   ]
+  },
+  "related": [
+   "foot_bones",
+   "tibia",
+   "fibula",
+   "tibialis_posterior",
+   "fibularis_longus",
+   "plantar_fascia"
+  ]
+ },
+ {
+  "id": "talus",
+  "name": "Talus",
+  "latin": "Talus",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Ankle (Hindfoot)",
+  "parent": "tarsal_bones",
+  "sided": true,
+  "aliases": [
+   "ankle bone",
+   "astragalus",
+   "talar dome",
+   "talus bone",
+   "snowboarder's fracture"
+  ],
+  "facts": {
+   "Type": "Short bone; about 60% covered by articular cartilage and with no muscle attachments",
+   "Articulations": "Tibia and fibula (talocrural joint), calcaneus (subtalar joint), navicular (talonavicular joint), spring ligament",
+   "Key landmarks": "Head, neck, body with trochlea (dome) wider in front, lateral process, posterior process with medial and lateral tubercles, sulcus tali forming the tarsal canal",
+   "Ossification": "Single primary centre at about 6-7 fetal months; an unfused lateral tubercle (os trigonum) is present in about 7-14% of people",
+   "Attachments": "No muscles; ligaments only (anterior and posterior talofibular, deltoid, interosseous and cervical talocalcaneal); flexor hallucis longus tendon grooves its posterior process"
+  },
+  "function": "The talus is the keystone of the ankle, sitting in the mortise formed by the tibia and fibula and passing all body weight from the leg to the foot. Its trochlea is wider in front, so it wedges tightly into the mortise in dorsiflexion and is least stable in plantarflexion, the position in which most ankle sprains occur; below, it forms the subtalar joint with the calcaneus for inversion and eversion, and in front its head articulates with the navicular. Because most of its surface is cartilage and no muscles attach, its blood supply enters through a few small vessels, chiefly the artery of the tarsal canal from the posterior tibial artery, the artery of the tarsal sinus (fibular and dorsalis pedis contributions) and dorsalis pedis branches to the neck, so displaced neck fractures risk avascular necrosis.",
+  "activation": [
+   "Knee-to-wall lunge: keep the heel down and drive the knee forward over the toes, 2x10 per side; about 10 cm or more from toe to wall indicates normal dorsiflexion.",
+   "Talocrural mobilisation: a therapist-applied posterior glide of the talus, or a banded self-mobilisation lunge, improves dorsiflexion after ankle sprain.",
+   "Single-leg balance with eyes closed, 3x30 s, trains the ligament mechanoreceptors that stabilise the talus."
+  ],
+  "pathology": {
+   "injuries": [
+    "Osteochondral lesion of the talar dome: an inversion sprain shears the cartilage and subchondral bone, causing persistent deep ankle pain.",
+    "Talar neck fracture: forced dorsiflexion, classically in vehicle footwell or aviation crashes, with high risk of avascular necrosis.",
+    "Lateral process fracture (snowboarder's fracture): axial load on a dorsiflexed foot combined with inversion, or eversion with external rotation; frequently misdiagnosed as a sprain.",
+    "Posterior ankle impingement and os trigonum syndrome: repeated forced plantarflexion in ballet dancers and footballers."
+   ],
+   "warningSigns": [
+    "Ankle pain, swelling, catching or locking persisting more than 6 weeks after a sprain warrants imaging for an osteochondral lesion.",
+    "A snowboarder with lateral ankle pain after a fall needs an X-ray or CT, because lateral process fractures are easily missed.",
+    "Severe ankle deformity, skin tented over bone, or a cold, pale foot after injury is an emergency."
+   ],
+   "prevention": [
+    "Balance and proprioceptive training for at least 6-8 weeks after ankle sprains to limit recurrent sprains and cartilage damage.",
+    "Ankle braces or taping in high-risk sports for people with previous sprains.",
+    "Dancers: progressive pointe and releve loading and early assessment of posterior ankle pain."
+   ]
+  },
+  "related": [
+   "tibia",
+   "fibula",
+   "calcaneus",
+   "anterior_talofibular_ligament",
+   "os_trigonum"
+  ]
+ },
+ {
+  "id": "calcaneus",
+  "name": "Calcaneus",
+  "latin": "Calcaneus",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Heel (Hindfoot)",
+  "parent": "tarsal_bones",
+  "sided": true,
+  "aliases": [
+   "heel bone",
+   "os calcis",
+   "heel",
+   "calcaneum",
+   "heel spur",
+   "Sever's disease"
+  ],
+  "facts": {
+   "Type": "Short bone; the largest tarsal bone",
+   "Articulations": "Talus (subtalar joint with posterior, middle and anterior facets), cuboid (calcaneocuboid joint)",
+   "Key landmarks": "Calcaneal tuberosity with medial and lateral processes, sustentaculum tali, fibular (peroneal) trochlea, anterior process, sinus tarsi; Bohler angle normally about 20-40 degrees",
+   "Ossification": "Primary centre in fetal life (the first tarsal to ossify); posterior apophysis appears at about 6-9 years and fuses at about 14-16 years",
+   "Attachments": "Calcaneal (Achilles) tendon and plantaris, plantar fascia, abductor hallucis, flexor digitorum brevis, abductor digiti minimi, quadratus plantae, extensor digitorum brevis, spring, bifurcate, long and short plantar and calcaneofibular ligaments"
+  },
+  "function": "The calcaneus is the largest tarsal bone and forms the heel, the first point of contact in walking. It carries body weight from the talus through the subtalar joint to the ground, and its posterior tuberosity is the lever arm through which the triceps surae plantarflexes the ankle via the calcaneal (Achilles) tendon. Medially, the shelf-like sustentaculum tali supports the head of the talus, with the flexor hallucis longus tendon running beneath it, and the plantar tuberosity anchors the plantar fascia and short plantar muscles, making the calcaneus the posterior pillar of both longitudinal arches.",
+  "activation": [
+   "Eccentric heel drops (Alfredson protocol, for mid-portion Achilles tendinopathy): rise on both feet, lower slowly on one off a step with the knee straight and then bent, 3x15 each twice daily for 12 weeks; for insertional pain, lower only to floor level so the tendon is not compressed against the calcaneus.",
+   "Plantar fascia-specific stretch: pull the toes back toward the shin while massaging the arch, 10x10 s, 3 times daily, especially before the first steps of the day.",
+   "Calcaneal squeeze test: compressing both sides of the heel reproduces pain in calcaneal stress fracture or Sever disease."
+  ],
+  "pathology": {
+   "injuries": [
+    "Calcaneal fracture: axial loading in a fall from height or car crash; sometimes bilateral, with an associated lumbar spine fracture in roughly 10%.",
+    "Calcaneal stress fracture: repetitive heel strike in military recruits and runners.",
+    "Sever disease (calcaneal apophysitis): Achilles traction on the growth plate in active children aged about 8-14.",
+    "Plantar heel pain (plantar fasciopathy, heel spur) and Haglund deformity: overload at the plantar fascia origin, or a posterosuperior bony prominence irritating the retrocalcaneal bursa."
+   ],
+   "warningSigns": [
+    "Heel pain and swelling after a fall from height needs emergency assessment, including the spine.",
+    "Heel pain that worsens through the day and on squeezing the heel in a runner or recruit suggests stress fracture: stop impact and seek imaging.",
+    "Heel pain at night, with fever or swelling unrelated to activity, warrants prompt review for infection or tumour."
+   ],
+   "prevention": [
+    "Gradual increases in running and marching load, with cushioned footwear on hard surfaces.",
+    "Calf stretching and strengthening and plantar fascia stretching 3-5 times weekly for plantar heel pain.",
+    "Children with Sever disease: relative rest from running and jumping, heel cups and calf stretching; symptoms settle once the growth plate fuses."
+   ]
+  },
+  "related": [
+   "talus",
+   "cuboid",
+   "calcaneal_tendon",
+   "plantar_fascia",
+   "gastrocnemius",
+   "tibial_nerve"
+  ]
+ },
+ {
+  "id": "navicular",
+  "name": "Navicular",
+  "latin": "Os naviculare",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Medial Midfoot",
+  "parent": "tarsal_bones",
+  "sided": true,
+  "aliases": [
+   "navicular bone",
+   "tarsal navicular",
+   "scaphoid of the foot",
+   "boat-shaped bone",
+   "Kohler disease"
+  ],
+  "facts": {
+   "Type": "Short bone; boat-shaped",
+   "Articulations": "Talus (talonavicular joint), medial, intermediate and lateral cuneiforms (cuneonavicular joint), occasionally the cuboid",
+   "Key landmarks": "Concave posterior surface for the talar head, navicular tuberosity (palpable medially), relatively avascular central third of the dorsal surface",
+   "Ossification": "Last tarsal to ossify, at about 2-5 years; an accessory navicular is present in about 4-21% of people",
+   "Attachments": "Tibialis posterior (main insertion, tuberosity), spring (plantar calcaneonavicular) ligament, tibionavicular part of the deltoid ligament, dorsal talonavicular ligament"
+  },
+  "function": "The navicular is the boat-shaped bone at the summit of the medial longitudinal arch, lying between the head of the talus and the three cuneiforms. Its tuberosity, palpable about 2-3 cm in front of and below the medial malleolus, receives the main insertion of tibialis posterior, which pulls it upward and inward to support the arch and invert the foot. Together with the talar head and the spring ligament it forms the talocalcaneonavicular joint, part of the transverse tarsal joint that lets the midfoot unlock for shock absorption and lock for push-off.",
+  "activation": [
+   "Navicular drop test: mark the tuberosity in sitting and in relaxed standing; a drop of more than about 10 mm suggests excessive pronation.",
+   "Tibialis posterior strengthening: seated banded inversion, progressing to single-leg heel raises with a ball squeezed between the heels, 3x15.",
+   "Short-foot exercise: dome the arch without curling the toes, 3x10 with 5 s holds daily, raising the navicular through intrinsic muscle action."
+  ],
+  "pathology": {
+   "injuries": [
+    "Navicular stress fracture: sprinting, jumping and basketball loads on the poorly vascularised central third; high risk of delayed or non-union.",
+    "Symptomatic accessory navicular: an extra ossicle or prominent tuberosity irritated by shoes or tibialis posterior traction, usually in adolescents.",
+    "Kohler disease: osteonecrosis of the navicular in children aged about 3-7, causing a limp; usually self-limiting.",
+    "Mueller-Weiss syndrome: spontaneous osteonecrosis and collapse of the navicular in adults, often bilateral."
+   ],
+   "warningSigns": [
+    "Vague dorsal midfoot pain in a jumping or sprinting athlete that persists or worsens needs urgent CT or MRI, as X-rays often miss navicular stress fractures.",
+    "Tenderness over the top of the navicular (the 'N-spot') is a red flag for stress fracture.",
+    "A child limping with midfoot pain or swelling should be assessed by a clinician."
+   ],
+   "prevention": [
+    "Progress sprint and jump training gradually with adequate recovery, energy intake and vitamin D.",
+    "Strengthen tibialis posterior and foot intrinsics 2-3 times weekly in athletes with flat or very mobile feet.",
+    "Early imaging for persistent midfoot pain in high-risk sports to catch stress reactions before they fracture."
+   ]
+  },
+  "related": [
+   "talus",
+   "medial_cuneiform",
+   "cuboid",
+   "tibialis_posterior",
+   "plantar_calcaneonavicular_ligament",
+   "accessory_navicular"
+  ]
+ },
+ {
+  "id": "cuboid",
+  "name": "Cuboid",
+  "latin": "Os cuboideum",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Lateral Midfoot",
+  "parent": "tarsal_bones",
+  "sided": true,
+  "aliases": [
+   "cuboid bone",
+   "cuboid syndrome",
+   "lateral midfoot bone",
+   "nutcracker fracture"
+  ],
+  "facts": {
+   "Type": "Short bone; cube-shaped, the most lateral bone of the distal tarsal row",
+   "Articulations": "Calcaneus (calcaneocuboid joint), 4th and 5th metatarsals, lateral cuneiform, occasionally the navicular",
+   "Key landmarks": "Plantar groove for the fibularis longus tendon, cuboid tuberosity, calcaneal process",
+   "Ossification": "Single primary centre around birth (about 9th fetal month); an os peroneum may lie in the fibularis longus tendon beside it",
+   "Attachments": "Slip of tibialis posterior, flexor hallucis brevis (part of origin), long and short plantar ligaments, bifurcate ligament"
+  },
+  "function": "The cuboid is the lateral bone of the distal tarsal row and the keystone of the lateral longitudinal arch, linking the calcaneus behind to the fourth and fifth metatarsals in front. The fibularis longus tendon turns around its lateral border and runs in a groove on its plantar surface toward the first ray, using the cuboid as a pulley to evert the foot, press down the first metatarsal and support the transverse arch. The calcaneocuboid joint forms the lateral part of the transverse tarsal joint, contributing to midfoot inversion and eversion.",
+  "activation": [
+   "Banded eversion: loop a band around the forefoot and turn the sole outward against resistance, 3x15, loading fibularis longus around the cuboid pulley.",
+   "Single-leg heel raises with weight shifted toward the big toe, 3x12, using fibularis longus to press the first ray down.",
+   "Palpation: the cuboid lies just behind the prominent tuberosity at the base of the fifth metatarsal on the outer edge of the foot."
+  ],
+  "pathology": {
+   "injuries": [
+    "Cuboid syndrome: subtle subluxation of the calcaneocuboid joint after inversion sprain or repetitive loading in dancers and runners.",
+    "Nutcracker fracture: compression of the cuboid between the calcaneus and the 4th and 5th metatarsals during forced forefoot abduction.",
+    "Cuboid stress fracture: repetitive loading in athletes and military recruits.",
+    "Painful os peroneum syndrome: fracture or irritation of the os peroneum within the fibularis longus tendon beside the cuboid."
+   ],
+   "warningSigns": [
+    "Lateral midfoot pain and inability to push off after an ankle sprain should be assessed for cuboid injury, which is often missed.",
+    "Midfoot swelling with bruising on the sole needs urgent imaging for midfoot fracture or Lisfranc injury.",
+    "Lateral foot pain persisting more than 3-4 weeks after a sprain warrants review."
+   ],
+   "prevention": [
+    "Balance training and fibularis strengthening after ankle sprains, for at least 6-8 weeks.",
+    "Dancers: graded progression of pointe and releve work with attention to foot alignment.",
+    "Gradual training progression and appropriate footwear for runners."
+   ]
+  },
+  "related": [
+   "calcaneus",
+   "metatarsal_5",
+   "lateral_cuneiform",
+   "fibularis_longus",
+   "long_plantar_ligament",
+   "os_peroneum"
+  ]
+ },
+ {
+  "id": "medial_cuneiform",
+  "name": "Medial Cuneiform",
+  "latin": "Os cuneiforme mediale",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Medial Midfoot",
+  "parent": "tarsal_bones",
+  "sided": true,
+  "aliases": [
+   "first cuneiform",
+   "medial cuneiform bone",
+   "internal cuneiform",
+   "Lisfranc joint"
+  ],
+  "facts": {
+   "Type": "Short bone; the largest cuneiform, a wedge with its broad base facing the sole",
+   "Articulations": "Navicular, intermediate cuneiform, 1st and 2nd metatarsals",
+   "Key landmarks": "Plantar base, subcutaneous medial surface, lateral surface for the Lisfranc ligament",
+   "Ossification": "Single primary centre at about 2 years",
+   "Attachments": "Tibialis anterior and fibularis longus (adjacent insertions on its plantar-medial surface and the 1st metatarsal base), slip of tibialis posterior, Lisfranc (medial cuneiform to 2nd metatarsal) ligament"
+  },
+  "function": "The medial cuneiform is the largest of the three wedge-shaped cuneiforms, lying between the navicular and the first metatarsal on the medial side of the midfoot. Unlike the other two, its broad end faces the sole, and it forms part of the medial longitudinal arch. Tibialis anterior and fibularis longus insert side by side on it and on the first metatarsal base, forming a tendon stirrup that controls the first ray, and the strong Lisfranc ligament runs from its lateral surface to the base of the second metatarsal, anchoring the tarsometatarsal joint.",
+  "activation": [
+   "Tibialis anterior strengthening: heel walks or banded dorsiflexion, 3x15-20, loading its insertion on the medial cuneiform.",
+   "Single-leg heel raises pressing through the big toe, 3x15, using fibularis longus to stabilise the first ray at the medial cuneiform.",
+   "First-ray mobility test: stabilise the second metatarsal head and move the first up and down; excess motion suggests first tarsometatarsal hypermobility, and pain on similar up-and-down stress of each ray (piano-key test) suggests Lisfranc injury."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lisfranc injury: rupture of the ligament between the medial cuneiform and 2nd metatarsal from axial load or twisting on a plantarflexed foot.",
+    "Medial cuneiform fracture: direct crush, or as part of a tarsometatarsal fracture-dislocation.",
+    "First tarsometatarsal joint hypermobility or arthritis, contributing to hallux valgus and medial midfoot pain."
+   ],
+   "warningSigns": [
+    "Bruising on the sole of the midfoot with pain on weight bearing after a twisting injury suggests Lisfranc injury: urgent imaging, including weight-bearing views.",
+    "Midfoot pain after a 'sprain' that has not settled within about 2 weeks warrants review."
+   ],
+   "prevention": [
+    "Care with forefoot loading in high-risk activities (football tackles, gymnastics landings, foot caught in a stirrup).",
+    "Strengthen foot intrinsics, tibialis anterior and fibularis longus 2-3 times weekly."
+   ]
+  },
+  "related": [
+   "navicular",
+   "intermediate_cuneiform",
+   "metatarsal_1",
+   "metatarsal_2",
+   "tibialis_anterior",
+   "fibularis_longus"
+  ]
+ },
+ {
+  "id": "intermediate_cuneiform",
+  "name": "Intermediate Cuneiform",
+  "latin": "Os cuneiforme intermedium",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Midfoot",
+  "parent": "tarsal_bones",
+  "sided": true,
+  "aliases": [
+   "middle cuneiform",
+   "second cuneiform",
+   "intermediate cuneiform bone"
+  ],
+  "facts": {
+   "Type": "Short bone; the smallest cuneiform, a wedge with its base facing dorsally",
+   "Articulations": "Navicular, medial and lateral cuneiforms, 2nd metatarsal",
+   "Key landmarks": "Shorter than its neighbours, creating the recess (mortise) that holds the base of the 2nd metatarsal",
+   "Ossification": "Single primary centre at about 3 years",
+   "Attachments": "Slip of tibialis posterior, dorsal and plantar intercuneiform and tarsometatarsal ligaments"
+  },
+  "function": "The intermediate cuneiform is the smallest cuneiform, wedged between the medial and lateral cuneiforms with its broad base facing dorsally, so that together they form the transverse arch like the stones of a Roman arch. Because it is shorter than its neighbours, the base of the second metatarsal is recessed into a mortise between the medial and lateral cuneiforms, a keystone arrangement that gives the tarsometatarsal (Lisfranc) joint much of its stability.",
+  "pathology": {
+   "injuries": [
+    "Lisfranc fracture-dislocation: disruption of the second metatarsal mortise from twisting or axial load on a plantarflexed foot.",
+    "Second tarsometatarsal joint osteoarthritis: often after a missed Lisfranc injury, or with age."
+   ],
+   "warningSigns": [
+    "Midfoot pain with bruising on the sole and difficulty pushing off after injury needs urgent imaging."
+   ],
+   "prevention": [
+    "Prompt assessment of midfoot injuries, so that Lisfranc instability is not missed and later arthritis is limited."
+   ]
+  },
+  "related": [
+   "medial_cuneiform",
+   "lateral_cuneiform",
+   "navicular",
+   "metatarsal_2",
+   "tibialis_posterior"
+  ]
+ },
+ {
+  "id": "lateral_cuneiform",
+  "name": "Lateral Cuneiform",
+  "latin": "Os cuneiforme laterale",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Midfoot",
+  "parent": "tarsal_bones",
+  "sided": true,
+  "aliases": [
+   "third cuneiform",
+   "external cuneiform",
+   "lateral cuneiform bone"
+  ],
+  "facts": {
+   "Type": "Short bone; a wedge with its base facing dorsally, intermediate in size",
+   "Articulations": "Navicular, intermediate cuneiform, cuboid, 2nd, 3rd and 4th metatarsals",
+   "Key landmarks": "Dorsal base, lateral facet for the cuboid, anterior facet mainly for the 3rd metatarsal",
+   "Ossification": "Single primary centre at about 1 year (the first cuneiform to ossify)",
+   "Attachments": "Slip of tibialis posterior, part of flexor hallucis brevis origin, intercuneiform and cuneocuboid ligaments"
+  },
+  "function": "The lateral cuneiform sits between the intermediate cuneiform and the cuboid, with its broad base facing dorsally, and articulates in front mainly with the third metatarsal and partly with the second and fourth. It contributes to the transverse arch and links the medial and lateral columns of the midfoot, transmitting load from the central rays back to the navicular.",
+  "related": [
+   "intermediate_cuneiform",
+   "cuboid",
+   "navicular",
+   "metatarsal_3",
+   "tarsal_bones"
+  ]
+ },
+ {
+  "id": "metatarsal_bones",
+  "name": "Metatarsal Bones",
+  "latin": "Ossa metatarsi",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Forefoot",
+  "parent": "foot_bones",
+  "sided": true,
+  "aliases": [
+   "metatarsals",
+   "metatarsal bones",
+   "metatarsus",
+   "ball of the foot",
+   "forefoot bones",
+   "march fracture"
+  ],
+  "facts": {
+   "Type": "Five long bones, numbered 1 (medial, hallux) to 5 (lateral)",
+   "Articulations": "Tarsals (tarsometatarsal joints), neighbouring metatarsal bases (intermetatarsal joints), proximal phalanges (metatarsophalangeal joints)",
+   "Key landmarks": "Each has a base (proximal), shaft and head (distal); the heads form the ball of the foot, linked by the deep transverse metatarsal ligaments",
+   "Ossification": "Shaft centres at about 9-10 fetal weeks; one epiphysis each (in the base of the 1st, in the heads of the 2nd-5th), appearing about 3-4 years and fusing about 15-18 years",
+   "Attachments": "Dorsal and plantar interossei, tibialis anterior and fibularis longus (1st), fibularis brevis and tertius (5th), oblique head of adductor hallucis (bases 2-4), flexor digiti minimi brevis (5th)"
+  },
+  "function": "The five metatarsals link the tarsus to the toes and form the forefoot. Their bases interlock at the tarsometatarsal joints, their shafts curve to form the transverse arch, and their heads, together with the hallux sesamoids, make up the weight-bearing ball of the foot, which carries most of the load in late stance and push-off. The first metatarsal is short and thick and carries roughly a third of forefoot load, while the second is the longest and most rigidly fixed, making it the most common site of metatarsal stress fracture.",
+  "activation": [
+   "Full-range calf raises, 3x15, load the metatarsal heads and train the push-off position.",
+   "Toe-spreading and short-foot exercises, 3x10 daily, strengthen the interossei and other intrinsic muscles between the metatarsals.",
+   "Skipping and low-level hopping, 2-3x20 contacts, progressively load the metatarsals to build stress tolerance before running."
+  ],
+  "pathology": {
+   "injuries": [
+    "Metatarsal stress fracture (march fracture): a sudden increase in running, marching or dancing load, usually affecting the 2nd or 3rd metatarsal.",
+    "Fifth metatarsal fractures: avulsion of the tuberosity, or a Jones fracture at the metaphyseal-diaphyseal junction.",
+    "Metatarsalgia: overload of the metatarsal heads from high heels, a high arch or a long second metatarsal.",
+    "Crush fractures from heavy objects dropped on the forefoot."
+   ],
+   "warningSigns": [
+    "Localised forefoot pain and swelling that worsens with activity suggests stress fracture: stop running and seek assessment.",
+    "Inability to walk four steps, or tenderness at the base of the fifth metatarsal or over the navicular after an ankle twist, warrants an X-ray (Ottawa foot rules).",
+    "A red, hot, swollen forefoot in someone with diabetes, or with fever, needs same-day assessment."
+   ],
+   "prevention": [
+    "Increase running or marching load gradually, avoiding large week-to-week jumps, with planned rest days.",
+    "Footwear with adequate cushioning and forefoot room; limit time in high heels.",
+    "Adequate energy, calcium and vitamin D intake, and screening for RED-S in athletes with recurrent stress fractures."
+   ]
+  },
+  "related": [
+   "foot_bones",
+   "tarsal_bones",
+   "foot_phalanges",
+   "dorsal_interossei_foot",
+   "fibularis_brevis",
+   "metatarsal_5"
+  ]
+ },
+ {
+  "id": "metatarsal_1",
+  "name": "First Metatarsal",
+  "latin": "Os metatarsi I",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Medial Forefoot",
+  "parent": "metatarsal_bones",
+  "sided": true,
+  "aliases": [
+   "first metatarsal",
+   "1st metatarsal",
+   "big toe metatarsal",
+   "MT1",
+   "bunion",
+   "hallux valgus"
+  ],
+  "facts": {
+   "Type": "Long bone; the shortest and thickest metatarsal",
+   "Articulations": "Medial cuneiform (1st tarsometatarsal joint), proximal phalanx of the hallux (1st metatarsophalangeal joint), hallux sesamoids, sometimes the 2nd metatarsal base",
+   "Key landmarks": "Plantar tuberosity on the base, head with two plantar grooves for the sesamoids separated by a ridge (crista)",
+   "Ossification": "Shaft centre about 9-10 fetal weeks; unlike the others, its epiphysis is in the base, appearing about 3 years and fusing about 15-18 years",
+   "Attachments": "Fibularis longus (plantar base), tibialis anterior (medial base), medial head of the first dorsal interosseous"
+  },
+  "function": "The first metatarsal is the short, stout bone of the first ray and the most important weight-bearing metatarsal, carrying roughly a third of forefoot load at push-off. Its head rests on the two hallux sesamoids, which glide in grooves on its plantar surface, and it articulates with the proximal phalanx of the big toe at the first metatarsophalangeal joint, the pivot of the windlass mechanism: as the toe extends in push-off, the plantar fascia tightens and the arch rises into a rigid lever.",
+  "activation": [
+   "Big-toe press: stand and press the big toe into the floor while lifting the other toes, 3x10 with 5 s holds.",
+   "Heel raises keeping weight over the first metatarsal head (a towel or ball between the heels helps), 3x15.",
+   "Windlass (Jack) test: passively extending the big toe in standing should raise the medial arch; a poor rise suggests reduced windlass function."
+  ],
+  "pathology": {
+   "injuries": [
+    "Hallux valgus (bunion): the first metatarsal drifts medially (metatarsus primus varus) while the big toe deviates laterally; linked to genetics, joint laxity and narrow footwear.",
+    "Hallux rigidus: osteoarthritis of the first metatarsophalangeal joint with dorsal osteophytes limiting big-toe extension.",
+    "Gout: urate crystals deposit in the first metatarsophalangeal joint, causing acute podagra.",
+    "First metatarsal fracture: crush injury or high-energy trauma; less common because the bone is stout."
+   ],
+   "warningSigns": [
+    "A suddenly hot, red, exquisitely tender big-toe joint suggests gout or infection; with fever or feeling unwell, seek urgent same-day care.",
+    "Big-toe joint pain, redness or skin breakdown in someone with diabetes needs prompt review.",
+    "Persistent pain and stiffness at the base of the big toe limiting walking warrants assessment."
+   ],
+   "prevention": [
+    "Shoes with a wide toe box and low heel reduce bunion pain and pressure.",
+    "With recurrent gout: limit alcohol and purine-rich foods, stay hydrated and take urate-lowering treatment as prescribed.",
+    "Maintain big-toe mobility with gentle extension stretches and intrinsic foot strengthening 3 times weekly."
+   ]
+  },
+  "related": [
+   "medial_cuneiform",
+   "foot_proximal_phalanx_1",
+   "hallux_sesamoids",
+   "fibularis_longus",
+   "abductor_hallucis",
+   "plantar_fascia"
+  ]
+ },
+ {
+  "id": "metatarsal_2",
+  "name": "Second Metatarsal",
+  "latin": "Os metatarsi II",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Central Forefoot",
+  "parent": "metatarsal_bones",
+  "sided": true,
+  "aliases": [
+   "second metatarsal",
+   "2nd metatarsal",
+   "MT2",
+   "Morton's toe",
+   "Freiberg disease"
+  ],
+  "facts": {
+   "Type": "Long bone; the longest metatarsal",
+   "Articulations": "Medial, intermediate and lateral cuneiforms (base recessed in the Lisfranc mortise), 1st and 3rd metatarsals, proximal phalanx of the 2nd toe",
+   "Key landmarks": "Base keyed between the medial and lateral cuneiforms; long slender shaft; head at the centre of the ball of the foot",
+   "Ossification": "Shaft centre about 9-10 fetal weeks; epiphysis in the head, appearing about 3-4 years and fusing about 15-18 years",
+   "Attachments": "Lisfranc ligament from the medial cuneiform (base), first and second dorsal interossei, oblique head of adductor hallucis, slip of tibialis posterior"
+  },
+  "function": "The second metatarsal is the longest and most rigidly fixed metatarsal: its base is keyed into the mortise between the medial and lateral cuneiforms and tethered to the medial cuneiform by the Lisfranc ligament, making it the keystone of the tarsometatarsal joint. Because it is long, slender and relatively immobile, it takes high bending loads at push-off, especially when the first metatarsal is short (a Morton foot).",
+  "pathology": {
+   "injuries": [
+    "Second metatarsal stress fracture: the classic march fracture in recruits, runners and dancers; base stress fractures occur in ballet dancers.",
+    "Lisfranc injury: the base may fracture (a 'fleck sign') or displace when the Lisfranc ligament tears.",
+    "Freiberg disease: osteonecrosis of the second metatarsal head, most common in adolescent girls.",
+    "Second metatarsophalangeal plantar plate tear or synovitis: overload, often with a long second metatarsal or hallux valgus."
+   ],
+   "warningSigns": [
+    "Focal tenderness and swelling over the second metatarsal after a rise in training suggests stress fracture: stop impact and seek imaging.",
+    "Forefoot pain with the second toe drifting upward or across the big toe (crossover toe) warrants assessment.",
+    "Pain at the second metatarsal base with bruising on the sole after injury needs urgent imaging for Lisfranc injury."
+   ],
+   "prevention": [
+    "Gradual training progression with adequate recovery and energy availability.",
+    "Stiff or rocker-soled footwear and metatarsal pads placed just behind the heads offload the second metatarsal head.",
+    "Intrinsic foot strengthening to share forefoot load across the rays."
+   ]
+  },
+  "related": [
+   "metatarsal_bones",
+   "medial_cuneiform",
+   "intermediate_cuneiform",
+   "metatarsal_1",
+   "os_intermetatarseum"
+  ]
+ },
+ {
+  "id": "metatarsal_3",
+  "name": "Third Metatarsal",
+  "latin": "Os metatarsi III",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Central Forefoot",
+  "parent": "metatarsal_bones",
+  "sided": true,
+  "aliases": [
+   "third metatarsal",
+   "3rd metatarsal",
+   "MT3"
+  ],
+  "facts": {
+   "Type": "Long bone",
+   "Articulations": "Lateral cuneiform, 2nd and 4th metatarsals, proximal phalanx of the 3rd toe",
+   "Key landmarks": "Base, shaft and head; the third intermetatarsal space (between the 3rd and 4th heads) is the commonest site of Morton neuroma",
+   "Ossification": "Shaft centre about 9-10 fetal weeks; epiphysis in the head, appearing about 3-4 years and fusing about 15-18 years",
+   "Attachments": "Second and third dorsal interossei, first plantar interosseous, oblique head of adductor hallucis"
+  },
+  "function": "The third metatarsal lies in the centre of the forefoot, articulating with the lateral cuneiform at its base and with the second and fourth metatarsals on either side. With the second, it forms the relatively stiff central column of the forefoot that bears high loads at push-off, and the interosseous muscles on either side of it stabilise the toes and spread the forefoot.",
+  "pathology": {
+   "injuries": [
+    "Third metatarsal stress fracture: second only to the second metatarsal in runners and recruits.",
+    "Morton neuroma: compression and thickening of the common plantar digital nerve between the 3rd and 4th metatarsal heads, worse in tight shoes.",
+    "Shaft fracture: crush or twisting injury, often together with neighbouring metatarsals."
+   ],
+   "warningSigns": [
+    "Burning pain or numbness between the third and fourth toes that persists despite wider shoes warrants assessment.",
+    "Focal swelling and tenderness over the shaft after an increase in training suggests stress fracture: stop impact and seek imaging."
+   ],
+   "prevention": [
+    "Wide toe-box shoes and metatarsal pads placed just behind the metatarsal heads to spread the bones.",
+    "Gradual progression of running volume."
+   ]
+  },
+  "related": [
+   "metatarsal_bones",
+   "lateral_cuneiform",
+   "metatarsal_2",
+   "metatarsal_4"
+  ]
+ },
+ {
+  "id": "metatarsal_4",
+  "name": "Fourth Metatarsal",
+  "latin": "Os metatarsi IV",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Lateral Forefoot",
+  "parent": "metatarsal_bones",
+  "sided": true,
+  "aliases": [
+   "fourth metatarsal",
+   "4th metatarsal",
+   "MT4"
+  ],
+  "facts": {
+   "Type": "Long bone",
+   "Articulations": "Cuboid, lateral cuneiform, 3rd and 5th metatarsals, proximal phalanx of the 4th toe",
+   "Key landmarks": "Quadrilateral base facing the cuboid; shaft; head",
+   "Ossification": "Shaft centre about 9-10 fetal weeks; epiphysis in the head, appearing about 3-4 years and fusing about 15-18 years",
+   "Attachments": "Third and fourth dorsal interossei, second plantar interosseous, oblique head of adductor hallucis"
+  },
+  "function": "The fourth metatarsal joins the cuboid at its base and lies between the third and fifth metatarsals. With the fifth it forms the more mobile lateral column of the forefoot, whose motion at the cuboid lets the outer forefoot adapt to uneven ground, and it gives origin to interosseous muscles that move and stabilise the toes.",
+  "pathology": {
+   "injuries": [
+    "Fourth metatarsal stress fracture: repetitive loading, particularly in runners with high-arched (cavus) or supinated feet.",
+    "Shaft fracture from crush or twisting injury.",
+    "Morton neuroma in the adjacent third intermetatarsal space, between the 3rd and 4th metatarsal heads."
+   ],
+   "warningSigns": [
+    "Outer forefoot pain and swelling that worsens with running suggests stress fracture: seek imaging.",
+    "Numbness or burning in the toes beside the 4th metatarsal head warrants assessment."
+   ],
+   "prevention": [
+    "Gradual training load and cushioned footwear for high-arched feet.",
+    "Rotate running shoes and vary running surfaces."
+   ]
+  },
+  "related": [
+   "metatarsal_bones",
+   "cuboid",
+   "lateral_cuneiform",
+   "metatarsal_3",
+   "metatarsal_5"
+  ]
+ },
+ {
+  "id": "metatarsal_5",
+  "name": "Fifth Metatarsal",
+  "latin": "Os metatarsi V",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Lateral Forefoot",
+  "parent": "metatarsal_bones",
+  "sided": true,
+  "aliases": [
+   "fifth metatarsal",
+   "5th metatarsal",
+   "MT5",
+   "Jones fracture",
+   "dancer's fracture",
+   "tailor's bunion"
+  ],
+  "facts": {
+   "Type": "Long bone",
+   "Articulations": "Cuboid, 4th metatarsal, proximal phalanx of the little toe",
+   "Key landmarks": "Tuberosity (styloid process) on the base, palpable on the outer foot; metaphyseal-diaphyseal junction with a watershed blood supply",
+   "Ossification": "Shaft centre about 9-10 fetal weeks; epiphysis in the head; a separate apophysis of the tuberosity appears at about 9-14 years and lies parallel to the shaft (not to be mistaken for a fracture)",
+   "Attachments": "Fibularis brevis (tuberosity), fibularis tertius (dorsal base), lateral cord of the plantar fascia, flexor digiti minimi brevis, fourth dorsal and third plantar interossei"
+  },
+  "function": "The fifth metatarsal forms the outer border of the forefoot and the front pillar of the lateral longitudinal arch. Its base bears a prominent tuberosity that receives fibularis brevis and the lateral cord of the plantar fascia, so it is a key lever for everting the foot and resisting inversion. It articulates with the cuboid, and the junction of its base and shaft has a watershed blood supply, which explains why fractures there heal poorly.",
+  "activation": [
+   "Banded eversion, 3x15, strengthens fibularis brevis, which pulls on the fifth metatarsal tuberosity.",
+   "Lateral hops or skater bounds, 3x8 per side, progressively reload the lateral column after injury.",
+   "Palpation: the tuberosity is the bony bump about halfway along the outer edge of the foot."
+  ],
+  "pathology": {
+   "injuries": [
+    "Tuberosity avulsion (pseudo-Jones) fracture: inversion injury with fibularis brevis or plantar fascia pull; usually heals well with a walking boot.",
+    "Jones fracture: acute fracture at the metaphyseal-diaphyseal junction during pivoting or sudden direction change; prone to non-union.",
+    "Proximal diaphyseal stress fracture: repetitive loading in footballers and basketball players.",
+    "Dancer's fracture (spiral shaft fracture from rolling over the foot) and tailor's bunion (prominent fifth metatarsal head)."
+   ],
+   "warningSigns": [
+    "Tenderness at the base of the fifth metatarsal after an ankle twist warrants an X-ray (Ottawa foot rules).",
+    "Outer foot pain that persists or recurs in a pivoting athlete may be a Jones or stress fracture, which often needs non-weight-bearing treatment or surgery.",
+    "Pain persisting more than 6-8 weeks after a fifth metatarsal fracture suggests delayed union and needs review."
+   ],
+   "prevention": [
+    "Ankle sprain prevention: balance training and fibularis strengthening, plus bracing in high-risk sports.",
+    "Avoid narrow shoes that load the outer forefoot; consider stiffer soles for athletes with previous stress fractures.",
+    "Check vitamin D and energy availability in athletes with fifth metatarsal stress fractures."
+   ]
+  },
+  "related": [
+   "metatarsal_bones",
+   "cuboid",
+   "fibularis_brevis",
+   "fibularis_tertius",
+   "plantar_fascia",
+   "foot_proximal_phalanx_5"
+  ]
+ },
+ {
+  "id": "hallux_sesamoids",
+  "name": "Sesamoid Bones of the Hallux",
+  "latin": "Ossa sesamoidea hallucis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Sesamoid Bones)",
+  "region": "Plantar Forefoot",
+  "parent": "foot_bones",
+  "sided": true,
+  "aliases": [
+   "big toe sesamoids",
+   "hallux sesamoids",
+   "sesamoids",
+   "foot sesamoids",
+   "sesamoiditis",
+   "bipartite sesamoid"
+  ],
+  "facts": {
+   "Type": "Two sesamoid bones within the tendons of flexor hallucis brevis",
+   "Articulations": "Plantar grooves of the first metatarsal head, separated by the crista",
+   "Key landmarks": "Tibial (medial) sesamoid larger; joined by the intersesamoid ligament within the plantar plate; flexor hallucis longus tendon runs between them",
+   "Ossification": "Appear at about 8-11 years; bipartite in roughly 10-30% of people, usually the tibial sesamoid and often bilateral",
+   "Attachments": "Medial and lateral heads of flexor hallucis brevis, abductor hallucis (tibial), adductor hallucis (fibular), plantar plate and deep transverse metatarsal ligament"
+  },
+  "function": "Two pea-sized sesamoid bones sit within the medial and lateral tendons of flexor hallucis brevis beneath the head of the first metatarsal, where they glide in grooves on either side of a central ridge. Like a miniature patella, they increase the flexor's leverage, elevate the first metatarsal head and absorb much of the load on the ball of the foot at push-off, while protecting the flexor hallucis longus tendon, which runs between them. They are embedded in the plantar plate, which stabilises the first metatarsophalangeal joint against hyperextension.",
+  "activation": [
+   "Calf raises through the big toe, 3x15, load the sesamoids as the first metatarsophalangeal joint extends.",
+   "Resisted big-toe flexion (pressing the toe down into a band), 3x15, strengthens flexor hallucis brevis.",
+   "Clinical test: pain on direct pressure under the first metatarsal head, worse with passive big-toe extension, localises sesamoid pathology."
+  ],
+  "pathology": {
+   "injuries": [
+    "Sesamoiditis: repetitive forefoot loading in dancers, sprinters and runners irritating the sesamoids and surrounding tissues.",
+    "Sesamoid fracture or stress fracture: sudden or repeated forced big-toe extension or landing from height; must be distinguished from a bipartite sesamoid.",
+    "Turf toe: sprain or rupture of the first metatarsophalangeal plantar plate, sometimes with sesamoid retraction.",
+    "Sesamoid osteonecrosis: avascular necrosis, usually following stress injury."
+   ],
+   "warningSigns": [
+    "Pain under the ball of the foot beneath the big toe that persists for more than 2-3 weeks despite rest warrants imaging.",
+    "Sudden pain and inability to push off after a big-toe hyperextension injury needs prompt assessment for plantar plate rupture.",
+    "In diabetes, a callus or ulcer under the first metatarsal head needs prompt podiatry or diabetic foot clinic review."
+   ],
+   "prevention": [
+    "Cushioned, supportive footwear for repetitive forefoot sports, and less time in high heels.",
+    "Dancer's pads or an orthosis with a cut-out offload the sesamoids during recovery.",
+    "Increase forefoot loading (sprinting, jumping, pointe work) gradually."
+   ]
+  },
+  "related": [
+   "metatarsal_1",
+   "foot_proximal_phalanx_1",
+   "flexor_hallucis_brevis",
+   "flexor_hallucis_longus",
+   "foot_bones"
+  ]
+ },
+ {
+  "id": "tibial_sesamoid",
+  "name": "Tibial (Medial) Sesamoid of Hallux",
+  "latin": "Os sesamoideum mediale hallucis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Sesamoid Bone)",
+  "region": "Plantar Forefoot",
+  "parent": "hallux_sesamoids",
+  "sided": true,
+  "aliases": [
+   "tibial sesamoid",
+   "medial sesamoid",
+   "medial sesamoid of big toe"
+  ],
+  "facts": {
+   "Type": "Sesamoid bone; the larger of the two hallux sesamoids",
+   "Articulations": "Medial plantar groove of the first metatarsal head",
+   "Key landmarks": "Lies directly beneath the first metatarsal head; more often bipartite and more often injured than the fibular sesamoid",
+   "Attachments": "Medial head of flexor hallucis brevis, abductor hallucis, plantar plate, intersesamoid ligament"
+  },
+  "function": "The tibial sesamoid is the larger, medial of the two hallux sesamoids, lying in the tendon of the medial head of flexor hallucis brevis where abductor hallucis blends with it. Because it sits directly beneath the first metatarsal head, it takes the greater share of load at push-off, which is why it is more often affected by sesamoiditis, stress fracture and osteonecrosis, and why bipartition is usually seen here.",
+  "related": [
+   "hallux_sesamoids",
+   "fibular_sesamoid",
+   "metatarsal_1",
+   "abductor_hallucis",
+   "flexor_hallucis_brevis"
+  ]
+ },
+ {
+  "id": "fibular_sesamoid",
+  "name": "Fibular (Lateral) Sesamoid of Hallux",
+  "latin": "Os sesamoideum laterale hallucis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Sesamoid Bone)",
+  "region": "Plantar Forefoot",
+  "parent": "hallux_sesamoids",
+  "sided": true,
+  "aliases": [
+   "fibular sesamoid",
+   "lateral sesamoid",
+   "lateral sesamoid of big toe"
+  ],
+  "facts": {
+   "Type": "Sesamoid bone; the smaller of the two hallux sesamoids",
+   "Articulations": "Lateral plantar groove of the first metatarsal head",
+   "Key landmarks": "Appears displaced into the first intermetatarsal space on X-ray in hallux valgus",
+   "Attachments": "Lateral head of flexor hallucis brevis, oblique and transverse heads of adductor hallucis, deep transverse metatarsal ligament, plantar plate"
+  },
+  "function": "The fibular sesamoid is the smaller, lateral of the two hallux sesamoids, lying in the tendon of the lateral head of flexor hallucis brevis, where adductor hallucis also attaches. In hallux valgus the first metatarsal head drifts medially off the sesamoids, so the fibular sesamoid comes to lie in the first intermetatarsal space on X-ray, a sign used to grade the deformity and plan correction.",
+  "related": [
+   "hallux_sesamoids",
+   "tibial_sesamoid",
+   "metatarsal_1",
+   "adductor_hallucis",
+   "flexor_hallucis_brevis"
+  ]
+ },
+ {
+  "id": "foot_phalanges",
+  "name": "Phalanges of the Foot",
+  "latin": "Phalanges pedis (Ossa digitorum pedis)",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Toes",
+  "parent": "foot_bones",
+  "sided": true,
+  "aliases": [
+   "toe bones",
+   "phalanges",
+   "phalanx",
+   "toes",
+   "digits of the foot",
+   "broken toe"
+  ],
+  "facts": {
+   "Type": "14 small long bones: 2 in the hallux (proximal, distal), 3 in each lesser toe (proximal, middle, distal)",
+   "Articulations": "Metatarsal heads (metatarsophalangeal joints), proximal and distal interphalangeal joints (a single interphalangeal joint in the hallux)",
+   "Key landmarks": "Each has a base, shaft and head (trochlea); distal phalanges end in an ungual tuberosity supporting the toe pulp and nail bed",
+   "Ossification": "Primary centres from about 9 fetal weeks (distal first) to late fetal life (middle phalanges); one epiphysis in each base, appearing about 2-8 years and fusing about 14-18 years",
+   "Attachments": "Flexor and extensor hallucis longus and brevis, flexor and extensor digitorum longus and brevis, interossei and lumbricals (via extensor expansions), abductor and adductor hallucis, abductor and flexor digiti minimi"
+  },
+  "function": "The fourteen phalanges form the skeleton of the toes: the hallux has proximal and distal phalanges and each lesser toe has proximal, middle and distal phalanges. They let the toes grip the ground, widen the base of support and spread load across the forefoot, and they lengthen the foot's lever at push-off, when the toes extend at the metatarsophalangeal joints and tension the plantar fascia (windlass mechanism). Compared with the fingers, the lesser-toe middle and distal phalanges are short and stubby, and the middle and distal phalanges of the little toe are often fused.",
+  "activation": [
+   "Toe yoga: lift the big toe while pressing the others down, then reverse, 3x10, to train independent toe control.",
+   "Towel scrunches or marble pick-ups, 2-3 minutes daily, strengthen the long and short toe flexors.",
+   "Toe-off drills such as A-skips, 2x20 m, load the phalanges and toe flexor tendons in a running push-off position."
+  ],
+  "pathology": {
+   "injuries": [
+    "Toe fracture: stubbing or a dropped object, most often the little toe or the big toe.",
+    "Hammer, claw and mallet toes: muscle imbalance and tight or short footwear deforming the interphalangeal joints.",
+    "Turf toe: hyperextension sprain of the first metatarsophalangeal plantar plate, classically on artificial turf.",
+    "Subungual haematoma: bleeding under the toenail after a crush injury."
+   ],
+   "warningSigns": [
+    "A toe that is visibly deformed or pointing the wrong way, or with an open wound over the injury, needs prompt assessment.",
+    "A suddenly cold, pale or blue toe is an emergency (possible loss of blood supply); any toe wound in someone with diabetes or poor circulation needs same-day review.",
+    "A big-toe injury with inability to push off may need imaging and splinting."
+   ],
+   "prevention": [
+    "Choose shoes with enough toe-box length and width (about a thumb's width beyond the longest toe); limit prolonged high-heel wear.",
+    "Wear protective toe-capped footwear where heavy objects can fall.",
+    "Toe flexor strengthening and big-toe mobility work about 3 times weekly."
+   ]
+  },
+  "related": [
+   "foot_bones",
+   "metatarsal_bones",
+   "flexor_digitorum_longus",
+   "extensor_digitorum_longus",
+   "flexor_hallucis_longus",
+   "extensor_hallucis_longus"
+  ]
+ },
+ {
+  "id": "foot_proximal_phalanx_1",
+  "name": "Proximal Phalanx of Hallux",
+  "latin": "Phalanx proximalis hallucis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Hallux (Big Toe)",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "big toe proximal phalanx",
+   "hallux proximal phalanx",
+   "big toe bone",
+   "turf toe"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx); the largest phalanx of the foot",
+   "Articulations": "First metatarsal head (1st metatarsophalangeal joint), distal phalanx of the hallux (interphalangeal joint)",
+   "Key landmarks": "Broad concave base, shaft, pulley-shaped head; plantar plate with the sesamoids attaches to the plantar base",
+   "Attachments": "Abductor hallucis and medial head of flexor hallucis brevis (medial base), adductor hallucis and lateral head of flexor hallucis brevis (lateral base), extensor hallucis brevis (dorsal base)"
+  },
+  "function": "The proximal phalanx of the hallux is the larger of the big toe's two phalanges. Its concave base articulates with the first metatarsal head at the first metatarsophalangeal joint, the main pivot for push-off, which needs roughly 60-65 degrees of extension for normal walking. The sesamoid-bearing plantar plate attaches to its base, and abductor and adductor hallucis insert on either side, steering and stabilising the joint; extensor hallucis brevis inserts dorsally.",
+  "activation": [
+   "Big-toe extension mobility: kneel with the toes tucked under, or press the big toe up against a wall in a lunge, 3x30 s.",
+   "Hallux press: push the big toe into the floor while lifting the lesser toes, 3x10 with 5 s holds, training flexor hallucis brevis and longus."
+  ],
+  "pathology": {
+   "injuries": [
+    "Turf toe: forced hyperextension of the first metatarsophalangeal joint on a fixed forefoot, spraining or tearing the plantar plate.",
+    "Big-toe proximal phalanx fracture: stubbing or crushing injury; fractures into the joint may need specialist care.",
+    "Hallux valgus and hallux valgus interphalangeus: lateral deviation of the big toe at the metatarsophalangeal or interphalangeal joint.",
+    "Hallux rigidus: degeneration of the first metatarsophalangeal joint limiting extension."
+   ],
+   "warningSigns": [
+    "A big-toe injury with marked swelling, bruising and inability to push off needs assessment and imaging.",
+    "A crooked or rotated big toe after injury, or an open wound over a fracture, needs prompt treatment.",
+    "A hot, red, swollen big-toe joint, especially with fever, needs same-day assessment for gout or infection."
+   ],
+   "prevention": [
+    "Stiffer forefoot soles or turf-toe plates for athletes on artificial turf.",
+    "Wide toe-box shoes to limit bunion pressure.",
+    "Maintain first metatarsophalangeal mobility and toe flexor strength with regular mobility and strengthening work."
+   ]
+  },
+  "related": [
+   "foot_phalanges",
+   "metatarsal_1",
+   "foot_distal_phalanx_1",
+   "hallux_sesamoids",
+   "abductor_hallucis",
+   "adductor_hallucis"
+  ]
+ },
+ {
+  "id": "foot_proximal_phalanx_2",
+  "name": "Proximal Phalanx of Second Toe",
+  "latin": "Phalanx proximalis digiti secundi pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Second Toe",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "second toe proximal phalanx",
+   "2nd toe bone"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx)",
+   "Articulations": "Second metatarsal head (2nd metatarsophalangeal joint), middle phalanx of the second toe (proximal interphalangeal joint)",
+   "Attachments": "First dorsal interosseous (medial base), second dorsal interosseous (lateral base), extensor expansion receiving extensor digitorum longus and brevis and the first lumbrical"
+  },
+  "function": "The proximal phalanx of the second toe articulates with the second metatarsal head and with the middle phalanx. The first and second dorsal interossei insert on either side of its base, which is why the second toe can be moved either way by dorsal interossei: it is the reference axis for abduction and adduction of the toes. Failure of the plantar plate beneath its base lets the toe drift upward and across the hallux (crossover toe).",
+  "related": [
+   "foot_phalanges",
+   "metatarsal_2",
+   "foot_middle_phalanx_2",
+   "dorsal_interossei_foot",
+   "extensor_digitorum_longus"
+  ]
+ },
+ {
+  "id": "foot_proximal_phalanx_3",
+  "name": "Proximal Phalanx of Third Toe",
+  "latin": "Phalanx proximalis digiti tertii pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Third Toe",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "third toe proximal phalanx",
+   "3rd toe bone",
+   "middle toe bone"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx)",
+   "Articulations": "Third metatarsal head (3rd metatarsophalangeal joint), middle phalanx of the third toe (proximal interphalangeal joint)",
+   "Attachments": "First plantar interosseous (medial base), third dorsal interosseous (lateral base), extensor expansion receiving extensor digitorum longus and brevis and the second lumbrical"
+  },
+  "function": "The proximal phalanx of the third toe articulates with the third metatarsal head and with the middle phalanx. The first plantar interosseous inserts on the medial side of its base to adduct the toe toward the second, and the third dorsal interosseous on the lateral side to abduct it; together with the second lumbrical acting through the extensor expansion, they flex the metatarsophalangeal joint and keep the toe straight during push-off.",
+  "related": [
+   "foot_phalanges",
+   "metatarsal_3",
+   "foot_middle_phalanx_3",
+   "plantar_interossei_foot",
+   "dorsal_interossei_foot"
+  ]
+ },
+ {
+  "id": "foot_proximal_phalanx_4",
+  "name": "Proximal Phalanx of Fourth Toe",
+  "latin": "Phalanx proximalis digiti quarti pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Fourth Toe",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "fourth toe proximal phalanx",
+   "4th toe bone",
+   "ring toe bone"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx)",
+   "Articulations": "Fourth metatarsal head (4th metatarsophalangeal joint), middle phalanx of the fourth toe (proximal interphalangeal joint)",
+   "Attachments": "Second plantar interosseous (medial base), fourth dorsal interosseous (lateral base), extensor expansion receiving extensor digitorum longus and brevis and the third lumbrical"
+  },
+  "function": "The proximal phalanx of the fourth toe articulates with the fourth metatarsal head and with the middle phalanx. The second plantar interosseous inserts on the medial side of its base and the fourth dorsal interosseous on the lateral side, adducting and abducting the toe, while the third lumbrical joins its extensor expansion to flex the metatarsophalangeal joint and extend the interphalangeal joints.",
+  "related": [
+   "foot_phalanges",
+   "metatarsal_4",
+   "foot_middle_phalanx_4",
+   "plantar_interossei_foot",
+   "dorsal_interossei_foot"
+  ]
+ },
+ {
+  "id": "foot_proximal_phalanx_5",
+  "name": "Proximal Phalanx of Little Toe",
+  "latin": "Phalanx proximalis digiti minimi pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Little Toe (Fifth Toe)",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "little toe bone",
+   "pinky toe bone",
+   "fifth toe proximal phalanx",
+   "broken little toe",
+   "bedroom fracture"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx)",
+   "Articulations": "Fifth metatarsal head (5th metatarsophalangeal joint), middle phalanx of the little toe (proximal interphalangeal joint)",
+   "Attachments": "Abductor digiti minimi and flexor digiti minimi brevis (lateral base), third plantar interosseous (medial base), extensor expansion receiving extensor digitorum longus and the fourth lumbrical"
+  },
+  "function": "The proximal phalanx of the little toe is the longest phalanx of the fifth toe and its most commonly fractured bone. Its base articulates with the fifth metatarsal head and receives abductor digiti minimi and flexor digiti minimi brevis laterally and the third plantar interosseous medially, which abduct, flex and adduct the toe. Its exposed position on the outer border of the forefoot makes it vulnerable to stubbing against furniture.",
+  "pathology": {
+   "injuries": [
+    "Little toe fracture ('bedroom fracture'): stubbing the toe against furniture or a door frame; most heal with buddy taping.",
+    "Overlapping or curly fifth toe (digiti quinti varus): congenital or footwear-related deformity.",
+    "Corns over the little toe: shoe pressure on the bony prominences of the phalanx."
+   ],
+   "warningSigns": [
+    "A little toe that stays visibly bent or rotated after injury needs reduction by a clinician.",
+    "Inability to walk, swelling spreading into the foot, or a wound over the injury needs assessment.",
+    "In diabetes or poor circulation, any toe injury or skin break needs prompt review."
+   ],
+   "prevention": [
+    "Keep night-time walkways clear and lit, or wear footwear indoors, to avoid stubbing injuries.",
+    "Shoes with a roomy, rounded toe box prevent corns and overlapping of the little toe.",
+    "Buddy taping with padding between the toes for about 2-4 weeks after a simple fracture limits stiffness and malunion."
+   ]
+  },
+  "related": [
+   "foot_phalanges",
+   "metatarsal_5",
+   "foot_middle_phalanx_5",
+   "abductor_digiti_minimi_foot",
+   "flexor_digiti_minimi_brevis_foot"
+  ]
+ },
+ {
+  "id": "foot_middle_phalanx_2",
+  "name": "Middle Phalanx of Second Toe",
+  "latin": "Phalanx media digiti secundi pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Second Toe",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "second toe middle phalanx",
+   "hammer toe"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx); short",
+   "Articulations": "Proximal phalanx (proximal interphalangeal joint), distal phalanx (distal interphalangeal joint) of the second toe",
+   "Attachments": "Flexor digitorum brevis (split tendon on either side of the plantar surface), central slip of the extensor expansion (dorsal base)"
+  },
+  "function": "The middle phalanx of the second toe lies between the proximal and distal interphalangeal joints. The split tendon of flexor digitorum brevis inserts on either side of its plantar surface to flex the proximal interphalangeal joint, while the central slip of the extensor expansion inserts on its dorsal base. A fixed flexion of the proximal interphalangeal joint, with this bone angled downward, is the hammer toe deformity, which most often affects the second toe.",
+  "related": [
+   "foot_phalanges",
+   "foot_proximal_phalanx_2",
+   "foot_distal_phalanx_2",
+   "flexor_digitorum_brevis"
+  ]
+ },
+ {
+  "id": "foot_middle_phalanx_3",
+  "name": "Middle Phalanx of Third Toe",
+  "latin": "Phalanx media digiti tertii pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Third Toe",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "third toe middle phalanx"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx); short",
+   "Articulations": "Proximal phalanx (proximal interphalangeal joint), distal phalanx (distal interphalangeal joint) of the third toe",
+   "Attachments": "Flexor digitorum brevis (split tendon on the plantar surface), central slip of the extensor expansion (dorsal base)"
+  },
+  "function": "The middle phalanx of the third toe sits between the proximal and distal phalanges. Flexor digitorum brevis inserts on its plantar sides to flex the proximal interphalangeal joint, and the central slip of the extensor expansion inserts on its dorsal base to extend it; imbalance between these, often with tight footwear, produces hammer and claw toe deformities.",
+  "related": [
+   "foot_phalanges",
+   "foot_proximal_phalanx_3",
+   "foot_distal_phalanx_3",
+   "flexor_digitorum_brevis"
+  ]
+ },
+ {
+  "id": "foot_middle_phalanx_4",
+  "name": "Middle Phalanx of Fourth Toe",
+  "latin": "Phalanx media digiti quarti pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Fourth Toe",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "fourth toe middle phalanx"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx); short",
+   "Articulations": "Proximal phalanx (proximal interphalangeal joint), distal phalanx (distal interphalangeal joint) of the fourth toe",
+   "Attachments": "Flexor digitorum brevis (split tendon on the plantar surface), central slip of the extensor expansion (dorsal base)"
+  },
+  "function": "The middle phalanx of the fourth toe sits between the proximal and distal phalanges. Flexor digitorum brevis inserts on its plantar sides to flex the proximal interphalangeal joint and the extensor expansion's central slip inserts dorsally; the fourth web space beside it, between the fourth and fifth toes, is the commonest site of soft corns, where the bony condyles of adjacent phalanges press together in tight shoes.",
+  "related": [
+   "foot_phalanges",
+   "foot_proximal_phalanx_4",
+   "foot_distal_phalanx_4",
+   "flexor_digitorum_brevis"
+  ]
+ },
+ {
+  "id": "foot_middle_phalanx_5",
+  "name": "Middle Phalanx of Little Toe",
+  "latin": "Phalanx media digiti minimi pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Little Toe (Fifth Toe)",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "little toe middle phalanx",
+   "fifth toe middle phalanx"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx); very short, nodular",
+   "Articulations": "Proximal phalanx (proximal interphalangeal joint), distal phalanx (distal interphalangeal joint, often fused) of the little toe",
+   "Key landmarks": "Frequently fused with the distal phalanx, giving a two-boned (biphalangeal) little toe",
+   "Attachments": "Flexor digitorum brevis slip (often small or absent), central slip of the extensor expansion"
+  },
+  "function": "The middle phalanx of the little toe is a tiny, nodular bone between the proximal and distal phalanges. In many people it is fused with the distal phalanx (symphalangism), so the little toe has only two bones and a single interphalangeal joint, a normal variant that should not be mistaken for injury on X-ray. The flexor digitorum brevis slip to the fifth toe that would insert on it is often small or absent.",
+  "related": [
+   "foot_phalanges",
+   "foot_proximal_phalanx_5",
+   "foot_distal_phalanx_5",
+   "flexor_digitorum_brevis"
+  ]
+ },
+ {
+  "id": "foot_distal_phalanx_1",
+  "name": "Distal Phalanx of Hallux",
+  "latin": "Phalanx distalis hallucis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Hallux (Big Toe)",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "big toe tip",
+   "distal phalanx of big toe",
+   "hallux distal phalanx",
+   "stubbed big toe",
+   "subungual exostosis"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx)",
+   "Articulations": "Proximal phalanx of the hallux (interphalangeal joint)",
+   "Key landmarks": "Broad base, short shaft, ungual tuberosity supporting the pulp and the nail bed of the big toenail",
+   "Attachments": "Flexor hallucis longus (plantar base), extensor hallucis longus (dorsal base)"
+  },
+  "function": "The distal phalanx of the hallux forms the tip of the big toe and articulates with the proximal phalanx at the single interphalangeal joint. Flexor hallucis longus inserts on its plantar base, pressing the big toe into the ground at push-off and helping support the medial arch, while extensor hallucis longus inserts on its dorsal base to lift the toe in swing. Its broad ungual tuberosity supports the pulp and the nail bed of the largest toenail.",
+  "pathology": {
+   "injuries": [
+    "Distal phalanx fracture: crush from a dropped object or a stubbing injury; a nail-bed laceration over it makes it an open fracture.",
+    "Subungual haematoma: blood trapped under the nail after a crush, causing throbbing pain.",
+    "Subungual exostosis: a bony outgrowth from the tuberosity that lifts the nail, often after repetitive trauma.",
+    "Osteomyelitis of the distal phalanx: infection spreading from an ingrown toenail or a toe ulcer, especially in diabetes."
+   ],
+   "warningSigns": [
+    "A crushed big toe with a cut nail bed or blood under most of the nail needs prompt review, as the fracture may be open and need antibiotics or repair.",
+    "A new or widening dark streak or patch under the toenail that does not grow out needs assessment to exclude subungual melanoma.",
+    "Redness spreading from the toe, fever, or a toe ulcer in someone with diabetes needs urgent assessment."
+   ],
+   "prevention": [
+    "Protective toe-capped footwear where heavy objects can fall.",
+    "Cut toenails straight across and not too short to prevent ingrowing nails.",
+    "Shoes long enough to prevent repeated tip impact (runner's toe), with about a thumb's width beyond the longest toe."
+   ]
+  },
+  "related": [
+   "foot_phalanges",
+   "foot_proximal_phalanx_1",
+   "flexor_hallucis_longus",
+   "extensor_hallucis_longus"
+  ]
+ },
+ {
+  "id": "foot_distal_phalanx_2",
+  "name": "Distal Phalanx of Second Toe",
+  "latin": "Phalanx distalis digiti secundi pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Second Toe",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "second toe tip",
+   "second toe distal phalanx",
+   "mallet toe"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx); small",
+   "Articulations": "Middle phalanx of the second toe (distal interphalangeal joint)",
+   "Key landmarks": "Ungual tuberosity supporting the pulp and nail bed",
+   "Attachments": "Flexor digitorum longus (plantar base), terminal tendon of the extensor expansion (dorsal base)"
+  },
+  "function": "The distal phalanx of the second toe forms its tip and articulates with the middle phalanx at the distal interphalangeal joint. Flexor digitorum longus inserts on its plantar base to curl the toe and grip the ground, and the terminal extensor tendon inserts dorsally. Because the second toe is the longest toe in some people (a Morton foot), its tip is prone to repeated impact in tight shoes, causing a mallet toe (fixed flexion at the distal interphalangeal joint) or a black toenail.",
+  "related": [
+   "foot_phalanges",
+   "foot_middle_phalanx_2",
+   "flexor_digitorum_longus",
+   "extensor_digitorum_longus"
+  ]
+ },
+ {
+  "id": "foot_distal_phalanx_3",
+  "name": "Distal Phalanx of Third Toe",
+  "latin": "Phalanx distalis digiti tertii pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Third Toe",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "third toe tip",
+   "third toe distal phalanx"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx); small",
+   "Articulations": "Middle phalanx of the third toe (distal interphalangeal joint)",
+   "Key landmarks": "Ungual tuberosity supporting the pulp and nail bed",
+   "Attachments": "Flexor digitorum longus (plantar base), terminal tendon of the extensor expansion (dorsal base)"
+  },
+  "function": "The distal phalanx of the third toe forms its tip and articulates with the middle phalanx at the distal interphalangeal joint. Flexor digitorum longus inserts on its plantar base to flex the toe tip against the ground during stance and push-off, and the terminal extensor tendon inserts on its dorsal base.",
+  "related": [
+   "foot_phalanges",
+   "foot_middle_phalanx_3",
+   "flexor_digitorum_longus",
+   "extensor_digitorum_longus"
+  ]
+ },
+ {
+  "id": "foot_distal_phalanx_4",
+  "name": "Distal Phalanx of Fourth Toe",
+  "latin": "Phalanx distalis digiti quarti pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Fourth Toe",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "fourth toe tip",
+   "fourth toe distal phalanx"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx); small",
+   "Articulations": "Middle phalanx of the fourth toe (distal interphalangeal joint)",
+   "Key landmarks": "Ungual tuberosity supporting the pulp and nail bed",
+   "Attachments": "Flexor digitorum longus (plantar base), terminal tendon of the extensor expansion (dorsal base)"
+  },
+  "function": "The distal phalanx of the fourth toe forms its tip and articulates with the middle phalanx at the distal interphalangeal joint. Flexor digitorum longus inserts on its plantar base and the terminal extensor tendon on its dorsal base, balancing flexion and extension of the toe tip.",
+  "related": [
+   "foot_phalanges",
+   "foot_middle_phalanx_4",
+   "flexor_digitorum_longus",
+   "extensor_digitorum_longus"
+  ]
+ },
+ {
+  "id": "foot_distal_phalanx_5",
+  "name": "Distal Phalanx of Little Toe",
+  "latin": "Phalanx distalis digiti minimi pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Little Toe (Fifth Toe)",
+  "parent": "foot_phalanges",
+  "sided": true,
+  "aliases": [
+   "little toe tip",
+   "fifth toe distal phalanx",
+   "pinky toe tip"
+  ],
+  "facts": {
+   "Type": "Long bone (phalanx); the smallest bone of the foot",
+   "Articulations": "Middle phalanx of the little toe (distal interphalangeal joint), often fused with it",
+   "Key landmarks": "Ungual tuberosity supporting the small fifth toenail",
+   "Attachments": "Flexor digitorum longus (plantar base), terminal tendon of the extensor expansion from extensor digitorum longus (dorsal base)"
+  },
+  "function": "The distal phalanx of the little toe is the smallest bone of the foot and forms the tip of the fifth toe. It is frequently fused with the middle phalanx, and it receives the fifth tendon of flexor digitorum longus on its plantar base and the terminal extensor tendon from extensor digitorum longus dorsally; the little toe has no extensor digitorum brevis tendon.",
+  "related": [
+   "foot_phalanges",
+   "foot_middle_phalanx_5",
+   "flexor_digitorum_longus",
+   "extensor_digitorum_longus"
+  ]
+ },
+ {
+  "id": "fabella",
+  "name": "Fabella",
+  "latin": "Fabella",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Sesamoid Bone)",
+  "region": "Posterolateral Knee",
+  "parent": "lower_limb_bones",
+  "sided": true,
+  "aliases": [
+   "fabella",
+   "little bean",
+   "sesamoid of the knee",
+   "gastrocnemius sesamoid",
+   "fabella syndrome"
+  ],
+  "facts": {
+   "Type": "Sesamoid bone (inconstant); may stay cartilaginous instead of ossifying",
+   "Articulations": "Posterior surface of the lateral femoral condyle, via a small cartilage-covered facet",
+   "Key landmarks": "In the tendon of the lateral head of gastrocnemius behind the lateral femoral condyle; ossified in roughly 10-40% of knees depending on population (more often in East Asian populations), often bilateral; a medial fabella is rare",
+   "Ossification": "Appears in adolescence, at about 12-15 years, when present; its recorded prevalence has risen markedly over the past century",
+   "Attachments": "Lateral head of gastrocnemius, fabellofibular ligament (to the fibular head), oblique popliteal and arcuate ligaments of the posterolateral corner"
+  },
+  "function": "The fabella ('little bean') is a small, inconstant sesamoid bone in the tendon of the lateral head of gastrocnemius, lying behind the lateral femoral condyle, with which it articulates. When present it anchors the fabellofibular ligament and reinforces the posterolateral corner of the knee, and like other sesamoids it is thought to improve the tendon's leverage and spread compressive load where it wraps over the condyle. It is a normal variant that is easily mistaken for a loose body or osteophyte on a lateral knee X-ray.",
+  "activation": [
+   "Palpation: with the knee slightly bent and relaxed, a fabella may be felt as a small, firm, mobile nodule behind the lateral femoral condyle.",
+   "Straight-knee standing calf raises, 3x15, load the lateral head of gastrocnemius and its tendon over the fabella; shorten the range if they provoke posterolateral knee pain.",
+   "Imaging: on a lateral knee X-ray an ossified fabella is a smooth, round, well-corticated ossicle behind the lateral condyle."
+  ],
+  "pathology": {
+   "injuries": [
+    "Fabella syndrome: posterolateral knee pain from friction of the fabella against the lateral femoral condyle, worse near full extension and with repetitive running or cycling.",
+    "Fabella fracture or dislocation: a direct blow or knee hyperextension; rare.",
+    "Common fibular nerve compression: a large fabella can press on the nerve as it passes behind the lateral knee (rare).",
+    "Fabellar impingement after knee replacement: clicking or posterolateral pain as the fabella catches on the implant."
+   ],
+   "warningSigns": [
+    "Posterolateral knee pain with numbness over the top of the foot or weakness lifting the foot needs prompt assessment for fibular nerve compression.",
+    "Persistent localised pain behind the outer knee after a hyperextension injury warrants clinical review and imaging.",
+    "Calf pain and swelling below the back of the knee may be a deep vein thrombosis or ruptured Baker cyst rather than the fabella: same-day assessment."
+   ],
+   "prevention": [
+    "Build running and cycling volume gradually and check saddle height so the knee is not repeatedly loaded near full extension.",
+    "Calf and hamstring flexibility work (30 s x 3) plus progressive calf strengthening for those with posterolateral knee irritation.",
+    "Activity modification and physiotherapy settle most fabella syndrome; injection or excision is reserved for persistent cases."
+   ]
+  },
+  "related": [
+   "femur",
+   "gastrocnemius",
+   "common_fibular_nerve",
+   "fibula",
+   "posterolateral_corner_of_knee"
+  ]
+ },
+ {
+  "id": "accessory_ossicles_foot",
+  "name": "Accessory Ossicles of the Foot",
+  "latin": "Ossa accessoria pedis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Accessory Bones)",
+  "region": "Foot and Ankle",
+  "parent": "foot_bones",
+  "sided": true,
+  "aliases": [
+   "accessory bones of the foot",
+   "accessory ossicles",
+   "extra foot bones",
+   "supernumerary foot bones",
+   "ossicles of the foot"
+  ],
+  "facts": {
+   "Type": "Inconstant small bones from unfused secondary ossification centres, or sesamoids within tendons",
+   "Key landmarks": "Commonest: os trigonum (behind the talus), accessory navicular (medial midfoot), os peroneum (fibularis longus tendon beside the cuboid), os subfibulare (below the lateral malleolus), os intermetatarseum (between the 1st and 2nd metatarsal bases); rarer: os vesalianum (fifth metatarsal base), os supranaviculare, os calcaneus secundarius, os sustentaculi",
+   "Ossification": "Appear in late childhood or adolescence; often bilateral; at least one is seen on X-ray in roughly 20-35% of adult feet",
+   "Attachments": "Usually anchored by a tendon or ligament: tibialis posterior (accessory navicular), fibularis longus (os peroneum), posterior talofibular ligament (os trigonum), anterior talofibular and calcaneofibular ligaments (os subfibulare)"
+  },
+  "function": "Accessory ossicles are small, inconstant bones of the foot that arise either from secondary ossification centres that never fuse with their parent bone, such as the os trigonum and accessory navicular, or as sesamoids within tendons, such as the os peroneum. Most are silent and found by chance, but because tendons and ligaments pull on them, the fibrocartilage bridge between an ossicle and its parent bone can become painful after a sprain or with overuse. Recognising them matters clinically: their smooth, rounded, fully corticated outline distinguishes them from acute avulsion fractures, which have sharp, irregular edges.",
+  "activation": [
+   "Clinical localisation: firm pressure over the ossicle (behind the ankle, on the medial midfoot or beside the cuboid) while stressing the anchoring tendon reproduces pain from a symptomatic ossicle.",
+   "Plantarflexion stress test: forced passive plantarflexion of the relaxed ankle compresses an os trigonum and reproduces posterior ankle pain.",
+   "Rehabilitation loads the anchoring tendon progressively once pain settles, for example banded inversion for tibialis posterior or banded eversion for fibularis longus, 3x15."
+  ],
+  "pathology": {
+   "injuries": [
+    "Synchondrosis injury: an inversion sprain or repetitive tendon traction disrupts the fibrocartilage bridge between an ossicle and its parent bone, causing focal pain.",
+    "Impingement: an os trigonum pinched between the tibia and calcaneus in forced plantarflexion (ballet, football kicking).",
+    "Fracture of the ossicle itself, such as painful os peroneum syndrome, sometimes with an associated tendon tear.",
+    "Misdiagnosis: an ossicle mistaken for an acute fracture, or a fracture dismissed as an ossicle."
+   ],
+   "warningSigns": [
+    "Focal bony foot pain persisting more than 3-4 weeks after a sprain warrants review and imaging.",
+    "Sudden lateral foot pain with weakness pushing off or everting the foot may mean a fibularis longus tear: prompt assessment.",
+    "Warmth, swelling and pain over an ossicle in someone with diabetes needs same-day review."
+   ],
+   "prevention": [
+    "Well-fitting shoes, skates and boots that avoid pressure over a prominent ossicle.",
+    "Dancers: gradual progression of pointe, releve and forced plantarflexion work.",
+    "Balance and tendon-strengthening programmes after ankle sprains, for at least 6-8 weeks."
+   ]
+  },
+  "related": [
+   "foot_bones",
+   "talus",
+   "navicular",
+   "cuboid",
+   "tibialis_posterior",
+   "fibularis_longus"
+  ]
+ },
+ {
+  "id": "os_trigonum",
+  "name": "Os Trigonum",
+  "latin": "Os trigonum",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Accessory Bone)",
+  "region": "Posterior Ankle",
+  "parent": "accessory_ossicles_foot",
+  "sided": true,
+  "aliases": [
+   "os trigonum",
+   "trigonal process",
+   "os trigonum syndrome",
+   "posterior ankle impingement",
+   "dancer's heel"
+  ],
+  "facts": {
+   "Type": "Accessory ossicle: unfused secondary ossification centre of the lateral tubercle of the posterior process of the talus",
+   "Articulations": "Joined to the talus by a fibrocartilaginous synchondrosis; may be compressed between the posterior tibia and the calcaneus in plantarflexion",
+   "Key landmarks": "Behind the talus, lateral to the groove for the flexor hallucis longus tendon; present in about 7-14% of people, often bilateral; a fused, elongated lateral tubercle is called a Stieda process",
+   "Ossification": "The secondary centre appears at about 8-13 years and normally fuses within about a year; failure to fuse leaves an os trigonum",
+   "Attachments": "Posterior talofibular ligament, posterior talocalcaneal ligament"
+  },
+  "function": "The os trigonum is an accessory ossicle behind the talus, formed when the secondary ossification centre of the lateral tubercle of the posterior talar process fails to fuse with the body of the talus. It is joined to the talus by fibrocartilage, anchored by the posterior talofibular ligament and lies just lateral to the flexor hallucis longus tendon. Usually silent, it can be pinched between the back of the tibia and the calcaneus in extreme plantarflexion, making it the commonest bony cause of posterior ankle impingement.",
+  "activation": [
+   "Plantarflexion test: the examiner quickly and repeatedly forces the relaxed ankle into full plantarflexion; posterior ankle pain suggests os trigonum impingement.",
+   "Flexor hallucis longus check: resisted big-toe flexion with the ankle pointed, 3x10, tests and rehabilitates the tendon running beside the ossicle.",
+   "Rehabilitation: calf raises through a pain-free range, 3x15, progressing to full releve only as symptoms allow."
+  ],
+  "pathology": {
+   "injuries": [
+    "Os trigonum syndrome (posterior ankle impingement): repetitive forced plantarflexion in ballet (pointe and demi-pointe), football kicking and downhill running.",
+    "Synchondrosis disruption: an acute plantarflexion or inversion injury tears the ossicle away from the talus.",
+    "Flexor hallucis longus tenosynovitis alongside impingement, common in dancers.",
+    "Shepherd fracture of the lateral tubercle, which can mimic an os trigonum on X-ray."
+   ],
+   "warningSigns": [
+    "Deep posterior ankle pain on pointing the foot that persists despite rest needs sports-medicine review and imaging.",
+    "Posterior ankle pain with big-toe triggering or weakness suggests flexor hallucis longus involvement and warrants assessment.",
+    "Inability to bear weight after an acute ankle injury needs an X-ray to distinguish a fracture from an ossicle."
+   ],
+   "prevention": [
+    "Dancers: gradual progression of pointe and releve volume and technique that avoids forcing plantarflexion or sickling the foot.",
+    "Footballers: manage kicking volume and recovery between high-volume sessions.",
+    "Activity modification and physiotherapy, sometimes with a guided injection, settle most cases; arthroscopic excision is for persistent symptoms."
+   ]
+  },
+  "related": [
+   "talus",
+   "flexor_hallucis_longus",
+   "calcaneus",
+   "tibia",
+   "posterior_talofibular_ligament"
+  ]
+ },
+ {
+  "id": "accessory_navicular",
+  "name": "Accessory Navicular",
+  "latin": "Os naviculare accessorium (Os tibiale externum)",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Accessory Bone)",
+  "region": "Medial Midfoot",
+  "parent": "accessory_ossicles_foot",
+  "sided": true,
+  "aliases": [
+   "accessory navicular",
+   "os tibiale externum",
+   "os naviculare secundarium",
+   "cornuate navicular",
+   "accessory navicular syndrome",
+   "extra navicular bone"
+  ],
+  "facts": {
+   "Type": "Accessory ossicle: sesamoid in the tibialis posterior tendon or unfused secondary centre of the navicular tuberosity",
+   "Articulations": "Navicular tuberosity (type II via a fibrocartilage synchondrosis; type III fused to it as a cornuate navicular)",
+   "Key landmarks": "Medial to the navicular tuberosity within or beside the tibialis posterior tendon; present in about 4-21% of feet, often bilateral; classified as types I-III",
+   "Ossification": "Appears at about 9-11 years",
+   "Attachments": "Tibialis posterior tendon (major insertion with type II), plantar calcaneonavicular (spring) ligament"
+  },
+  "function": "The accessory navicular is an extra ossicle on the medial side of the navicular tuberosity, embedded in or attached to the tibialis posterior tendon. It occurs as a small sesamoid within the tendon (type I), a larger ossicle joined to the navicular by a fibrocartilage bridge (type II, the type most likely to hurt), or fused to it as a prominent, horn-shaped tuberosity (type III, cornuate navicular). Because tibialis posterior pulls through it, a type II ossicle concentrates traction stress on the bridge, and its bony bump is easily rubbed by shoes.",
+  "activation": [
+   "Palpation: the ossicle is a firm bump on the inner midfoot about 2-3 cm in front of and below the medial malleolus.",
+   "Single-leg heel raise, 3x10-15: pain at the bump or failure of the heel to invert suggests a symptomatic ossicle or tibialis posterior dysfunction.",
+   "Rehabilitation: seated banded inversion, 3x15, progressing to heel raises once pressure pain settles."
+  ],
+  "pathology": {
+   "injuries": [
+    "Accessory navicular syndrome: medial midfoot pain from tibialis posterior traction on the synchondrosis, often after an ankle sprain or during a growth spurt.",
+    "Pressure bursitis: friction over the prominent ossicle in tight shoes, skates or ski boots.",
+    "Tibialis posterior tendinopathy with flat foot, associated in some people with the altered tendon insertion."
+   ],
+   "warningSigns": [
+    "Persistent medial midfoot pain, swelling or redness over the bump, especially in an active adolescent, warrants assessment.",
+    "Progressive flattening of the arch with pain and inability to perform a single-leg heel raise needs prompt review for tibialis posterior dysfunction.",
+    "Acute pain after a twist with inability to bear weight needs imaging to exclude fracture."
+   ],
+   "prevention": [
+    "Shoes, skates and boots with room and padding over the medial midfoot.",
+    "Arch-supporting orthoses to reduce tibialis posterior traction in symptomatic flat feet.",
+    "Tibialis posterior and intrinsic foot strengthening 2-3 times weekly; excision with tendon advancement is for persistent cases."
+   ]
+  },
+  "related": [
+   "navicular",
+   "tibialis_posterior",
+   "plantar_calcaneonavicular_ligament",
+   "talus",
+   "medial_cuneiform"
+  ]
+ },
+ {
+  "id": "os_peroneum",
+  "name": "Os Peroneum",
+  "latin": "Os peroneum (Os fibulare)",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Sesamoid Bone)",
+  "region": "Lateral Midfoot",
+  "parent": "accessory_ossicles_foot",
+  "sided": true,
+  "aliases": [
+   "os peroneum",
+   "os fibulare",
+   "peroneal sesamoid",
+   "fibularis longus sesamoid",
+   "POPS",
+   "painful os peroneum syndrome"
+  ],
+  "facts": {
+   "Type": "Sesamoid bone (inconstant) within the fibularis longus tendon",
+   "Articulations": "Glides against the lateral and plantar surface of the cuboid near the calcaneocuboid joint",
+   "Key landmarks": "Where the fibularis longus tendon turns around the lateral border of the cuboid into the sole; ossified in about 5-26% of feet, although a fibrocartilaginous nodule is present in most; may be bipartite",
+   "Ossification": "Ossifies from adolescence onward when present",
+   "Attachments": "Embedded in the fibularis longus tendon; fibrous bands to the cuboid, fifth metatarsal base and long plantar ligament"
+  },
+  "function": "The os peroneum is a sesamoid within the fibularis longus tendon where the tendon wraps around the lateral border of the cuboid to enter the sole. A fibrocartilaginous thickening is present at this point in most people, but it ossifies in only a minority. Acting like a pulley block, it reduces friction and improves the tendon's line of pull as fibularis longus everts the foot and presses the first ray down, and on X-ray its position is a useful marker, because proximal migration of the ossicle signals fibularis longus rupture.",
+  "activation": [
+   "Resisted eversion with plantarflexion: band around the forefoot, turn the sole outward and push down through the big toe, 3x15, loading fibularis longus across the ossicle.",
+   "Palpation: tenderness just behind and below the fifth metatarsal base, over the cuboid, localises os peroneum pain.",
+   "Single-leg heel raise, 3x10: outer midfoot pain or weakness during the raise suggests os peroneum or fibularis longus pathology."
+  ],
+  "pathology": {
+   "injuries": [
+    "Painful os peroneum syndrome (POPS): acute fracture or separation of the ossicle in an inversion sprain, or chronic irritation from repetitive loading.",
+    "Fibularis longus tear or rupture at the ossicle, shown on X-ray by proximal retraction of the os peroneum.",
+    "Stenosing tenosynovitis of fibularis longus around an enlarged fibular (peroneal) trochlea and ossicle."
+   ],
+   "warningSigns": [
+    "Lateral midfoot pain with weakness pushing off through the big toe or everting the foot after a sprain needs prompt assessment for tendon rupture.",
+    "Lateral foot pain persisting more than 3-4 weeks after an ankle sprain warrants imaging."
+   ],
+   "prevention": [
+    "Balance training at least 3 times weekly for 6-8 weeks after an ankle sprain, and bracing in high-risk sports.",
+    "Progressive fibularis strengthening: banded eversion 3x15, progressing to lateral hops.",
+    "Supportive footwear with a firm heel counter for recurrent lateral foot pain."
+   ]
+  },
+  "related": [
+   "cuboid",
+   "fibularis_longus",
+   "metatarsal_5",
+   "calcaneus",
+   "long_plantar_ligament"
+  ]
+ },
+ {
+  "id": "os_subfibulare",
+  "name": "Os Subfibulare",
+  "latin": "Os subfibulare",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Accessory Bone)",
+  "region": "Lateral Ankle",
+  "parent": "accessory_ossicles_foot",
+  "sided": true,
+  "aliases": [
+   "os subfibulare",
+   "subfibular ossicle",
+   "fibular tip ossicle",
+   "accessory ossicle of the lateral malleolus"
+  ],
+  "facts": {
+   "Type": "Accessory ossicle below the tip of the lateral malleolus",
+   "Articulations": "No true joint; fibrous union with the tip of the fibula",
+   "Key landmarks": "Just below the lateral malleolus tip; seen on roughly 1-2% of adult ankle X-rays, more often after childhood ankle sprains",
+   "Ossification": "Either an unfused accessory centre of the distal fibula or, more often, an ununited avulsion fragment from a childhood ankle sprain",
+   "Attachments": "Anterior talofibular and calcaneofibular ligaments"
+  },
+  "function": "The os subfibulare is a small ossicle just below the tip of the lateral malleolus, attached to the anterior talofibular and calcaneofibular ligaments. Many are thought to be ununited avulsion fragments from childhood ankle sprains rather than true accessory centres, so the ligaments anchored to them may be functionally lax. It is often an incidental finding but is associated with chronic lateral ankle pain and instability.",
+  "pathology": {
+   "injuries": [
+    "Chronic lateral ankle instability: the anterior talofibular ligament attached to the ossicle may be lax, giving recurrent sprains and a sense of giving way.",
+    "Painful os subfibulare: impingement or abnormal motion at the fibrous union after a further inversion sprain."
+   ],
+   "warningSigns": [
+    "Recurrent giving way, or lateral ankle pain persisting beyond about 6 weeks after a sprain, warrants sports-medicine review."
+   ],
+   "prevention": [
+    "Balance and fibularis strengthening for at least 6-8 weeks after every ankle sprain, plus bracing in high-risk sports.",
+    "Children with an ankle sprain and bony tenderness at the fibular tip should be assessed, so avulsion fragments are managed early."
+   ]
+  },
+  "related": [
+   "fibula",
+   "anterior_talofibular_ligament",
+   "calcaneofibular_ligament",
+   "talus",
+   "fibularis_brevis"
+  ]
+ },
+ {
+  "id": "os_intermetatarseum",
+  "name": "Os Intermetatarseum",
+  "latin": "Os intermetatarseum",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular (Accessory Bone)",
+  "region": "Dorsal Midfoot",
+  "parent": "accessory_ossicles_foot",
+  "sided": true,
+  "aliases": [
+   "os intermetatarseum",
+   "intermetatarsal ossicle",
+   "os intermetatarsale"
+  ],
+  "facts": {
+   "Type": "Accessory ossicle between the bases of the first and second metatarsals",
+   "Articulations": "Free, or forming a small joint or fusion with the medial cuneiform or the 1st or 2nd metatarsal base",
+   "Key landmarks": "Dorsal first intermetatarsal space at the level of the Lisfranc joint; present in about 1-10% of feet; rounded or rod-shaped",
+   "Ossification": "Appears in late childhood or adolescence",
+   "Attachments": "Ligamentous bands to the medial cuneiform and the first and second metatarsal bases"
+  },
+  "function": "The os intermetatarseum is an inconstant ossicle on the dorsum of the foot between the bases of the first and second metatarsals, in the region of the Lisfranc ligament complex. It is usually asymptomatic, but it can be mistaken for a Lisfranc 'fleck' fracture on X-ray, and a large ossicle can press on the deep fibular nerve or dorsalis pedis artery and has been linked with hallux valgus.",
+  "related": [
+   "metatarsal_1",
+   "metatarsal_2",
+   "medial_cuneiform",
+   "deep_fibular_nerve",
+   "dorsalis_pedis_artery"
+  ]
+ }
+]

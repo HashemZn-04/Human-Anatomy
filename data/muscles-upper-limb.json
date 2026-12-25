@@ -1,0 +1,2159 @@
+[
+ {
+  "id": "deltoid",
+  "name": "Deltoid",
+  "latin": "Musculus deltoideus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Shoulder",
+  "parent": "shoulder_muscles",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "delts",
+   "shoulder muscle",
+   "front delt",
+   "side delt",
+   "rear delt"
+  ],
+  "facts": {
+   "Origin": "Lateral third of clavicle, acromion and spine of scapula",
+   "Insertion": "Deltoid tuberosity of the humerus",
+   "Innervation": "Axillary nerve (C5-C6)",
+   "Blood supply": "Posterior circumflex humeral artery; deltoid branch of thoraco-acromial artery",
+   "Action": "Abduction (middle fibres); flexion and medial rotation (anterior); extension and lateral rotation (posterior)"
+  },
+  "function": "Arises from the lateral third of the clavicle (anterior head), acromion (middle head) and spine of the scapula (posterior head), converging on the deltoid tuberosity of the humerus. Innervated by the axillary nerve (C5-C6). The middle head is the prime abductor of the arm, acting with supraspinatus; the anterior head flexes and medially rotates, and the posterior head extends and laterally rotates. With the rotator cuff it forms a force couple that elevates the arm while keeping the humeral head centred.",
+  "activation": [
+   "Standing dumbbell overhead press: brace the trunk, ribs down, press in the scapular plane to full lockout without arching the lower back.",
+   "Lateral raise to shoulder height about 30 degrees forward of the frontal plane, thumbs neutral, leading with the elbows to target the middle head.",
+   "Front raise or incline press for the anterior head; cue: shoulders down and away from the ears to avoid upper-trapezius shrugging.",
+   "Reverse fly or face pull for the posterior head: elbows high, pull toward eye level and finish in external rotation.",
+   "Clinical check: resisted abduction at 90 degrees; deltoid wasting with numbness over the regimental badge area suggests axillary nerve palsy."
+  ],
+  "pathology": {
+   "injuries": [
+    "Deltoid strain: eccentric overload or sudden forceful abduction or flexion, e.g. heavy pressing, throwing or catching a falling load.",
+    "Axillary nerve injury with deltoid weakness: anterior shoulder dislocation or surgical-neck humeral fracture stretching the nerve as it winds around the humerus.",
+    "Subacromial pain syndrome felt over the deltoid: rotator cuff and subacromial bursa irritation from repetitive overhead loading, referring pain to the lateral arm.",
+    "Shoulder injury related to vaccine administration (SIRVA): injection placed too high, into the subacromial bursa or joint rather than the deltoid belly."
+   ],
+   "warningSigns": [
+    "Inability to lift the arm sideways or numbness over the outer upper arm (regimental badge area) after a dislocation or fracture: urgent assessment for axillary nerve injury.",
+    "Visible deformity or inability to move the arm after a fall: seek emergency care for dislocation or fracture.",
+    "Progressive deltoid wasting or weakness without injury: needs neurological evaluation (e.g. C5 radiculopathy, brachial neuritis).",
+    "Left shoulder or arm pain with chest pressure, breathlessness, sweating or nausea: call emergency services, as this may be a heart attack."
+   ],
+   "prevention": [
+    "Pair pressing with at least equal pulling volume (rows, face pulls, reverse flys), a common coaching guideline that supports the rear delts and scapular retractors.",
+    "Banded external rotation and scapular retraction, 3 x 15, 3 times per week, to keep the humeral head centred.",
+    "Gentle cross-body stretch, or sleeper stretch if pain-free, 3 x 30 seconds daily for posterior shoulder tightness; never force into pain.",
+    "Increase pressing load in small steps (about 2-10 percent once all target reps are completed with good form) and warm up with 2-3 light sets before heavy overhead work."
+   ]
+  },
+  "related": [
+   "axillary_nerve",
+   "clavicle",
+   "scapula",
+   "humerus",
+   "supraspinatus",
+   "trapezius"
+  ]
+ },
+ {
+  "id": "biceps_brachii",
+  "name": "Biceps Brachii",
+  "latin": "Musculus biceps brachii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper Arm",
+  "parent": "anterior_arm_compartment",
+  "sided": true,
+  "aliases": [
+   "bicep",
+   "biceps",
+   "guns",
+   "arm flexor",
+   "popeye muscle"
+  ],
+  "facts": {
+   "Origin": "Long head: supraglenoid tubercle and superior labrum; short head: tip of coracoid process",
+   "Insertion": "Radial tuberosity; bicipital aponeurosis into antebrachial fascia",
+   "Innervation": "Musculocutaneous nerve (C5-C6)",
+   "Blood supply": "Muscular branches of the brachial artery",
+   "Action": "Supination of the forearm, elbow flexion, weak shoulder flexion"
+  },
+  "function": "The long head arises from the supraglenoid tubercle and superior labrum, the short head from the coracoid process; both insert on the radial tuberosity and, via the bicipital aponeurosis, into the forearm fascia. Innervated by the musculocutaneous nerve (C5-C6). It is the most powerful supinator of the forearm when the elbow is flexed, and also flexes the elbow and weakly flexes the shoulder. The long-head tendon may also contribute modestly to humeral head stability.",
+  "activation": [
+   "Supinated dumbbell curl: elbows fixed at the sides, rotate the palm up as you lift, lower over 3 seconds.",
+   "Incline dumbbell curl loads the long head in a lengthened position; keep shoulders pinned back against the bench.",
+   "Chin-up with underhand grip: start from a full hang and drive the elbows down toward the ribs.",
+   "Preacher curl, upper arm braced on the pad: lower under control and never bounce out of the straight-arm bottom position, where the distal tendon is most loaded.",
+   "Clinical: resisted supination with the elbow at 90 degrees and forearm pronated (Yergason test) provokes bicipital groove pain in long-head tendinopathy."
+  ],
+  "pathology": {
+   "injuries": [
+    "Proximal long-head tendinopathy or rupture: repetitive overhead loading and age-related degeneration; rupture produces a distal 'Popeye' bulge.",
+    "SLAP lesion: traction or compression injury to the long-head anchor on the superior labrum during throwing or a fall on the arm.",
+    "Distal biceps rupture: eccentric extension force on a flexed, supinated elbow, typically in men aged 40-60.",
+    "Muscle strain: sudden eccentric overload during heavy curls, lifting or catching."
+   ],
+   "warningSigns": [
+    "Sudden pop with a bulging lower biceps or a palpable gap at the elbow crease: orthopaedic assessment within days, as distal tendon repair is time-sensitive.",
+    "Marked bruising with weak supination (difficulty turning a key or screwdriver) after lifting: prompt assessment for a distal tendon tear.",
+    "Severe arm pain with tense swelling after crush or extreme exercise, or dark cola-coloured urine: urgent care for compartment syndrome or rhabdomyolysis.",
+    "Painful clicking, catching or instability deep in the shoulder during overhead throwing: sports-medicine assessment for a labral (SLAP) injury."
+   ],
+   "prevention": [
+    "Progressive eccentric curls, 3 x 10-12 with 3-4 second lowering, 2-3 times per week, to build tendon tolerance.",
+    "Avoid sudden spikes in curling or chin-up volume; add training sets gradually from week to week.",
+    "Gentle biceps wall stretch (arm extended behind, palm on wall, turn the body away), 3 x 30 seconds after training; skip it if the shoulder feels unstable.",
+    "Rotator cuff and scapular stabiliser work for overhead athletes, e.g. Thrower's Ten program, 3 times per week."
+   ]
+  },
+  "related": [
+   "musculocutaneous_nerve",
+   "scapula",
+   "radius",
+   "distal_biceps_tendon",
+   "brachialis",
+   "triceps_brachii"
+  ]
+ },
+ {
+  "id": "brachialis",
+  "name": "Brachialis",
+  "latin": "Musculus brachialis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper Arm",
+  "parent": "anterior_arm_compartment",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "brachialis",
+   "deep arm muscle",
+   "elbow flexor",
+   "hammer curl muscle"
+  ],
+  "facts": {
+   "Origin": "Distal half of anterior humerus; medial and lateral intermuscular septa",
+   "Insertion": "Coronoid process and tuberosity of the ulna",
+   "Innervation": "Musculocutaneous nerve (C5-C6); small lateral part by radial nerve (C7)",
+   "Blood supply": "Muscular branches of the brachial artery; radial recurrent artery",
+   "Action": "Flexes the elbow in all positions of forearm rotation"
+  },
+  "function": "Arises from the distal half of the anterior humerus and adjacent intermuscular septa and inserts on the coronoid process and tuberosity of the ulna. Innervated mainly by the musculocutaneous nerve (C5-C6), with a small lateral contribution from the radial nerve (C7). Because it inserts on the ulna, which does not rotate, it flexes the elbow regardless of forearm rotation, making it the main workhorse elbow flexor. It also attaches to and reinforces the anterior elbow capsule.",
+  "activation": [
+   "Hammer curl with a neutral grip: elbows still, curl to shoulder height and lower over 3 seconds.",
+   "Reverse (pronated) EZ-bar curl: palms down reduces biceps leverage, shifting load to brachialis and brachioradialis.",
+   "Zottman curl: lift supinated, rotate to pronated at the top, then lower slowly to bias eccentric brachialis work.",
+   "Isometric hold at 90 degrees of elbow flexion with the forearm pronated, 5 x 20 seconds at a pain-free effort, for early-stage rehab."
+  ],
+  "pathology": {
+   "injuries": [
+    "Brachialis strain or tendinopathy: repeated forceful elbow flexion and eccentric loading, classically in rock climbers ('climber's elbow').",
+    "Myositis ossificans traumatica: heterotopic bone forming in the muscle after elbow dislocation, supracondylar fracture or aggressive early massage of a haematoma.",
+    "Muscle tearing with elbow dislocation or supracondylar fracture, where the adjacent brachial artery and median nerve may also be injured."
+   ],
+   "warningSigns": [
+    "A firm, enlarging, painful lump in the front of the arm with progressive loss of elbow motion weeks after trauma: medical review and imaging for myositis ossificans.",
+    "After elbow fracture or dislocation, a cold pale hand, absent wrist pulse or severe pain on finger stretch: emergency care.",
+    "Anterior elbow pain with pulling or climbing that persists beyond 2-3 weeks of load reduction: clinical assessment for tendinopathy or a partial tear."
+   ],
+   "prevention": [
+    "Progress climbing and pulling volume gradually, with rest days between high-intensity pulling sessions.",
+    "Eccentric reverse or hammer curls, 3 x 12, 2-3 times per week during rehab.",
+    "After a deep arm bruise or elbow trauma, avoid massage, heat and forced passive stretching in the early weeks, using gentle pain-free active motion instead, to lower myositis ossificans risk.",
+    "Gentle active-assisted elbow extension, 3 x 10 daily, to preserve range of motion after injury."
+   ]
+  },
+  "related": [
+   "musculocutaneous_nerve",
+   "humerus",
+   "ulna",
+   "biceps_brachii",
+   "brachioradialis"
+  ]
+ },
+ {
+  "id": "triceps_brachii",
+  "name": "Triceps Brachii",
+  "latin": "Musculus triceps brachii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper Arm",
+  "parent": "posterior_arm_compartment",
+  "sided": true,
+  "aliases": [
+   "tricep",
+   "triceps",
+   "back of arm",
+   "bingo wings",
+   "horseshoe"
+  ],
+  "facts": {
+   "Origin": "Long head: infraglenoid tubercle; lateral head: humerus above radial groove; medial head: humerus below radial groove",
+   "Insertion": "Posterior olecranon via a common tendon; expansion to antebrachial fascia",
+   "Innervation": "Radial nerve (C6-C8, mainly C7)",
+   "Blood supply": "Profunda brachii artery; superior ulnar collateral artery",
+   "Action": "Elbow extension; long head also extends and adducts the shoulder"
+  },
+  "function": "The long head arises from the infraglenoid tubercle of the scapula, the lateral head from the posterior humerus above the radial groove and the medial head from the posterior humerus below it; all three insert via a common tendon on the olecranon. Innervated by the radial nerve (C6-C8, mainly C7). It is the prime extensor of the elbow, with the medial head active in most movements. The long head also extends and adducts the shoulder and supports the inferior glenohumeral joint.",
+  "activation": [
+   "Close-grip bench press: hands shoulder-width, elbows tucked about 45 degrees, press to full lockout.",
+   "Overhead cable or dumbbell extension loads the long head in a stretched position; keep elbows pointing forward.",
+   "Cable pushdown: upper arms fixed at the sides, extend fully and squeeze, return slowly over 2-3 seconds.",
+   "Dips or diamond push-ups: control the descent; if the front of the shoulder is sensitive, stop when the upper arms reach parallel to the floor."
+  ],
+  "pathology": {
+   "injuries": [
+    "Distal triceps tendon rupture: forceful eccentric load on a contracting triceps, e.g. fall on an outstretched hand or heavy bench press; risk raised by anabolic steroids, local steroid injections and chronic kidney disease.",
+    "Triceps tendinopathy: repetitive elbow extension in throwing, pressing or hammering.",
+    "Olecranon bursitis: repeated pressure or a direct blow to the elbow tip; may become infected.",
+    "Snapping triceps: the medial head subluxing over the medial epicondyle during flexion, sometimes irritating the ulnar nerve."
+   ],
+   "warningSigns": [
+    "Inability to extend the elbow against gravity or a palpable gap above the olecranon after a fall or lift: prompt surgical review.",
+    "Hot, red, swollen elbow tip with fever or spreading redness: urgent care for septic bursitis.",
+    "Snapping at the inner elbow with tingling into the ring and little fingers: assessment for ulnar nerve subluxation."
+   ],
+   "prevention": [
+    "Progress pressing loads gradually and use controlled 2-3 second eccentrics rather than bouncing heavy reps.",
+    "Overhead triceps stretch, 3 x 30 seconds after training.",
+    "Use elbow padding and avoid prolonged leaning on the elbow to prevent olecranon bursitis.",
+    "Tendinopathy rehab: isometric extensions 5 x 45 seconds, then heavy slow resistance 3 times per week, progressing from 3 x 15 to 3 x 8 over 8-12 weeks."
+   ]
+  },
+  "related": [
+   "radial_nerve",
+   "scapula",
+   "humerus",
+   "ulna",
+   "biceps_brachii",
+   "triceps_tendon"
+  ]
+ },
+ {
+  "id": "brachioradialis",
+  "name": "Brachioradialis",
+  "latin": "Musculus brachioradialis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Forearm",
+  "parent": "posterior_forearm_compartment",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "brachioradialis",
+   "forearm muscle",
+   "beer drinker muscle",
+   "hitchhiker muscle",
+   "supinator reflex"
+  ],
+  "facts": {
+   "Origin": "Proximal two-thirds of lateral supracondylar ridge of humerus; lateral intermuscular septum",
+   "Insertion": "Lateral distal radius just proximal to the styloid process",
+   "Innervation": "Radial nerve (C5-C6)",
+   "Blood supply": "Radial recurrent artery; radial artery",
+   "Action": "Elbow flexion, strongest with the forearm mid-prone; returns the forearm to neutral rotation"
+  },
+  "function": "Arises from the proximal two-thirds of the lateral supracondylar ridge of the humerus and inserts on the lateral distal radius just proximal to the styloid process. Innervated by the radial nerve (C5-C6), although it acts as a flexor. It flexes the elbow most effectively with the forearm mid-prone (thumb up) and returns the forearm toward neutral from full pronation or supination. It bounds the cubital fossa laterally and provides the C5-C6 brachioradialis (supinator) reflex.",
+  "activation": [
+   "Hammer curl with thumbs up, elbows tucked, lowering over 3 seconds.",
+   "Reverse curl with a pronated grip on an EZ bar or barbell, wrists kept straight and elbows still.",
+   "Neutral-grip pull-ups or rope cable curls with the forearms held mid-prone.",
+   "Clinical: resist elbow flexion with the forearm thumb-up so the muscle belly stands out; tap the distal tendon to test the C5-C6 reflex."
+  ],
+  "pathology": {
+   "injuries": [
+    "Strain or tendinopathy: repetitive gripping, hammering or heavy neutral-grip pulling.",
+    "Radial tunnel syndrome: posterior interosseous nerve compression near the supinator, causing lateral forearm aching that mimics tennis elbow.",
+    "Superficial radial nerve entrapment (Wartenberg syndrome): nerve compressed between the brachioradialis and ECRL tendons by tight watchbands, cuffs or repeated pronation."
+   ],
+   "warningSigns": [
+    "Wrist drop or weakness of finger extension: prompt evaluation for radial nerve injury.",
+    "Burning, tingling or numbness over the back of the thumb and hand: assessment for superficial radial nerve irritation.",
+    "Reduced or inverted brachioradialis reflex with neck pain and arm symptoms needs assessment; urgent review if accompanied by clumsy hands, unsteady gait or bladder change."
+   ],
+   "prevention": [
+    "Vary grip orientation and take micro-breaks every 30-60 minutes during repetitive manual work.",
+    "Eccentric hammer curls, 3 x 12, 3 times per week for symptomatic tendinopathy.",
+    "Avoid tight wristbands; radial nerve glide (shoulder depressed, elbow straight, forearm pronated, wrist and thumb flexed), 10 slow reps 1-2 times daily, stopping short of tingling.",
+    "Forearm flexor and extensor stretches, 2-3 x 30 seconds each, after gripping-intensive activity."
+   ]
+  },
+  "related": [
+   "radial_nerve",
+   "humerus",
+   "radius",
+   "brachialis",
+   "biceps_brachii",
+   "forearm_extensors"
+  ]
+ },
+ {
+  "id": "forearm_flexors",
+  "name": "Superficial Forearm Flexors",
+  "latin": "Musculi flexores superficiales antebrachii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Forearm",
+  "parent": "anterior_forearm_compartment",
+  "sided": true,
+  "aliases": [
+   "forearm flexors",
+   "wrist flexors",
+   "golfer's elbow muscles",
+   "fds",
+   "fcr",
+   "pronator teres"
+  ],
+  "facts": {
+   "Origin": "Common flexor tendon on the medial epicondyle; extra heads from ulna (coronoid, olecranon) and radius (oblique line)",
+   "Insertion": "Pronator tuberosity of radius, metacarpals 2-3, palmar aponeurosis, middle phalanges 2-5, pisiform-hamate-5th metacarpal",
+   "Innervation": "Median nerve (C6-T1); flexor carpi ulnaris by ulnar nerve (C7-T1)",
+   "Blood supply": "Ulnar and radial arteries and their recurrent branches",
+   "Action": "Pronation, wrist flexion, PIP finger flexion; dynamic valgus stability of the elbow"
+  },
+  "function": "Pronator teres, flexor carpi radialis (FCR), palmaris longus, flexor digitorum superficialis (FDS) and flexor carpi ulnaris (FCU) share the common flexor origin on the medial epicondyle (some with extra ulnar or radial heads), inserting on the mid-lateral radius, metacarpal bases 2-3, palmar aponeurosis, middle phalanges of digits 2-5, and pisiform-hamate-fifth metacarpal respectively. All are supplied by the median nerve (C6-T1) except FCU (ulnar nerve, C7-T1). They pronate the forearm, flex the wrist and fingers, and dynamically resist elbow valgus stress, protecting the ulnar collateral ligament.",
+  "activation": [
+   "Wrist curls: forearm supported, palm up, lower slowly into full extension then curl to full flexion, 3 x 15.",
+   "Grip work: farmer's carries or dead hangs, 3 x 30-45 seconds, with a firm but not white-knuckle grip.",
+   "Pronation with a hammer held by the handle, elbow at 90 degrees, rotating palm down slowly and controlling the return.",
+   "Clinical: resisted wrist flexion and pronation reproduce medial elbow pain in golfer's elbow; isolate FDS by flexing one finger while others are held straight."
+  ],
+  "pathology": {
+   "injuries": [
+    "Medial epicondylalgia (golfer's elbow): degenerative tendinopathy of the common flexor origin from repetitive gripping, wrist flexion and pronation.",
+    "Flexor-pronator strain or tear in throwers: high valgus and flexion loads during late cocking and acceleration, often alongside UCL injury.",
+    "Pronator syndrome: median nerve compression between the heads of pronator teres, beneath the FDS arch or under the bicipital aponeurosis.",
+    "Volkmann ischaemic contracture: untreated anterior (flexor) compartment syndrome after supracondylar fracture or crush injury, leaving the wrist and fingers fixed in flexion."
+   ],
+   "warningSigns": [
+    "Forearm pain out of proportion, tense swelling and pain on passive finger extension after trauma or casting: emergency for compartment syndrome.",
+    "Numbness of the thumb, index and middle fingers or weak pinch: assessment for median nerve compression.",
+    "Tingling in the ring and little fingers with medial elbow pain: assessment for ulnar nerve irritation at the cubital tunnel.",
+    "Sudden medial elbow pop and pain during throwing: stop throwing and seek sports-medicine assessment for a flexor-pronator or UCL tear."
+   ],
+   "prevention": [
+    "Progressive loading for medial epicondylalgia: isometrics, then eccentric and heavy-slow wrist flexion and pronation, 3 x 15, over 6-12 weeks.",
+    "Wrist flexor stretch: elbow straight, palm up, gently extend the wrist and fingers, 3 x 30 seconds, 1-2 times daily.",
+    "Throwers: follow age-based pitch counts and an interval throwing program; strengthen the flexor-pronator mass 2-3 times per week.",
+    "Ergonomics: thicker tool handles, neutral wrist, regular breaks from sustained gripping, and golf swing and grip technique review."
+   ]
+  },
+  "related": [
+   "median_nerve",
+   "ulnar_nerve",
+   "humerus",
+   "hand_bones",
+   "forearm_extensors",
+   "ulnar_collateral_ligament"
+  ]
+ },
+ {
+  "id": "forearm_extensors",
+  "name": "Forearm Extensors",
+  "latin": "Musculi extensores antebrachii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Forearm",
+  "parent": "posterior_forearm_compartment",
+  "sided": true,
+  "aliases": [
+   "forearm extensors",
+   "wrist extensors",
+   "tennis elbow muscles",
+   "ecrb",
+   "edc",
+   "ecu"
+  ],
+  "facts": {
+   "Origin": "Lateral supracondylar ridge (ECRL); common extensor tendon on lateral epicondyle (others); posterior ulna (ECU ulnar head)",
+   "Insertion": "Bases of metacarpals 2, 3 and 5; extensor expansions of digits 2-5",
+   "Innervation": "Radial nerve (ECRL, C6-C7); deep branch of radial nerve (ECRB); posterior interosseous nerve (C7-C8)",
+   "Blood supply": "Radial recurrent, radial and posterior interosseous arteries",
+   "Action": "Wrist extension with radial or ulnar deviation; finger extension at MCP joints; wrist stabilisation in grip"
+  },
+  "function": "Extensor carpi radialis longus (ECRL) arises from the lateral supracondylar ridge; extensor carpi radialis brevis (ECRB), extensor digitorum, extensor digiti minimi and extensor carpi ulnaris (ECU) share the common extensor origin on the lateral epicondyle. They insert on metacarpal bases 2 (ECRL), 3 (ECRB) and 5 (ECU) and on the finger extensor expansions. Supplied by the radial nerve (ECRL), its deep branch (ECRB) and the posterior interosseous nerve (C6-C8). They extend and radially or ulnarly deviate the wrist, extend the fingers, and stabilise the wrist for powerful grip.",
+  "activation": [
+   "Reverse wrist curls: forearm on a bench, palm down, lift the hand and lower over 3-4 seconds, 3 x 15.",
+   "Tyler Twist with a flexible rubber bar: isolated eccentric wrist extension, 3 x 15 daily.",
+   "Finger extension against a rubber band around the fingertips, 3 x 20.",
+   "Clinical: Cozen test (resisted wrist extension with a fist) and Maudsley test (resisted middle-finger extension) provoke lateral elbow pain in tennis elbow."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lateral epicondylalgia (tennis elbow): degenerative tendinopathy of the ECRB origin from repetitive gripping and wrist extension, commonest at ages 35-55.",
+    "Intersection syndrome: friction where the thumb abductor and extensor muscles cross the radial wrist extensor tendons, from rowing or weightlifting.",
+    "ECU tendon subluxation or tendinopathy: forced supination with wrist flexion and ulnar deviation, e.g. in tennis or golf.",
+    "Posterior interosseous nerve compression at the arcade of Frohse: aching without weakness (radial tunnel syndrome) or weak finger and thumb extension (PIN syndrome)."
+   ],
+   "warningSigns": [
+    "Inability to straighten the fingers at the knuckles (finger drop) or wrist drop: prompt nerve assessment.",
+    "Lateral elbow locking, catching or instability after trauma: evaluation for joint or ligament injury.",
+    "Painful snapping on the ulnar side of the wrist during forearm rotation: assessment for ECU tendon subluxation.",
+    "Hot, swollen, very painful elbow with fever or inability to move the joint: urgent care for possible septic arthritis or bursitis."
+   ],
+   "prevention": [
+    "Tyler Twist eccentric protocol: 3 x 15 daily for at least 6 weeks.",
+    "Heavy slow resistance wrist extension progressing from 3 x 15 to 3 x 8, 3 times per week for 12 weeks.",
+    "Wrist extensor stretch: elbow straight, palm down, gently flex the wrist, 3 x 30 seconds.",
+    "Equipment: correct racquet grip size and string tension, two-handed backhand, lighter tools, neutral keyboard and mouse position."
+   ]
+  },
+  "related": [
+   "radial_nerve",
+   "humerus",
+   "hand_bones",
+   "forearm_flexors",
+   "brachioradialis"
+  ],
+  "depth": 1
+ },
+ {
+  "id": "distal_biceps_tendon",
+  "name": "Distal Biceps Tendon",
+  "latin": "Tendo distalis musculi bicipitis brachii",
+  "layer": 2,
+  "system": "Muscular System - Tendon",
+  "region": "Elbow",
+  "parent": "biceps_brachii",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "distal bicep tendon",
+   "torn bicep",
+   "biceps tendon elbow",
+   "distal biceps rupture"
+  ],
+  "facts": {
+   "Attachments": "Biceps brachii muscle to the posterior-ulnar aspect of the radial tuberosity",
+   "Function": "Transmits biceps force for supination and elbow flexion; wraps around the tuberosity in pronation",
+   "Clinical test": "Hook test; biceps squeeze test; passive forearm rotation test"
+  },
+  "function": "The distal tendon rotates about 90 degrees before inserting on the posterior-ulnar aspect of the radial tuberosity, with short-head fibres distal and long-head fibres proximal, cushioned by the bicipitoradial bursa. The bicipital aponeurosis (lacertus fibrosus) fans medially over the flexor-pronator mass into the antebrachial fascia, covering the brachial artery and median nerve. It transmits biceps force (musculocutaneous nerve, C5-C6) for elbow flexion and especially forearm supination; in classic series, untreated complete ruptures lost roughly 40 percent of supination and 30 percent of flexion strength.",
+  "activation": [
+   "Slow eccentric supinated curls (3-4 seconds lowering), elbow kept at the side, progressively load the tendon.",
+   "Resisted supination: hold a hammer or offset dumbbell, elbow at 90 degrees, rotate palm up slowly, 3 x 15.",
+   "Clinical hook test: elbow flexed 90 degrees and forearm supinated, the examiner hooks a finger under the intact cord-like tendon from the lateral side.",
+   "After repair: protected motion first, then isometrics; resisted strengthening usually begins around 6-8 weeks, following the surgeon's protocol."
+  ],
+  "pathology": {
+   "injuries": [
+    "Complete rupture: sudden eccentric extension force on a flexed, supinated elbow (e.g. catching a heavy object), mostly in men aged 40-60; smoking and anabolic steroids raise risk.",
+    "Partial tear and distal biceps tendinopathy: repetitive flexion-supination loading causing degeneration at the tuberosity.",
+    "Bicipitoradial bursitis: inflammation of the bursa between tendon and radial tuberosity from repetitive pronation-supination.",
+    "Lacertus syndrome: median nerve compression beneath a thickened bicipital aponeurosis with repetitive forceful gripping and pronation."
+   ],
+   "warningSigns": [
+    "A pop at the elbow followed by bruising, a retracted bulge in the upper arm and weak supination: orthopaedic assessment within days, as repair is most straightforward in the first 2-3 weeks.",
+    "Absent tendon on the hook test or difficulty turning a key or screwdriver with normal force: prompt orthopaedic review.",
+    "Persistent deep anterior elbow pain during supination: assessment for a partial tear or bicipitoradial bursitis.",
+    "After repair, new numbness of the lateral forearm or weakness of finger and thumb extension: report to the surgeon promptly."
+   ],
+   "prevention": [
+    "Avoid catching falling heavy objects with a flexed elbow; lift with the load close to the body.",
+    "Progressive eccentric biceps loading, 3 x 10-15, 2-3 times per week.",
+    "Stopping smoking and avoiding anabolic steroids reduce tendon degeneration and rupture risk.",
+    "Warm up with 2-3 light sets and avoid sudden increases in heavy supinated lifting."
+   ]
+  },
+  "related": [
+   "biceps_brachii",
+   "radius",
+   "musculocutaneous_nerve",
+   "brachialis",
+   "median_nerve",
+   "bicipital_aponeurosis"
+  ]
+ },
+ {
+  "id": "ulnar_collateral_ligament",
+  "name": "Ulnar Collateral Ligament of the Elbow",
+  "latin": "Ligamentum collaterale ulnare (articulatio cubiti)",
+  "layer": 2,
+  "system": "Articular System - Ligament",
+  "region": "Elbow",
+  "parent": "elbow_ligaments",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "ucl",
+   "elbow mcl",
+   "tommy john ligament",
+   "medial collateral ligament elbow",
+   "anterior bundle"
+  ],
+  "facts": {
+   "Attachments": "Anterior bundle: medial epicondyle to sublime tubercle of coronoid; posterior bundle: to medial olecranon; transverse bundle: coronoid to olecranon",
+   "Stabilises": "Primary restraint to valgus stress from about 20 to 120 degrees of elbow flexion",
+   "Clinical test": "Moving valgus stress test; milking manoeuvre; valgus stress at 30 degrees of flexion"
+  },
+  "function": "A medial elbow ligament complex of anterior, posterior and transverse bundles. The anterior bundle runs from the anteroinferior medial epicondyle to the sublime tubercle of the coronoid process and is the primary restraint to valgus stress from about 20 to 120 degrees of flexion; the fan-shaped posterior bundle inserts on the olecranon and tightens in deep flexion, while the transverse bundle adds little stability. During overhead throwing, valgus torque can exceed the anterior bundle's failure load, so the flexor-pronator mass must share the load.",
+  "activation": [
+   "Strengthen dynamic valgus stabilisers (FCU, FDS, pronator teres): wrist-flexion curls and pronation work, 3 x 15, 3 times per week.",
+   "Return to throwing through a graded interval throwing program that increases distance and volume over several weeks, only when pain-free.",
+   "Clinical: the moving valgus stress test and milking manoeuvre reproduce medial elbow pain in anterior bundle insufficiency.",
+   "Kinetic-chain training (hip and trunk rotation, scapular control, e.g. medicine-ball rotational throws) aims to lower the valgus load transmitted to the elbow."
+  ],
+  "pathology": {
+   "injuries": [
+    "Chronic attenuation or tear of the anterior bundle: repetitive valgus torque in overhead throwing (baseball pitchers, javelin); high-level throwers may need reconstruction (Tommy John surgery).",
+    "Acute rupture: fall on an outstretched hand with elbow dislocation, typically posterolateral.",
+    "Little League elbow: medial epicondyle apophysitis or avulsion in skeletally immature throwers, where the growth plate fails before the ligament.",
+    "Valgus extension overload: posteromedial olecranon impingement and osteophytes secondary to UCL laxity."
+   ],
+   "warningSigns": [
+    "Sudden pop with sharp medial elbow pain during a throw and inability to continue: stop throwing and seek sports-medicine assessment.",
+    "Medial elbow pain with loss of velocity or control, especially in young pitchers: stop throwing until evaluated.",
+    "Tingling in the ring and little fingers with medial elbow pain: assessment for ulnar nerve irritation, which is common in throwers.",
+    "Visible deformity after a fall: emergency care for dislocation, with checks of hand circulation and sensation."
+   ],
+   "prevention": [
+    "Follow age-based pitch count and rest-day limits (e.g. Pitch Smart), never pitch through arm fatigue, and take at least 4 months off competitive pitching yearly, including 2-3 continuous months without overhead throwing.",
+    "Thrower's Ten strengthening program, 3 times per week, for rotator cuff, scapular and flexor-pronator muscles.",
+    "Maintain shoulder internal rotation and total arc: gentle sleeper and cross-body stretches, 3 x 30 seconds daily.",
+    "Mechanics coaching; avoid year-round pitching, pitching for teams with overlapping seasons, and pitching while also playing catcher."
+   ]
+  },
+  "related": [
+   "humerus",
+   "ulna",
+   "ulnar_nerve",
+   "forearm_flexors",
+   "radius"
+  ]
+ },
+ {
+  "id": "supraspinatus",
+  "name": "Supraspinatus",
+  "latin": "Musculus supraspinatus",
+  "layer": 2,
+  "system": "Muscular System - Rotator Cuff",
+  "region": "Superior Shoulder",
+  "parent": "rotator_cuff",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "rotator cuff",
+   "supraspinatus tendon",
+   "ssp",
+   "rotator cuff muscle",
+   "shoulder impingement muscle"
+  ],
+  "facts": {
+   "Origin": "Medial two-thirds of the supraspinous fossa of the scapula; supraspinous fascia",
+   "Insertion": "Superior facet of the greater tubercle of the humerus; joint capsule",
+   "Innervation": "Suprascapular nerve (C5-C6)",
+   "Blood supply": "Suprascapular artery",
+   "Action": "Abduction with the deltoid (most important early in the arc); compresses the humeral head into the glenoid"
+  },
+  "function": "Arises from the supraspinous fossa of the scapula, passes beneath the coracoacromial arch and inserts on the superior facet of the humeral greater tubercle, blending with the joint capsule. It is innervated by the suprascapular nerve (C5-C6). It works with the deltoid throughout abduction, including the first degrees of movement, assists external rotation, and as part of the rotator cuff compresses the humeral head into the glenoid to stabilise the shoulder.",
+  "activation": [
+   "Full-can raise: lift light dumbbells in the scapular plane (about 30 degrees forward of the side) to shoulder height, thumbs up; cue 'shoulders down and back'.",
+   "Side-lying abduction to about 45 degrees with a light weight and 3-second lowering, keeping the shoulder blade set.",
+   "Isometric abduction: press the back of the wrist outward into a wall at 30-50% effort for 10 s holds.",
+   "Clinical tests: the empty-can (Jobe) and drop-arm tests assess supraspinatus strength and possible tear."
+  ],
+  "pathology": {
+   "injuries": [
+    "Rotator cuff tendinopathy: repetitive overhead loading and age-related degeneration cause painful, weak arm elevation.",
+    "Partial or full-thickness tear: degeneration after age 40-50 or a fall on an outstretched arm tears the tendon near the greater tubercle.",
+    "Calcific tendinitis: calcium hydroxyapatite deposits within the tendon can produce acute, severe shoulder pain.",
+    "Subacromial pain syndrome (impingement): tendon and bursal irritation during elevation, linked to cuff weakness and scapular dyskinesis."
+   ],
+   "warningSigns": [
+    "Sudden inability to lift the arm after a fall, dislocation or forceful pull suggests an acute cuff tear and warrants orthopaedic assessment within about 2-3 weeks, while repair options are best.",
+    "Shoulder pain with chest pressure, breathlessness or sweating needs emergency services to exclude a heart attack.",
+    "A hot, swollen shoulder with fever needs urgent same-day assessment for septic arthritis.",
+    "Progressive weakness with wasting above the shoulder blade warrants nerve assessment for suprascapular neuropathy."
+   ],
+   "prevention": [
+    "Rotator cuff strengthening: external rotation and scapular-plane raises, 3 sets of 10-15 light reps, 2-3 times weekly.",
+    "Scapular control: rows, prone Y-T-W raises and push-up plus to support upward rotation and posterior tilt.",
+    "Posterior shoulder mobility: sleeper or cross-body stretch, 30 s x 3, when internal rotation is restricted.",
+    "Overhead load management: gradual increases in throwing or pressing volume, with age-appropriate pitch counts and rest days."
+   ]
+  },
+  "related": [
+   "scapula",
+   "humerus",
+   "deltoid",
+   "infraspinatus",
+   "suprascapular_nerve",
+   "trapezius"
+  ]
+ },
+ {
+  "id": "infraspinatus",
+  "name": "Infraspinatus",
+  "latin": "Musculus infraspinatus",
+  "layer": 2,
+  "system": "Muscular System - Rotator Cuff",
+  "region": "Posterior Shoulder",
+  "parent": "rotator_cuff",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "rotator cuff",
+   "external rotator",
+   "isp",
+   "infraspinatus tendon",
+   "back of shoulder muscle"
+  ],
+  "facts": {
+   "Origin": "Medial two-thirds of the infraspinous fossa; infraspinous fascia",
+   "Insertion": "Middle facet of the greater tubercle of the humerus",
+   "Innervation": "Suprascapular nerve (C5-C6)",
+   "Blood supply": "Suprascapular and circumflex scapular arteries",
+   "Action": "Lateral rotation of the arm; stabilises and depresses the humeral head"
+  },
+  "function": "Arises from the infraspinous fossa of the scapula and inserts on the middle facet of the humeral greater tubercle, just behind the supraspinatus. It is innervated by the suprascapular nerve (C5-C6). With teres minor it is the main external rotator of the shoulder, compresses and depresses the humeral head to stabilise the glenohumeral joint, and eccentrically decelerates internal rotation during the follow-through of throwing and serving.",
+  "activation": [
+   "Side-lying external rotation: elbow at the side on a towel roll, rotate a light dumbbell upward; cue 'keep the elbow pinned, move slowly'.",
+   "Band external rotation at 0 and 90 degrees of abduction with 2-3 s lowering; cue 'shoulder blade back and down'.",
+   "Prone external rotation or face pulls finishing in external rotation integrate the cuff with the scapular retractors.",
+   "Clinical tests: resisted external rotation and the external rotation lag sign assess infraspinatus strength and tendon integrity."
+  ],
+  "pathology": {
+   "injuries": [
+    "Posterior cuff tendinopathy: repetitive eccentric overload in the throwing follow-through causes posterior shoulder pain.",
+    "Rotator cuff tear: degenerative tears extending back from the supraspinatus weaken external rotation.",
+    "Suprascapular neuropathy at the spinoglenoid notch: overhead serving or a paralabral cyst compresses the nerve, causing isolated infraspinatus wasting.",
+    "Myofascial trigger points: overuse can refer deep pain to the front of the shoulder and down the arm."
+   ],
+   "warningSigns": [
+    "Visible hollowing over the back of the shoulder blade with external rotation weakness warrants prompt nerve assessment.",
+    "Sudden loss of external rotation after a fall or dislocation warrants prompt orthopaedic review for cuff tear.",
+    "Shoulder pain with fever, redness or warmth needs urgent same-day medical evaluation.",
+    "Shoulder or arm pain with chest discomfort, breathlessness or sweating needs emergency services."
+   ],
+   "prevention": [
+    "External rotator strengthening: 3 sets of 12-15 reps with band or light dumbbell, 2-3 times weekly, as in the Thrower's Ten program.",
+    "Maintain rotational range: monitor glenohumeral internal rotation deficit and use sleeper or cross-body stretches, 30 s x 3.",
+    "Eccentric external rotation with slow 3-4 s lowering prepares the cuff for follow-through deceleration loads.",
+    "Pitch-count and rest-day guidelines for throwers, with graded return-to-throw progressions after injury."
+   ]
+  },
+  "related": [
+   "scapula",
+   "humerus",
+   "supraspinatus",
+   "deltoid",
+   "suprascapular_nerve",
+   "trapezius"
+  ]
+ },
+ {
+  "id": "upper_limb_muscles",
+  "name": "Muscles of the Upper Limb",
+  "latin": "Musculi membri superioris",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper Limb",
+  "sided": true,
+  "aliases": [
+   "arm muscles",
+   "upper extremity muscles",
+   "shoulder and arm muscles"
+  ],
+  "facts": {
+   "Innervation": "Brachial plexus (C5-T1): axillary, suprascapular, subscapular, musculocutaneous, radial, median and ulnar nerves",
+   "Blood supply": "Axillary-brachial arterial axis with the radial and ulnar arteries",
+   "Action": "Position and move the shoulder, elbow, forearm, wrist and digits"
+  },
+  "function": "This collection groups the scapulohumeral (shoulder) muscles, the anterior (flexor) and posterior (extensor) compartments of the arm, and the anterior and posterior compartments of the forearm, together with their tendons; the hand's intrinsic muscles and the axioappendicular muscles (trapezius, latissimus dorsi, pectorals, serratus anterior, rhomboids) are catalogued separately. All are supplied by the brachial plexus (C5-T1): broadly, anterior compartments are flexors supplied by the musculocutaneous, median and ulnar nerves, and posterior compartments are extensors supplied by the radial nerve. They work as linked chains that place the hand in space and generate grip, with the rotator cuff centring the humeral head and the forearm muscles setting wrist position so the fingers can work at full strength.",
+  "activation": [
+   "Push-pull balance: pair horizontal and vertical presses with rows and pull-ups, e.g. 3 x 8-12 each, 2-3 times weekly.",
+   "Loaded carries (farmer's walk 3 x 30-40 m) train grip, forearm and shoulder stabilisers together; cue tall posture and shoulders down.",
+   "Clinical myotome screen: shoulder abduction C5, elbow flexion C5-C6, wrist extension C6, elbow extension C7, finger flexion C8, finger abduction T1, graded 0-5 on the MRC scale."
+  ],
+  "pathology": {
+   "injuries": [
+    "Overuse tendinopathies: rotator cuff, lateral and medial elbow and wrist tendons from repetitive loading.",
+    "Acute tendon ruptures: long head and distal biceps, triceps and rotator cuff from eccentric overload or falls.",
+    "Compartment syndrome of the arm or forearm after fractures, crush injury or reperfusion.",
+    "Brachial plexus and peripheral nerve injuries causing patterned weakness and wasting."
+   ],
+   "warningSigns": [
+    "Severe pain out of proportion with tense swelling after injury or casting: emergency care for compartment syndrome.",
+    "Sudden weakness of an arm with facial droop or speech difficulty: call emergency services (possible stroke).",
+    "Arm or shoulder pain with chest pressure, breathlessness or sweating: call emergency services.",
+    "Progressive weakness or muscle wasting without injury: prompt neurological assessment."
+   ],
+   "prevention": [
+    "Increase training load gradually and allow about 48 hours between hard sessions for the same muscle group.",
+    "Balance pushing and pulling volume and include rotator cuff and scapular work 2-3 times weekly.",
+    "Ergonomic set-up for desk and manual work: neutral wrist, elbows near 90 degrees, micro-breaks every 30-60 minutes.",
+    "Warm up with light sets and dynamic arm circles before overhead or heavy gripping work."
+   ]
+  },
+  "related": [
+   "brachial_plexus",
+   "scapula",
+   "humerus",
+   "radius",
+   "ulna",
+   "upper_limb_ligaments"
+  ]
+ },
+ {
+  "id": "shoulder_muscles",
+  "name": "Scapulohumeral (Intrinsic Shoulder) Muscles",
+  "latin": "Musculi scapulohumerales",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Shoulder",
+  "parent": "upper_limb_muscles",
+  "sided": true,
+  "aliases": [
+   "shoulder muscles",
+   "intrinsic shoulder muscles",
+   "scapulohumeral muscles"
+  ],
+  "facts": {
+   "Origin": "Scapula and lateral third of the clavicle",
+   "Insertion": "Proximal humerus: greater and lesser tubercles, intertubercular sulcus, deltoid tuberosity",
+   "Innervation": "Axillary, suprascapular and subscapular nerves (C5-C7)",
+   "Blood supply": "Suprascapular, circumflex scapular and circumflex humeral arteries",
+   "Action": "Abduct, rotate and stabilise the glenohumeral joint"
+  },
+  "function": "The six scapulohumeral muscles (deltoid, teres major and the four rotator cuff muscles) pass from the scapula and clavicle to the proximal humerus and act only on the glenohumeral joint. The deltoid supplies power for elevation, the rotator cuff steers and compresses the humeral head into the shallow glenoid, and teres major assists latissimus dorsi in extension, adduction and medial rotation. With the scapular rotators (trapezius, serratus anterior) they produce scapulohumeral rhythm, roughly 2 degrees of glenohumeral motion for every 1 degree of scapular rotation during elevation.",
+  "activation": [
+   "Scapular-plane raise ('scaption') to shoulder height with light dumbbells, thumbs up, 3 x 12-15.",
+   "Band external and internal rotation with the elbow at the side on a towel roll, 3 x 15 each, with a slow 3-second return.",
+   "Clinical: watch scapulohumeral rhythm during slow raising and lowering of the arm; a painful arc between about 60 and 120 degrees suggests subacromial pain."
+  ],
+  "pathology": {
+   "injuries": [
+    "Rotator cuff tendinopathy and tears: repetitive overhead loading and age-related degeneration.",
+    "Shoulder dislocation, most often anterior, from a fall or forced abduction-external rotation, which can injure the cuff, labrum and axillary nerve.",
+    "Frozen shoulder and post-injury stiffness causing secondary weakness and altered scapulohumeral rhythm.",
+    "Nerve entrapments: suprascapular nerve at the scapular notches and axillary nerve in the quadrangular space."
+   ],
+   "warningSigns": [
+    "Inability to lift the arm after a fall or dislocation: orthopaedic assessment within 2-3 weeks for a possible cuff tear.",
+    "Visible deformity, or numbness over the outer upper arm after injury: emergency assessment.",
+    "Hot, swollen, painful shoulder with fever: same-day urgent care for possible septic arthritis.",
+    "Left shoulder or arm pain with chest pressure, breathlessness or sweating: call emergency services."
+   ],
+   "prevention": [
+    "Cuff and scapular strengthening (external rotation, rows, Y-T-W raises) 2-3 times weekly, 2-3 x 12-15.",
+    "Maintain posterior shoulder mobility with a cross-body stretch, 3 x 30 seconds daily.",
+    "Graduated overhead loading with planned rest days; follow pitch counts in throwing sports.",
+    "Keep the shoulder moving gently after minor injury (pendulum swings, table slides) to prevent stiffness unless advised otherwise."
+   ]
+  },
+  "related": [
+   "scapula",
+   "humerus",
+   "axillary_nerve",
+   "suprascapular_nerve",
+   "articular_capsule_of_glenohumeral_joint",
+   "trapezius"
+  ]
+ },
+ {
+  "id": "rotator_cuff",
+  "name": "Rotator Cuff",
+  "latin": "Musculi rotatores humeri",
+  "layer": 2,
+  "system": "Muscular System - Rotator Cuff",
+  "region": "Shoulder",
+  "parent": "shoulder_muscles",
+  "sided": true,
+  "aliases": [
+   "SITS muscles",
+   "rotator cuff muscles",
+   "rotator cuff tendons",
+   "cuff",
+   "musculotendinous cuff"
+  ],
+  "facts": {
+   "Origin": "Supraspinous, infraspinous and subscapular fossae; lateral border of the scapula",
+   "Insertion": "Superior, middle and inferior facets of the greater tubercle; lesser tubercle of the humerus",
+   "Innervation": "Suprascapular (C5-C6), axillary (C5-C6) and upper and lower subscapular nerves (C5-C7)",
+   "Blood supply": "Suprascapular, circumflex scapular and circumflex humeral arteries",
+   "Action": "Rotation of the arm and dynamic compression of the humeral head into the glenoid"
+  },
+  "function": "Supraspinatus, infraspinatus, teres minor and subscapularis (SITS) form a musculotendinous cuff whose tendons fuse with the joint capsule over the top, back and front of the humeral head, leaving the inferior capsule unsupported. Their main role is concavity compression: balanced anterior (subscapularis) and posterior (infraspinatus, teres minor) force couples keep the humeral head centred while the deltoid elevates the arm, preventing superior migration. They also rotate the humerus and decelerate the arm during throwing. The rotator interval between supraspinatus and subscapularis is bridged by the coracohumeral and superior glenohumeral ligaments.",
+  "activation": [
+   "Band external rotation at 0 degrees then at 90 degrees of abduction, 3 x 15 with slow eccentrics; cue elbow pinned and shoulder blade set.",
+   "Band internal rotation and belly-press holds for subscapularis, 3 x 15.",
+   "Prone Y-T-W raises with thumbs up, 2-3 x 10, to train the cuff together with the lower trapezius.",
+   "Clinical: empty-can test (supraspinatus), external rotation lag sign (infraspinatus), Hornblower sign (teres minor), lift-off and belly-press tests (subscapularis)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Degenerative cuff tears: common after age 50, usually beginning in the supraspinatus near its insertion and often painless.",
+    "Traumatic tears: fall on an outstretched arm or anterior dislocation, especially after age 40.",
+    "Calcific tendinitis: hydroxyapatite deposits causing acute severe pain, mostly between ages 30 and 60.",
+    "Cuff tear arthropathy: massive chronic tears let the humeral head ride up and wear the joint."
+   ],
+   "warningSigns": [
+    "Sudden loss of the ability to raise or rotate the arm after an injury: orthopaedic assessment within about 2-3 weeks.",
+    "Night pain with progressive weakness not improving after 6-12 weeks of rehabilitation: review and imaging.",
+    "Hot, swollen, painful shoulder with fever: urgent same-day assessment."
+   ],
+   "prevention": [
+    "Cuff strengthening 2-3 times weekly (external and internal rotation, scaption) at 3 x 12-15.",
+    "Scapular control training: rows, push-up plus, lower trapezius raises.",
+    "Manage overhead volume with gradual increases and rest days.",
+    "Stopping smoking: smoking is linked to more cuff tears and poorer healing after repair."
+   ]
+  },
+  "related": [
+   "supraspinatus",
+   "infraspinatus",
+   "teres_minor",
+   "subscapularis",
+   "suprascapular_nerve",
+   "articular_capsule_of_glenohumeral_joint"
+  ]
+ },
+ {
+  "id": "teres_minor",
+  "name": "Teres Minor",
+  "latin": "Musculus teres minor",
+  "layer": 2,
+  "system": "Muscular System - Rotator Cuff",
+  "region": "Posterior Shoulder",
+  "parent": "rotator_cuff",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "rotator cuff",
+   "external rotator",
+   "little round muscle",
+   "teres minor tendon"
+  ],
+  "facts": {
+   "Origin": "Upper two-thirds of the dorsal surface of the lateral border of the scapula",
+   "Insertion": "Inferior facet of the greater tubercle of the humerus; joint capsule",
+   "Innervation": "Axillary nerve, posterior branch (C5-C6)",
+   "Blood supply": "Circumflex scapular and posterior circumflex humeral arteries",
+   "Action": "Lateral rotation of the arm; weak adduction; holds the humeral head in the glenoid"
+  },
+  "function": "A narrow cylindrical cuff muscle lying just below infraspinatus, often partly fused with it, and covered by the posterior deltoid. Unlike the rest of the posterior cuff it is supplied by the axillary nerve. It provides a substantial share of external rotation torque, especially with the arm abducted, and becomes more important when infraspinatus is torn. It forms the upper border of the quadrangular space (axillary nerve, posterior circumflex humeral vessels) and of the triangular space (circumflex scapular vessels).",
+  "activation": [
+   "Side-lying external rotation with a towel under the elbow, 3 x 15, lowering over 3 seconds.",
+   "Band external rotation in the 90-degree abducted 'goalpost' position to bias teres minor, 3 x 12.",
+   "Clinical: Hornblower (Patte) sign, an inability to rotate the arm outward when abducted to 90 degrees, suggests teres minor deficiency."
+  ],
+  "pathology": {
+   "injuries": [
+    "Involvement in massive posterosuperior cuff tears, where its integrity strongly influences function after tendon transfer or reverse shoulder replacement.",
+    "Quadrangular space syndrome: fibrous bands or muscle hypertrophy compress the axillary nerve, causing isolated teres minor wasting and posterior shoulder pain in overhead athletes.",
+    "Strain or tendinopathy from repetitive deceleration in throwing."
+   ],
+   "warningSigns": [
+    "Cold, pale or blue fingers during or after throwing in an overhead athlete: urgent vascular assessment, as posterior circumflex humeral artery aneurysm or thrombosis can send clots to the hand.",
+    "Progressive posterior shoulder wasting or weak external rotation: prompt assessment.",
+    "Numbness over the outer upper arm after a dislocation: urgent assessment for axillary nerve injury."
+   ],
+   "prevention": [
+    "Posterior cuff strengthening 3 x 12-15, 2-3 times weekly.",
+    "Sleeper or cross-body stretch 3 x 30 seconds daily for posterior shoulder tightness.",
+    "Throwing workload limits with gradual progression and rest days."
+   ]
+  },
+  "related": [
+   "axillary_nerve",
+   "scapula",
+   "humerus",
+   "infraspinatus",
+   "posterior_circumflex_humeral_artery",
+   "triceps_brachii_long_head"
+  ]
+ },
+ {
+  "id": "subscapularis",
+  "name": "Subscapularis",
+  "latin": "Musculus subscapularis",
+  "layer": 2,
+  "system": "Muscular System - Rotator Cuff",
+  "region": "Anterior Shoulder",
+  "parent": "rotator_cuff",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "rotator cuff",
+   "internal rotator",
+   "subscap",
+   "subscapularis tendon"
+  ],
+  "facts": {
+   "Origin": "Medial two-thirds of the subscapular fossa of the scapula",
+   "Insertion": "Lesser tubercle of the humerus and anterior joint capsule; fibres over the intertubercular groove",
+   "Innervation": "Upper and lower subscapular nerves (C5-C6, sometimes C7)",
+   "Blood supply": "Subscapular, suprascapular and lateral thoracic arteries",
+   "Action": "Medial rotation and adduction of the arm; anterior stabiliser of the humeral head"
+  },
+  "function": "The largest and strongest rotator cuff muscle, filling the subscapular fossa on the rib-facing surface of the scapula and gliding over serratus anterior. Its upper tendon fibres insert on the lesser tubercle and help form the biceps pulley, while lower fibres attach directly to the humerus and capsule. It is the anterior half of the transverse force couple that balances infraspinatus and teres minor, and with the inferior glenohumeral ligament it resists anterior dislocation, especially at lower degrees of abduction. The subscapular bursa lies between its tendon and the scapular neck.",
+  "activation": [
+   "Band internal rotation at the side with the elbow on a towel roll, 3 x 15, with a slow 3-second return.",
+   "Belly-press holds into a cushion, 5 x 10 seconds, keeping the elbow forward of the trunk.",
+   "Push-up plus or wall slides integrate subscapularis with serratus anterior, 2-3 x 10-12.",
+   "Clinical: lift-off, belly-press and bear-hug tests; increased passive external rotation compared with the other side suggests a tear."
+  ],
+  "pathology": {
+   "injuries": [
+    "Subscapularis tear: forced external rotation or hyperextension, or anterior dislocation after age 40, often with medial dislocation of the long head of biceps tendon.",
+    "Upper-border partial tears associated with biceps pulley lesions and coracoid impingement.",
+    "Tendon failure after shoulder replacement or open stabilisation surgery in which the tendon was detached and repaired."
+   ],
+   "warningSigns": [
+    "After a dislocation in an older adult, persisting inability to lift the hand off the lower back or press into the belly: orthopaedic review within 2-3 weeks.",
+    "Deep front-of-shoulder pain with clicking: sports medicine assessment for a biceps pulley injury.",
+    "Recurrent instability or a feeling the shoulder will slip out: specialist review."
+   ],
+   "prevention": [
+    "Balanced internal and external rotation strengthening 2-3 times weekly.",
+    "Avoid forced end-range external rotation early in rehabilitation after dislocation or surgery.",
+    "Follow surgeon-specific restrictions after shoulder replacement or stabilisation, which often limit external rotation for about 6 weeks."
+   ]
+  },
+  "related": [
+   "superior_subscapular_nerve",
+   "inferior_subscapular_nerve",
+   "scapula",
+   "humerus",
+   "biceps_brachii_long_head"
+  ]
+ },
+ {
+  "id": "teres_major",
+  "name": "Teres Major",
+  "latin": "Musculus teres major",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Shoulder",
+  "parent": "shoulder_muscles",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "lat's little helper",
+   "big round muscle",
+   "teres major tendon"
+  ],
+  "facts": {
+   "Origin": "Dorsal surface of the inferior angle and lower lateral border of the scapula",
+   "Insertion": "Medial lip of the intertubercular sulcus (crest of the lesser tubercle) of the humerus",
+   "Innervation": "Lower subscapular nerve (C5-C7)",
+   "Blood supply": "Circumflex scapular and thoracodorsal arteries",
+   "Action": "Adduction, medial rotation and extension of the arm"
+  },
+  "function": "A thick muscle running from the inferior angle of the scapula to the front of the humerus, where its tendon lies just behind and below the latissimus dorsi tendon, which winds around it. It works with latissimus to pull the raised arm down and back and to rotate it medially, but acts only on the humerus. Its lower border forms the inferior boundary of the quadrangular and triangular spaces and the upper boundary of the triangular interval (radial nerve, profunda brachii artery), and it marks the point where the axillary artery becomes the brachial artery.",
+  "activation": [
+   "Straight-arm cable pulldown 3 x 12-15, elbows soft, pulling the hands down to the thighs.",
+   "Chest-supported or single-arm dumbbell row 3 x 10-12, finishing with the elbow beside the ribs.",
+   "Clinical: palpate the posterior axillary fold during resisted adduction and extension from a raised-arm position."
+  ],
+  "pathology": {
+   "injuries": [
+    "Teres major strain or tendon avulsion: uncommon, mostly in baseball pitchers during late cocking and acceleration, often alongside latissimus injury.",
+    "Myofascial trigger points referring pain to the posterior deltoid and back of the forearm.",
+    "Tightness or contracture limiting overhead reach and external rotation, for example after immobilisation."
+   ],
+   "warningSigns": [
+    "Sudden sharp pain at the back of the armpit during a throw, with bruising: sports medicine assessment.",
+    "Progressive weakness of arm adduction with visible wasting: neurological assessment.",
+    "A cold or discoloured hand with arm pain during exertion: urgent vascular assessment."
+   ],
+   "prevention": [
+    "Gradual throwing workload progressions with rest days.",
+    "Lat and teres stretch (kneel with forearms on a bench and sit the hips back), 3 x 30 seconds.",
+    "Balanced pulling and pressing strength work 2-3 times weekly."
+   ]
+  },
+  "related": [
+   "latissimus_dorsi",
+   "inferior_subscapular_nerve",
+   "scapula",
+   "humerus",
+   "triceps_brachii_long_head",
+   "radial_nerve"
+  ]
+ },
+ {
+  "id": "anterior_arm_compartment",
+  "name": "Anterior Compartment of the Arm",
+  "latin": "Compartimentum brachii anterius",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Arm",
+  "parent": "upper_limb_muscles",
+  "sided": true,
+  "aliases": [
+   "arm flexors",
+   "front of the upper arm",
+   "flexor compartment of the arm"
+  ],
+  "facts": {
+   "Origin": "Coracoid process, supraglenoid tubercle and anterior humerus",
+   "Insertion": "Medial humeral shaft, radial tuberosity, ulnar tuberosity and coronoid process",
+   "Innervation": "Musculocutaneous nerve (C5-C7)",
+   "Blood supply": "Brachial artery and its muscular branches",
+   "Action": "Elbow flexion, forearm supination, shoulder flexion and adduction"
+  },
+  "function": "Coracobrachialis, biceps brachii and brachialis lie in front of the humerus and the medial and lateral intermuscular septa, enclosed by the brachial fascia. All are supplied by the musculocutaneous nerve, which pierces coracobrachialis and runs between biceps and brachialis; the brachial artery and median nerve run along the medial edge of the compartment. Together they flex the elbow (brachialis in every forearm position, biceps mainly when supinated) and supinate the forearm, while coracobrachialis and biceps also act weakly at the shoulder.",
+  "activation": [
+   "Supinated dumbbell curls 3 x 8-12 with a slow 3-second lowering.",
+   "Hammer curls 3 x 10-12 to bias brachialis and brachioradialis.",
+   "Clinical: elbow flexion strength with the forearm supinated (C5-C6 myotome) and the biceps reflex (C5-C6)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Biceps tendon ruptures, proximal long head or distal, from degeneration and eccentric overload.",
+    "Musculocutaneous nerve injury from shoulder dislocation, surgery or compression within coracobrachialis in weightlifters, weakening elbow flexion.",
+    "Myositis ossificans in brachialis after elbow trauma.",
+    "Supracondylar humeral fracture in children threatening the brachial artery and median nerve."
+   ],
+   "warningSigns": [
+    "Sudden pop with a bulge or gap and weak supination: orthopaedic assessment within days.",
+    "Cold, pale hand or absent wrist pulse after an elbow fracture or dislocation: emergency care.",
+    "Numbness over the outer forearm with weak elbow flexion: prompt nerve assessment."
+   ],
+   "prevention": [
+    "Progressive eccentric curl loading 2-3 times weekly.",
+    "Avoid catching falling heavy loads with a bent elbow.",
+    "Increase pulling and curling volume gradually and warm up with light sets."
+   ]
+  },
+  "related": [
+   "biceps_brachii",
+   "brachialis",
+   "coracobrachialis",
+   "musculocutaneous_nerve",
+   "brachial_artery",
+   "humerus"
+  ]
+ },
+ {
+  "id": "coracobrachialis",
+  "name": "Coracobrachialis",
+  "latin": "Musculus coracobrachialis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Arm",
+  "parent": "anterior_arm_compartment",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "coracobrachial muscle",
+   "conjoint tendon"
+  ],
+  "facts": {
+   "Origin": "Tip of the coracoid process, with the short head of biceps (conjoint tendon)",
+   "Insertion": "Middle third of the medial surface of the humeral shaft",
+   "Innervation": "Musculocutaneous nerve (C5-C7)",
+   "Blood supply": "Muscular branches of the brachial artery",
+   "Action": "Flexion and adduction of the arm; resists downward displacement of the humeral head"
+  },
+  "function": "A slender muscle of the upper medial arm that arises with the short head of biceps as the conjoint tendon and inserts halfway down the humerus. The musculocutaneous nerve usually pierces it, a key surgical landmark, and the brachial artery and median nerve run along its medial border. It flexes and adducts the arm and helps hold the humeral head up against the weight of the limb, particularly when carrying loads.",
+  "activation": [
+   "Low-to-high cable fly or front raise with a slight inward path, 3 x 12.",
+   "Dumbbell pullover through a pain-free range, 3 x 10-12.",
+   "Clinical: resisted shoulder flexion with adduction; palpate the muscle just behind the short head of biceps high in the axilla."
+  ],
+  "pathology": {
+   "injuries": [
+    "Musculocutaneous nerve entrapment within coracobrachialis from heavy weight training or prolonged arm positioning, weakening biceps and numbing the lateral forearm.",
+    "Strain or tendinopathy of the conjoint tendon from repetitive flexion-adduction such as bench pressing or throwing.",
+    "Coracoid fracture or coracoid transfer surgery (Latarjet) altering the conjoint tendon origin."
+   ],
+   "warningSigns": [
+    "Numbness over the outer forearm with weak elbow flexion: prompt nerve assessment.",
+    "Front-of-shoulder pain with a pop during a heavy press: sports medicine assessment.",
+    "Arm swelling with bluish discolouration or heaviness, especially after strenuous arm use: urgent assessment for upper limb deep vein thrombosis."
+   ],
+   "prevention": [
+    "Progress pressing and fly volume gradually.",
+    "Avoid sustained extreme arm positions under heavy load.",
+    "Doorway chest and front-of-shoulder stretch, 3 x 30 seconds."
+   ]
+  },
+  "related": [
+   "musculocutaneous_nerve",
+   "scapula",
+   "humerus",
+   "biceps_brachii_short_head",
+   "brachial_artery"
+  ]
+ },
+ {
+  "id": "biceps_brachii_long_head",
+  "name": "Biceps Brachii, Long Head",
+  "latin": "Caput longum musculi bicipitis brachii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Arm",
+  "parent": "biceps_brachii",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "long head of biceps",
+   "LHB",
+   "long head biceps tendon",
+   "LHBT",
+   "outer biceps"
+  ],
+  "facts": {
+   "Origin": "Supraglenoid tubercle and superior glenoid labrum (biceps anchor)",
+   "Insertion": "Radial tuberosity via the common distal tendon",
+   "Innervation": "Musculocutaneous nerve (C5-C6)",
+   "Blood supply": "Muscular branches of the brachial artery; anterior circumflex humeral artery to the tendon in the groove",
+   "Action": "Supination and elbow flexion; may help depress and stabilise the humeral head"
+  },
+  "function": "Its long tendon begins inside the shoulder joint, arches over the humeral head in a synovial sheath and leaves the joint through the intertubercular groove, held there by the biceps pulley (coracohumeral and superior glenohumeral ligaments) and the transverse humeral ligament. The belly forms the lateral (outer) part of the biceps bulge. Because it crosses both shoulder and elbow, it is stretched by shoulder extension combined with elbow extension, as in incline curls. The tendon is a common source of front-of-shoulder pain and is often released or reattached (tenotomy or tenodesis) during shoulder surgery.",
+  "activation": [
+   "Incline dumbbell curl with the shoulders back against a 45-60 degree bench, 3 x 8-12 with a 3-second lowering, loading the long head in a lengthened position.",
+   "Narrow-grip (inside shoulder width) barbell or EZ-bar curl, 3 x 10, to shift emphasis toward the long head.",
+   "Clinical: Speed test (resisted forward flexion with the elbow straight and forearm supinated) and Yergason test for long-head tendinopathy; O'Brien active compression test for a SLAP lesion."
+  ],
+  "pathology": {
+   "injuries": [
+    "Long-head tendinopathy and tenosynovitis in the intertubercular groove, often accompanying rotator cuff disease.",
+    "Proximal rupture: usually degenerative in older adults, producing a 'Popeye' bulge with surprisingly little loss of strength.",
+    "SLAP lesion: detachment of the superior labrum-biceps anchor from traction or a fall, common in throwers.",
+    "Subluxation or dislocation out of the groove with tears of the subscapularis or biceps pulley."
+   ],
+   "warningSigns": [
+    "Sudden pop at the front of the shoulder with bruising down the arm: medical review within 1-2 weeks; most are managed without surgery, but younger manual workers may be offered repair.",
+    "Deep shoulder clicking, catching or a 'dead arm' feeling when throwing: sports medicine assessment.",
+    "Front-of-shoulder pain with fever or a hot, swollen joint: urgent same-day assessment."
+   ],
+   "prevention": [
+    "Rotator cuff and scapular strengthening 2-3 times weekly to reduce tendon overload.",
+    "Avoid sudden increases in overhead or heavy curling volume.",
+    "Throwers: follow pitch counts and use a graded interval throwing programme after layoffs."
+   ]
+  },
+  "related": [
+   "glenoid_labrum",
+   "transverse_humeral_ligament",
+   "scapula",
+   "humerus",
+   "musculocutaneous_nerve",
+   "biceps_brachii_short_head"
+  ]
+ },
+ {
+  "id": "biceps_brachii_short_head",
+  "name": "Biceps Brachii, Short Head",
+  "latin": "Caput breve musculi bicipitis brachii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Arm",
+  "parent": "biceps_brachii",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "short head of biceps",
+   "inner biceps",
+   "SHB"
+  ],
+  "facts": {
+   "Origin": "Tip of the coracoid process, via the conjoint tendon with coracobrachialis",
+   "Insertion": "Distal part of the radial tuberosity footprint; most of the bicipital aponeurosis",
+   "Innervation": "Musculocutaneous nerve (C5-C6)",
+   "Blood supply": "Muscular branches of the brachial artery",
+   "Action": "Elbow flexion and supination; assists shoulder flexion and adduction"
+  },
+  "function": "Forms the medial (inner) part of the biceps belly, arising outside the joint from the coracoid process alongside coracobrachialis. Its fibres insert more distally on the radial tuberosity than the long head, giving it the better lever for elbow flexion, whereas the long head has the better lever for supination; much of the bicipital aponeurosis arises from short-head fibres. It is rarely torn at its origin, and its conjoint tendon is moved with the coracoid tip in the Latarjet shoulder stabilisation, where it acts as a sling in front of the joint.",
+  "activation": [
+   "Wide-grip barbell or EZ-bar curl, 3 x 8-12, which shifts emphasis toward the short head.",
+   "Preacher curl with the arm in front of the body, 3 x 10, controlling the bottom range without bouncing.",
+   "Clinical: resisted elbow flexion with the forearm supinated; palpate the inner belly up to the coracoid origin."
+  ],
+  "pathology": {
+   "injuries": [
+    "Musculotendinous strain from eccentric overload, sometimes alongside a distal biceps injury.",
+    "Rare proximal ruptures from violent forced abduction-extension of the arm or direct trauma.",
+    "Coracoid process fracture or coracoid transfer surgery altering its origin."
+   ],
+   "warningSigns": [
+    "Sudden pain with a bulge or dent in the inner arm after a forceful pull: orthopaedic assessment within days.",
+    "Bruising with weak elbow flexion and supination: prompt review to exclude a distal tendon tear."
+   ],
+   "prevention": [
+    "Progressive eccentric curls 2-3 times weekly.",
+    "Warm up before explosive pulling or catching tasks."
+   ]
+  },
+  "related": [
+   "coracobrachialis",
+   "scapula",
+   "radius",
+   "musculocutaneous_nerve",
+   "biceps_brachii_long_head",
+   "bicipital_aponeurosis"
+  ]
+ },
+ {
+  "id": "bicipital_aponeurosis",
+  "name": "Bicipital Aponeurosis",
+  "latin": "Aponeurosis musculi bicipitis brachii",
+  "layer": 2,
+  "system": "Muscular System - Aponeurosis",
+  "region": "Cubital Fossa",
+  "parent": "biceps_brachii",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "lacertus fibrosus",
+   "lacertus",
+   "Pirogoff aponeurosis",
+   "grace a Dieu fascia"
+  ],
+  "facts": {
+   "Attachments": "Medial side of the distal biceps tendon (mainly short-head fibres) to the antebrachial fascia over the flexor-pronator mass and ulna",
+   "Function": "Tenses the forearm fascia, stabilises the distal biceps tendon and shields the brachial artery and median nerve",
+   "Clinical test": "Tenderness over the aponeurosis with weak FPL, index FDS and FCR suggests lacertus syndrome"
+  },
+  "function": "A triangular sheet that leaves the medial side of the distal biceps tendon and runs obliquely downward and medially across the cubital fossa to blend with the deep fascia of the forearm. It roofs over the brachial artery and median nerve and separates them from the median cubital vein, which lies superficial to it; this protective role in the era of bloodletting earned it the name 'grace a Dieu' fascia. It pulls the forearm fascia taut, helps spread biceps force onto the ulnar side of the forearm, and when intact limits retraction of a ruptured distal biceps tendon.",
+  "activation": [
+   "Loaded with all biceps work: slow supinated curls, 3 x 10-12.",
+   "Palpation: with the elbow flexed and supinated against resistance, feel its sharp medial edge running from the biceps tendon toward the inner forearm.",
+   "Clinical: in suspected lacertus syndrome, test flexor pollicis longus, index finger superficial flexion and flexor carpi radialis strength and press over the aponeurosis."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lacertus syndrome: median nerve compression under a thickened aponeurosis with repetitive forceful gripping and pronation, causing forearm aching and weak pinch.",
+    "Disruption in complete distal biceps rupture, allowing the tendon to retract further into the arm.",
+    "Laceration at the front of the elbow, often with injury to the brachial artery or median nerve."
+   ],
+   "warningSigns": [
+    "Deep cut at the front of the elbow: emergency care because of the underlying brachial artery and median nerve.",
+    "Progressive weakness of thumb and index finger pinch: prompt nerve assessment.",
+    "Sudden pop with a gap at the elbow crease: orthopaedic review within days."
+   ],
+   "prevention": [
+    "Vary grip and take regular breaks during repetitive forceful gripping.",
+    "Load curls and rotational tasks gradually.",
+    "Forearm flexor stretches, 3 x 30 seconds, after gripping-intensive work."
+   ]
+  },
+  "related": [
+   "distal_biceps_tendon",
+   "biceps_brachii_short_head",
+   "median_nerve",
+   "brachial_artery",
+   "antebrachial_fascia",
+   "median_cubital_vein"
+  ]
+ },
+ {
+  "id": "posterior_arm_compartment",
+  "name": "Posterior Compartment of the Arm",
+  "latin": "Compartimentum brachii posterius",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Arm",
+  "parent": "upper_limb_muscles",
+  "sided": true,
+  "aliases": [
+   "arm extensors",
+   "back of the upper arm",
+   "extensor compartment of the arm"
+  ],
+  "facts": {
+   "Origin": "Infraglenoid tubercle; posterior humerus above and below the radial groove",
+   "Insertion": "Olecranon; posterior elbow capsule (articularis cubiti)",
+   "Innervation": "Radial nerve (C6-C8)",
+   "Blood supply": "Profunda brachii artery; superior ulnar collateral artery",
+   "Action": "Elbow extension; the long head also extends and adducts the shoulder"
+  },
+  "function": "The posterior compartment contains triceps brachii, with its long, lateral and medial heads, and the small articularis cubiti, which tenses the posterior elbow capsule. The radial nerve and profunda brachii artery spiral through it in the radial groove between the lateral and medial heads before piercing the lateral intermuscular septum. It is the arm's only elbow-extending compartment, essential for pushing, throwing, using crutches and rising from a chair.",
+  "activation": [
+   "Close-grip push-ups or bench press, 3 x 8-12, elbows tucked about 45 degrees.",
+   "Overhead dumbbell extension, 3 x 10-12, for the long head.",
+   "Clinical: resisted elbow extension (C7 myotome) and the triceps reflex (C7)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Distal triceps tendon rupture from eccentric load or a fall on an outstretched hand.",
+    "Radial nerve injury in the spiral groove with humeral shaft fracture or prolonged compression ('Saturday night palsy'), which usually spares triceps.",
+    "Olecranon bursitis and triceps tendinopathy from pressure or repetitive extension."
+   ],
+   "warningSigns": [
+    "Unable to straighten the elbow against gravity after injury: prompt surgical review.",
+    "Wrist drop after a humeral fracture or prolonged arm compression: urgent assessment.",
+    "Hot, red, swollen elbow tip with fever: urgent care for septic bursitis."
+   ],
+   "prevention": [
+    "Controlled eccentrics and gradual pressing progressions.",
+    "Overhead triceps stretch, 3 x 30 seconds, after training.",
+    "Elbow padding for work or sport involving repeated elbow contact."
+   ]
+  },
+  "related": [
+   "triceps_brachii",
+   "articularis_cubiti",
+   "radial_nerve",
+   "humerus",
+   "ulna",
+   "deep_brachial_artery"
+  ]
+ },
+ {
+  "id": "triceps_brachii_long_head",
+  "name": "Triceps Brachii, Long Head",
+  "latin": "Caput longum musculi tricipitis brachii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Arm",
+  "parent": "triceps_brachii",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "long head of triceps",
+   "inner triceps",
+   "triceps long head"
+  ],
+  "facts": {
+   "Origin": "Infraglenoid tubercle of the scapula, blending with the inferior joint capsule",
+   "Insertion": "Olecranon via the common triceps tendon",
+   "Innervation": "Radial nerve (C6-C8); occasionally a branch of the axillary nerve",
+   "Blood supply": "Profunda brachii artery; posterior circumflex humeral artery",
+   "Action": "Elbow extension; extension and adduction of the shoulder"
+  },
+  "function": "The only head that crosses the shoulder, forming the medial bulk of the back of the arm. It descends between teres minor and teres major, separating the quadrangular space laterally from the triangular space medially, and bounds the triangular interval below teres major. Because it spans two joints, it is stretched with the arm overhead and generates most force with the shoulder flexed. It also supports the inferior shoulder capsule and helps resist downward displacement of the humeral head when carrying loads.",
+  "activation": [
+   "Overhead dumbbell or cable extension, elbows pointing forward, 3 x 10-12 through a full stretch.",
+   "Lying triceps extension (skull crusher) with the upper arms angled slightly back, 3 x 8-12.",
+   "Clinical: resisted elbow extension with the shoulder flexed to 90 degrees; palpate the infraglenoid tubercle for proximal tendinopathy."
+  ],
+  "pathology": {
+   "injuries": [
+    "Proximal long-head tendinopathy or avulsion at the infraglenoid tubercle in throwers and cricket bowlers from repeated deceleration.",
+    "Quadrangular space syndrome, in which the long head forms the medial wall around the compressed axillary nerve.",
+    "Muscle strain during explosive pressing or throwing."
+   ],
+   "warningSigns": [
+    "Sharp posterior shoulder pain during a throw with weakness: sports medicine assessment.",
+    "Numbness over the outer upper arm with deltoid weakness: prompt nerve assessment.",
+    "Cold or discoloured fingers in an overhead athlete: urgent vascular assessment."
+   ],
+   "prevention": [
+    "Eccentric overhead extension progressions 2-3 times weekly.",
+    "Overhead triceps stretch, 3 x 30 seconds, after training.",
+    "Throwing workload management with a graded return after layoffs."
+   ]
+  },
+  "related": [
+   "radial_nerve",
+   "scapula",
+   "teres_minor",
+   "teres_major",
+   "axillary_nerve",
+   "triceps_tendon"
+  ]
+ },
+ {
+  "id": "triceps_brachii_lateral_head",
+  "name": "Triceps Brachii, Lateral Head",
+  "latin": "Caput laterale musculi tricipitis brachii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Arm",
+  "parent": "triceps_brachii",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "lateral head of triceps",
+   "outer triceps",
+   "horseshoe"
+  ],
+  "facts": {
+   "Origin": "Posterior humerus above and lateral to the radial groove; lateral intermuscular septum",
+   "Insertion": "Olecranon via the common triceps tendon",
+   "Innervation": "Radial nerve (C6-C8)",
+   "Blood supply": "Profunda brachii artery; posterior circumflex humeral artery proximally",
+   "Action": "Elbow extension, recruited strongly for high-force efforts"
+  },
+  "function": "Forms the prominent lateral 'horseshoe' contour of the back of the arm, arising from a narrow ridge on the upper posterior humerus above the radial groove. It covers the radial nerve and profunda brachii artery as they spiral through the groove between it and the medial head. It is a high-force extensor, recruited mainly when loads are heavy or movements fast, while the medial head carries most low-load work.",
+  "activation": [
+   "Cable pushdown with a straight bar or rope, upper arms fixed at the sides, 3 x 10-15.",
+   "Close-grip bench press, 3 x 6-10, for heavy lateral-head loading.",
+   "Palpation: resisted elbow extension with the arm at the side makes the lateral head stand out on the outer back of the arm."
+  ],
+  "pathology": {
+   "injuries": [
+    "Radial nerve compression by a fibrous arch of the lateral head after strenuous exercise, causing wrist drop.",
+    "Spiral fracture of the distal third of the humeral shaft (Holstein-Lewis) injuring the radial nerve beneath the muscle.",
+    "Muscle strain or contusion from direct blows."
+   ],
+   "warningSigns": [
+    "Sudden wrist drop after heavy arm exercise or an arm fracture: urgent assessment.",
+    "Inability to straighten the elbow after a fall: prompt surgical review."
+   ],
+   "prevention": [
+    "Progress triceps volume and intensity gradually.",
+    "Avoid prolonged pressure on the back of the arm, such as sleeping with the arm over a chair back."
+   ]
+  },
+  "related": [
+   "radial_nerve",
+   "humerus",
+   "deep_brachial_artery",
+   "lateral_intermuscular_septum_of_arm",
+   "triceps_tendon"
+  ]
+ },
+ {
+  "id": "triceps_brachii_medial_head",
+  "name": "Triceps Brachii, Medial Head",
+  "latin": "Caput mediale musculi tricipitis brachii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Arm",
+  "parent": "triceps_brachii",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "medial head of triceps",
+   "deep head of triceps",
+   "triceps medial head"
+  ],
+  "facts": {
+   "Origin": "Posterior humerus below and medial to the radial groove; medial and lateral intermuscular septa",
+   "Insertion": "Deep surface of the common tendon to the olecranon; posterior elbow capsule",
+   "Innervation": "Radial nerve (C6-C8), including its ulnar collateral branch",
+   "Blood supply": "Profunda brachii, middle collateral and superior ulnar collateral arteries",
+   "Action": "Elbow extension at all loads; the workhorse extensor"
+  },
+  "function": "The deepest head, lying on the posterior humerus beneath the long and lateral heads and reaching the surface only just above the elbow on either side of the tendon. It is active in almost all elbow extension, including slow and low-load movements, while the other heads are recruited as force demands rise. Deep fibres continue as articularis cubiti to lift the posterior capsule clear of the joint during extension. Its supply includes the ulnar collateral branch of the radial nerve, which travels with the ulnar nerve down the medial arm.",
+  "activation": [
+   "Reverse-grip (supinated) cable pushdown, 3 x 12-15, a classic medial-head bias.",
+   "Bench dips with a controlled 2-3 second descent, 3 x 10, stopping before the front of the shoulder is strained.",
+   "Clinical: palpate just above the medial epicondyle during resisted extension and watch for the head snapping over the epicondyle in deep flexion."
+  ],
+  "pathology": {
+   "injuries": [
+    "Snapping triceps: the medial head subluxes over the medial epicondyle in flexion, often together with ulnar nerve snapping.",
+    "Partial deep tears contributing to distal triceps tendon injuries.",
+    "Injury in humeral shaft fractures and posterior surgical approaches to the humerus."
+   ],
+   "warningSigns": [
+    "Painful snapping at the inner elbow with tingling into the ring and little fingers: assessment for ulnar nerve subluxation.",
+    "Weak elbow extension after a fall or heavy press: prompt review."
+   ],
+   "prevention": [
+    "Progress dips and pressing volume gradually.",
+    "Avoid repetitive forced deep flexion under load if snapping is present."
+   ]
+  },
+  "related": [
+   "radial_nerve",
+   "humerus",
+   "ulnar_nerve",
+   "articularis_cubiti",
+   "medial_intermuscular_septum_of_arm"
+  ]
+ },
+ {
+  "id": "triceps_tendon",
+  "name": "Triceps Tendon",
+  "latin": "Tendo musculi tricipitis brachii",
+  "layer": 2,
+  "system": "Muscular System - Tendon",
+  "region": "Posterior Elbow",
+  "parent": "triceps_brachii",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "distal triceps tendon",
+   "triceps insertion",
+   "torn triceps"
+  ],
+  "facts": {
+   "Attachments": "Common tendon of the three heads to the posterior olecranon; lateral expansion over anconeus into the antebrachial fascia",
+   "Function": "Transmits triceps force for elbow extension",
+   "Clinical test": "Modified Thompson squeeze test; extension against gravity; palpation for a gap above the olecranon"
+  },
+  "function": "The flat common tendon forms in the distal half of the arm, receiving the long and lateral heads superficially and the medial head on its deep surface, and inserts on the upper posterior surface of the olecranon, separated from the bone near its attachment by a small subtendinous bursa. A lateral expansion blends with anconeus and the forearm fascia, which can preserve some extension after partial tears. It carries heavy loads in pushing, throwing and landing on outstretched hands.",
+  "activation": [
+   "Isometric elbow extension against a fixed strap at 90 degrees, 5 x 30-45 seconds, for early tendon rehab.",
+   "Heavy slow resistance pushdowns or lying extensions with 3-4 second lifting and lowering phases, progressing from 3 x 15 to 3 x 8 over 8-12 weeks.",
+   "Clinical: with the patient prone and the arm hanging over the table edge, squeezing the triceps belly should passively extend the elbow (modified Thompson test)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Distal triceps rupture, one of the least common major tendon ruptures, from a fall on an outstretched hand or heavy eccentric pressing; anabolic steroids, steroid injections and chronic kidney disease raise risk.",
+    "Insertional tendinopathy with bony spurs from repetitive extension or throwing.",
+    "Olecranon stress injury and posterior impingement in throwers."
+   ],
+   "warningSigns": [
+    "Unable to straighten the elbow against gravity, or a gap above the elbow tip after a fall: prompt surgical review, ideally within 2-3 weeks.",
+    "Hot, red swelling over the elbow tip with fever: urgent care for septic bursitis."
+   ],
+   "prevention": [
+    "Use controlled eccentrics and avoid bouncing heavy bench-press repetitions.",
+    "Avoid anabolic steroids and be cautious about repeated steroid injections near the tendon.",
+    "Progress dips and pressing volume gradually."
+   ]
+  },
+  "related": [
+   "triceps_brachii_medial_head",
+   "ulna",
+   "subcutaneous_olecranon_bursa",
+   "anconeus",
+   "radial_nerve"
+  ]
+ },
+ {
+  "id": "articularis_cubiti",
+  "name": "Articularis Cubiti",
+  "latin": "Musculus articularis cubiti",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Elbow",
+  "parent": "posterior_arm_compartment",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "subanconeus",
+   "subanconeus muscle",
+   "articular muscle of the elbow"
+  ],
+  "facts": {
+   "Origin": "Distal posterior humerus, from the deep surface of the medial head of triceps",
+   "Insertion": "Posterior elbow joint capsule above the olecranon fossa",
+   "Innervation": "Radial nerve, branch to the medial head of triceps (C7-C8)",
+   "Blood supply": "Middle collateral artery",
+   "Action": "Pulls the posterior capsule upward during elbow extension"
+  },
+  "function": "A small slip of deep fibres from the distal medial head of triceps that attaches to the posterior capsule of the elbow. As the elbow straightens it draws the capsule and its synovial folds upward so they are not pinched between the olecranon and the olecranon fossa. It is the elbow's counterpart of articularis genus at the knee.",
+  "activation": [
+   "Works automatically with triceps: any full elbow extension, such as cable pushdowns 3 x 12-15, engages it.",
+   "Ultrasound shows it as a thin slip deep to triceps just above the olecranon fossa."
+  ],
+  "pathology": {
+   "injuries": [
+    "Posterior elbow impingement of the capsule or synovial folds, which this muscle normally helps prevent.",
+    "Disruption during posterior surgical approaches to the elbow or elbow arthroscopy."
+   ],
+   "warningSigns": [
+    "Persistent posterior elbow pain or catching at full extension: sports medicine or orthopaedic assessment.",
+    "Elbow locking that does not settle: prompt assessment for loose bodies."
+   ],
+   "prevention": [
+    "Load throwing and pressing gradually through a full, controlled range.",
+    "Gentle full-range elbow motion after injury to limit capsular adhesions."
+   ]
+  },
+  "related": [
+   "triceps_brachii_medial_head",
+   "articular_capsule_of_elbow_joint",
+   "humerus",
+   "radial_nerve"
+  ]
+ },
+ {
+  "id": "anterior_forearm_compartment",
+  "name": "Anterior Compartment of the Forearm",
+  "latin": "Compartimentum antebrachii anterius",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Forearm",
+  "parent": "upper_limb_muscles",
+  "sided": true,
+  "aliases": [
+   "flexor compartment of the forearm",
+   "volar compartment",
+   "flexor-pronator group",
+   "front of the forearm"
+  ],
+  "facts": {
+   "Origin": "Medial epicondyle (common flexor tendon), coronoid process, anterior radius and ulna, interosseous membrane",
+   "Insertion": "Radius, pisiform and hamate, bases of metacarpals 2, 3 and 5, middle and distal phalanges",
+   "Innervation": "Median nerve and its anterior interosseous branch (C6-T1); ulnar nerve to FCU and the medial half of FDP (C7-T1)",
+   "Blood supply": "Ulnar, radial and anterior interosseous arteries with their recurrent branches",
+   "Action": "Pronation of the forearm; flexion of the wrist, fingers and thumb"
+  },
+  "function": "Eight muscles arranged in three layers fill the front of the forearm: a superficial layer (pronator teres, flexor carpi radialis, palmaris longus, flexor carpi ulnaris), an intermediate layer (flexor digitorum superficialis) and a deep layer on the bones and interosseous membrane (flexor digitorum profundus, flexor pollicis longus, pronator quadratus). The compartment is bounded by the antebrachial fascia, radius, ulna and interosseous membrane; the median nerve runs between the superficial and deep finger flexors, the ulnar nerve and artery beneath flexor carpi ulnaris, and the radial artery under the edge of brachioradialis. Together the muscles pronate the forearm, flex the wrist and digits for grip, and dynamically protect the medial elbow against valgus load. Most are supplied by the median nerve; only flexor carpi ulnaris and the ulnar half of flexor digitorum profundus receive the ulnar nerve.",
+  "activation": [
+   "Wrist curl, forearm supported on a bench, palm up: lower into full extension over 3 seconds and curl to full flexion, 3 x 15, 2-3 times weekly.",
+   "Grip training: farmer's carry 3 x 30-40 m or dead hang 3 x 20-40 seconds, shoulders set and grip firm.",
+   "Pronation with a hammer held near the end of the handle, elbow bent to 90 degrees at the side, 3 x 12-15 slow rotations.",
+   "Clinical: resisted wrist flexion (C7), finger flexion (C8) and pronation, plus isolated FDS and FDP tests for each finger."
+  ],
+  "pathology": {
+   "injuries": [
+    "Acute compartment syndrome: swelling within the rigid flexor compartment after distal radius or supracondylar fractures, crush injury, burns or tight casts; the deep muscles nearest the bone suffer first.",
+    "Volkmann ischaemic contracture: the end result of untreated compartment ischaemia, with the wrist and fingers drawn into flexion.",
+    "Medial epicondylalgia (golfer's elbow) and flexor-pronator strains from repetitive gripping, wrist flexion and throwing.",
+    "Flexor tendon lacerations at the wrist ('spaghetti wrist'), frequently with median or ulnar nerve and artery injury."
+   ],
+   "warningSigns": [
+    "Escalating forearm pain out of proportion to the injury, a tense compartment and pain on passive finger extension: emergency care, as fasciotomy is usually needed within hours.",
+    "A deep cut on the front of the wrist or forearm with numb fingers or inability to bend a finger: same-day hand surgery assessment.",
+    "Numbness of the thumb, index and middle fingers with weak pinch, or of the ring and little fingers with clumsiness: prompt nerve assessment."
+   ],
+   "prevention": [
+    "After a forearm or elbow fracture, keep the limb elevated, move the fingers and report a cast that feels too tight or increasing pain promptly.",
+    "Progressive wrist-flexor and pronator loading 2-3 times weekly, from 3 x 15 towards 3 x 8 heavier repetitions over 6-12 weeks.",
+    "Wrist flexor stretch with the elbow straight and palm up, 3 x 30 seconds after gripping-intensive work.",
+    "Ergonomics: thicker tool handles, neutral wrist posture and breaks from sustained gripping every 30-60 minutes."
+   ]
+  },
+  "related": [
+   "forearm_flexors",
+   "deep_forearm_flexors",
+   "median_nerve",
+   "ulnar_nerve",
+   "ulnar_artery",
+   "antebrachial_fascia"
+  ]
+ },
+ {
+  "id": "pronator_teres",
+  "name": "Pronator Teres",
+  "latin": "Musculus pronator teres",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Forearm",
+  "parent": "forearm_flexors",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "PT",
+   "round pronator",
+   "pronator",
+   "pronator teres muscle"
+  ],
+  "facts": {
+   "Origin": "Humeral head: medial epicondyle (common flexor tendon) and medial supracondylar ridge; ulnar head: medial side of the coronoid process",
+   "Insertion": "Pronator tuberosity at the middle of the lateral surface of the radius",
+   "Innervation": "Median nerve (C6-C7)",
+   "Blood supply": "Anterior ulnar recurrent artery; muscular branches of the brachial, radial and ulnar arteries",
+   "Action": "Pronation of the forearm; weak elbow flexion"
+  },
+  "function": "The most lateral of the superficial flexors, running obliquely from the medial epicondyle and coronoid process to the point of maximal convexity of the radius, where its pull gives the best leverage for rotation. It forms the medial border of the cubital fossa. The median nerve usually passes between its humeral and ulnar heads and the ulnar artery passes deep to the ulnar head, making the muscle a classic entrapment site. It joins pronator quadratus as the more powerful pronator during fast or resisted pronation and when the elbow is extended, and it contributes to dynamic valgus stability of the elbow.",
+  "activation": [
+   "Hammer pronation: elbow at 90 degrees at the side, hold a hammer near the end of the handle and rotate palm down slowly, 3 x 12-15.",
+   "Band-resisted pronation with the elbow straight to bias pronator teres over pronator quadratus, 3 x 15.",
+   "Clinical: resisted pronation with the elbow extended; pain or median nerve symptoms on sustained resisted pronation suggest pronator syndrome."
+  ],
+  "pathology": {
+   "injuries": [
+    "Pronator syndrome: median nerve compression between the two heads or under the FDS arch, causing proximal forearm aching and tingling in the thumb, index and middle fingers that, unlike carpal tunnel syndrome, includes the palm.",
+    "Flexor-pronator strain or tear in throwers and golfers from high valgus and pronation loads.",
+    "Medial epicondylalgia: tendinopathy of the common flexor origin, in which pronator teres and flexor carpi radialis are most involved."
+   ],
+   "warningSigns": [
+    "Numbness in the palm and the thumb, index and middle fingers with forearm aching that persists for weeks: assessment for median nerve compression.",
+    "Sudden medial elbow pain with a pop during a throw: stop and seek sports-medicine assessment for a flexor-pronator or ulnar collateral ligament tear.",
+    "Weakness bending the tips of the thumb and index finger (unable to make an 'OK' sign): prompt neurological assessment."
+   ],
+   "prevention": [
+    "Progressive pronation and wrist-flexor strengthening 2-3 times weekly, 3 x 12-15.",
+    "Vary grip and forearm rotation during repetitive tasks such as screwdriving; use powered tools for high-volume work.",
+    "Throwers: follow pitch counts and include flexor-pronator strengthening in programmes such as the Thrower's Ten."
+   ]
+  },
+  "related": [
+   "median_nerve",
+   "humerus",
+   "ulna",
+   "radius",
+   "pronator_quadratus",
+   "common_flexor_tendon"
+  ]
+ },
+ {
+  "id": "flexor_carpi_radialis",
+  "name": "Flexor Carpi Radialis",
+  "latin": "Musculus flexor carpi radialis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Forearm",
+  "parent": "forearm_flexors",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "FCR",
+   "radial wrist flexor",
+   "flexor carpi radialis tendon"
+  ],
+  "facts": {
+   "Origin": "Medial epicondyle via the common flexor tendon; antebrachial fascia",
+   "Insertion": "Palmar bases of the second and third metacarpals",
+   "Innervation": "Median nerve (C6-C7)",
+   "Blood supply": "Radial artery and anterior ulnar recurrent artery",
+   "Action": "Wrist flexion and radial deviation; weak pronation and elbow flexion"
+  },
+  "function": "A superficial flexor whose belly runs obliquely down the front of the forearm into a long tendon that passes through its own fibro-osseous canal in the flexor retinaculum, grooved by the trapezium and separate from the carpal tunnel proper, before inserting mainly on the base of the second metacarpal. At the wrist its tendon is the landmark for the radial pulse, which lies just lateral to it, and for the median nerve, which lies just medial and deep to it beside palmaris longus. It flexes and radially deviates the wrist, balances the ulnar pull of flexor carpi ulnaris and steadies the wrist during grip. The plane along its tendon sheath is the standard surgical approach for plating distal radius fractures.",
+  "activation": [
+   "Radial-deviation wrist curl: forearm on a bench, palm up, curl the hand up and toward the thumb side, lowering over 3 seconds, 3 x 15.",
+   "Hammer radial deviation: forearm resting thumb-up, lift the hammer head toward the ceiling by tilting the wrist, 3 x 15.",
+   "Clinical: resisted wrist flexion toward the thumb side makes the tendon stand out lateral to palmaris longus; feel the radial pulse just lateral to it."
+  ],
+  "pathology": {
+   "injuries": [
+    "FCR tendinopathy and tenosynovitis in its trapezial groove, often associated with scaphotrapeziotrapezoid (STT) arthritis or repetitive wrist flexion.",
+    "Involvement in medial epicondylalgia at the common flexor origin.",
+    "Laceration at the wrist crease, often together with the radial artery or median nerve.",
+    "Rare attritional rupture over arthritic osteophytes or after steroid injections."
+   ],
+   "warningSigns": [
+    "A deep cut at the front of the wrist with brisk bleeding or numb fingers: emergency care.",
+    "Painful swelling at the base of the thumb with fever or spreading redness: same-day assessment for tendon sheath infection.",
+    "Pain on the radial palm side of the wrist with gripping that persists beyond 4-6 weeks: clinical assessment and possible imaging."
+   ],
+   "prevention": [
+    "Gradual wrist-flexor loading: isometrics, then 3 x 15 slow curls 3 times weekly.",
+    "Neutral wrist posture during typing and lifting; avoid prolonged loaded wrist flexion.",
+    "Wrist flexor stretch, 3 x 30 seconds, after intensive gripping or racquet sports."
+   ]
+  },
+  "related": [
+   "median_nerve",
+   "radial_artery",
+   "humerus",
+   "metacarpal_2",
+   "trapezium",
+   "common_flexor_tendon"
+  ]
+ },
+ {
+  "id": "palmaris_longus",
+  "name": "Palmaris Longus",
+  "latin": "Musculus palmaris longus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Forearm",
+  "parent": "forearm_flexors",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "PL",
+   "palmaris",
+   "palmaris longus tendon",
+   "Tommy John graft tendon"
+  ],
+  "facts": {
+   "Origin": "Medial epicondyle via the common flexor tendon",
+   "Insertion": "Distal half of the flexor retinaculum and apex of the palmar aponeurosis",
+   "Innervation": "Median nerve (C7-C8)",
+   "Blood supply": "Muscular branches of the ulnar artery",
+   "Action": "Weak wrist flexion; tenses the palmar aponeurosis"
+  },
+  "function": "A small, short-bellied superficial flexor with a long, thin tendon that passes superficial to the flexor retinaculum and fans out as the palmar aponeurosis. It is absent on one or both sides in roughly 1 in 7 people, with wide variation between populations, and its absence causes no noticeable loss of function. Because the median nerve lies just deep to its tendon at the wrist, it is a key surface landmark. Its role is minor (weak wrist flexion and tightening of the palmar skin and fascia for grip), which is why its tendon is the most common donor graft for ulnar collateral ligament (Tommy John) and other tendon reconstructions.",
+  "activation": [
+   "Schaeffer test: touch the tips of the thumb and little finger together and flex the wrist slightly; if present, the tendon stands out in the middle of the wrist.",
+   "Trained with the wrist flexors: wrist curls 3 x 15 and soft-ball grip squeezes 3 x 20.",
+   "Clinical: confirm the tendon is present before planning a graft harvest."
+  ],
+  "pathology": {
+   "injuries": [
+    "Wrist lacerations: its superficial position means it is often cut first, with the median nerve just beneath.",
+    "Accessory or reversed palmaris longus variants compressing the median or ulnar nerve at the wrist.",
+    "Donor-site discomfort after graft harvest, usually minor and short-lived.",
+    "Contribution to medial epicondylalgia at the common flexor origin."
+   ],
+   "warningSigns": [
+    "Any cut at the front of the wrist with numbness of the thumb, index or middle finger: same-day hand surgery assessment.",
+    "A soft forearm swelling with tingling into the hand during gripping: assessment for an anomalous muscle compressing a nerve."
+   ],
+   "prevention": [
+    "Cut-resistant gloves for kitchen, glass and industrial blade work.",
+    "General wrist-flexor conditioning, 3 x 15 wrist curls 2-3 times weekly.",
+    "Gradual return to gripping after graft harvest, following the surgeon's plan (typically 2-6 weeks)."
+   ]
+  },
+  "related": [
+   "palmar_aponeurosis",
+   "flexor_retinaculum_of_wrist",
+   "median_nerve",
+   "humerus",
+   "ulnar_collateral_ligament",
+   "common_flexor_tendon"
+  ]
+ },
+ {
+  "id": "flexor_carpi_ulnaris",
+  "name": "Flexor Carpi Ulnaris",
+  "latin": "Musculus flexor carpi ulnaris",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Forearm",
+  "parent": "forearm_flexors",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "FCU",
+   "ulnar wrist flexor",
+   "flexor carpi ulnaris tendon"
+  ],
+  "facts": {
+   "Origin": "Humeral head: medial epicondyle (common flexor tendon); ulnar head: medial olecranon and proximal two-thirds of the posterior border of the ulna",
+   "Insertion": "Pisiform, and via the pisohamate and pisometacarpal ligaments the hook of hamate and base of the fifth metacarpal",
+   "Innervation": "Ulnar nerve (C7-T1)",
+   "Blood supply": "Posterior ulnar recurrent and ulnar arteries",
+   "Action": "Wrist flexion and ulnar deviation; stabilises the pisiform"
+  },
+  "function": "The most medial superficial flexor and the strongest wrist flexor; the pisiform develops as a sesamoid bone within its tendon. Its two heads are joined by a fibrous arch (Osborne ligament or humeroulnar arcade) under which the ulnar nerve enters the forearm, then runs beneath the muscle with the ulnar artery to the wrist, where the tendon is the landmark for both. It flexes and ulnarly deviates the wrist, combines with extensor carpi ulnaris for pure ulnar deviation, and fixes the pisiform as an anchor for abductor digiti minimi. It is the only superficial flexor supplied by the ulnar nerve and, lying directly over the ulnar collateral ligament, the most important dynamic valgus stabiliser of the elbow.",
+  "activation": [
+   "Ulnar-deviation wrist curl: forearm on the thigh, palm up, curl toward the little-finger side, 3 x 15 with 3-second lowering.",
+   "Hammer ulnar deviation: arm by the side holding a hammer by the handle with the head behind, lift the head backward by tilting the wrist, 3 x 15.",
+   "Clinical: resisted flexion with ulnar deviation lets you palpate the tendon just above the pisiform; weakness with little-finger numbness points to ulnar nerve compression at the elbow."
+  ],
+  "pathology": {
+   "injuries": [
+    "Cubital tunnel syndrome: ulnar nerve compression beneath the FCU arch, worsened by sustained elbow flexion, causing ring and little finger tingling and hand weakness.",
+    "FCU tendinopathy or calcific tendinitis near the pisiform from repetitive wrist flexion and ulnar deviation, as in racquet sports and golf.",
+    "Flexor-pronator strain in throwers, often accompanying ulnar collateral ligament injury.",
+    "Pisiform fracture or pisotriquetral arthritis after a fall onto the heel of the hand, felt as pain at the tendon insertion."
+   ],
+   "warningSigns": [
+    "Ring and little finger numbness with wasting of the hand muscles or clawing: prompt assessment for ulnar nerve compression.",
+    "Hot, red swelling over the ulnar wrist with fever: same-day assessment for infection or acute calcific tendinitis.",
+    "Sudden medial elbow pain with a pop during a throw: stop and seek sports-medicine assessment."
+   ],
+   "prevention": [
+    "Avoid prolonged elbow flexion and leaning on the elbow; a towel wrapped loosely around the elbow at night limits flexion during sleep.",
+    "Flexor-pronator strengthening 2-3 times weekly in throwing athletes (wrist and ulnar-deviation curls, 3 x 15).",
+    "Ulnar nerve gliding, 10 slow repetitions 1-2 times daily, stopping short of tingling."
+   ]
+  },
+  "related": [
+   "ulnar_nerve",
+   "ulnar_artery",
+   "pisiform",
+   "hamate",
+   "common_flexor_tendon"
+  ]
+ },
+ {
+  "id": "flexor_digitorum_superficialis",
+  "name": "Flexor Digitorum Superficialis",
+  "latin": "Musculus flexor digitorum superficialis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Forearm",
+  "parent": "forearm_flexors",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "FDS",
+   "flexor digitorum sublimis",
+   "superficial finger flexor",
+   "sublimis"
+  ],
+  "facts": {
+   "Origin": "Humero-ulnar head: medial epicondyle (common flexor tendon), ulnar collateral ligament and coronoid process; radial head: upper anterior border (oblique line) of the radius",
+   "Insertion": "Sides of the palmar surfaces of the middle phalanges of digits 2-5",
+   "Innervation": "Median nerve (C7-T1)",
+   "Blood supply": "Ulnar and radial arteries",
+   "Action": "Flexes the proximal interphalangeal joints of digits 2-5; assists MCP and wrist flexion"
+  },
+  "function": "The large intermediate-layer flexor, arising by humero-ulnar and radial heads joined by a fibrous arch (the sublimis bridge) beneath which the median nerve and ulnar artery pass. Its four tendons run through the carpal tunnel, those to the middle and ring fingers lying in front of those to the index and little fingers; each then splits at the base of the proximal phalanx (Camper chiasm) to let the deeper FDP tendon through before inserting on both sides of the middle phalanx. Each finger has a fairly independent muscle slip, allowing individual flexion at the proximal interphalangeal joint. The median nerve adheres to its deep surface throughout the forearm.",
+  "activation": [
+   "FDS isolation test: hold the other fingers fully straight (which blocks FDP) and ask the person to bend the free finger at the middle joint; the little-finger FDS is weak or absent in some people.",
+   "Finger curls with a light barbell or dumbbell, letting it roll to the fingertips and curling back, 3 x 15.",
+   "Hook-grip holds or towel hangs, 3 x 20-30 seconds, for climbers and grappling athletes, progressed gradually."
+  ],
+  "pathology": {
+   "injuries": [
+    "Flexor tendon lacerations, especially in the finger zone between the distal palmar crease and the middle phalanx (zone II), where repair is technically demanding.",
+    "Trigger finger: stenosing tenosynovitis at the A1 pulley catching the FDS and FDP tendons, commoner in diabetes.",
+    "Median nerve entrapment beneath the FDS arch, one of the proximal forearm median nerve syndromes.",
+    "Flexor tendon sheath infection after puncture wounds, threatening the gliding mechanism."
+   ],
+   "warningSigns": [
+    "A finger resting straighter than its neighbours after a cut, or unable to bend at the middle joint: same-day hand surgery assessment.",
+    "A swollen, uniformly red finger held bent and very painful to straighten after a puncture wound (Kanavel signs): emergency care for flexor sheath infection.",
+    "A finger locked bent that cannot be straightened: prompt assessment."
+   ],
+   "prevention": [
+    "Cut-resistant gloves and safe technique when cutting food or handling glass.",
+    "Climbers: progress fingerboard and crimp training gradually, with at least 48 hours between hard finger sessions.",
+    "Tendon-gliding exercises (straight, hook, full fist, tabletop, straight fist), 10 repetitions 2-3 times daily after hand injury, as advised by a therapist."
+   ]
+  },
+  "related": [
+   "median_nerve",
+   "ulnar_artery",
+   "humerus",
+   "radius",
+   "flexor_digitorum_profundus"
+  ]
+ },
+ {
+  "id": "common_flexor_tendon",
+  "name": "Common Flexor Tendon",
+  "latin": "Tendo communis musculorum flexorum",
+  "layer": 2,
+  "system": "Muscular System - Tendon",
+  "region": "Medial Elbow",
+  "parent": "forearm_flexors",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "common flexor origin",
+   "CFO",
+   "flexor-pronator origin",
+   "golfer's elbow tendon"
+  ],
+  "facts": {
+   "Attachments": "Anterior surface of the medial epicondyle to pronator teres (humeral head), FCR, palmaris longus, FDS and FCU (humeral head)",
+   "Function": "Shared origin of the superficial flexor-pronator mass; transmits wrist-flexion and pronation force and helps resist elbow valgus",
+   "Clinical test": "Medial epicondyle pain on resisted wrist flexion and pronation and on passive wrist extension with the elbow straight"
+  },
+  "function": "A short conjoined tendon on the anterior face of the medial epicondyle from which the superficial forearm flexors fan out; its deep fibres blend with the anterior bundle of the ulnar collateral ligament. Pronator teres and flexor carpi radialis form most of its anterior part, which is where degenerative tendinopathy usually develops. Because these muscles contract hard to resist valgus stress during throwing, the tendon acts as a dynamic partner to the ulnar collateral ligament, while the ulnar nerve runs just behind it in the cubital tunnel.",
+  "activation": [
+   "Isometric wrist flexion against the other hand or a table edge, 5 x 30-45 seconds at a moderate, tolerable effort, for early-stage tendon pain.",
+   "Heavy slow resistance wrist curls and pronation (3 seconds up, 3 seconds down), 3 x 15 progressing to 3 x 8, 3 times weekly for 8-12 weeks.",
+   "Clinical: palpate about 5-10 mm distal and anterior to the medial epicondyle while the wrist flexes against resistance."
+  ],
+  "pathology": {
+   "injuries": [
+    "Medial epicondylalgia (golfer's elbow): degenerative tendinopathy from repetitive gripping, wrist flexion and pronation, considerably less common than tennis elbow.",
+    "Acute tear or avulsion in throwers and golfers, sometimes with ulnar collateral ligament injury.",
+    "Medial epicondyle apophysitis or avulsion in skeletally immature throwers (Little League elbow).",
+    "Ulnar neuritis at the cubital tunnel, which commonly coexists with medial epicondylalgia."
+   ],
+   "warningSigns": [
+    "Tingling in the ring and little fingers or hand weakness alongside medial elbow pain: assessment for ulnar nerve involvement.",
+    "Sudden pop with bruising at the inner elbow: prompt sports-medicine assessment.",
+    "Medial elbow pain with swelling or loss of extension in a young thrower: stop throwing and get assessed, as the growth plate may be injured."
+   ],
+   "prevention": [
+    "Graded loading: isometrics first, then heavy slow resistance wrist flexion and pronation 3 times weekly.",
+    "Golf: review grip pressure and swing technique, and reduce range sessions while symptomatic.",
+    "Throwers: age-based pitch counts, rest days and an interval throwing programme after layoffs.",
+    "Avoid repeated corticosteroid injections, which can weaken the tendon and are associated with recurrence."
+   ]
+  },
+  "related": [
+   "humerus",
+   "pronator_teres",
+   "flexor_carpi_radialis",
+   "flexor_carpi_ulnaris",
+   "ulnar_collateral_ligament",
+   "ulnar_nerve"
+  ]
+ },
+ {
+  "id": "deep_forearm_flexors",
+  "name": "Deep Forearm Flexors",
+  "latin": "Musculi flexores profundi antebrachii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Forearm",
+  "parent": "anterior_forearm_compartment",
+  "sided": true,
+  "aliases": [
+   "deep flexor layer",
+   "deep volar compartment",
+   "anterior interosseous muscles",
+   "deep forearm flexor group"
+  ],
+  "facts": {
+   "Origin": "Anterior and medial ulna, anterior radius and interosseous membrane",
+   "Insertion": "Distal phalanges of digits 1-5; distal anterior radius",
+   "Innervation": "Anterior interosseous nerve (C8-T1); ulnar nerve to the medial half of FDP (C8-T1)",
+   "Blood supply": "Anterior interosseous artery; ulnar and radial arteries",
+   "Action": "Flexion of the distal interphalangeal joints and the thumb interphalangeal joint; pronation"
+  },
+  "function": "Flexor digitorum profundus, flexor pollicis longus and pronator quadratus lie directly on the radius, ulna and interosseous membrane, beneath FDS and the median nerve. The anterior interosseous nerve and artery run down the front of the membrane between FDP and FPL, supplying all three apart from the ulnar half of FDP, which receives the ulnar nerve. These are the only flexors of the fingertips and thumb tip, giving precise pinch and powerful hook grip, while pronator quadratus initiates pronation and binds the distal radius and ulna together. Lying deepest and closest to bone, they are the first muscles damaged in forearm compartment syndrome.",
+  "activation": [
+   "Fingertip (crimp) holds on a rounded edge or a rolled towel, 5 x 10 seconds, progressing load gradually.",
+   "Thumb-tip pinch with a pinch block or clothes pegs, 3 x 15 controlled pinches.",
+   "Clinical: the 'OK' sign tests FPL and index FDP (anterior interosseous nerve); a flat, pulp-to-pulp pinch instead of a round 'O' suggests anterior interosseous nerve palsy."
+  ],
+  "pathology": {
+   "injuries": [
+    "Anterior interosseous nerve syndrome (Kiloh-Nevin): weakness of FPL, index FDP and pronator quadratus without sensory loss, often from neuralgic amyotrophy or compression.",
+    "Jersey finger: avulsion of the FDP tendon from the distal phalanx when a gripping finger is forcibly extended, most often the ring finger.",
+    "Volkmann ischaemic contracture, which typically affects the deep flexors first.",
+    "Tendon irritation or rupture over a prominent volar plate after distal radius fracture fixation."
+   ],
+   "warningSigns": [
+    "Inability to bend a fingertip after catching a shirt or after a cut: hand surgery assessment within days, as FDP avulsions are best repaired early (ideally within about 7-10 days).",
+    "Forearm pain out of proportion with a tense compartment after injury: emergency care.",
+    "New difficulty making an 'OK' sign without numbness: prompt neurological assessment."
+   ],
+   "prevention": [
+    "Grip and pinch conditioning 2-3 times weekly with gradual progression.",
+    "After a forearm fracture, report escalating pain, numbness or a tight cast immediately.",
+    "After distal radius plating, report clicking or a painful tendon at the front of the wrist to the surgeon."
+   ]
+  },
+  "related": [
+   "flexor_digitorum_profundus",
+   "flexor_pollicis_longus",
+   "pronator_quadratus",
+   "anterior_interosseous_nerve",
+   "interosseous_membrane_of_forearm"
+  ]
+ },
+ {
+  "id": "flexor_digitorum_profundus",
+  "name": "Flexor Digitorum Profundus",
+  "latin": "Musculus flexor digitorum profundus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Forearm",
+  "parent": "deep_forearm_flexors",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "FDP",
+   "deep finger flexor",
+   "profundus",
+   "jersey finger tendon"
+  ],
+  "facts": {
+   "Origin": "Proximal three-quarters of the anterior and medial surfaces of the ulna and adjacent interosseous membrane",
+   "Insertion": "Palmar bases of the distal phalanges of digits 2-5",
+   "Innervation": "Medial part (digits 4-5): ulnar nerve (C8-T1); lateral part (digits 2-3): anterior interosseous nerve (C8-T1)",
+   "Blood supply": "Ulnar and anterior interosseous arteries",
+   "Action": "Flexes the distal interphalangeal joints of digits 2-5, then the PIP, MCP and wrist joints"
+  },
+  "function": "A bulky deep flexor clasping the front and medial side of the ulna and the only muscle that can flex the distal interphalangeal joints. Its four tendons pass through the carpal tunnel deep to those of FDS, give origin to the lumbrical muscles in the palm, and pass through the split in each FDS tendon to reach the distal phalanx. The index slip usually has its own belly, but the middle, ring and little finger tendons share a common belly, so those fingers tend to flex together (the basis of the quadriga effect). Its dual nerve supply mirrors the hand: median-supplied radial digits and ulnar-supplied ulnar digits.",
+  "activation": [
+   "FDP isolation test: hold the middle phalanx so the PIP joint stays straight and ask the person to bend the fingertip.",
+   "Fingertip curls or towel crimps, 3 x 10-12 slow repetitions.",
+   "Open-hand dead hang on a bar, 3 x 20-30 seconds, progressing time before load."
+  ],
+  "pathology": {
+   "injuries": [
+    "Jersey finger: FDP avulsion from the distal phalanx with forced extension of a flexed fingertip, about three-quarters in the ring finger.",
+    "Flexor tendon laceration in the palm or finger, often with digital nerve injury.",
+    "Quadriga effect: when one FDP tendon is shortened or tethered, the neighbouring fingers cannot flex fully.",
+    "Ulnar paradox: an ulnar nerve lesion at the elbow weakens ring and little finger tip flexion and so produces less clawing than a lesion at the wrist."
+   ],
+   "warningSigns": [
+    "Inability to bend the fingertip after a sporting grab or a cut: hand surgeon review within days.",
+    "Puncture wound near a finger crease followed by fusiform swelling and pain on straightening: emergency care for flexor sheath infection.",
+    "Progressive weakness of ring and little finger flexion with numbness: nerve assessment."
+   ],
+   "prevention": [
+    "Cut-resistant gloves for knife and glass work.",
+    "Progressive grip strengthening, avoiding sudden spikes in crimping or hanging volume.",
+    "After repair, follow the hand therapist's early-motion protocol closely, since both overuse and inactivity risk rupture or adhesions."
+   ]
+  },
+  "related": [
+   "ulnar_nerve",
+   "anterior_interosseous_nerve",
+   "ulna",
+   "lumbricals_hand",
+   "flexor_digitorum_superficialis",
+   "interosseous_membrane_of_forearm"
+  ]
+ },
+ {
+  "id": "flexor_pollicis_longus",
+  "name": "Flexor Pollicis Longus",
+  "latin": "Musculus flexor pollicis longus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Forearm",
+  "parent": "deep_forearm_flexors",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "FPL",
+   "long thumb flexor",
+   "thumb tip flexor",
+   "Gantzer muscle (accessory head)"
+  ],
+  "facts": {
+   "Origin": "Anterior surface of the radius below the oblique line and adjacent interosseous membrane; inconstant accessory head (Gantzer muscle) from the coronoid process or medial epicondyle",
+   "Insertion": "Palmar base of the distal phalanx of the thumb",
+   "Innervation": "Anterior interosseous nerve, from the median nerve (C8-T1)",
+   "Blood supply": "Anterior interosseous artery; radial artery",
+   "Action": "Flexes the interphalangeal joint of the thumb; assists MCP and carpometacarpal flexion"
+  },
+  "function": "Lies lateral to FDP on the anterior radius; in humans it is a fully separate muscle, whereas in most apes it is reduced or blended with the deep finger flexor, and it gives the powerful thumb-tip flexion needed for precision pinch. Its tendon is the most radial structure in the carpal tunnel, enclosed in its own synovial sheath (the radial bursa), then runs between the sesamoid bones and the heads of flexor pollicis brevis to the distal phalanx. It provides the tip-to-tip pinch used for writing, needlework and picking up small objects. An accessory head (Gantzer muscle), present in many people, can compress the anterior interosseous nerve.",
+  "activation": [
+   "Thumb-tip pinch with a pinch gauge, clothes pegs or putty, 3 x 15, keeping the thumb tip bent.",
+   "Thumb IP flexion against a rubber band with the proximal phalanx supported, 3 x 15.",
+   "Clinical: stabilise the thumb's proximal phalanx and ask the person to bend the tip; inability with normal sensation suggests FPL rupture or anterior interosseous nerve palsy."
+  ],
+  "pathology": {
+   "injuries": [
+    "FPL rupture after distal radius plating, when a prominent plate edge abrades the tendon.",
+    "Mannerfelt lesion: attritional rupture over a scaphoid or trapezium spur in rheumatoid arthritis.",
+    "Trigger thumb: stenosing tenosynovitis at the A1 pulley, also seen as a fixed bent thumb in young children.",
+    "Anterior interosseous nerve palsy weakening thumb-tip flexion."
+   ],
+   "warningSigns": [
+    "Sudden inability to bend the tip of the thumb, especially after wrist fracture surgery: prompt review by the surgeon.",
+    "Swollen thumb and wrist with fever after a thumb puncture wound: emergency care, as radial bursa infection can spread across the wrist.",
+    "A child's thumb stuck in a bent position: routine paediatric or hand clinic assessment."
+   ],
+   "prevention": [
+    "After distal radius fixation, report a painful click on thumb movement promptly so the plate can be checked.",
+    "Active management of rheumatoid arthritis to limit tendon attrition.",
+    "Wider-barrelled pens and tools and varied pinch grips during prolonged fine work."
+   ]
+  },
+  "related": [
+   "anterior_interosseous_nerve",
+   "radius",
+   "flexor_digitorum_profundus",
+   "thenar_muscles",
+   "interosseous_membrane_of_forearm"
+  ]
+ },
+ {
+  "id": "pronator_quadratus",
+  "name": "Pronator Quadratus",
+  "latin": "Musculus pronator quadratus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Distal Anterior Forearm",
+  "parent": "deep_forearm_flexors",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "PQ",
+   "square pronator",
+   "pronator quadratus muscle"
+  ],
+  "facts": {
+   "Origin": "Distal quarter of the anterior surface of the ulna (pronator ridge)",
+   "Insertion": "Distal quarter of the anterior surface of the radius",
+   "Innervation": "Anterior interosseous nerve, from the median nerve (C8-T1)",
+   "Blood supply": "Anterior interosseous artery",
+   "Action": "Prime pronator of the forearm; binds the distal radius and ulna together"
+  },
+  "function": "A flat, quadrangular muscle lying deepest in the distal forearm, crossing from ulna to radius just above the wrist directly on the bones and interosseous membrane. It initiates pronation and is the main pronator during slow or unresisted movement, with pronator teres joining as load or speed rises. Its deep head compresses the distal radioulnar joint, making it a dynamic stabiliser of that joint during rotation and grip. The fat plane in front of it is visible on lateral wrist X-rays, where displacement can hint at an occult fracture.",
+  "activation": [
+   "Pronation with the elbow fully bent, which reduces pronator teres leverage: hold a hammer near the end of the handle and turn the palm down slowly, 3 x 12-15.",
+   "Rotational grip work such as wringing a towel, 3 x 10 in each direction.",
+   "Clinical: resisted pronation with the elbow fully flexed isolates pronator quadratus; weakness accompanies anterior interosseous nerve palsy."
+  ],
+  "pathology": {
+   "injuries": [
+    "Disruption in distal radius fractures, and elevation and repair during volar plating, where it is used to cover the plate.",
+    "Anterior interosseous nerve palsy weakening pronation with the elbow flexed.",
+    "Distal radioulnar joint instability after fractures, to which loss of its dynamic support contributes."
+   ],
+   "warningSigns": [
+    "Wrist swelling and pain after a fall on an outstretched hand: X-ray to exclude a distal radius fracture.",
+    "Inability to rotate the forearm or a clunk on rotation after injury: prompt orthopaedic assessment for distal radioulnar joint injury.",
+    "Severe forearm pain with a tight compartment after a fracture: emergency care."
+   ],
+   "prevention": [
+    "Falls prevention for older adults: balance training and osteoporosis treatment reduce wrist fractures.",
+    "After a wrist fracture, begin gentle forearm rotation when permitted, 10 repetitions 3-4 times daily, to limit stiffness.",
+    "Wrist guards for in-line skating and snowboarding."
+   ]
+  },
+  "related": [
+   "anterior_interosseous_nerve",
+   "radius",
+   "ulna",
+   "pronator_teres",
+   "interosseous_membrane_of_forearm"
+  ]
+ }
+]

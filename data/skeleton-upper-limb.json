@@ -1,0 +1,2058 @@
+[
+ {
+  "id": "upper_limb_bones",
+  "name": "Bones of the Upper Limb",
+  "latin": "Ossa membri superioris",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Upper Limb",
+  "sided": true,
+  "aliases": [
+   "arm bones",
+   "upper extremity skeleton",
+   "skeleton of the arm",
+   "upper limb skeleton",
+   "bones of the arm and hand"
+  ],
+  "facts": {
+   "Count": "32 per side: clavicle, scapula, humerus, radius, ulna, 8 carpals, 5 metacarpals, 14 phalanges (plus 2 thumb sesamoids)",
+   "Major joints": "Sternoclavicular, acromioclavicular, glenohumeral, elbow, proximal and distal radioulnar, wrist, carpometacarpal, MCP and IP joints",
+   "Link to axial skeleton": "Sternoclavicular joint only; the scapula is held to the chest wall by muscles",
+   "Ossification": "Clavicle is the first bone to ossify (week 5-6); its medial epiphysis is the last to fuse (about 22-25 years)"
+  },
+  "function": "Each upper limb has 32 bones: the pectoral girdle (clavicle and scapula), the humerus of the arm, the radius and ulna of the forearm and the 27 bones of the hand, plus two constant sesamoids at the thumb. Unlike the pelvic girdle, the pectoral girdle meets the trunk only at the small sternoclavicular joint, trading stability for a huge range of motion that is controlled mainly by muscles. The chain of joints from collarbone to fingertip lets the hand be placed almost anywhere around the body, while the bones serve as levers for dozens of muscles and guide the brachial plexus and the subclavian-axillary-brachial arterial tree down to the hand.",
+  "activation": [
+   "Push-up progression (incline, floor, then deficit), 3x8-15: keep the trunk rigid and let the shoulder blades move freely so load passes from hand to girdle.",
+   "Pull-ups or inverted rows, 3x5-12: start each rep by drawing the shoulder blades down and back before bending the elbows.",
+   "Farmer's carries, 3x30-40 m with heavy dumbbells: tall posture, shoulders set, firm grip; loads bones and ligaments from fingers to collarbone.",
+   "Clinical screen: compare active and passive shoulder, elbow, forearm, wrist and finger range side to side and palpate the subcutaneous landmarks (clavicle, acromion, epicondyles, olecranon, radial and ulnar styloids, anatomical snuffbox)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Fall on an outstretched hand (FOOSH): the classic mechanism, giving an age-dependent pattern of supracondylar (children), scaphoid and radial head (young adults) and distal radius or proximal humerus fractures (older adults).",
+    "Shoulder dislocation and girdle separation: anterior glenohumeral dislocation and acromioclavicular separation from falls and contact sport.",
+    "Fragility fractures: the distal radius and proximal humerus are among the commonest osteoporotic fracture sites.",
+    "Overuse bone stress: proximal humeral physis in young throwers (Little League shoulder) and distal radial physis in young gymnasts."
+   ],
+   "warningSigns": [
+    "Deformity, an open wound, or a cold, pale or numb hand after an arm injury: emergency department.",
+    "Severe, escalating forearm or hand pain after a fracture or crush, especially on passive finger stretch: emergency (compartment syndrome).",
+    "Night bone pain, unexplained swelling or a fracture from trivial force: prompt medical assessment for bone disease or tumour."
+   ],
+   "prevention": [
+    "Progressive resistance training for the upper body 2-3x/week plus weight-bearing through the hands builds bone and muscle around every segment.",
+    "Falls prevention in older adults: balance training (e.g., Otago programme or tai chi) at least 3x/week and home hazard review.",
+    "Wrist guards and safe-fall (tuck and roll) technique for skating, snowboarding and contact sports.",
+    "Bone-health assessment (DXA, vitamin D and calcium review) after any low-trauma wrist or shoulder fracture over age 50."
+   ]
+  },
+  "related": [
+   "pectoral_girdle",
+   "humerus",
+   "radius",
+   "ulna",
+   "hand_bones",
+   "brachial_plexus"
+  ]
+ },
+ {
+  "id": "pectoral_girdle",
+  "name": "Pectoral Girdle (Shoulder Girdle)",
+  "latin": "Cingulum pectorale",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Shoulder Girdle",
+  "parent": "upper_limb_bones",
+  "sided": true,
+  "aliases": [
+   "shoulder girdle",
+   "pectoral girdle",
+   "shoulder complex",
+   "cingulum membri superioris"
+  ],
+  "facts": {
+   "Bones": "Clavicle and scapula on each side",
+   "Joints": "Sternoclavicular, acromioclavicular and glenohumeral; scapulothoracic (a muscular, physiological articulation)",
+   "Key ligaments": "Costoclavicular, coracoclavicular (conoid and trapezoid), acromioclavicular, coracoacromial",
+   "Controlling muscles": "Trapezius, serratus anterior, rhomboids, levator scapulae, pectoralis minor, subclavius"
+  },
+  "function": "The pectoral girdle is the incomplete bony ring formed on each side by the clavicle and scapula; it links the upper limb to the trunk only through the sternoclavicular joint and is completed behind by muscles rather than bone. The clavicle acts as a strut that holds the shoulder out from the chest while the scapula glides over the ribs, so the shoulder works as four linked joints (sternoclavicular, acromioclavicular, glenohumeral and scapulothoracic). This mobility is what allows the arm to elevate to about 180 degrees, roughly a third of which comes from upward rotation of the scapula.",
+  "activation": [
+   "Push-up plus (scapular push-up), 3x12: keep the elbows straight and push the floor away to spread the shoulder blades, then let them come together slowly.",
+   "Band pull-aparts, 3x15: draw the shoulder blades back and down, not up toward the ears.",
+   "Wall slides with lift-off, 2x10: slide the forearms up the wall into a Y while the shoulder blades rotate upward and wrap around the ribs.",
+   "Clinical observation: watch both shoulder blades from behind during slow arm raising and lowering for winging, asymmetry or early shrugging (scapular dyskinesis test)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Acromioclavicular joint separation: fall onto the point of the shoulder driving the acromion downward.",
+    "Clavicle fracture: fall onto the shoulder; the commonest fracture of the girdle.",
+    "Scapular dyskinesis and winging: fatigue, muscle imbalance, or long thoracic or spinal accessory nerve palsy.",
+    "Sternoclavicular sprain or dislocation: lateral compression of the shoulders or a direct blow to the inner collarbone."
+   ],
+   "warningSigns": [
+    "Breathing or swallowing difficulty, hoarseness or arm swelling after a blow to the inner collarbone: emergency (posterior sternoclavicular dislocation).",
+    "Obvious step deformity or skin tenting over the collarbone or shoulder tip: urgent assessment.",
+    "New winging of the shoulder blade with weakness lifting the arm: prompt assessment for nerve injury."
+   ],
+   "prevention": [
+    "Balanced scapular programme: serratus punches, low rows and prone Y-T-W, 2-3x12-15, 3x/week.",
+    "Thoracic extension and pectoralis minor mobility: foam-roller extensions and doorway stretch, 3x30 s daily.",
+    "Contact sports and cycling: practise tuck-and-roll falling and use padded protection where allowed."
+   ]
+  },
+  "related": [
+   "clavicle",
+   "scapula",
+   "trapezius",
+   "serratus_anterior",
+   "trapezoid_ligament",
+   "conoid_ligament",
+   "sternum"
+  ]
+ },
+ {
+  "id": "clavicle",
+  "name": "Clavicle",
+  "latin": "Clavicula",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Shoulder Girdle",
+  "parent": "pectoral_girdle",
+  "sided": true,
+  "aliases": [
+   "collarbone",
+   "collar bone",
+   "clavicle",
+   "ac joint",
+   "sc joint"
+  ],
+  "facts": {
+   "Type": "Long bone (atypical: horizontal, S-shaped, largely membranous ossification)",
+   "Articulations": "Manubrium and first costal cartilage (sternoclavicular joint, with articular disc); acromion (acromioclavicular joint)",
+   "Key landmarks": "Sternal and acromial ends, conoid tubercle, trapezoid line, impression for the costoclavicular ligament, groove for subclavius (subclavian groove)",
+   "Ossification": "First bone to ossify (weeks 5-6, two primary centres); medial epiphysis fuses last in the body, at about 22-25 years",
+   "Attachments": "Deltoid, trapezius, pectoralis major, sternocleidomastoid, sternohyoid, subclavius; conoid, trapezoid and costoclavicular ligaments",
+   "Fracture pattern": "Middle third about 80%, lateral third about 15%, medial third about 5%"
+  },
+  "function": "The S-shaped clavicle is the only bony strut linking the upper limb to the axial skeleton, articulating medially with the manubrium at the sternoclavicular joint and laterally with the acromion at the acromioclavicular joint. It holds the shoulder out from the trunk so the arm can move freely, transmits forces from the arm to the axial skeleton, and protects the subclavian vessels and brachial plexus. It anchors deltoid, trapezius, pectoralis major, sternocleidomastoid and subclavius, and during arm elevation it elevates, retracts and rotates posteriorly.",
+  "activation": [
+   "Push-ups and overhead pressing, 3x8-12: brace the trunk and let the shoulder blades move freely; both pass compressive load from the arm along the clavicle to the sternum.",
+   "Loaded carries (farmer's walk, 3x30-40 m) challenge the clavicle and its acromioclavicular and coracoclavicular ligament support.",
+   "Wall slides, 2x12: slide the forearms up the wall without shrugging; scapular upward rotation drives normal clavicular elevation and posterior rotation during reaching.",
+   "Fracture rehab once cleared by the treating team: quadruped weight shifts 2x10, then forearm planks 3x20-30 s, progressing to push-ups as union allows."
+  ],
+  "pathology": {
+   "injuries": [
+    "Midshaft clavicle fracture: usually a fall directly onto the shoulder, less often onto an outstretched hand, common in cycling and contact sports.",
+    "Acromioclavicular joint separation: fall directly onto the point of the shoulder, graded by ligament damage (Rockwood I-VI).",
+    "Sternoclavicular dislocation: high-energy lateral compression or a direct blow; posterior dislocation can compress the trachea, oesophagus and great vessels.",
+    "Distal clavicle osteolysis: repetitive microtrauma from heavy bench pressing and overhead lifting."
+   ],
+   "warningSigns": [
+    "An open wound over a collarbone fracture: emergency department; visible deformity or skin tenting over the bone: same-day (urgent) assessment.",
+    "Difficulty breathing or swallowing, hoarseness or arm swelling after a medial collarbone injury suggests posterior SC dislocation: emergency.",
+    "A cold, pale or pulseless arm after a clavicle fracture suggests subclavian vessel injury: emergency; new arm numbness or weakness suggests brachial plexus injury: same-day assessment.",
+    "Persistent pain at the top of the shoulder with bench press or reaching across the body despite rest warrants evaluation."
+   ],
+   "prevention": [
+    "Practise safe falling (tuck and roll) in cycling, judo and rugby to avoid landing on the point of the shoulder.",
+    "Post-fracture rehab: sling for comfort, early pendulums and pain-free range of motion, then progressive strengthening as union allows.",
+    "Bench press modification for AC overload: limit bar depth (board press) and use a narrower grip.",
+    "Scapular stabilizer training: prone Y-T-W and serratus wall slides, 2-3x12, 3x/week."
+   ]
+  },
+  "related": [
+   "scapula",
+   "deltoid",
+   "trapezius",
+   "pectoralis_major",
+   "sternocleidomastoid",
+   "brachial_plexus"
+  ]
+ },
+ {
+  "id": "scapula",
+  "name": "Scapula",
+  "latin": "Scapula",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Shoulder Girdle",
+  "parent": "pectoral_girdle",
+  "sided": true,
+  "aliases": [
+   "shoulder blade",
+   "scapula",
+   "wing bone",
+   "glenoid",
+   "acromion"
+  ],
+  "facts": {
+   "Type": "Flat bone",
+   "Articulations": "Humeral head (glenohumeral joint); clavicle (acromioclavicular joint); chest wall (scapulothoracic gliding plane)",
+   "Key landmarks": "Glenoid cavity, supraglenoid and infraglenoid tubercles, acromion, spine, coracoid process, suprascapular notch, supraspinous, infraspinous and subscapular fossae, superior and inferior angles",
+   "Surface anatomy": "Lies over ribs 2-7; root of the spine at about T3, inferior angle at about T7",
+   "Ossification": "Primary centre in the body at fetal week 8; coracoid, acromion, glenoid rim, inferior angle and medial border centres fuse by about 20-25 years (unfused acromion = os acromiale)",
+   "Attachments": "17 muscles, including the rotator cuff, deltoid, trapezius, serratus anterior, rhomboids, levator scapulae, teres major, biceps, long head of triceps, coracobrachialis, pectoralis minor and omohyoid"
+  },
+  "function": "The scapula is a flat triangular bone that glides over the posterior thoracic wall and provides the glenoid socket for the humeral head, plus the acromion and coracoid processes for ligament and muscle attachment. About seventeen muscles attach to it, including the rotator cuff, deltoid, trapezius, serratus anterior and rhomboids. Coordinated upward rotation, posterior tilt and external rotation (scapulohumeral rhythm, roughly 2:1 glenohumeral to scapular motion) keep the glenoid aligned beneath the humeral head during arm elevation.",
+  "activation": [
+   "Serratus wall slides or push-up plus, 3x12: reach forward at end range to drive upward rotation and protraction.",
+   "Prone Y-T-W raises, 2-3x10: draw shoulder blades down and back, thumbs up, without shrugging.",
+   "Seated cable rows and face pulls, 3x12-15: start each rep by drawing the shoulder blades back and down ('into the back pockets') before the elbows bend.",
+   "Closed-chain loading (planks 3x20-40 s, bear crawls 3x10 m): press the floor away and keep the shoulder blades flat on the ribs; compresses the glenoid and trains the scapular stabilizers under body weight."
+  ],
+  "pathology": {
+   "injuries": [
+    "Scapular dyskinesis: altered position or motion (winging, early elevation) from muscle imbalance, fatigue or nerve palsy.",
+    "Scapular body fracture: high-energy direct trauma such as vehicle crashes or falls from height, often with chest injuries.",
+    "Glenoid labral tear or bony Bankart lesion: anterior shoulder dislocation shearing the anterior-inferior glenoid rim.",
+    "Medial winging from long thoracic nerve palsy: traction or compression (e.g., heavy backpacks) paralysing serratus anterior."
+   ],
+   "warningSigns": [
+    "Visible winging of the shoulder blade with weakness lifting the arm suggests nerve injury: seek assessment.",
+    "Any scapular fracture after high-energy trauma, especially with breathing difficulty, needs emergency care, as rib and lung injuries are common.",
+    "Sudden severe or tearing pain between the shoulder blades, or shoulder-blade pain with chest discomfort, breathlessness or sweating, may arise from the heart, aorta or lungs: call emergency services.",
+    "Repeated shoulder instability or 'dead arm' episodes warrant imaging for glenoid bone loss."
+   ],
+   "prevention": [
+    "Scapular stabilization program: serratus punches, low rows and prone Y-T-W, 2-3 sets of 12-15, 3x/week.",
+    "Balance pushing and pulling volume, with at least as much pulling as pressing in training.",
+    "Pectoralis minor and thoracic extension mobility: corner or doorway stretch 3x30 s and foam-roller extensions to reduce anterior scapular tilt.",
+    "Overhead athletes: monitor throwing volume with pitch counts and rest days to limit fatigue-related dyskinesis."
+   ]
+  },
+  "related": [
+   "clavicle",
+   "humerus",
+   "deltoid",
+   "trapezius",
+   "serratus_anterior",
+   "supraspinatus"
+  ]
+ },
+ {
+  "id": "humerus",
+  "name": "Humerus",
+  "latin": "Humerus",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Upper Arm",
+  "parent": "upper_limb_bones",
+  "sided": true,
+  "aliases": [
+   "upper arm bone",
+   "humerus",
+   "funny bone",
+   "arm bone",
+   "humeral head"
+  ],
+  "facts": {
+   "Type": "Long bone",
+   "Articulations": "Glenoid of scapula (glenohumeral); trochlea with ulna (humeroulnar); capitulum with radial head (humeroradial)",
+   "Key landmarks": "Head, anatomical and surgical necks, greater and lesser tubercles, intertubercular groove, deltoid tuberosity, radial groove, supracondylar ridges, medial and lateral epicondyles, trochlea, capitulum, olecranon fossa",
+   "Ossification": "Shaft at fetal week 8; proximal centres fuse to the shaft at about 17-20 years (proximal physis gives about 80% of length); distal centres appear from about 1 year (capitulum) to 10-11 years (lateral epicondyle) in CRITOE sequence and fuse at about 13-16, the medial epicondyle last (about 15-17)",
+   "Attachments": "Rotator cuff (tubercles), pectoralis major, latissimus dorsi and teres major (groove lips), deltoid, coracobrachialis, brachialis, triceps (lateral and medial heads), brachioradialis, common flexor and extensor origins (epicondyles)",
+   "Neurovascular risk": "Axillary nerve (surgical neck), radial nerve (radial groove), ulnar nerve (behind medial epicondyle), median nerve and brachial artery (supracondylar)"
+  },
+  "function": "The humerus is the long bone of the upper arm, articulating proximally with the glenoid at the shoulder and distally with the radius and ulna at the elbow. Its greater and lesser tubercles anchor the rotator cuff, the deltoid tuberosity anchors the deltoid, and the medial and lateral epicondyles anchor the forearm flexors and extensors. The radial nerve spirals in the radial groove of the shaft, and the ulnar nerve passes behind the medial epicondyle, the so-called funny bone.",
+  "activation": [
+   "Overhead dumbbell press, 3x8-12: ribs down, press in the scapular plane and lower under control; deltoid and rotator cuff pull load the tubercles and deltoid tuberosity.",
+   "Push-ups or bench press, 3x8-15: elbows about 45 degrees from the trunk; loads the humeral shaft in compression and bending.",
+   "Rows or chin-ups, 3x6-12: lead with the shoulder blades; latissimus dorsi, teres major and pectoralis major pull on the lips of the intertubercular groove.",
+   "Clinical palpation: greater tubercle just below the acromion, deltoid tuberosity mid-arm laterally, and the medial and lateral epicondyles at the elbow; compare tenderness side to side after injury."
+  ],
+  "pathology": {
+   "injuries": [
+    "Proximal humerus fracture: fall onto an outstretched hand or the shoulder, common in older adults with osteoporosis.",
+    "Humeral shaft fracture: direct blow or twisting force; can injure the radial nerve, causing wrist drop.",
+    "Supracondylar fracture: fall onto an outstretched hand in children, risking brachial artery and median nerve injury.",
+    "Little League shoulder: stress injury of the proximal humeral growth plate from repetitive throwing in adolescents."
+   ],
+   "warningSigns": [
+    "Inability to extend the wrist or fingers after an upper-arm fracture suggests radial nerve injury: urgent assessment.",
+    "A pale, cold or pulseless hand, or escalating pain after an elbow fracture, suggests vascular injury or compartment syndrome: emergency.",
+    "Shoulder pain while throwing with tenderness over the outer upper arm in a young pitcher warrants rest and evaluation.",
+    "Night bone pain or an unexplained swelling of the upper arm needs prompt imaging to exclude tumour."
+   ],
+   "prevention": [
+    "Throwing athletes: follow age-based pitch counts and mandatory rest days, and avoid year-round single-sport throwing.",
+    "Older adults: balance and strength training at least 3x/week (e.g., Otago program) to reduce falls.",
+    "Bone health screening (DXA) for women 65+ or earlier with risk factors, combined with regular resistance and impact exercise.",
+    "Post-fracture rehab: early pendulum exercises and progressive range of motion, then rotator cuff strengthening as union allows."
+   ]
+  },
+  "related": [
+   "scapula",
+   "radius",
+   "ulna",
+   "deltoid",
+   "biceps_brachii",
+   "radial_nerve"
+  ]
+ },
+ {
+  "id": "radius",
+  "name": "Radius",
+  "latin": "Radius",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Forearm",
+  "parent": "upper_limb_bones",
+  "sided": true,
+  "aliases": [
+   "radius",
+   "forearm bone",
+   "distal radius",
+   "radial head",
+   "colles",
+   "broken wrist"
+  ],
+  "facts": {
+   "Type": "Long bone",
+   "Articulations": "Capitulum of humerus (humeroradial); radial notch of ulna (proximal radioulnar); ulnar head (distal radioulnar); scaphoid and lunate (radiocarpal)",
+   "Key landmarks": "Head, neck, radial tuberosity, interosseous border, pronator tuberosity, dorsal (Lister) tubercle, radial styloid, ulnar notch, scaphoid and lunate fossae",
+   "Ossification": "Shaft at fetal week 8; distal epiphysis appears at about 1 year and fuses at 16-19; radial head appears at about 3-5 years and fuses at 14-17",
+   "Attachments": "Biceps brachii, supinator, pronator teres, flexor digitorum superficialis (its radial head, from the oblique line), flexor pollicis longus, pronator quadratus, brachioradialis, abductor pollicis longus, extensor pollicis brevis",
+   "Normal X-ray angles": "Radial inclination about 22 degrees, palmar tilt about 11 degrees, radial height about 11 mm"
+  },
+  "function": "The radius is the lateral, thumb-side forearm bone that pivots around the ulna at the proximal and distal radioulnar joints to produce pronation and supination. Its disc-shaped head articulates with the capitulum of the humerus at the elbow, while its broad distal end forms the main wrist articulation with the scaphoid and lunate, carrying about 80% of axial load from the hand. The radial tuberosity receives the biceps brachii, the most powerful forearm supinator.",
+  "activation": [
+   "Push-ups 3x8-15 or planks 3x20-40 s: spread the fingers and stack the wrist under the shoulder; compressive load passes mainly through the distal radius.",
+   "Grip and wrist training (farmer's carries, wrist curls and extensions, 3x12-15) loads the radius through forearm muscle pull.",
+   "Pronation-supination with a hammer or dumbbell lever, 3x15, trains radioulnar rotation under load.",
+   "Clinical palpation: the radial head just distal to the lateral epicondyle (felt turning during pronation-supination), Lister tubercle and the radial styloid; focal tenderness after a fall suggests fracture."
+  ],
+  "pathology": {
+   "injuries": [
+    "Distal radius (Colles) fracture: fall on an outstretched hand with dorsal displacement, very common with osteoporosis.",
+    "Radial head fracture: fall on an outstretched hand driving axial force into the elbow.",
+    "Gymnast's wrist: distal radial growth-plate stress injury from repetitive weight-bearing on extended wrists.",
+    "Galeazzi fracture-dislocation: distal-third radial shaft fracture with disruption of the distal radioulnar joint."
+   ],
+   "warningSigns": [
+    "Wrist deformity ('dinner fork'), marked swelling or inability to move the wrist after a fall needs urgent assessment.",
+    "Numbness or tingling in the thumb, index and middle fingers after a wrist fracture suggests acute median nerve compression (acute carpal tunnel syndrome): emergency.",
+    "Pain out of proportion to injury, especially on passive finger stretch, suggests forearm compartment syndrome: emergency.",
+    "A wrist fracture from a minor fall after age 50 is a sentinel fragility fracture warranting bone health assessment."
+   ],
+   "prevention": [
+    "Wear wrist guards for skateboarding, inline skating and snowboarding.",
+    "Young gymnasts: limit weight-bearing volume, monitor wrist pain, and rest from loading when pain persists.",
+    "Post-cast rehab: active range of motion in all planes 3-5x/day, then progressive grip putty and light wrist weights.",
+    "After a fragility wrist fracture: DXA screening, resistance and impact training, and balance work to prevent further falls."
+   ]
+  },
+  "related": [
+   "humerus",
+   "ulna",
+   "hand_bones",
+   "biceps_brachii",
+   "brachioradialis",
+   "distal_biceps_tendon"
+  ]
+ },
+ {
+  "id": "ulna",
+  "name": "Ulna",
+  "latin": "Ulna",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Forearm",
+  "parent": "upper_limb_bones",
+  "sided": true,
+  "aliases": [
+   "ulna",
+   "elbow bone",
+   "olecranon",
+   "point of elbow",
+   "forearm bone"
+  ],
+  "facts": {
+   "Type": "Long bone",
+   "Articulations": "Trochlea of humerus (humeroulnar); radial head (proximal radioulnar); ulnar notch of radius (distal radioulnar); separated from the carpus by the triangular fibrocartilage",
+   "Key landmarks": "Olecranon, coronoid process, trochlear notch, radial notch, ulnar tuberosity, sublime tubercle, supinator crest, interosseous border, head, ulnar styloid",
+   "Ossification": "Shaft at fetal week 8; distal head appears at 5-7 years and olecranon at 8-11 years; fusion at about 14-19 years",
+   "Attachments": "Triceps, anconeus, brachialis, supinator, pronator teres (ulnar head), flexor digitorum superficialis (coronoid), flexor digitorum profundus, extensor carpi ulnaris (via posterior border aponeurosis), flexor carpi ulnaris, pronator quadratus, abductor pollicis longus, extensor pollicis longus, extensor indicis; elbow ulnar collateral ligament (sublime tubercle)"
+  },
+  "function": "The ulna is the medial, little-finger-side forearm bone and forms the main hinge of the elbow, its trochlear notch gripping the trochlea of the humerus. The olecranon forms the point of the elbow and receives triceps brachii for extension, while the coronoid process buttresses against posterior dislocation and, with the ulnar tuberosity, receives brachialis. The ulna is the stable axis around which the radius rotates, and the interosseous membrane transfers load from radius to ulna; distally an articular disc separates the ulnar head from the carpus.",
+  "activation": [
+   "Close-grip push-ups or overhead triceps extensions, 3x8-12: keep the elbows tucked and extend fully; triceps loads the olecranon through its tendon.",
+   "Brachialis-dominant curls (hammer and reverse curls, 3x10-12) load the brachialis insertion on the coronoid process and ulnar tuberosity.",
+   "Push-ups 3x8-15 with weight through the heel of the hand: the interosseous membrane shares load from the radius to the ulna.",
+   "Pronation-supination with a hammer held near the end of the handle, elbow at 90 degrees against the side, 3x15 slow reps: the radius rotates around the stable ulna."
+  ],
+  "pathology": {
+   "injuries": [
+    "Olecranon fracture: direct fall onto the point of the elbow or forceful triceps contraction.",
+    "Nightstick fracture: isolated ulnar shaft fracture from a direct blow while shielding the head with the forearm.",
+    "Monteggia fracture-dislocation: proximal ulnar fracture with radial head dislocation, from a fall with forced pronation.",
+    "Olecranon stress fracture: repetitive valgus-extension overload in baseball pitchers and javelin throwers."
+   ],
+   "warningSigns": [
+    "Inability to straighten the elbow against gravity after a fall suggests olecranon fracture or triceps rupture: urgent assessment.",
+    "Numbness of the ring and little fingers or hand clumsiness after elbow trauma suggests ulnar nerve injury: prompt assessment.",
+    "A hot, red, swollen elbow bursa with fever suggests septic bursitis: same-day care.",
+    "Severe forearm pain with tense swelling after injury: emergency evaluation for compartment syndrome."
+   ],
+   "prevention": [
+    "Throwers: structured progressive throwing programs, pitch counts and rest days to limit valgus-extension overload.",
+    "Elbow pads for skating, volleyball and hockey to protect the olecranon.",
+    "Avoid prolonged leaning on the elbows and sustained deep elbow flexion to protect the ulnar nerve in the cubital tunnel.",
+    "Post-fracture: early active range of motion once stable, progressing to triceps isometrics then isotonic strengthening as healing allows."
+   ]
+  },
+  "related": [
+   "humerus",
+   "radius",
+   "hand_bones",
+   "brachialis",
+   "triceps_brachii",
+   "ulnar_nerve"
+  ]
+ },
+ {
+  "id": "hand_bones",
+  "name": "Bones of the Hand",
+  "latin": "Ossa manus",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Hand and Wrist",
+  "parent": "upper_limb_bones",
+  "sided": true,
+  "aliases": [
+   "hand bones",
+   "skeleton of the hand",
+   "finger bones",
+   "knuckles",
+   "wrist and hand bones"
+  ],
+  "facts": {
+   "Count": "27 per hand: 8 carpals, 5 metacarpals, 14 phalanges (plus usually 2 thumb sesamoids)",
+   "Joints": "Radiocarpal, midcarpal, intercarpal, carpometacarpal, intermetacarpal, metacarpophalangeal, proximal and distal interphalangeal",
+   "Key landmarks": "Anatomical snuffbox (scaphoid floor), scaphoid and trapezium tubercles, pisiform, hook of hamate, base of the first metacarpal, metacarpal heads (knuckles)",
+   "Arches": "Fixed proximal transverse (carpal) arch, mobile distal transverse (metacarpal) arch, longitudinal arches along each ray",
+   "Ossification": "Metacarpals and phalanges from fetal weeks 8-12; carpals are cartilage at birth and ossify from the capitate (1-3 months) to the pisiform (8-12 years), the basis of bone-age X-rays"
+  },
+  "function": "Each hand contains 27 bones: 8 carpals in two rows (scaphoid, lunate, triquetrum, pisiform; trapezium, trapezoid, capitate, hamate), 5 metacarpals and 14 phalanges. The carpus forms an arch, roofed by the flexor retinaculum to create the carpal tunnel, that transmits force between forearm and hand. The saddle-shaped first carpometacarpal joint enables thumb opposition, while metacarpophalangeal and interphalangeal joints allow the power grip and precision pinch essential for tool use.",
+  "activation": [
+   "Grip training: dead hangs 3x20-40 s or farmer's carries 3x30-40 m with a full, firm grip; flexor tendon forces load the metacarpals and phalanges.",
+   "Weight-bearing through the hands: quadruped rocks 2x10, progressing to planks 3x20-40 s and push-ups 3x8-15 with the fingers spread; compresses the carpal bones.",
+   "Climbing and racket sports: raise weekly volume gradually (about 10% per week) and favour open-hand grips; high-strain loading builds hand bone density, but rapid increases overload the finger pulleys.",
+   "Tendon-gliding sequence (straight, hook, full fist, tabletop, straight fist), 10 reps each, maintains joint and tendon mobility."
+  ],
+  "pathology": {
+   "injuries": [
+    "Scaphoid fracture: fall on an outstretched, extended wrist; prone to nonunion and avascular necrosis.",
+    "Boxer's fracture: fifth metacarpal neck fracture from punching a hard object.",
+    "Mallet finger: forced flexion of an extended fingertip avulsing the terminal extensor tendon, sometimes with a bone fragment.",
+    "Hamate hook fracture: blunt pressure from a bat, club or racquet handle against the heel of the hand."
+   ],
+   "warningSigns": [
+    "Anatomical snuffbox tenderness after a fall on the hand: treat as scaphoid fracture until excluded, even with a normal X-ray, and seek same-day assessment.",
+    "Fingers overlapping when making a fist after an injury indicates a rotated fracture: urgent hand assessment.",
+    "A punch wound over a knuckle (fight bite) carries high infection risk: same-day emergency care.",
+    "A pale, cold, numb or rapidly swelling finger or hand after injury: emergency."
+   ],
+   "prevention": [
+    "Wrist guards for skating and snowboarding; correct hand wraps and padded gloves for boxing.",
+    "Climbers: limit crimp-heavy sessions, increase hangboard load gradually and allow about 48 h between maximal finger sessions.",
+    "Mallet finger: continuous extension splinting of the fingertip joint for 6-8 weeks without letting the tip bend, leaving the middle joint free.",
+    "After immobilization: tendon gliding and active range of motion 3-5x/day to prevent stiffness."
+   ]
+  },
+  "related": [
+   "radius",
+   "ulna",
+   "forearm_flexors",
+   "forearm_extensors",
+   "median_nerve",
+   "ulnar_nerve"
+  ]
+ },
+ {
+  "id": "carpal_bones",
+  "name": "Carpal Bones",
+  "latin": "Ossa carpi",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Wrist",
+  "parent": "hand_bones",
+  "sided": true,
+  "aliases": [
+   "carpals",
+   "carpus",
+   "wrist bones",
+   "carpal rows"
+  ],
+  "facts": {
+   "Type": "Short bones (the pisiform is a sesamoid)",
+   "Proximal row": "Scaphoid, lunate, triquetrum, pisiform (lateral to medial)",
+   "Distal row": "Trapezium, trapezoid, capitate, hamate (lateral to medial)",
+   "Joints": "Radiocarpal, midcarpal, intercarpal, pisotriquetral, carpometacarpal",
+   "Ossification": "Cartilage at birth; capitate and hamate first (1-4 months), triquetrum (2-3 y), lunate (3-4 y), scaphoid, trapezium and trapezoid (4-6 y), pisiform last (8-12 y)",
+   "Mnemonic": "So Long To Pinky, Here Comes The Thumb (scaphoid, lunate, triquetrum, pisiform, hamate, capitate, trapezoid, trapezium)"
+  },
+  "function": "The eight carpal bones lie in two rows: a proximal row (scaphoid, lunate, triquetrum, pisiform) that has no tendon insertions apart from the sesamoid pisiform and moves as an intercalated segment guided by joint shape and ligaments, and a more rigid distal row (trapezium, trapezoid, capitate, hamate) bound tightly to the metacarpals. Between them, the radiocarpal and midcarpal joints share wrist flexion-extension and radial-ulnar deviation, including the oblique dart-thrower's motion used in most daily tasks. The palmar concavity of the carpus, bridged by the flexor retinaculum from the scaphoid and trapezium tubercles to the pisiform and hook of hamate, forms the carpal tunnel for the median nerve and nine flexor tendons.",
+  "activation": [
+   "Wrist mobility circuit, 2x10 each with the forearm supported: flexion-extension, radial-ulnar deviation and dart-thrower's motion (extension with radial deviation to flexion with ulnar deviation).",
+   "Graded weight-bearing: quadruped wrist rocks, 2x10, progressing to planks and push-ups as pain allows, distributing load across both carpal rows.",
+   "Clinical palpation tour: anatomical snuffbox and scaphoid tubercle, the lunate just distal to Lister tubercle, the pisiform at the base of the hypothenar eminence, the hook of hamate about 2 cm distal and radial to the pisiform.",
+   "Watson scaphoid shift test: pressure on the scaphoid tubercle while the wrist moves from ulnar to radial deviation; a painful clunk suggests scapholunate instability."
+  ],
+  "pathology": {
+   "injuries": [
+    "Scaphoid fracture: fall on the outstretched hand; roughly 60-70% of carpal fractures and easily missed on the first X-ray.",
+    "Scapholunate ligament tear: hyperextension with ulnar deviation, causing dorsal intercalated segment instability (DISI) and eventually SLAC wrist arthritis.",
+    "Perilunate and lunate dislocation: high-energy hyperextension tearing progressively around the lunate (Mayfield stages I-IV).",
+    "Triquetral dorsal chip and hook of hamate fractures: falls with forced flexion or extension, and bat, club or racquet impact."
+   ],
+   "warningSigns": [
+    "Snuffbox or scaphoid tubercle tenderness after a fall: treat as a scaphoid fracture until proven otherwise; same-day assessment and immobilisation.",
+    "Gross wrist swelling with tingling in the thumb, index and middle fingers after high-energy injury: emergency (possible lunate dislocation with acute carpal tunnel syndrome).",
+    "A wrist 'sprain' still painful, weak or clunking after 2 weeks: review and specialist imaging for missed fracture or ligament tear."
+   ],
+   "prevention": [
+    "Wrist guards for skateboarding, inline skating and snowboarding substantially reduce wrist injuries.",
+    "Forearm strengthening (wrist curls, reverse curls, rice-bucket drills, 2-3x15, 3x/week) improves dynamic carpal stability.",
+    "Gymnasts and push-up-heavy athletes: build weight-bearing volume gradually and use parallettes or fists to reduce end-range extension when the wrist is sore.",
+    "Prompt immobilisation and repeat imaging or MRI for suspected scaphoid fractures prevents nonunion."
+   ]
+  },
+  "related": [
+   "scaphoid",
+   "lunate",
+   "hamate",
+   "flexor_retinaculum_of_wrist",
+   "median_nerve",
+   "radius"
+  ]
+ },
+ {
+  "id": "metacarpal_bones",
+  "name": "Metacarpal Bones",
+  "latin": "Ossa metacarpi",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Hand",
+  "parent": "hand_bones",
+  "sided": true,
+  "aliases": [
+   "metacarpals",
+   "palm bones",
+   "knuckle bones",
+   "metacarpus",
+   "mc bones"
+  ],
+  "facts": {
+   "Type": "Miniature long bones (base, shaft, head)",
+   "Articulations": "Distal carpal row (carpometacarpal), adjacent bases (intermetacarpal), proximal phalanges (metacarpophalangeal)",
+   "Growth plates": "Metacarpals 2-5 at the head (distal); metacarpal 1 at the base (proximal), like a phalanx",
+   "CMC mobility": "2nd and 3rd almost immobile; 4th about 10-15 degrees and 5th about 20-30 degrees of flexion-extension",
+   "Ossification": "Primary centres in the shafts at fetal weeks 8-10; secondary centres at 1.5-3 years; fusion at about 14-19 years",
+   "Acceptable fracture angulation (neck)": "About 10-15 degrees for index and middle, 20-30 for ring, 30-40 or more for little (thresholds vary between guidelines)"
+  },
+  "function": "The five metacarpals form the skeleton of the palm; each is a miniature long bone with a base articulating with the distal carpal row, a shaft slightly concave on its palmar side and a rounded head that forms the knuckle at the metacarpophalangeal joint. The second and third are almost immobile at their carpometacarpal joints and form the fixed central pillar of the hand, while the fourth and fifth are progressively more mobile, so the ulnar palm can fold around objects and the transverse metacarpal arch deepens in power grip. The first metacarpal is shorter, sits apart and is rotated about 80-90 degrees, and its saddle joint with the trapezium allows opposition of the thumb.",
+  "activation": [
+   "Fist, flat-hand and cupping drill, 2x10: make a tight fist, spread and flatten the hand, then cup it to deepen the palmar arch.",
+   "Grip work with a hand gripper or towel wrings, 3x10-15, loads the metacarpal shafts through the long flexors and intrinsic muscles.",
+   "Knuckle push-ups only once bones are healthy and conditioned: padded surface, weight on the 2nd and 3rd knuckles, wrist straight, 2-3x5-10.",
+   "Clinical check: in a loose fist all fingertips should point toward the scaphoid tubercle without overlapping (rotational alignment)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Boxer's fracture: fifth metacarpal neck fracture from punching with a clenched fist.",
+    "Bennett and Rolando fractures: intra-articular fractures of the first metacarpal base from axial load on a flexed thumb.",
+    "Spiral shaft fractures: twisting injuries that cause rotational malalignment and finger scissoring.",
+    "Fourth and fifth carpometacarpal fracture-dislocation: punching a hard object or a fall; easily missed on X-ray."
+   ],
+   "warningSigns": [
+    "Fingers crossing over each other when making a fist after hand trauma: urgent hand assessment (rotated fracture).",
+    "A cut over a knuckle after punching someone in the mouth (fight bite): same-day emergency care, however small, because of deep joint infection risk.",
+    "Rapidly increasing swelling, a tense palm and severe pain after a crush injury: emergency (hand compartment syndrome)."
+   ],
+   "prevention": [
+    "Boxing and martial arts: strike with the 2nd and 3rd knuckles with a straight wrist, using hand wraps and padded gloves.",
+    "Do not punch walls or hard objects; fifth metacarpal fractures are strongly associated with punching in anger or while intoxicated.",
+    "After fracture: buddy strapping or splinting as directed, then early tendon gliding to prevent extensor tendon adhesion and stiffness."
+   ]
+  },
+  "related": [
+   "metacarpal_1",
+   "metacarpal_5",
+   "carpal_bones",
+   "hand_phalanges",
+   "dorsal_interossei_hand",
+   "palmar_interossei"
+  ]
+ },
+ {
+  "id": "hand_phalanges",
+  "name": "Phalanges of the Hand",
+  "latin": "Phalanges manus",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Fingers",
+  "parent": "hand_bones",
+  "sided": true,
+  "aliases": [
+   "finger bones",
+   "phalanges",
+   "phalanx",
+   "digits",
+   "ossa digitorum manus",
+   "phalanges of fingers"
+  ],
+  "facts": {
+   "Type": "Miniature long bones (base, shaft, head)",
+   "Count": "14 per hand: 5 proximal, 4 middle, 5 distal (the thumb has no middle phalanx)",
+   "Joints": "Metacarpophalangeal (MCP), proximal interphalangeal (PIP), distal interphalangeal (DIP); the thumb has a single IP joint",
+   "Tendon insertions": "Interossei and thenar/hypothenar muscles on proximal phalanges; FDS and extensor central slip on middle; FDP, FPL and terminal extensor on distal",
+   "Flexor pulleys": "A1 over MCP, A2 on proximal phalanx, A3 over PIP, A4 on middle phalanx, A5 over DIP; A2 and A4 are the critical ones",
+   "Ossification": "Primary centres from fetal week 8 (distal phalanges first, from the tip); one secondary centre at each base appears at 1-3 years and fuses at about 14-18 years"
+  },
+  "function": "Each hand has 14 phalanges: three in each finger (proximal, middle and distal) and two in the thumb, which lacks a middle phalanx. Each is a miniature long bone with a base, shaft and head; the bicondylar heads and grooved bases make the interphalangeal joints true hinges stabilised by collateral ligaments and thick palmar plates, while annular pulleys bind the flexor tendon sheaths to the palmar shafts (A2 on the proximal and A4 on the middle phalanx being the most important). The distal phalanges end in a flattened tuft that supports the nail bed and fingertip pulp, giving a stable platform for fine touch and precision pinch.",
+  "activation": [
+   "Tendon-gliding sequence (straight hand, hook fist, full fist, tabletop, straight fist), 10 reps each, 3x/day: glides FDS and FDP over the phalanges and keeps the IP joints mobile.",
+   "Blocked joint exercises, 2x10: hold the proximal phalanx still and bend only the PIP joint, then hold the middle phalanx and bend only the DIP joint.",
+   "Pinch strength: putty pinches or pinch-grip plate holds, 3x20-30 s, loading the thumb and finger phalanges in precision grip.",
+   "Hangboard training for experienced climbers, 1-2 sessions/week: about 5-6 hangs of 10 s with 2-3 min rest, in an open-hand or half-crimp grip, adding load gradually; open-hand grips stress the A2 and A4 pulleys less than a full crimp."
+  ],
+  "pathology": {
+   "injuries": [
+    "Distal phalanx tuft fracture: crush injury (door, hammer), often with nail-bed laceration or subungual haematoma.",
+    "Mallet finger: forced flexion of the extended fingertip avulsing the terminal extensor tendon from the dorsal base of the distal phalanx, with or without a bone fragment.",
+    "Jersey finger: forced extension of a gripping fingertip avulsing flexor digitorum profundus from the distal phalanx, most often the ring finger.",
+    "PIP joint injuries: hyperextension or axial 'jammed finger' blows avulse the palmar plate or shear the palmar lip of the middle phalanx base (fracture-dislocation), while forced flexion of the straight PIP joint or a palmar dislocation ruptures the central slip from the dorsal base, leading to a boutonniere deformity."
+   ],
+   "warningSigns": [
+    "Inability to bend the fingertip on its own after a grabbing injury: hand surgery review within days, as jersey finger needs early repair.",
+    "A finger that looks rotated, shortened or deformed, or a middle (PIP) joint that cannot be actively straightened after a jam (possible central slip rupture): same-day assessment.",
+    "A red, evenly swollen finger held bent, very painful to straighten: emergency (flexor sheath infection)."
+   ],
+   "prevention": [
+    "Ball sports: practise catching technique and buddy tape for return to play after PIP sprains; a central slip injury is splinted with the PIP straight for about 6 weeks while the DIP is kept bending.",
+    "Mallet finger: continuous extension splinting for 6-8 weeks, never letting the tip bend, even while changing the splint.",
+    "Climbers: limit full-crimp training, progress hangboard loads by about 5-10% per week and warm up with easy climbing.",
+    "Workshop and home safety: guards on saws and care with doors and hammers to prevent crush injuries."
+   ]
+  },
+  "related": [
+   "flexor_digitorum_profundus",
+   "flexor_digitorum_superficialis",
+   "extensor_digitorum",
+   "metacarpal_bones",
+   "common_palmar_digital_arteries",
+   "proper_palmar_digital_arteries"
+  ]
+ },
+ {
+  "id": "hand_sesamoid_bones",
+  "name": "Sesamoid Bones of the Hand",
+  "latin": "Ossa sesamoidea manus",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Thumb",
+  "parent": "hand_bones",
+  "sided": true,
+  "aliases": [
+   "hand sesamoids",
+   "thumb sesamoids",
+   "sesamoid bones",
+   "thumb sesamoid bones"
+  ],
+  "facts": {
+   "Type": "Sesamoid bones",
+   "Constant": "Radial and ulnar sesamoids in the palmar plate of the thumb MCP joint (present in virtually everyone)",
+   "Variable": "Index and little finger MCP joints and thumb interphalangeal joint",
+   "Ossification": "Appear around puberty (about 11-14 years); the ulnar (adductor) sesamoid appearing heralds the pubertal growth spurt",
+   "Function": "Increase tendon lever arm and protect tendons where they cross a joint"
+  },
+  "function": "Sesamoid bones develop within tendons or joint capsules where they glide over a joint, increasing the lever arm of the tendon and reducing friction and wear. In the hand two sesamoids are constant, lying side by side in the palmar plate of the thumb metacarpophalangeal joint with the flexor pollicis longus tendon running between them; inconstant sesamoids are common at the index and little finger MCP joints and the thumb interphalangeal joint. The pisiform, which develops in the flexor carpi ulnaris tendon, is the largest sesamoid of the hand but is classed with the carpal bones.",
+  "activation": [
+   "Thumb MCP flexion against light resistance (putty presses, 2x15) works flexor pollicis brevis and adductor pollicis, whose tendons carry the sesamoids.",
+   "Key pinch and pulp pinch holds, 3x10 holds of 5 s, load the sesamoid-palmar plate complex during functional grip.",
+   "Clinical: point tenderness over the palmar thumb MCP crease, worse with resisted thumb flexion or hyperextension, localises sesamoid pain."
+  ],
+  "pathology": {
+   "injuries": [
+    "Sesamoid fracture: hyperextension of the thumb MCP joint (ball sports, falls) or a direct blow; rare and easily confused with a bipartite sesamoid.",
+    "Sesamoiditis and sesamoid arthritis: repetitive gripping or pinching causing pain at the palmar thumb MCP joint.",
+    "Complex (irreducible) MCP dislocation: the palmar plate with its sesamoids becomes trapped in the joint and blocks closed reduction."
+   ],
+   "warningSigns": [
+    "Thumb base swelling with inability to bend or straighten the MCP joint after a fall: same-day assessment (possible palmar plate rupture or locked joint).",
+    "Persistent palmar thumb pain with gripping for more than 2-3 weeks: review with X-ray."
+   ],
+   "prevention": [
+    "Ball-handling sports: thumb spica taping after an MCP hyperextension sprain for return to play.",
+    "Thicker tool handles and pacing of repetitive pinching tasks reduce sesamoid overload."
+   ]
+  },
+  "related": [
+   "thumb_radial_sesamoid",
+   "thumb_ulnar_sesamoid",
+   "metacarpal_1",
+   "adductor_pollicis",
+   "flexor_pollicis_brevis",
+   "pisiform"
+  ]
+ },
+ {
+  "id": "scaphoid",
+  "name": "Scaphoid",
+  "latin": "Os scaphoideum",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Wrist",
+  "parent": "carpal_bones",
+  "sided": true,
+  "aliases": [
+   "scaphoid bone",
+   "carpal navicular",
+   "navicular of the hand",
+   "boat-shaped bone",
+   "scafoid",
+   "snuffbox bone"
+  ],
+  "facts": {
+   "Type": "Short bone (largest bone of the proximal row)",
+   "Articulations": "Radius, lunate, capitate, trapezium, trapezoid",
+   "Key landmarks": "Proximal pole, waist, distal pole, palmar tubercle; forms the floor of the anatomical snuffbox",
+   "Ossification": "Single centre at about 4-6 years",
+   "Attachments": "Flexor retinaculum and some abductor pollicis brevis fibres (tubercle); scapholunate, radioscaphocapitate and scaphotrapeziotrapezoid ligaments",
+   "Blood supply": "Retrograde from dorsal and palmar branches of the radial artery entering distally; the proximal pole is at risk of avascular necrosis"
+  },
+  "function": "The boat-shaped scaphoid is the largest bone of the proximal carpal row and the only one that bridges both rows, acting as a strut across the midcarpal joint. About 80% of its surface is covered in articular cartilage, so vessels enter mainly through the dorsal ridge and distal tubercle and reach the proximal pole retrogradely. It flexes with radial deviation and extends with ulnar deviation, and through the scapholunate ligament it controls the position of the lunate, making it the key mechanical link and stabiliser of the carpus.",
+  "activation": [
+   "Clinical tests after a fall: anatomical snuffbox tenderness, scaphoid tubercle tenderness and pain on axial compression of the thumb; the combination is more reliable than any one sign alone.",
+   "Watson scaphoid shift test for scapholunate instability: thumb pressure on the scaphoid tubercle while the wrist moves from ulnar to radial deviation; a painful clunk on release is positive.",
+   "Post-union rehab: active wrist flexion-extension and radial-ulnar deviation, 3x10 several times daily, then grip putty and progressive wrist curls from about 1-2 kg.",
+   "Return to weight-bearing once union is confirmed: quadruped wrist rocks, 2x10, then knee push-ups before full push-ups."
+  ],
+  "pathology": {
+   "injuries": [
+    "Scaphoid waist fracture: fall on an outstretched hand with the wrist hyperextended and radially deviated; the commonest carpal fracture, typically in young adults.",
+    "Proximal pole fracture and avascular necrosis: the retrograde blood supply means proximal fragments heal slowly and may die.",
+    "Scaphoid nonunion advanced collapse (SNAC): untreated nonunion leads to progressive radioscaphoid and then midcarpal arthritis.",
+    "Scapholunate dissociation: ligament rupture lets the scaphoid flex and the lunate extend (DISI), progressing to scapholunate advanced collapse (SLAC)."
+   ],
+   "warningSigns": [
+    "Pain in the anatomical snuffbox after a fall, even with a normal first X-ray: immobilise and seek same-day assessment; repeat imaging or MRI is often needed.",
+    "A 'sprained wrist' still painful or weak after 1-2 weeks: get reviewed, as missed scaphoid fractures are a common cause of later wrist arthritis.",
+    "Wrist clunking or giving way with grip: specialist assessment for scapholunate instability."
+   ],
+   "prevention": [
+    "Wear wrist guards for skateboarding, inline skating and snowboarding.",
+    "Non-displaced waist fractures: below-elbow cast for about 6-8 weeks (longer for proximal pole fractures), with CT to confirm union before full loading.",
+    "Avoid smoking during healing, as it raises the risk of nonunion.",
+    "After return to sport: wrist proprioception and strengthening (rice-bucket drills, pronation-supination and radial deviation, 2-3x15, 3x/week)."
+   ]
+  },
+  "related": [
+   "lunate",
+   "radius",
+   "capitate",
+   "trapezium",
+   "radial_artery",
+   "scapholunate_ligament"
+  ]
+ },
+ {
+  "id": "lunate",
+  "name": "Lunate",
+  "latin": "Os lunatum",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Wrist",
+  "parent": "carpal_bones",
+  "sided": true,
+  "aliases": [
+   "lunate bone",
+   "semilunar bone",
+   "os lunatum",
+   "moon bone",
+   "kienbock bone"
+  ],
+  "facts": {
+   "Type": "Short bone (crescent-shaped keystone of the proximal row)",
+   "Articulations": "Radius (lunate fossa), triangular fibrocartilage, scaphoid, triquetrum, capitate; also hamate in type II lunates (about two thirds)",
+   "Key landmarks": "Convex proximal surface, concave distal surface cupping the capitate head; palmar pole larger than dorsal pole",
+   "Ossification": "Single centre at about 3-4 years",
+   "Attachments": "Scapholunate and lunotriquetral interosseous ligaments; short and long radiolunate and ulnolunate ligaments",
+   "Blood supply": "Palmar and dorsal vessels from the radial, ulnar and anterior interosseous arteries; about 20% have a single palmar supply, raising necrosis risk"
+  },
+  "function": "The crescent-shaped lunate sits in the middle of the proximal row, between the lunate fossa of the radius and the head of the capitate, and is the keystone through which much of the axial load from the capitate passes to the forearm. It has no tendon attachments and is positioned entirely by its ligaments: the scaphoid tends to pull it into flexion and the triquetrum into extension, so a scapholunate tear lets it tilt into extension (dorsal intercalated segment instability, DISI) and a lunotriquetral tear lets it tilt into flexion (volar intercalated segment instability, VISI). On a lateral X-ray its alignment with the radius and capitate is the cornerstone for diagnosing carpal dislocations.",
+  "activation": [
+   "Clinical palpation: the lunate lies just distal to Lister tubercle in line with the third metacarpal; tenderness here, especially in wrist flexion, suggests Kienbock disease or ligament injury.",
+   "Lateral wrist X-ray check: radius, lunate, capitate and third metacarpal should stack in a line like cups; loss of this alignment indicates dislocation.",
+   "Lunotriquetral ballottement (Reagan) test: stabilise the lunate and shear the triquetrum palmarly and dorsally; pain or laxity is positive.",
+   "Kienbock disease rehab: grip and wrist strengthening within pain limits, 2-3x15, avoiding heavy repetitive loaded wrist extension."
+  ],
+  "pathology": {
+   "injuries": [
+    "Kienbock disease: avascular necrosis and progressive collapse of the lunate, associated with negative ulnar variance and repetitive loading, typically in men aged 20-40.",
+    "Perilunate and lunate dislocation: violent hyperextension and ulnar deviation tearing ligaments around the lunate, which may be pushed into the carpal tunnel.",
+    "Ulnar impaction syndrome: positive ulnar variance driving the ulnar head against the lunate, wearing cartilage and tearing the TFCC.",
+    "Lunotriquetral ligament tear: fall onto the extended wrist landing on the hypothenar side, causing ulnar-sided pain and VISI."
+   ],
+   "warningSigns": [
+    "A swollen wrist with numbness in the thumb, index and middle fingers after high-energy trauma: emergency (lunate dislocation can compress the median nerve).",
+    "Deep central wrist ache, stiffness and weak grip developing over months without major injury: assessment and MRI for Kienbock disease.",
+    "Ulnar-sided wrist pain with clicking on rotation and gripping: review for TFCC or lunotriquetral injury."
+   ],
+   "prevention": [
+    "X-ray any severe wrist hyperextension injury: around a quarter of perilunate injuries are missed at first presentation.",
+    "Graduated loading for wrist-intensive sports (gymnastics, weightlifting) with rest from loaded extension when deep wrist pain persists.",
+    "Wrist flexor and extensor strengthening, 2-3x15, 3x/week, to support the carpal ligaments dynamically."
+   ]
+  },
+  "related": [
+   "scaphoid",
+   "triquetrum",
+   "capitate",
+   "radius",
+   "triangular_fibrocartilage_complex",
+   "median_nerve"
+  ]
+ },
+ {
+  "id": "triquetrum",
+  "name": "Triquetrum",
+  "latin": "Os triquetrum",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Wrist",
+  "parent": "carpal_bones",
+  "sided": true,
+  "aliases": [
+   "triquetral bone",
+   "triquetral",
+   "triangular bone",
+   "pyramidal bone",
+   "cuneiform bone of the hand",
+   "triquetrium"
+  ],
+  "facts": {
+   "Type": "Short bone (pyramidal)",
+   "Articulations": "Lunate, hamate (helicoid joint), pisiform; triangular fibrocartilage complex proximally",
+   "Key landmarks": "Oval facet for the pisiform on the palmar surface; dorsal ridge where the dorsal radiocarpal and intercarpal ligaments converge",
+   "Ossification": "Single centre at about 2-3 years",
+   "Attachments": "Ulnar collateral ligament of the wrist, dorsal radiocarpal and dorsal intercarpal ligaments, lunotriquetral and ulnotriquetral ligaments"
+  },
+  "function": "The pyramidal triquetrum forms the medial end of the proximal row, articulating with the lunate laterally, the hamate distally through a screw-shaped (helicoid) joint, and the pisiform on its palmar face. As the wrist deviates ulnarly, the triquetrum slides along this helicoid surface and is driven into extension, carrying the whole proximal row with it, while the dorsal radiocarpal and intercarpal ligaments converging on it form a sling that stabilises the carpus. Proximally it is cushioned from the ulnar head by the triangular fibrocartilage complex rather than meeting bone.",
+  "activation": [
+   "Clinical palpation: with the wrist flexed, the triquetrum is felt on the back of the wrist just distal to the ulnar styloid; tenderness after a fall suggests a dorsal chip fracture.",
+   "Ulnar deviation control with a light hammer or band, forearm supported, 2-3x15, loads the triquetral-hamate articulation and the ulnar wrist stabilisers.",
+   "Midcarpal shift (Lichtman) test: palmar pressure over the capitate while the wrist deviates ulnarly; a painful clunk as the proximal row snaps into extension suggests midcarpal instability."
+  ],
+  "pathology": {
+   "injuries": [
+    "Dorsal triquetral avulsion (chip) fracture: fall on the outstretched hand or forced flexion; the second commonest carpal fracture.",
+    "Triquetral body fracture: higher-energy injury, often part of a perilunate fracture-dislocation.",
+    "Midcarpal instability: laxity of the ulnar-sided ligaments causing a painful clunk during ulnar deviation.",
+    "Triquetrohamate impaction: repetitive forced ulnar deviation and extension (racquet sports, golf) causing ulnar wrist pain."
+   ],
+   "warningSigns": [
+    "Point tenderness on the little-finger side of the back of the wrist after a fall: X-ray, as chip fractures are easily dismissed as sprains.",
+    "A painful clunk moving the wrist from side to side: specialist assessment for midcarpal instability."
+   ],
+   "prevention": [
+    "Safe falling technique and wrist guards for skating and snowboarding.",
+    "Strengthen the ulnar deviators (extensor and flexor carpi ulnaris), 2-3x15, 3x/week, to stabilise the ulnar carpus dynamically.",
+    "Most chip fractures heal with 3-6 weeks in a splint or cast; restore full range before returning to loaded wrist extension."
+   ]
+  },
+  "related": [
+   "lunate",
+   "hamate",
+   "pisiform",
+   "triangular_fibrocartilage_complex",
+   "extensor_carpi_ulnaris",
+   "ulna"
+  ]
+ },
+ {
+  "id": "pisiform",
+  "name": "Pisiform",
+  "latin": "Os pisiforme",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Wrist",
+  "parent": "carpal_bones",
+  "sided": true,
+  "aliases": [
+   "pisiform bone",
+   "pea bone",
+   "pea-shaped bone",
+   "pisiforme"
+  ],
+  "facts": {
+   "Type": "Sesamoid bone in the flexor carpi ulnaris tendon (smallest carpal)",
+   "Articulations": "Triquetrum only (pisotriquetral joint)",
+   "Key landmarks": "Palpable at the base of the hypothenar eminence at the distal wrist crease; medial wall of Guyon canal",
+   "Ossification": "Last carpal to ossify, at about 8-12 years",
+   "Attachments": "Flexor carpi ulnaris, abductor digiti minimi, flexor retinaculum, palmar carpal ligament, pisohamate and pisometacarpal ligaments"
+  },
+  "function": "The pea-shaped pisiform is a sesamoid bone embedded in the tendon of flexor carpi ulnaris, sitting on the palmar surface of the triquetrum. It lengthens the lever arm of flexor carpi ulnaris for wrist flexion and ulnar deviation and relays its pull to the hook of hamate and fifth metacarpal through the pisohamate and pisometacarpal ligaments. It anchors the flexor retinaculum and abductor digiti minimi and forms the medial wall of Guyon canal, where the ulnar nerve and artery enter the hand.",
+  "activation": [
+   "Palm-up wrist curls angled toward the little finger, 3x12-15, load flexor carpi ulnaris through the pisiform.",
+   "Clinical palpation: feel the pisiform at the heel of the hand on the little-finger side; with the wrist relaxed in slight flexion it glides from side to side.",
+   "Pisotriquetral grind test: compress and glide the pisiform over the triquetrum; pain or crepitus suggests pisotriquetral arthritis."
+  ],
+  "pathology": {
+   "injuries": [
+    "Pisiform fracture: fall onto the heel of the hand or a blow from a bat or racquet handle.",
+    "Pisotriquetral arthritis or instability: repetitive pressure or a previous fracture causing pain at the heel of the hand with gripping.",
+    "Guyon canal syndrome: ulnar nerve compression between the pisiform and hook of hamate, for example from cycling handlebars (handlebar palsy) or a ganglion.",
+    "Calcific tendinopathy of flexor carpi ulnaris near the pisiform: sudden severe pain and swelling at the ulnar wrist."
+   ],
+   "warningSigns": [
+    "Numbness of the little and ring fingers with hand clumsiness or wasting of the small hand muscles: prompt assessment for ulnar nerve compression.",
+    "Persistent pain at the heel of the hand after a fall or impact: X-ray with special views, as pisiform fractures are often missed."
+   ],
+   "prevention": [
+    "Cyclists: padded gloves, frequent changes of hand position and a correctly set-up handlebar to unload Guyon canal.",
+    "Use padded gloves or grips for repetitive palm impact and pressure (hammering, weightlifting, crutch use).",
+    "Never use the heel of the hand as a hammer; use a mallet."
+   ]
+  },
+  "related": [
+   "triquetrum",
+   "hamate",
+   "flexor_carpi_ulnaris",
+   "abductor_digiti_minimi_hand",
+   "ulnar_nerve",
+   "ulnar_artery"
+  ]
+ },
+ {
+  "id": "trapezium",
+  "name": "Trapezium",
+  "latin": "Os trapezium",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Wrist",
+  "parent": "carpal_bones",
+  "sided": true,
+  "aliases": [
+   "trapezium bone",
+   "greater multangular",
+   "os multangulum majus",
+   "thumb base bone",
+   "trapezuim"
+  ],
+  "facts": {
+   "Type": "Short bone",
+   "Articulations": "Scaphoid, trapezoid, first metacarpal (saddle joint), second metacarpal",
+   "Key landmarks": "Saddle-shaped distal facet; palmar tubercle (ridge); groove for the flexor carpi radialis tendon medial to the tubercle",
+   "Ossification": "Single centre at about 4-6 years",
+   "Attachments": "Flexor retinaculum; abductor pollicis brevis, opponens pollicis and flexor pollicis brevis (tubercle); anterior oblique (beak) ligament of the thumb"
+  },
+  "function": "The trapezium sits at the radial end of the distal row and carries the saddle-shaped first carpometacarpal (trapeziometacarpal) joint, whose reciprocal curves with the base of the first metacarpal allow flexion-extension, abduction-adduction and the axial rotation needed for opposition. Its palmar tubercle anchors the flexor retinaculum and thenar muscles, and the groove beside it carries the flexor carpi radialis tendon to the second metacarpal. Because pinch forces at the fingertip are multiplied many times at the thumb base, the trapeziometacarpal joint is one of the commonest sites of osteoarthritis in the hand.",
+  "activation": [
+   "Thumb CMC stability holds: press the thumb pad into the index pad forming a round 'O' rather than a collapsed pinch, 10x10 s holds daily, activating opponens pollicis and the first dorsal interosseous.",
+   "Thenar strengthening with putty (opposition and palmar abduction presses), 2-3x15, keeping the thumb MCP joint slightly flexed, not hyperextended.",
+   "Grind test: axial compression with rotation of the thumb metacarpal on the trapezium; pain or crepitus suggests basal thumb arthritis.",
+   "Imaging: a Robert (true AP) view of the thumb base is used to stage trapeziometacarpal arthritis."
+  ],
+  "pathology": {
+   "injuries": [
+    "Trapeziometacarpal (basal thumb) osteoarthritis: cartilage wear from repetitive pinch combined with ligament laxity, commonest in postmenopausal women.",
+    "Trapezial ridge fracture: fall on the outstretched hand or a direct blow; can irritate the flexor carpi radialis tendon.",
+    "Trapezial body fracture: axial force through the thumb, often accompanying a Bennett fracture.",
+    "Scaphotrapeziotrapezoid (STT) arthritis: degenerative change between the trapezium, trapezoid and scaphoid causing radial wrist pain."
+   ],
+   "warningSigns": [
+    "Thumb base pain with weakness turning keys or opening jars lasting several weeks: review for osteoarthritis.",
+    "Thumb base swelling and painful movement after a fall: X-ray to exclude a trapezial or Bennett fracture."
+   ],
+   "prevention": [
+    "Joint protection: enlarged grips, jar openers and avoidance of sustained tight pinch.",
+    "Thumb strengthening (first dorsal interosseous and thenar muscles, 2-3x10-15, 2-3x/week) may modestly reduce pain and improve function in early basal thumb arthritis, alongside splinting and joint protection.",
+    "Prefabricated or custom thumb splints for flare-ups and night rest."
+   ]
+  },
+  "related": [
+   "metacarpal_1",
+   "scaphoid",
+   "trapezoid",
+   "opponens_pollicis",
+   "flexor_carpi_radialis",
+   "abductor_pollicis_longus"
+  ]
+ },
+ {
+  "id": "trapezoid",
+  "name": "Trapezoid",
+  "latin": "Os trapezoideum",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Wrist",
+  "parent": "carpal_bones",
+  "sided": true,
+  "aliases": [
+   "trapezoid bone",
+   "lesser multangular",
+   "os multangulum minus",
+   "trapeziod"
+  ],
+  "facts": {
+   "Type": "Short bone (smallest bone of the distal row)",
+   "Articulations": "Scaphoid, trapezium, capitate, second metacarpal",
+   "Key landmarks": "Wedge shape, broader dorsally than palmarly; fits into the notched base of the second metacarpal",
+   "Ossification": "Single centre at about 4-6 years",
+   "Attachments": "Dorsal, palmar and interosseous intercarpal ligaments; scaphotrapeziotrapezoid ligament; some fibres of adductor pollicis (oblique head)"
+  },
+  "function": "The small, wedge-shaped trapezoid lies between the trapezium and capitate in the distal row and locks into the notched base of the second metacarpal, forming an almost immobile joint. With the capitate and the second and third metacarpals it makes up the rigid central column of the hand, onto which the mobile thumb and ulnar rays are hinged. Its sheltered position and broad dorsal surface make it the least frequently fractured carpal bone.",
+  "activation": [
+   "Clinical palpation: on the back of the hand the trapezoid lies just proximal to the base of the second metacarpal, in line with the index finger.",
+   "Knuckle push-ups on a padded surface, 2x5-10, weight on the index and middle knuckles with a straight wrist, load the trapezoid-second metacarpal column once the hand is healthy.",
+   "Carpal boss check: a firm, fixed bump at the dorsal base of the index and middle metacarpals, tender on resisted wrist extension."
+  ],
+  "pathology": {
+   "injuries": [
+    "Trapezoid fracture: rare; axial load along the index metacarpal (punching) or a direct blow, often with second metacarpal base injury.",
+    "Carpal boss: bony prominence at the trapezoid-capitate and second-third carpometacarpal joints, sometimes an accessory os styloideum, causing dorsal pain or a ganglion.",
+    "Second carpometacarpal dislocation: rare high-energy injury displacing the metacarpal base from the trapezoid."
+   ],
+   "warningSigns": [
+    "Persistent pain on the back of the wrist in line with the index finger after a punch or fall: X-ray or CT, as these fractures are subtle.",
+    "A rapidly enlarging, hot or very painful lump on the back of the wrist: prompt review."
+   ],
+   "prevention": [
+    "Punch with a straight wrist and hand wraps so force is aligned through the second and third metacarpals.",
+    "When a carpal boss is painful, avoid heavy loaded wrist extension and do push-ups on fists or parallettes."
+   ]
+  },
+  "related": [
+   "trapezium",
+   "capitate",
+   "scaphoid",
+   "metacarpal_2",
+   "extensor_carpi_radialis_longus"
+  ]
+ },
+ {
+  "id": "capitate",
+  "name": "Capitate",
+  "latin": "Os capitatum",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Wrist",
+  "parent": "carpal_bones",
+  "sided": true,
+  "aliases": [
+   "capitate bone",
+   "os magnum",
+   "head bone",
+   "capitatum",
+   "capitat"
+  ],
+  "facts": {
+   "Type": "Short bone (largest carpal bone)",
+   "Articulations": "Scaphoid, lunate, trapezoid, hamate; second, third and fourth metacarpals",
+   "Key landmarks": "Rounded proximal head seated in the lunate, neck, body; the centre of rotation of the wrist",
+   "Ossification": "First carpal to ossify, at about 1-3 months",
+   "Attachments": "Adductor pollicis (oblique head); radioscaphocapitate and arcuate ligaments",
+   "Blood supply": "Mainly retrograde from distal vessels, so the proximal head is at risk of avascular necrosis after fracture"
+  },
+  "function": "The capitate is the largest carpal bone and lies at the centre of the wrist, its rounded head seated in the concavity formed by the lunate and scaphoid and its base bound firmly to the third metacarpal. The axes of wrist flexion-extension and radial-ulnar deviation pass through its head, making it the pivot around which the carpus moves, and together with the third metacarpal it carries most of the axial load from the hand to the radius. It is the first carpal bone to appear on X-ray, an early landmark in bone-age assessment.",
+  "activation": [
+   "Clinical palpation: with the wrist in neutral, a shallow dip over the capitate is felt on the back of the wrist just proximal to the base of the third metacarpal; it fills as the capitate glides dorsally when the wrist flexes.",
+   "Weight-bearing progression (quadruped wrist rocks, then planks and push-ups, 2-3x10) loads the central capitate-third metacarpal column.",
+   "Midcarpal shift test: palmar pressure over the capitate while deviating the wrist ulnarly; a painful clunk suggests midcarpal instability."
+  ],
+  "pathology": {
+   "injuries": [
+    "Capitate fracture: fall on the hyperextended wrist or a direct blow, usually with other carpal injuries; the proximal fragment may rotate and lose its blood supply.",
+    "Scaphocapitate (Fenton) syndrome: combined scaphoid and capitate neck fractures with the capitate head rotated up to 180 degrees.",
+    "Avascular necrosis of the capitate: rare, after fracture or repetitive dorsiflexion loading such as in gymnasts.",
+    "Carpal boss: osteophyte at the dorsal bases of the second and third metacarpals and the adjacent capitate."
+   ],
+   "warningSigns": [
+    "Central wrist pain after a high-energy hyperextension injury: early specialist imaging (CT), as capitate and perilunate injuries are easily missed.",
+    "Progressive central wrist pain and stiffness months after an injury: review for nonunion or avascular necrosis."
+   ],
+   "prevention": [
+    "Wrist guards and safe falling technique for skating and snowboarding.",
+    "Gymnasts: graduated weight-bearing volume, wrist braces or tape during heavy tumbling phases, and rest when central wrist pain persists."
+   ]
+  },
+  "related": [
+   "lunate",
+   "scaphoid",
+   "hamate",
+   "metacarpal_3",
+   "adductor_pollicis",
+   "radioscaphocapitate_ligament"
+  ]
+ },
+ {
+  "id": "hamate",
+  "name": "Hamate",
+  "latin": "Os hamatum",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Wrist",
+  "parent": "carpal_bones",
+  "sided": true,
+  "aliases": [
+   "hamate bone",
+   "hook of hamate",
+   "unciform bone",
+   "hamulus",
+   "os hamatum",
+   "hamat"
+  ],
+  "facts": {
+   "Type": "Short bone (wedge-shaped with a palmar hook)",
+   "Articulations": "Triquetrum (helicoid joint), capitate, lunate (in type II lunates), fourth and fifth metacarpals",
+   "Key landmarks": "Hook (hamulus), palpable about 2 cm distal and radial to the pisiform; forms the lateral wall of Guyon canal and medial wall of the carpal tunnel",
+   "Ossification": "Single centre at about 2-4 months (second carpal to appear)",
+   "Attachments": "Flexor retinaculum, flexor digiti minimi brevis and opponens digiti minimi (hook); pisohamate ligament"
+  },
+  "function": "The hamate is the wedge-shaped medial bone of the distal row, carrying the fourth and fifth metacarpals on its distal facets and meeting the triquetrum at a helicoid joint that guides the proximal row during ulnar deviation. Its hook projects into the palm, anchoring the flexor retinaculum and hypothenar muscles, and acts as a pulley around which the flexor tendons of the ring and little fingers turn in power grip with the wrist ulnarly deviated. The hook separates the carpal tunnel from Guyon canal, and the deep branch of the ulnar nerve curves around its base.",
+  "activation": [
+   "Clinical palpation: place the thumb's IP crease on the pisiform and point the thumb tip toward the index web; the hook lies under the thumb tip with firm pressure.",
+   "Hook of hamate pull test: resisted flexion of the ring and little fingers with the wrist ulnarly deviated; pain suggests a hook fracture.",
+   "Power grip training (thick-bar holds, farmer's carries, 3x30 s) loads the hook as a flexor tendon pulley once healthy."
+  ],
+  "pathology": {
+   "injuries": [
+    "Hook of hamate fracture: the butt of a golf club, bat or racquet striking the palm, or a fall onto the palm; often invisible on standard X-rays.",
+    "Flexor tendon rupture: a nonunited hook fragment frays the ring and little finger flexor tendons.",
+    "Deep ulnar motor branch compression: hook fracture or ganglion causing weakness of the intrinsic hand muscles.",
+    "Hamate body fracture with fourth and fifth carpometacarpal dislocation: punching or axial force along the ulnar metacarpals."
+   ],
+   "warningSigns": [
+    "Deep pain at the heel of the hand on gripping after a mis-hit with a club or bat: carpal tunnel view X-ray or CT.",
+    "Weakness spreading the fingers or numbness of the little finger after a palm injury: prompt assessment.",
+    "Sudden inability to bend the little finger after weeks of palm pain: urgent hand surgery review (possible tendon rupture)."
+   ],
+   "prevention": [
+    "Use correctly sized grips on bats, clubs and racquets and avoid choking down so the handle butt does not dig into the hypothenar eminence.",
+    "Padded gloves for cycling and batting sports.",
+    "Early CT for persistent ulnar palm pain in golfers and baseball players allows treatment before tendon damage occurs."
+   ]
+  },
+  "related": [
+   "capitate",
+   "triquetrum",
+   "pisiform",
+   "metacarpal_5",
+   "ulnar_nerve",
+   "flexor_digitorum_profundus"
+  ]
+ },
+ {
+  "id": "metacarpal_1",
+  "name": "First Metacarpal (Thumb)",
+  "latin": "Os metacarpi I",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Thumb",
+  "parent": "metacarpal_bones",
+  "sided": true,
+  "aliases": [
+   "thumb metacarpal",
+   "first metacarpal",
+   "1st metacarpal",
+   "mc1",
+   "metacarpal 1",
+   "bennett fracture"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (shortest and stoutest metacarpal)",
+   "Articulations": "Trapezium (saddle-shaped carpometacarpal joint); proximal phalanx of the thumb (MCP joint); thumb sesamoids",
+   "Key landmarks": "Saddle-shaped base with a palmar beak; head with grooves for the sesamoids; rotated about 80-90 degrees relative to the other metacarpals",
+   "Ossification": "Shaft at fetal week 8-9; secondary centre at the base (not the head) at about 2-3 years, fused by 14-17 years",
+   "Attachments": "Abductor pollicis longus (radial base), opponens pollicis (radial shaft), first dorsal interosseous (ulnar shaft); anterior oblique (beak) ligament"
+  },
+  "function": "The first metacarpal is the shortest and thickest metacarpal and stands apart from the others, rotated so that its palmar surface faces toward the palm's midline, which lets the thumb pad meet the finger pads in opposition. Its saddle-shaped base articulates with the trapezium in a joint that combines flexion-extension, abduction-adduction and axial rotation, while opponens pollicis on its shaft and abductor pollicis longus at its base drive and steer it. It carries the large forces of pinch and grasp, which concentrate at its base and at the beak ligament that holds the joint together.",
+  "activation": [
+   "Thumb opposition drill: touch the thumb pad to each fingertip forming a round 'O', 2x10 slow cycles, without collapsing the thumb MCP joint.",
+   "Palmar abduction against a band looped around the thumb and index, 3x12-15, strengthens abductor pollicis longus and brevis.",
+   "Clinical: grind test (axial compression and rotation at the thumb base) for CMC arthritis; after injury assess alignment on true AP and lateral thumb X-rays.",
+   "Post-fracture rehab: thumb spica splint as directed, then active opposition and putty pinch progression once cleared."
+  ],
+  "pathology": {
+   "injuries": [
+    "Bennett fracture: intra-articular base fracture; a small palmar-ulnar fragment stays held by the beak ligament while abductor pollicis longus pulls the shaft proximally and dorsoradially and adductor pollicis adducts it.",
+    "Rolando fracture: comminuted Y- or T-shaped intra-articular base fracture with a worse prognosis.",
+    "Extra-articular base fracture: axial load on a flexed thumb (punching, falls); usually stable.",
+    "Trapeziometacarpal arthritis: degeneration at the base linked to beak ligament laxity and repetitive pinch."
+   ],
+   "warningSigns": [
+    "Swelling and pain at the thumb base after a punch or fall, with weak pinch: same-day X-ray, as Bennett fractures usually need fixation.",
+    "A step at the thumb base or a thumb that collapses into the palm: specialist hand review."
+   ],
+   "prevention": [
+    "Combat sports: wraps and a fist with the thumb outside, tucked against the middle phalanges of the index and middle fingers, never inside the fist.",
+    "Joint protection for basal thumb arthritis: thicker grips and avoidance of prolonged tight pinch.",
+    "Thumb taping or a splint for ball sports after a previous injury."
+   ]
+  },
+  "related": [
+   "trapezium",
+   "hand_proximal_phalanx_1",
+   "opponens_pollicis",
+   "abductor_pollicis_longus",
+   "thumb_ulnar_sesamoid",
+   "radial_artery"
+  ]
+ },
+ {
+  "id": "metacarpal_2",
+  "name": "Second Metacarpal (Index)",
+  "latin": "Os metacarpi II",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Hand",
+  "parent": "metacarpal_bones",
+  "sided": true,
+  "aliases": [
+   "index metacarpal",
+   "second metacarpal",
+   "2nd metacarpal",
+   "mc2",
+   "metacarpal 2"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (longest metacarpal, with the largest base)",
+   "Articulations": "Trapezoid (mainly), trapezium, capitate, third metacarpal; proximal phalanx of the index finger",
+   "Key landmarks": "Notched, forked base gripping the trapezoid; head forms the index knuckle",
+   "Ossification": "Shaft at fetal week 8-9; secondary centre in the head at about 1.5-2.5 years, fused by 14-19 years",
+   "Attachments": "Extensor carpi radialis longus (dorsal base), flexor carpi radialis (palmar base), first and second dorsal interossei, first palmar interosseous, adductor pollicis (oblique head)"
+  },
+  "function": "The second metacarpal is the longest metacarpal, and its forked base clasps the trapezoid so that its carpometacarpal joint is virtually immobile. With the third metacarpal it forms the fixed central beam of the hand, a stable post for pinching against the thumb and the anchor for two prime wrist movers, extensor carpi radialis longus dorsally and flexor carpi radialis palmarly. Its radial shaft gives origin to the first dorsal interosseous, which abducts the index and braces it against the thumb in pinch.",
+  "activation": [
+   "Lateral key pinch and tip pinch with putty, 3x10, loads the index ray against the thumb.",
+   "Radial-side reverse wrist curls (extension with radial deviation), 3x12-15, load extensor carpi radialis longus at the base.",
+   "Index abduction against a rubber band, 2-3x15, strengthens the first dorsal interosseous on the shaft."
+  ],
+  "pathology": {
+   "injuries": [
+    "Neck or shaft fracture: direct blow or punching; tolerates little angulation because its immobile CMC joint cannot compensate.",
+    "Base fracture or CMC dislocation: rare high-energy injuries, sometimes avulsing the extensor carpi radialis longus insertion.",
+    "Carpal boss: osteophyte at the dorsal bases of the second and third metacarpals."
+   ],
+   "warningSigns": [
+    "A rotated or shortened index finger or a sunken knuckle after a punch: urgent X-ray and hand review.",
+    "Persistent pain at the back of the hand at the base of the index metacarpal on wrist extension: review for fracture or carpal boss."
+   ],
+   "prevention": [
+    "Strike only with correct technique, wrist straight, using wraps and gloves.",
+    "After fracture, supervised early finger motion prevents extensor tendon adhesion."
+   ]
+  },
+  "related": [
+   "trapezoid",
+   "metacarpal_3",
+   "hand_proximal_phalanx_2",
+   "extensor_carpi_radialis_longus",
+   "flexor_carpi_radialis",
+   "dorsal_interossei_hand"
+  ]
+ },
+ {
+  "id": "metacarpal_3",
+  "name": "Third Metacarpal (Middle)",
+  "latin": "Os metacarpi III",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Hand",
+  "parent": "metacarpal_bones",
+  "sided": true,
+  "aliases": [
+   "middle metacarpal",
+   "third metacarpal",
+   "3rd metacarpal",
+   "mc3",
+   "metacarpal 3",
+   "long finger metacarpal"
+  ],
+  "facts": {
+   "Type": "Miniature long bone",
+   "Articulations": "Capitate, second and fourth metacarpals; proximal phalanx of the middle finger",
+   "Key landmarks": "Styloid process on the dorsoradial base; head forms the most prominent knuckle",
+   "Ossification": "Shaft at fetal week 8-9; secondary centre in the head at about 1.5-2.5 years, fused by 14-19 years",
+   "Attachments": "Extensor carpi radialis brevis (styloid process), adductor pollicis (transverse head on the palmar shaft, oblique head on the base), second and third dorsal interossei; some flexor carpi radialis fibres"
+  },
+  "function": "The third metacarpal sits in the centre of the hand, aligned with the capitate and radius as the longitudinal axis of the wrist and hand, and like the second it is virtually immobile at its carpometacarpal joint. The styloid process on its base anchors extensor carpi radialis brevis, the key wrist extensor that holds the wrist steady during gripping, while its palmar shaft gives origin to the transverse head of adductor pollicis, the main thumb adductor in key pinch. It marks the midline from which finger abduction and adduction are defined.",
+  "activation": [
+   "Reverse wrist curls in neutral, 3x12-15 with 1-3 kg, load extensor carpi radialis brevis at the styloid process.",
+   "Thumb adduction holds (paper gripped between the thumb and the side of the index), 3x10 holds of 5 s, load the adductor pollicis origin.",
+   "Middle finger side-to-side movement against a band, 2x15, works the second and third dorsal interossei."
+  ],
+  "pathology": {
+   "injuries": [
+    "Shaft fracture: direct blow or punching; adjacent metacarpals and the deep transverse metacarpal ligaments usually limit displacement.",
+    "Carpal boss (sometimes with an os styloideum): bony prominence at the base, painful with extension and occasionally with a ganglion.",
+    "Metacarpal head fracture: punching injury extending into the knuckle joint."
+   ],
+   "warningSigns": [
+    "Finger scissoring or a dropped knuckle after a punch: urgent hand review.",
+    "A painful hard lump on the back of the hand that limits gripping: assessment."
+   ],
+   "prevention": [
+    "Hand wraps and gloves for punching sports, with the wrist kept straight on impact.",
+    "Stable shaft fractures usually do well with short buddy strapping and early active motion as advised by the treating clinician."
+   ]
+  },
+  "related": [
+   "capitate",
+   "metacarpal_2",
+   "metacarpal_4",
+   "extensor_carpi_radialis_brevis",
+   "adductor_pollicis",
+   "hand_proximal_phalanx_3"
+  ]
+ },
+ {
+  "id": "metacarpal_4",
+  "name": "Fourth Metacarpal (Ring)",
+  "latin": "Os metacarpi IV",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Hand",
+  "parent": "metacarpal_bones",
+  "sided": true,
+  "aliases": [
+   "ring metacarpal",
+   "fourth metacarpal",
+   "4th metacarpal",
+   "mc4",
+   "metacarpal 4"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (thin, narrow shaft)",
+   "Articulations": "Capitate and hamate, third and fifth metacarpals; proximal phalanx of the ring finger",
+   "Key landmarks": "Small quadrilateral base; slender shaft; head forms the ring knuckle",
+   "Ossification": "Shaft at fetal week 9; secondary centre in the head at about 2 years, fused by 14-19 years",
+   "Attachments": "Third and fourth dorsal interossei, second palmar interosseous (radial side)"
+  },
+  "function": "The slender fourth metacarpal articulates mainly with the hamate and has about 10-15 degrees of flexion-extension at its carpometacarpal joint, more than the fixed central rays but less than the fifth. This mobility lets the ulnar side of the palm fold around a handle in power grip and helps cup the hand. Its shaft gives origin to interossei that move the middle and ring fingers sideways, and its narrow neck makes it vulnerable in punching injuries alongside the fifth.",
+  "activation": [
+   "Power grip with cupping (thick-handle holds, towel wrings, 3x30 s) uses fourth and fifth CMC flexion.",
+   "Ring finger adduction squeezes (card held between ring and middle fingers), 2x15, work the second palmar interosseous on its shaft.",
+   "Clinical: in a clenched fist the ring knuckle should be prominent; a sunken knuckle suggests a shortened fracture."
+  ],
+  "pathology": {
+   "injuries": [
+    "Shaft fracture: punching or a direct blow, often combined with a fifth metacarpal fracture.",
+    "Fourth and fifth carpometacarpal fracture-dislocation: punching or axial load; frequently missed on X-ray.",
+    "Brachymetacarpia (short fourth metacarpal): congenital or associated with Turner syndrome and pseudohypoparathyroidism, giving a missing knuckle."
+   ],
+   "warningSigns": [
+    "Overlapping fingers in a fist, or marked swelling at the base of the ring and little metacarpals after a punch: urgent X-ray.",
+    "Knuckle wound after punching someone in the mouth: emergency treatment for a fight bite."
+   ],
+   "prevention": [
+    "Avoid punching hard objects; use correct technique and gloves in combat sports.",
+    "After fracture, buddy strapping and early motion only as directed, to prevent stiffness."
+   ]
+  },
+  "related": [
+   "hamate",
+   "capitate",
+   "metacarpal_3",
+   "metacarpal_5",
+   "hand_proximal_phalanx_4",
+   "palmar_interossei"
+  ]
+ },
+ {
+  "id": "metacarpal_5",
+  "name": "Fifth Metacarpal (Little Finger)",
+  "latin": "Os metacarpi V",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Hand",
+  "parent": "metacarpal_bones",
+  "sided": true,
+  "aliases": [
+   "little finger metacarpal",
+   "pinky metacarpal",
+   "fifth metacarpal",
+   "5th metacarpal",
+   "mc5",
+   "metacarpal 5",
+   "boxer's fracture"
+  ],
+  "facts": {
+   "Type": "Miniature long bone",
+   "Articulations": "Hamate, fourth metacarpal; proximal phalanx of the little finger",
+   "Key landmarks": "Tubercle on the ulnar side of the base; neck just proximal to the little knuckle",
+   "Ossification": "Shaft at fetal week 9-10; secondary centre in the head at about 2 years, fused by 14-19 years",
+   "Attachments": "Extensor carpi ulnaris (base tubercle), flexor carpi ulnaris via the pisometacarpal ligament (base), opponens digiti minimi (ulnar shaft), fourth dorsal interosseous, third palmar interosseous"
+  },
+  "function": "The fifth metacarpal forms the ulnar border of the palm and has the most mobile finger carpometacarpal joint (about 20-30 degrees of flexion-extension plus slight rotation), which, driven by opponens digiti minimi, lets the little finger swing toward the thumb and cup the palm. Extensor carpi ulnaris inserts on its base tubercle and flexor carpi ulnaris reaches it through the pisometacarpal ligament, so it anchors both ulnar wrist movers. Its exposed neck is the classic site of the boxer's fracture.",
+  "activation": [
+   "Cupping and hypothenar opposition: touch the little fingertip to the thumb tip while deepening the palm, 2x10.",
+   "Ulnar deviation and extension with a light hammer or band, forearm supported, 3x12-15, loads extensor carpi ulnaris at the base.",
+   "Clinical: after injury check for a depressed knuckle, rotational malalignment in a fist and an extensor lag of the little finger."
+  ],
+  "pathology": {
+   "injuries": [
+    "Boxer's fracture: neck fracture from striking with a clenched fist, the head tilting toward the palm.",
+    "Reverse Bennett (baby Bennett) fracture: intra-articular base fracture-dislocation pulled proximally by extensor carpi ulnaris.",
+    "Spiral shaft fracture: twisting injury, with a risk of rotational malalignment.",
+    "Fight bite over the head: tooth penetration of the knuckle joint causing septic arthritis."
+   ],
+   "warningSigns": [
+    "A cut over the little knuckle after punching someone: same-day emergency care, even if it looks trivial.",
+    "The little finger crossing under the ring finger in a fist: urgent hand assessment.",
+    "Painful swelling at the base of the hand after a fall or punch: X-ray, as base fracture-dislocations need specialist care."
+   ],
+   "prevention": [
+    "Do not punch walls or people; boxer's fractures are strongly associated with anger and alcohol, so avoiding punching in these situations removes the commonest cause.",
+    "Combat sports: align punches through the second and third knuckles and use wraps and gloves.",
+    "Most neck fractures heal well with buddy strapping or a short splint and early movement; avoid prolonged rigid immobilisation unless advised."
+   ]
+  },
+  "related": [
+   "hamate",
+   "metacarpal_4",
+   "hand_proximal_phalanx_5",
+   "extensor_carpi_ulnaris",
+   "opponens_digiti_minimi",
+   "flexor_carpi_ulnaris"
+  ]
+ },
+ {
+  "id": "thumb_radial_sesamoid",
+  "name": "Radial Sesamoid of the Thumb",
+  "latin": "Os sesamoideum radiale pollicis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Thumb",
+  "parent": "hand_sesamoid_bones",
+  "sided": true,
+  "aliases": [
+   "lateral sesamoid of the thumb",
+   "radial sesamoid",
+   "thumb sesamoid",
+   "flexor pollicis brevis sesamoid"
+  ],
+  "facts": {
+   "Type": "Sesamoid bone",
+   "Location": "Radial side of the palmar plate of the thumb MCP joint, under the first metacarpal head",
+   "Articulations": "Radial palmar facet of the first metacarpal head",
+   "Attachments": "Flexor pollicis brevis and abductor pollicis brevis insertions; radial collateral ligament and palmar plate",
+   "Ossification": "Appears at about 11-14 years"
+  },
+  "function": "The radial sesamoid lies in the radial part of the palmar plate of the thumb metacarpophalangeal joint, embedded in the combined insertion of flexor pollicis brevis and abductor pollicis brevis. Gliding on a facet of the first metacarpal head, it increases the lever arm of these thenar muscles for MCP flexion and, through the palmar plate, helps resist hyperextension. The flexor pollicis longus tendon runs in the groove between it and the ulnar sesamoid.",
+  "related": [
+   "thumb_ulnar_sesamoid",
+   "metacarpal_1",
+   "flexor_pollicis_brevis",
+   "abductor_pollicis_brevis",
+   "flexor_pollicis_longus"
+  ]
+ },
+ {
+  "id": "thumb_ulnar_sesamoid",
+  "name": "Ulnar Sesamoid of the Thumb",
+  "latin": "Os sesamoideum ulnare pollicis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Thumb",
+  "parent": "hand_sesamoid_bones",
+  "sided": true,
+  "aliases": [
+   "medial sesamoid of the thumb",
+   "adductor sesamoid",
+   "ulnar sesamoid",
+   "thumb sesamoid"
+  ],
+  "facts": {
+   "Type": "Sesamoid bone",
+   "Location": "Ulnar side of the palmar plate of the thumb MCP joint, under the first metacarpal head",
+   "Articulations": "Ulnar palmar facet of the first metacarpal head",
+   "Attachments": "Adductor pollicis insertion; ulnar collateral ligament and palmar plate",
+   "Ossification": "Appears at about 11-14 years; its appearance on a hand X-ray signals that peak pubertal growth is near"
+  },
+  "function": "The ulnar sesamoid sits in the ulnar part of the palmar plate of the thumb MCP joint, within the insertion of adductor pollicis, and improves that muscle's leverage in key pinch. It lies close to the ulnar collateral ligament and palmar plate, which can be injured together in forced hyperextension and abduction of the thumb (skier's thumb). On hand X-rays its first appearance is used by orthodontists and paediatricians as a marker that the pubertal growth spurt is imminent.",
+  "related": [
+   "thumb_radial_sesamoid",
+   "metacarpal_1",
+   "adductor_pollicis",
+   "hand_proximal_phalanx_1"
+  ]
+ },
+ {
+  "id": "hand_proximal_phalanx_1",
+  "name": "Proximal Phalanx of Thumb",
+  "latin": "Phalanx proximalis pollicis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Thumb",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "thumb proximal phalanx",
+   "first proximal phalanx",
+   "P1 of the thumb",
+   "proximal phalanx of the pollex",
+   "skier's thumb",
+   "gamekeeper's thumb"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx); short and broad",
+   "Articulations": "First metacarpal head (thumb MCP joint); distal phalanx of the thumb (interphalangeal joint)",
+   "Key landmarks": "Broad concave base with palmar tubercles for the collateral ligaments and palmar plate; flattened palmar shaft; bicondylar (pulley-shaped) head",
+   "Attachments": "Abductor pollicis brevis and flexor pollicis brevis (radial base, via the radial sesamoid); adductor pollicis (ulnar base, via the ulnar sesamoid and adductor aponeurosis); extensor pollicis brevis (dorsal base)",
+   "Ossification": "Primary centre at about fetal week 10; secondary centre at the base appears at 2-3 years and fuses at about 14-17 years"
+  },
+  "function": "The proximal phalanx of the thumb is the larger of the thumb's two phalanges; the thumb has no middle phalanx. Its concave base forms the thumb MCP joint with the first metacarpal head, which mainly flexes and extends (on average about 50-60 degrees, varying widely between people) and is braced against sideways stress by strong ulnar and radial collateral ligaments and the sesamoid-bearing palmar plate. The thenar muscles converge on its base (abductor and flexor pollicis brevis radially, adductor pollicis ulnarly) and extensor pollicis brevis inserts dorsally, so this bone is the lever through which pinch and grasp forces are steadied, while the ulnar collateral ligament anchored to its ulnar base resists the abduction load of key pinch.",
+  "activation": [
+   "Key pinch holds (thumb pad pressed against the side of the index finger) on putty or a pinch gauge, 3x10 holds of 5 s: loads adductor pollicis and the ulnar collateral ligament at the ulnar base.",
+   "Thumb MCP flexion with the tip joint kept straight, against light putty or band resistance, 2x15: isolates flexor pollicis brevis acting on the base.",
+   "Clinical: stress the ulnar collateral ligament with radially directed force at 0 and 30 degrees of MCP flexion; opening of more than about 30-35 degrees, or 15 degrees more than the other thumb, with no firm end point suggests a complete tear."
+  ],
+  "pathology": {
+   "injuries": [
+    "Skier's thumb: forced abduction and hyperextension, classically falling onto a hand holding a ski pole, tearing the ulnar collateral ligament or avulsing it with a bone fragment from the ulnar base of the phalanx.",
+    "Stener lesion: the torn end of the ulnar collateral ligament flips superficial to the adductor aponeurosis, which then blocks it from healing without surgery.",
+    "Gamekeeper's thumb: chronic stretching of the ulnar collateral ligament from repeated abduction stress, giving a weak, unstable pinch and later MCP arthritis.",
+    "Base and shaft fractures: falls and ball impacts; displaced intra-articular base fractures and rotated shaft fractures can compromise pinch and need specialist care."
+   ],
+   "warningSigns": [
+    "Pain, swelling and bruising on the ulnar side of the thumb base after a fall, or a weak, painful pinch: hand assessment with X-ray within a few days, as complete tears do best with early repair.",
+    "A firm lump on the ulnar side of the thumb MCP joint after such an injury may be a displaced ligament end (Stener lesion): prompt specialist review.",
+    "A visibly deformed thumb or one that cannot be moved after injury: same-day assessment."
+   ],
+   "prevention": [
+    "Skiing: avoid pole wrist straps or use strapless grips, and let go of the pole as you fall.",
+    "Partial ulnar collateral sprains: a thumb spica splint for about 4-6 weeks, then progressive pinch strengthening.",
+    "Ball sports: return to play with check-rein taping or a hand-based thumb splint that limits abduction for 2-3 months after a sprain."
+   ]
+  },
+  "related": [
+   "metacarpal_1",
+   "hand_distal_phalanx_1",
+   "adductor_pollicis",
+   "extensor_pollicis_brevis",
+   "thumb_ulnar_sesamoid"
+  ]
+ },
+ {
+  "id": "hand_proximal_phalanx_2",
+  "name": "Proximal Phalanx of Index Finger",
+  "latin": "Phalanx proximalis indicis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Index Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "index finger proximal phalanx",
+   "pointer finger proximal phalanx",
+   "second proximal phalanx",
+   "P1 of the index finger"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx)",
+   "Articulations": "Second metacarpal head (index MCP joint); middle phalanx of the index finger (PIP joint)",
+   "Key landmarks": "Concave oval base with lateral tubercles for the MCP collateral ligaments; palmar shaft ridges anchoring the A2 pulley; bicondylar head",
+   "Attachments": "First dorsal interosseous (radial base, largely into bone); first palmar interosseous (ulnar base and extensor expansion); extensor hood from extensor digitorum and extensor indicis over the dorsum",
+   "Ossification": "Primary centre at about fetal week 10-11; basal secondary centre at about 1.5-2.5 years, fused by about 14-18 years"
+  },
+  "function": "The proximal phalanx of the index finger is slightly shorter than those of the middle and ring fingers. Its base forms the index MCP joint, which flexes to about 90 degrees and also moves actively from side to side, steering the finger to meet the thumb in pinch. The first dorsal interosseous inserts mainly into bone on its radial base, giving the index finger its strong resistance against the thumb in key and tip pinch, while the first palmar interosseous on the ulnar side draws it back toward the middle finger. Along its palmar shaft the A2 pulley holds both index flexor tendons against the bone, and dorsally the extensor hood, joined by extensor indicis, wraps around it.",
+  "related": [
+   "metacarpal_2",
+   "hand_middle_phalanx_2",
+   "first_dorsal_interosseous_hand",
+   "first_palmar_interosseous",
+   "extensor_indicis"
+  ]
+ },
+ {
+  "id": "hand_proximal_phalanx_3",
+  "name": "Proximal Phalanx of Middle Finger",
+  "latin": "Phalanx proximalis digiti medii",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Middle Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "middle finger proximal phalanx",
+   "long finger proximal phalanx",
+   "third proximal phalanx",
+   "P1 of the middle finger"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx); the longest phalanx of the hand",
+   "Articulations": "Third metacarpal head (middle finger MCP joint); middle phalanx of the middle finger (PIP joint)",
+   "Key landmarks": "Concave oval base with collateral ligament tubercles; palmar shaft ridges anchoring the A2 pulley; bicondylar head",
+   "Attachments": "Second dorsal interosseous (radial base) and third dorsal interosseous (ulnar base); no palmar interosseous; extensor hood from extensor digitorum over the dorsum",
+   "Ossification": "Primary centre at about fetal week 10-11; basal secondary centre at about 1.5-2.5 years, fused by about 14-18 years"
+  },
+  "function": "The proximal phalanx of the middle finger is the longest phalanx in the hand and lies on the axis of the hand, the line from which finger abduction and adduction are described. A dorsal interosseous inserts on each side of its base (the second radially, the third ulnarly) and no palmar interosseous reaches it, so the middle finger can be abducted to either side but has no adductor of its own. It carries the A2 pulley for the longest flexor tendons and, sitting on the rigid third ray, transmits much of the load of power grip to the carpus.",
+  "related": [
+   "metacarpal_3",
+   "hand_middle_phalanx_3",
+   "second_dorsal_interosseous_hand",
+   "third_dorsal_interosseous_hand",
+   "flexor_digitorum_superficialis"
+  ]
+ },
+ {
+  "id": "hand_proximal_phalanx_4",
+  "name": "Proximal Phalanx of Ring Finger",
+  "latin": "Phalanx proximalis digiti anularis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Ring Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "ring finger proximal phalanx",
+   "fourth proximal phalanx",
+   "P1 of the ring finger",
+   "ring avulsion"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx)",
+   "Articulations": "Fourth metacarpal head (ring finger MCP joint); middle phalanx of the ring finger (PIP joint)",
+   "Key landmarks": "Concave oval base with collateral ligament tubercles; palmar shaft ridges anchoring the A2 pulley; bicondylar head",
+   "Attachments": "Fourth dorsal interosseous (ulnar base); second palmar interosseous (radial base and extensor expansion); extensor hood from extensor digitorum over the dorsum",
+   "Ossification": "Primary centre at about fetal week 10-11; basal secondary centre at about 1.5-2.5 years, fused by about 14-18 years"
+  },
+  "function": "The proximal phalanx of the ring finger sits on the fourth metacarpal, whose slightly mobile carpometacarpal joint lets the ring finger follow the little finger in cupping the palm. The fourth dorsal interosseous on its ulnar base abducts it away from the middle finger and the second palmar interosseous on its radial base adducts it, while the A2 pulley on its palmar shaft keeps the flexor tendons close to the bone. It is the segment that carries a finger ring, which matters clinically: a ring can act as a tourniquet on a swollen finger, and a caught ring can strip the soft tissues and fracture the bone (ring avulsion injury).",
+  "pathology": {
+   "injuries": [
+    "Ring avulsion injury: a ring snags on a hook, fence or machine during a fall or jump, degloving the finger and sometimes fracturing the proximal phalanx or injuring the digital arteries.",
+    "Ring tourniquet effect: a ring left on a finger that swells after injury, burns or infection compresses venous return and can threaten the finger.",
+    "Shaft fracture: angulates apex-palmar because the interossei flex the base fragment while the extensor mechanism pulls the distal fragment into extension."
+   ],
+   "warningSigns": [
+    "A ring that is tight on a swelling finger: remove it at once (soap, elevation or a ring cutter); if it will not come off, or the finger is pale, blue or numb, go to the emergency department.",
+    "Any ring avulsion or degloving injury: emergency department immediately, keeping the hand elevated and wrapped in a clean, damp dressing."
+   ],
+   "prevention": [
+    "Remove rings for manual work, climbing, gym training, ball sports and before jumping down from height.",
+    "Remove all rings early after any hand injury, burn or surgery, before swelling sets in.",
+    "Consider silicone or breakaway rings for people who cannot remove rings at work."
+   ]
+  },
+  "related": [
+   "metacarpal_4",
+   "hand_middle_phalanx_4",
+   "fourth_dorsal_interosseous_hand",
+   "second_palmar_interosseous",
+   "common_palmar_digital_arteries",
+   "proper_palmar_digital_arteries",
+   "hand_proximal_phalanx_5"
+  ]
+ },
+ {
+  "id": "hand_proximal_phalanx_5",
+  "name": "Proximal Phalanx of Little Finger",
+  "latin": "Phalanx proximalis digiti minimi manus",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Little Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "little finger proximal phalanx",
+   "pinky proximal phalanx",
+   "fifth proximal phalanx",
+   "P1 of the little finger",
+   "extra-octave fracture"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx); the most slender proximal phalanx",
+   "Articulations": "Fifth metacarpal head (little finger MCP joint); middle phalanx of the little finger (PIP joint)",
+   "Key landmarks": "Concave oval base with a prominent ulnar tubercle; palmar shaft ridges anchoring the A2 pulley; bicondylar head",
+   "Attachments": "Abductor digiti minimi and flexor digiti minimi brevis (ulnar base); third palmar interosseous (radial base and extensor expansion); extensor hood from extensor digitorum and extensor digiti minimi",
+   "Ossification": "Primary centre at about fetal week 10-11; basal secondary centre at about 1.5-2.5 years, fused by about 14-18 years"
+  },
+  "function": "The proximal phalanx of the little finger forms the ulnar border of the finger skeleton. The hypothenar muscles (abductor digiti minimi and flexor digiti minimi brevis) insert on the ulnar side of its base and the third palmar interosseous on the radial side, giving the little finger its wide spread and strong MCP flexion, which lock the ulnar side of a power grip around a handle. Its basal growth plate takes the leverage of any sideways force on this exposed border digit, making it one of the commonest sites of hand fracture in children.",
+  "activation": [
+   "Little finger abduction against a rubber band looped around the fingers, 2x15 with a 2 s hold: works abductor digiti minimi at the ulnar base.",
+   "Hook-grip holds emphasising the ring and little fingers (dead hang, towel hang or thick-handle carry), 3x20-30 s: loads the ulnar rays in power grip.",
+   "Clinical: after injury check for ulnar angulation at rest and for rotation (the finger crossing under the ring finger) in a gentle fist."
+  ],
+  "pathology": {
+   "injuries": [
+    "Extra-octave fracture: a Salter-Harris II fracture through the basal growth plate in children, from forced abduction of the little finger in falls, ball sports or catching it in clothing; the finger angles away from the ring finger.",
+    "Shaft fracture: angulates apex-palmar, and spiral patterns can rotate the finger so it overlaps its neighbour in a fist.",
+    "MCP collateral ligament sprain: forced abduction of this border digit in ball sports."
+   ],
+   "warningSigns": [
+    "A child's little finger that sits angled away from the ring finger, or overlaps it in a fist, after a fall or ball injury: same-day X-ray and assessment.",
+    "Swelling and tenderness at the base of the little finger that persist beyond a few days: X-ray, as growth-plate fractures are often mistaken for sprains."
+   ],
+   "prevention": [
+    "Displaced extra-octave fractures usually heal well after closed reduction and buddy strapping or a splint for 3-4 weeks; early review prevents malunion.",
+    "Ball sports: teach catching with the fingers pointing up or down rather than straight at the ball.",
+    "Buddy taping to the ring finger for 2-3 weeks protects a healing sprain during return to play."
+   ]
+  },
+  "related": [
+   "metacarpal_5",
+   "hand_middle_phalanx_5",
+   "abductor_digiti_minimi_hand",
+   "flexor_digiti_minimi_brevis_hand",
+   "third_palmar_interosseous",
+   "extensor_digiti_minimi"
+  ]
+ },
+ {
+  "id": "hand_middle_phalanx_2",
+  "name": "Middle Phalanx of Index Finger",
+  "latin": "Phalanx media indicis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Index Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "index finger middle phalanx",
+   "pointer finger middle phalanx",
+   "second middle phalanx",
+   "P2 of the index finger",
+   "Bouchard's node"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx)",
+   "Articulations": "Proximal phalanx (PIP joint) and distal phalanx (DIP joint) of the index finger",
+   "Key landmarks": "Base with two concave facets separated by a median ridge; dorsal basal tubercle for the central slip; palmar lip for the palmar plate; bicondylar head",
+   "Attachments": "Flexor digitorum superficialis (two slips on the sides of the palmar shaft); central slip of the extensor mechanism (dorsal base); PIP collateral ligaments and palmar plate (base); A4 pulley (mid-shaft)",
+   "Ossification": "Primary centre at about fetal week 11-12, after the distal and proximal phalanges; basal secondary centre at 1.5-3 years, fused by about 14-18 years"
+  },
+  "function": "The middle phalanx of the index finger spans the PIP and DIP joints of the finger used most in precision handling. Flexor digitorum superficialis splits around the profundus tendon (Camper's chiasm) and inserts by two slips on the sides of its palmar shaft to flex the PIP joint, which moves through about 100-110 degrees, while the central slip of the extensor mechanism inserts on its dorsal base to extend it and the A4 pulley crosses its mid-shaft. Its joint margins are common sites of the bony swellings of hand osteoarthritis, Bouchard's nodes at the PIP joint and Heberden's nodes at the DIP joint, which often appear first in the index finger.",
+  "pathology": {
+   "injuries": [
+    "Nodal hand osteoarthritis (Bouchard's and Heberden's nodes): cartilage loss with marginal osteophytes at the PIP and DIP joints, strongly familial and commonest in women after the menopause.",
+    "Erosive hand osteoarthritis: inflammatory flares with central erosions of the interphalangeal joints, causing pain, stiffness and deformity.",
+    "PIP collateral ligament sprain: sideways force on the index finger during pinch, falls or ball sports."
+   ],
+   "warningSigns": [
+    "Several swollen, warm finger joints in both hands with morning stiffness over 30 minutes: prompt review to exclude inflammatory arthritis such as rheumatoid or psoriatic arthritis.",
+    "A single hot, red, very painful finger joint, especially with fever or after a wound: same-day assessment (septic arthritis or gout)."
+   ],
+   "prevention": [
+    "Hand osteoarthritis exercise: finger and thumb range of motion plus grip and pinch strengthening with putty, 2x10-15 most days, gives modest gains in pain and function.",
+    "Joint protection: enlarged grips, spreading load across both hands and night or activity splints for painful flares."
+   ]
+  },
+  "related": [
+   "hand_proximal_phalanx_2",
+   "hand_distal_phalanx_2",
+   "flexor_digitorum_superficialis",
+   "extensor_indicis"
+  ]
+ },
+ {
+  "id": "hand_middle_phalanx_3",
+  "name": "Middle Phalanx of Middle Finger",
+  "latin": "Phalanx media digiti medii",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Middle Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "middle finger middle phalanx",
+   "long finger middle phalanx",
+   "third middle phalanx",
+   "P2 of the middle finger",
+   "boutonniere deformity"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx); the longest middle phalanx",
+   "Articulations": "Proximal phalanx (PIP joint) and distal phalanx (DIP joint) of the middle finger",
+   "Key landmarks": "Base with two concave facets separated by a median ridge; dorsal basal tubercle for the central slip; palmar lip for the palmar plate; bicondylar head",
+   "Attachments": "Flexor digitorum superficialis (two slips on the sides of the palmar shaft); central slip of the extensor mechanism (dorsal base); PIP collateral ligaments and palmar plate (base); A4 pulley (mid-shaft)",
+   "Ossification": "Primary centre at about fetal week 11-12; basal secondary centre at 1.5-3 years, fused by about 14-18 years"
+  },
+  "function": "The middle phalanx of the middle finger is the longest of the middle phalanges. Like the others it receives the two slips of flexor digitorum superficialis on the sides of its palmar shaft and the central slip of the extensor mechanism on its dorsal base, with the A4 pulley crossing its mid-shaft. Its base forms the PIP joint, the finger joint that contributes most to grip: an axial or hyperextension blow can shear off the palmar lip of the base (PIP fracture-dislocation), and rupture of the central slip lets the lateral bands slide palmarward, flexing the PIP and hyperextending the DIP joint in a boutonniere deformity.",
+  "related": [
+   "hand_proximal_phalanx_3",
+   "hand_distal_phalanx_3",
+   "flexor_digitorum_superficialis",
+   "extensor_digitorum"
+  ]
+ },
+ {
+  "id": "hand_middle_phalanx_4",
+  "name": "Middle Phalanx of Ring Finger",
+  "latin": "Phalanx media digiti anularis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Ring Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "ring finger middle phalanx",
+   "fourth middle phalanx",
+   "P2 of the ring finger"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx)",
+   "Articulations": "Proximal phalanx (PIP joint) and distal phalanx (DIP joint) of the ring finger",
+   "Key landmarks": "Base with two concave facets separated by a median ridge; dorsal basal tubercle for the central slip; palmar lip for the palmar plate; bicondylar head",
+   "Attachments": "Flexor digitorum superficialis (two slips on the sides of the palmar shaft); central slip of the extensor mechanism (dorsal base); PIP collateral ligaments and palmar plate (base); A4 pulley (mid-shaft)",
+   "Ossification": "Primary centre at about fetal week 11-12; basal secondary centre at 1.5-3 years, fused by about 14-18 years"
+  },
+  "function": "The middle phalanx of the ring finger links the PIP and DIP joints of the ring finger, receiving flexor digitorum superficialis on the sides of its palmar shaft and the central slip of the extensor mechanism on its dorsal base, with the A4 pulley at mid-shaft. Dupuytren's disease, which most often affects the ring and little fingers, forms cords in the palmar and digital fascia that insert around the base of this bone and draw it into fixed flexion at the PIP joint; such PIP contractures are harder to correct than MCP contractures once established.",
+  "related": [
+   "hand_proximal_phalanx_4",
+   "hand_distal_phalanx_4",
+   "flexor_digitorum_superficialis",
+   "palmar_aponeurosis"
+  ]
+ },
+ {
+  "id": "hand_middle_phalanx_5",
+  "name": "Middle Phalanx of Little Finger",
+  "latin": "Phalanx media digiti minimi manus",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Little Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "little finger middle phalanx",
+   "pinky middle phalanx",
+   "fifth middle phalanx",
+   "P2 of the little finger",
+   "clinodactyly",
+   "delta phalanx"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx); the smallest and most variable middle phalanx",
+   "Articulations": "Proximal phalanx (PIP joint) and distal phalanx (DIP joint) of the little finger",
+   "Key landmarks": "Base with two concave facets separated by a median ridge; dorsal basal tubercle for the central slip; bicondylar head",
+   "Attachments": "Flexor digitorum superficialis (two slips, when present and functional); central slip of the extensor mechanism (dorsal base); PIP collateral ligaments and palmar plate (base); A4 pulley (mid-shaft)",
+   "Ossification": "Primary centre at about fetal week 12, the last phalanx to begin ossifying; basal secondary centre at 1.5-3 years, fused by about 14-18 years"
+  },
+  "function": "The middle phalanx of the little finger is the smallest middle phalanx and the most variable bone of the finger skeleton. A short middle phalanx here (brachymesophalangy) is the commonest form of brachydactyly, and a wedge-shaped or delta phalanx bends the fingertip toward the ring finger (clinodactyly), a usually harmless variant that is more frequent in Down syndrome. The flexor digitorum superficialis slip to the little finger is absent or too weak to flex the PIP joint independently in a sizeable minority of people, so its PIP flexion may rely on the profundus tendon, which must be remembered when testing for tendon injury.",
+  "related": [
+   "hand_proximal_phalanx_5",
+   "hand_distal_phalanx_5",
+   "flexor_digitorum_superficialis",
+   "flexor_digitorum_profundus"
+  ]
+ },
+ {
+  "id": "hand_distal_phalanx_1",
+  "name": "Distal Phalanx of Thumb",
+  "latin": "Phalanx distalis pollicis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Thumb",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "thumb tip bone",
+   "thumb distal phalanx",
+   "first distal phalanx",
+   "P2 of the thumb",
+   "terminal phalanx of the thumb",
+   "mallet thumb"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx); the largest distal phalanx of the hand",
+   "Articulations": "Proximal phalanx of the thumb (interphalangeal joint)",
+   "Key landmarks": "Broad base with two facets and a median ridge; dorsal basal tubercle for extensor pollicis longus; palmar base for flexor pollicis longus; wide horseshoe-shaped ungual tuberosity (tuft) under the nail and pulp",
+   "Attachments": "Flexor pollicis longus (palmar base); extensor pollicis longus (dorsal base); IP collateral ligaments and palmar plate; fibrous septa of the thumb pulp (palmar tuft)",
+   "Ossification": "Primary centre from about fetal week 7-8, beginning at the tip (apical ossification); basal secondary centre at about 1-3 years, fused by about 13-16 years"
+  },
+  "function": "The distal phalanx of the thumb is the broadest fingertip bone and supports the thumb nail and pulp, the pad that meets every other fingertip in opposition. Flexor pollicis longus, the only muscle that bends the thumb tip, inserts on its palmar base, and extensor pollicis longus inserts on its dorsal base, so it is the end lever of both long thumb tendons across the interphalangeal joint (about 80 degrees of flexion, with variable hyperextension). Fibrous septa tether the dense pulp to its roughened tuft, giving a stable, sensitive platform for precision pinch.",
+  "activation": [
+   "Isolated thumb tip flexion: hold the proximal phalanx still and bend only the tip, or press the thumb tip into putty, 2x10 holds of 3 s, to work flexor pollicis longus.",
+   "Tip-to-tip pinch holds (thumb tip to index tip making a round 'O'), 3x10 holds of 5 s, load flexor pollicis longus and the index profundus tendon together.",
+   "Clinical: an 'OK' sign that collapses into a flat pad-to-pad pinch, because the thumb IP and index DIP joints cannot bend, suggests anterior interosseous nerve palsy."
+  ],
+  "pathology": {
+   "injuries": [
+    "Tuft and shaft fractures: crush injuries from doors, hammers and machinery, often with a subungual haematoma or nail-bed laceration.",
+    "Mallet thumb: forced flexion of the extended thumb tip avulsing extensor pollicis longus from the dorsal base, less common than mallet finger.",
+    "Felon (pulp space infection): a prick or splinter seeds bacteria into the septated pulp, where pressure builds and infection can spread to the bone (osteomyelitis).",
+    "Flexor pollicis longus avulsion: forced extension of a flexed thumb tip; rare, but the tendon can retract into the forearm."
+   ],
+   "warningSigns": [
+    "Inability to bend the thumb tip after an injury or a cut on the palmar thumb: urgent hand-surgery review within days.",
+    "Gradual loss of thumb-tip bending without injury, often with forearm ache: prompt medical review for an anterior interosseous nerve problem.",
+    "A tense, throbbing, swollen thumb pad after a prick or splinter, or a crushed tip with a large painful blood collection under the nail: same-day assessment."
+   ],
+   "prevention": [
+    "Mallet thumb: continuous extension splinting of the IP joint for about 6-8 weeks, keeping the tip straight even when changing the splint.",
+    "Workshop safety: hold nails with pliers or a nail holder, use push sticks at saws, and keep fingers clear of door hinges.",
+    "Clean and cover fingertip punctures promptly and seek care early if the pulp becomes hot and tense."
+   ]
+  },
+  "related": [
+   "hand_proximal_phalanx_1",
+   "flexor_pollicis_longus",
+   "extensor_pollicis_longus",
+   "anterior_interosseous_nerve",
+   "common_palmar_digital_arteries",
+   "proper_palmar_digital_arteries"
+  ]
+ },
+ {
+  "id": "hand_distal_phalanx_2",
+  "name": "Distal Phalanx of Index Finger",
+  "latin": "Phalanx distalis indicis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Index Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "index fingertip bone",
+   "index finger distal phalanx",
+   "second distal phalanx",
+   "P3 of the index finger",
+   "terminal phalanx of the index finger",
+   "Heberden's node"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx) with an expanded tip",
+   "Articulations": "Middle phalanx of the index finger (DIP joint)",
+   "Key landmarks": "Base with two facets and a median ridge; dorsal basal tubercle for the terminal tendon; palmar base for flexor digitorum profundus; narrow shaft; horseshoe-shaped ungual tuberosity (tuft) with lateral spines",
+   "Attachments": "Flexor digitorum profundus (palmar base); terminal extensor tendon (dorsal base); DIP collateral ligaments and palmar plate; lateral interosseous ligaments and pulp septa (tuft)",
+   "Ossification": "Primary centre from about fetal week 7-8, beginning at the tip; basal secondary centre at about 1-3 years, fused by about 13-16 years"
+  },
+  "function": "The distal phalanx of the index finger supports the nail and pulp of the fingertip used most for touch, pointing and fine pinch. Flexor digitorum profundus inserts on its palmar base and the terminal extensor tendon on its dorsal base; the index profundus usually has its own, more independent muscle belly, supplied by the anterior interosseous branch of the median nerve, so the index tip can bend on its own and is the standard place to test that nerve. Bony spurs at its DIP margin produce Heberden's nodes, the hallmark of nodal hand osteoarthritis.",
+  "related": [
+   "hand_middle_phalanx_2",
+   "flexor_digitorum_profundus",
+   "anterior_interosseous_nerve",
+   "median_nerve",
+   "common_palmar_digital_arteries",
+   "proper_palmar_digital_arteries"
+  ]
+ },
+ {
+  "id": "hand_distal_phalanx_3",
+  "name": "Distal Phalanx of Middle Finger",
+  "latin": "Phalanx distalis digiti medii",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Middle Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "middle fingertip bone",
+   "long finger distal phalanx",
+   "third distal phalanx",
+   "P3 of the middle finger",
+   "terminal phalanx of the middle finger",
+   "tuft fracture"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx) with an expanded tip",
+   "Articulations": "Middle phalanx of the middle finger (DIP joint)",
+   "Key landmarks": "Base with two facets and a median ridge; dorsal basal tubercle for the terminal tendon; palmar base for flexor digitorum profundus; narrow shaft; horseshoe-shaped ungual tuberosity (tuft) with lateral spines",
+   "Attachments": "Flexor digitorum profundus (palmar base); terminal extensor tendon (dorsal base); DIP collateral ligaments and palmar plate; lateral interosseous ligaments and pulp septa (tuft)",
+   "Ossification": "Primary centre from about fetal week 7-8, beginning at the tip; basal secondary centre at about 1-3 years, fused by about 13-16 years"
+  },
+  "function": "The distal phalanx of the middle finger supports the nail bed and pulp at the end of the longest finger. Flexor digitorum profundus inserts on its palmar base to bend the DIP joint (about 80-90 degrees) and the terminal extensor tendon, formed where the two lateral bands meet, inserts on its dorsal base to straighten it. Because this fingertip projects furthest, it is the one most often caught in doors and machinery, and together with the thumb it is the commonest site of distal phalanx fractures, which are themselves the most frequent fractures of the hand.",
+  "related": [
+   "hand_middle_phalanx_3",
+   "flexor_digitorum_profundus",
+   "extensor_digitorum",
+   "median_nerve",
+   "common_palmar_digital_arteries",
+   "proper_palmar_digital_arteries"
+  ]
+ },
+ {
+  "id": "hand_distal_phalanx_4",
+  "name": "Distal Phalanx of Ring Finger",
+  "latin": "Phalanx distalis digiti anularis",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Ring Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "ring fingertip bone",
+   "ring finger distal phalanx",
+   "fourth distal phalanx",
+   "P3 of the ring finger",
+   "terminal phalanx of the ring finger",
+   "jersey finger"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx) with an expanded tip",
+   "Articulations": "Middle phalanx of the ring finger (DIP joint)",
+   "Key landmarks": "Base with two facets and a median ridge; dorsal basal tubercle for the terminal tendon; palmar base for flexor digitorum profundus; narrow shaft; horseshoe-shaped ungual tuberosity (tuft) with lateral spines",
+   "Attachments": "Flexor digitorum profundus (palmar base, ulnar-nerve-supplied part of the muscle); terminal extensor tendon (dorsal base); DIP collateral ligaments and palmar plate; pulp septa (tuft)",
+   "Ossification": "Primary centre from about fetal week 7-8, beginning at the tip; basal secondary centre at about 1-3 years, fused by about 13-16 years"
+  },
+  "function": "The distal phalanx of the ring finger carries the flexor digitorum profundus insertion on its palmar base and the terminal extensor tendon on its dorsal base, and supports the ring finger nail and pulp. In a clenched grip the ring fingertip sits slightly proud of its neighbours, and its profundus tendon shares a muscle belly with those of the middle and little fingers, so it takes the brunt of a sudden forced extension: about three-quarters of profundus avulsions (jersey finger) occur at this bone. The ring finger profundus is supplied by the ulnar nerve.",
+  "activation": [
+   "Blocked DIP flexion: hold the middle phalanx still and bend only the fingertip, 2x10 holds of 3 s, isolating the ring finger profundus.",
+   "Clinical test for jersey finger: hold the PIP joint straight and ask the person to bend the fingertip; no active DIP flexion means the profundus tendon is detached.",
+   "After a repair, grip work such as putty squeezes 3x15 or towel wringing is added only when the hand therapist clears it, usually from about 8-12 weeks."
+  ],
+  "pathology": {
+   "injuries": [
+    "Jersey finger: forced extension of an actively bent fingertip, typically grabbing an opponent's shirt in rugby or American football, avulsing flexor digitorum profundus from the palmar base.",
+    "Retraction patterns (Leddy-Packer): the tendon may recoil to the palm with loss of its vincular blood supply (type I), stop at the PIP level (type II), or be held at the A4 pulley by a large bony fragment (type III).",
+    "Mallet finger: forced flexion of the straight fingertip avulsing the terminal extensor tendon from the dorsal base.",
+    "Tuft fracture: crush injury, often with a subungual haematoma or nail-bed laceration."
+   ],
+   "warningSigns": [
+    "Inability to bend the ring fingertip after a grabbing injury, even with mild pain: hand-surgery review within days, as a tendon retracted to the palm is best repaired within about 7-10 days.",
+    "A tender lump in the palm or along the finger after such an injury may be the retracted tendon end: urgent hand review.",
+    "A fingertip that droops and cannot be actively straightened: splint it straight and seek assessment within a week."
+   ],
+   "prevention": [
+    "Contact sports: practise releasing the grip on an opponent's shirt; no splint reliably prevents jersey finger.",
+    "After repair: follow a supervised early active motion protocol in a dorsal blocking splint for about 6 weeks and avoid heavy or forceful gripping until about 12 weeks.",
+    "Mallet finger: continuous extension splinting of the DIP joint for 6-8 weeks."
+   ]
+  },
+  "related": [
+   "hand_middle_phalanx_4",
+   "flexor_digitorum_profundus",
+   "ulnar_nerve",
+   "extensor_digitorum",
+   "common_palmar_digital_arteries",
+   "proper_palmar_digital_arteries"
+  ]
+ },
+ {
+  "id": "hand_distal_phalanx_5",
+  "name": "Distal Phalanx of Little Finger",
+  "latin": "Phalanx distalis digiti minimi manus",
+  "layer": 6,
+  "system": "Skeletal System - Appendicular",
+  "region": "Little Finger",
+  "parent": "hand_phalanges",
+  "sided": true,
+  "aliases": [
+   "little fingertip bone",
+   "pinky distal phalanx",
+   "fifth distal phalanx",
+   "P3 of the little finger",
+   "terminal phalanx of the little finger"
+  ],
+  "facts": {
+   "Type": "Miniature long bone (phalanx) with an expanded tip; the smallest distal phalanx",
+   "Articulations": "Middle phalanx of the little finger (DIP joint)",
+   "Key landmarks": "Base with two facets and a median ridge; dorsal basal tubercle for the terminal tendon; palmar base for flexor digitorum profundus; narrow shaft; horseshoe-shaped ungual tuberosity (tuft)",
+   "Attachments": "Flexor digitorum profundus (palmar base, ulnar-nerve-supplied part of the muscle); terminal extensor tendon (dorsal base); DIP collateral ligaments and palmar plate; pulp septa (tuft)",
+   "Ossification": "Primary centre from about fetal week 7-8, beginning at the tip; basal secondary centre at about 1-3 years, fused by about 13-16 years"
+  },
+  "function": "The distal phalanx of the little finger is the smallest fingertip bone, supporting the nail and pulp at the ulnar edge of the hand. Flexor digitorum profundus, here supplied by the ulnar nerve, inserts on its palmar base and the terminal extensor tendon on its dorsal base. Testing active bending of this fingertip is a quick bedside check of a high ulnar nerve lesion: when the lesion is at or above the elbow, proximal to the branches to flexor digitorum profundus, the profundus is paralysed too, so the little and ring fingers claw less than after a wrist-level lesion (the ulnar paradox).",
+  "related": [
+   "hand_middle_phalanx_5",
+   "flexor_digitorum_profundus",
+   "ulnar_nerve",
+   "extensor_digiti_minimi",
+   "common_palmar_digital_arteries",
+   "proper_palmar_digital_arteries"
+  ]
+ }
+]

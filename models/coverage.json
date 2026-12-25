@@ -1,0 +1,275 @@
+{
+  "sourceMeshes": 2993,
+  "schematicTargets": 55,
+  "surfaces": 3708,
+  "namedTargets": 2074,
+  "selectableWithGroups": 2269,
+  "triangles": 3974689,
+  "tissues": {
+    "tendon": {
+      "surfaces": 359,
+      "targets": 173
+    },
+    "muscle": {
+      "surfaces": 634,
+      "targets": 309
+    },
+    "abdominalSheet": {
+      "surfaces": 6,
+      "targets": 3
+    },
+    "ligament": {
+      "surfaces": 415,
+      "targets": 213
+    },
+    "aponeurosis": {
+      "surfaces": 11,
+      "targets": 6
+    },
+    "sheath": {
+      "surfaces": 120,
+      "targets": 60
+    },
+    "cartilage": {
+      "surfaces": 84,
+      "targets": 67
+    },
+    "larynx": {
+      "surfaces": 10,
+      "targets": 6
+    },
+    "fascia": {
+      "surfaces": 56,
+      "targets": 29
+    },
+    "bone": {
+      "surfaces": 220,
+      "targets": 129
+    },
+    "tooth": {
+      "surfaces": 32,
+      "targets": 16
+    },
+    "nerve": {
+      "surfaces": 314,
+      "targets": 151
+    },
+    "root": {
+      "surfaces": 127,
+      "targets": 64
+    },
+    "sense": {
+      "surfaces": 40,
+      "targets": 20
+    },
+    "brain": {
+      "surfaces": 260,
+      "targets": 142
+    },
+    "cord": {
+      "surfaces": 29,
+      "targets": 29
+    },
+    "autonomic": {
+      "surfaces": 6,
+      "targets": 3
+    },
+    "artery": {
+      "surfaces": 433,
+      "targets": 257
+    },
+    "organ": {
+      "surfaces": 156,
+      "targets": 136
+    },
+    "vein": {
+      "surfaces": 232,
+      "targets": 150
+    },
+    "lymph": {
+      "surfaces": 163,
+      "targets": 110
+    },
+    "skin": {
+      "surfaces": 1,
+      "targets": 1
+    }
+  },
+  "schematicIds": [
+    "ansa_cervicalis",
+    "antitragicus",
+    "articularis_cubiti",
+    "articularis_genus",
+    "auricularis_anterior",
+    "auricularis_posterior",
+    "auricularis_superior",
+    "bicipital_aponeurosis",
+    "chondroglossus",
+    "common_flexor_tendon",
+    "depressor_supercilii",
+    "external_branch_of_superior_laryngeal_nerve",
+    "great_auricular_nerve",
+    "greater_occipital_nerve",
+    "helicis_major",
+    "helicis_minor",
+    "inferior_gluteal_nerve",
+    "inferior_longitudinal_muscle_of_tongue",
+    "inferior_tarsal_muscle",
+    "internal_branch_of_superior_laryngeal_nerve",
+    "lateral_cord_of_brachial_plexus",
+    "lesser_occipital_nerve",
+    "levator_glandulae_thyroideae",
+    "levator_veli_palatini",
+    "medial_cord_of_brachial_plexus",
+    "musculus_uvulae",
+    "nerve_to_obturator_internus",
+    "oblique_arytenoid",
+    "oblique_auricular_muscle",
+    "orbitalis_muscle",
+    "palatoglossus",
+    "palmaris_brevis",
+    "phrenic_nerve",
+    "psoas_minor",
+    "recurrent_branch_of_median_nerve",
+    "salpingopharyngeus",
+    "scalenus_minimus",
+    "semispinalis_capitis",
+    "stapedius",
+    "styloglossus",
+    "subcostal_nerve",
+    "suboccipital_nerve",
+    "superior_laryngeal_nerve",
+    "superior_longitudinal_muscle_of_tongue",
+    "superior_tarsal_muscle",
+    "supraclavicular_nerves",
+    "tensor_tympani",
+    "tensor_veli_palatini",
+    "tragicus",
+    "transverse_auricular_muscle",
+    "transverse_cervical_nerve",
+    "transverse_muscle_of_tongue",
+    "transversus_menti",
+    "vertical_muscle_of_tongue",
+    "vocalis"
+  ],
+  "missingByPart": {
+    "muscles-hand": [
+      "long_radiolunate_ligament",
+      "short_radiolunate_ligament",
+      "radioscapholunate_ligament",
+      "meniscus_homologue_wrist",
+      "dorsal_intercarpal_ligament",
+      "triquetrohamatocapitate_ligament",
+      "distal_row_interosseous_ligaments"
+    ],
+    "muscles-head": [
+      "superficial_musculoaponeurotic_system",
+      "medial_palpebral_ligament",
+      "lateral_palpebral_ligament",
+      "modiolus",
+      "medial_temporomandibular_ligament",
+      "fascial_sheath_of_eyeball",
+      "medial_check_ligament",
+      "lateral_check_ligament",
+      "lingual_septum",
+      "lingual_aponeurosis",
+      "palatine_aponeurosis",
+      "pharyngobasilar_fascia",
+      "buccopharyngeal_fascia",
+      "pterygomandibular_raphe",
+      "pharyngeal_raphe"
+    ],
+    "muscles-hip-thigh": [
+      "posterior_oblique_ligament"
+    ],
+    "muscles-neck": [
+      "pretracheal_fascia",
+      "prevertebral_fascia",
+      "carotid_sheath",
+      "suprapleural_membrane"
+    ],
+    "nervous-brain": [
+      "nucleus_accumbens",
+      "substantia_nigra"
+    ],
+    "organs-head-neck": [
+      "thyroid_lobe",
+      "thyroid_isthmus",
+      "pyramidal_lobe",
+      "cuneiform_cartilages",
+      "triticeous_cartilage",
+      "thyrohyoid_membrane",
+      "cricothyroid_membrane",
+      "cricotracheal_ligament",
+      "hyoepiglottic_ligament",
+      "cricothyroid_joint",
+      "cricoarytenoid_joint",
+      "laryngeal_vestibule",
+      "aryepiglottic_folds",
+      "laryngeal_ventricle",
+      "rima_glottidis",
+      "infraglottic_cavity"
+    ],
+    "organs-pelvis": [
+      "bladder_apex",
+      "bladder_body",
+      "bladder_fundus",
+      "bladder_neck",
+      "bladder_trigone",
+      "detrusor_muscle",
+      "internal_urethral_sphincter",
+      "median_umbilical_ligament",
+      "intramural_urethra",
+      "prostatic_urethra",
+      "membranous_urethra",
+      "spongy_urethra",
+      "female_urethra"
+    ],
+    "organs-thorax": [
+      "right_auricle",
+      "left_auricle",
+      "interatrial_septum",
+      "interventricular_septum",
+      "chordae_tendineae",
+      "septomarginal_trabecula",
+      "fibrous_skeleton_of_heart",
+      "fibrous_pericardium",
+      "serous_pericardium",
+      "epicardium",
+      "pericardial_cavity",
+      "transverse_pericardial_sinus",
+      "oblique_pericardial_sinus",
+      "myocardium",
+      "endocardium"
+    ],
+    "skeleton-lower-limb": [
+      "ilium",
+      "ischium",
+      "pubis",
+      "fabella",
+      "os_trigonum",
+      "accessory_navicular",
+      "os_peroneum",
+      "os_subfibulare",
+      "os_intermetatarseum"
+    ],
+    "skeleton-skull": [
+      "bony_orbit",
+      "coronal_suture",
+      "sagittal_suture",
+      "lambdoid_suture",
+      "squamous_suture",
+      "metopic_suture",
+      "anterior_fontanelle",
+      "posterior_fontanelle",
+      "anterior_cranial_fossa",
+      "middle_cranial_fossa",
+      "posterior_cranial_fossa",
+      "hard_palate"
+    ],
+    "skeleton-upper-limb": [
+      "thumb_radial_sesamoid",
+      "thumb_ulnar_sesamoid"
+    ]
+  }
+}

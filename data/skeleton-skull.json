@@ -1,0 +1,2515 @@
+[
+ {
+  "id": "skull",
+  "name": "Skull",
+  "latin": "Cranium",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head",
+  "sided": false,
+  "aliases": [
+   "skull",
+   "cranium",
+   "head bone",
+   "skeleton of the head"
+  ],
+  "facts": {
+   "Type": "Composite of 22 bones: 8 cranial (neurocranium) and 14 facial (viscerocranium)",
+   "Articulations": "Mostly fibrous sutures; synovial temporomandibular joints; atlanto-occipital joints with C1",
+   "Key landmarks": "Foramen magnum, cranial fossae, orbits, piriform aperture, zygomatic arches, mastoid processes, pterion, bregma, lambda",
+   "Ossification": "Vault and face mostly intramembranous; cranial base endochondral (chondrocranium)",
+   "Associated structures": "6 auditory ossicles, 32 permanent teeth, nasal cartilages; the hyoid hangs below in the neck",
+   "Attachments": "Muscles of mastication and facial expression, suboccipital, prevertebral and posterior neck muscles"
+  },
+  "function": "The skull comprises 22 bones, 8 forming the neurocranium and 14 the facial skeleton including the mandible, which together protect the brain, special sense organs and upper airway. Interlocking sutures bind the cranial bones, and foramina transmit cranial nerves and blood vessels. The mandible articulates at the temporomandibular joints to allow chewing, speech and swallowing, and the skull anchors the muscles of mastication, facial expression and the anterior and posterior neck.",
+  "activation": [
+   "Chewing firm whole foods loads the mandible and maxilla through masseter and temporalis forces, which may help maintain jaw bone; ease off during jaw pain flares.",
+   "Keeping natural teeth (twice-daily brushing, interdental cleaning, dental check-ups) maintains occlusal loading of alveolar bone, which resorbs after tooth loss; implants help preserve it.",
+   "Neck strengthening with isometric flexion, extension and side-bend holds (3x10-15 s) may improve head stability during impacts; evidence for concussion prevention is still limited.",
+   "Jaw mobility: controlled opening with the tongue resting on the palate plus gentle side-to-side glides, 6 repetitions 6 times a day, maintains temporomandibular joint mobility."
+  ],
+  "pathology": {
+   "injuries": [
+    "Skull fracture: direct blunt impact from falls or collisions producing linear, depressed or basilar fractures.",
+    "Facial and mandibular fractures (nasal, zygomatic, orbital blowout, jaw): direct blows in contact sports, assaults and falls.",
+    "Epidural haematoma: a lateral blow fractures the thin temporal squama near the pterion and tears the middle meningeal artery beneath it.",
+    "Temporomandibular disorder: muscle overload, clenching or bruxism, or disc displacement causing jaw pain, clicking and locking."
+   ],
+   "warningSigns": [
+    "After head trauma: loss of consciousness, worsening headache, repeated vomiting, confusion, seizure or unequal pupils need emergency care.",
+    "Clear fluid from the nose or ears, raccoon eyes or bruising behind the ear (Battle sign) suggest basilar skull fracture: emergency.",
+    "A lucid interval followed by deterioration hours after a head blow suggests epidural haematoma: call emergency services.",
+    "Jaw misalignment, inability to close the mouth, double vision or cheek or lip numbness after a facial blow suggests fracture: urgent care."
+   ],
+   "prevention": [
+    "Wear certified helmets for cycling, skiing, climbing and contact sports, and replace them after any significant impact.",
+    "Use custom-fitted mouthguards in contact sports to protect the teeth and jaw; they do not reliably prevent concussion.",
+    "Neck strengthening: 4-direction isometric holds, 3x10-15 s each, 2-3x/week, especially in collision sports.",
+    "TMD self-management: soft diet during flares, relaxed jaw rest position, avoid gum chewing, and Rocabado 6x6x6 exercises (6 exercises, 6 reps each, 6 times daily)."
+   ]
+  },
+  "related": [
+   "frontal_lobe",
+   "parietal_lobe",
+   "temporal_lobe",
+   "occipital_lobe",
+   "vertebral_column",
+   "sternocleidomastoid"
+  ]
+ },
+ {
+  "id": "neurocranium",
+  "name": "Neurocranium (Cranial Bones)",
+  "latin": "Neurocranium",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Cranium",
+  "parent": "skull",
+  "sided": false,
+  "aliases": [
+   "cranial bones",
+   "braincase",
+   "brain case",
+   "cranial vault",
+   "calvaria",
+   "calvarium",
+   "skullcap",
+   "skull cap",
+   "cranial base",
+   "base of skull",
+   "skull base",
+   "cranial fossae",
+   "diploe",
+   "spheno-occipital synchondrosis"
+  ],
+  "facts": {
+   "Type": "8 bones: frontal, occipital, sphenoid, ethmoid and paired parietal and temporal bones",
+   "Articulations": "Coronal, sagittal, lambdoid and squamous sutures; spheno-occipital synchondrosis; atlanto-occipital joints",
+   "Key landmarks": "Calvaria, anterior, middle and posterior cranial fossae, foramen magnum, bregma, lambda, pterion, asterion",
+   "Ossification": "Vault intramembranous (desmocranium); cranial base endochondral (chondrocranium)",
+   "Capacity": "Adult endocranial volume about 1,200-1,500 mL"
+  },
+  "function": "The neurocranium is the braincase: eight bones that enclose the brain, meninges, dural venous sinuses and the intracranial parts of the cranial nerves and vessels. Its dome (calvaria) is built from flat bones with outer and inner compact tables separated by marrow-filled diploe, a sandwich construction that is light but stiff, while its floor (cranial base) steps down through the anterior, middle and posterior cranial fossae, which cradle the frontal lobes, the temporal lobes and pituitary, and the brainstem and cerebellum. Dozens of foramina in the base transmit the cranial nerves, the internal carotid and vertebral arteries and the internal jugular veins, and the base links the face above to the vertebral column below.",
+  "activation": [
+   "Clinical palpation: trace the external occipital protuberance, mastoid processes, superior temporal lines and the dip at the bregma to map the vault in a living person.",
+   "Head circumference: measure the occipitofrontal circumference with a non-stretch tape over the glabella and inion; serial infant measurements on a growth chart screen for micro- or macrocephaly.",
+   "Cranial nerve screen (smell, visual fields, eye movements, facial sensation and power, hearing, swallow, tongue protrusion) tests the nerves leaving through skull-base foramina and helps localise skull-base lesions.",
+   "Neck isometrics (4-direction holds, 3x10-15 s, 2-3x/week) improve head control, which reduces head acceleration during impacts in some studies."
+  ],
+  "pathology": {
+   "injuries": [
+    "Linear vault fracture: blunt impact; usually stable, but fractures crossing the middle meningeal grooves or a venous sinus risk extradural bleeding.",
+    "Depressed skull fracture: a focused blow (hammer, bat, kerb edge) driving the outer table inward; may tear the dura and need surgical elevation.",
+    "Basilar skull fracture: high-energy trauma through the anterior or middle fossa floor, causing CSF leak, cranial nerve palsies and meningitis risk.",
+    "Craniosynostosis: premature fusion of one or more sutures in infancy, producing characteristic head shapes and occasionally raised intracranial pressure."
+   ],
+   "warningSigns": [
+    "Any head injury with loss of consciousness, amnesia, repeated vomiting, seizure, worsening headache or drowsiness needs same-day emergency assessment (CT is decided by validated head-injury rules).",
+    "Watery discharge from the nose or ear, panda eyes, Battle sign or new hearing loss after trauma suggests a basal fracture: emergency department.",
+    "A rapidly enlarging head, tense bulging fontanelle or abnormal head shape in an infant warrants prompt paediatric review."
+   ],
+   "prevention": [
+    "Wear certified helmets for cycling, motorcycling, skiing, climbing, horse riding and construction work, and replace any helmet after a significant impact.",
+    "Falls prevention in older adults: strength and balance training (e.g., Otago programme, 3x/week), medication review and removal of home hazards.",
+    "Infant safe sleep on the back, with varied head position and supervised tummy time (at least 30 minutes spread through the day), limits positional plagiocephaly.",
+    "Use seat belts and age-appropriate child car seats; road collisions and falls cause most severe skull fractures."
+   ]
+  },
+  "related": [
+   "frontal_bone",
+   "occipital_bone",
+   "sphenoid_bone",
+   "cranial_sutures",
+   "brainstem"
+  ]
+ },
+ {
+  "id": "frontal_bone",
+  "name": "Frontal Bone",
+  "latin": "Os frontale",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Forehead",
+  "parent": "neurocranium",
+  "sided": false,
+  "aliases": [
+   "frontal",
+   "forehead bone",
+   "forehead",
+   "brow ridge",
+   "brow bone",
+   "supraorbital ridge",
+   "superciliary arch",
+   "glabella",
+   "frontal sinus",
+   "frontal sinuses",
+   "supraorbital foramen",
+   "supraorbital notch",
+   "nasion"
+  ],
+  "facts": {
+   "Type": "Flat bone (squama) with orbital and nasal parts; pneumatised by the frontal sinuses",
+   "Articulations": "12 bones: parietals, sphenoid, ethmoid, nasals, maxillae, lacrimals and zygomatics",
+   "Key landmarks": "Glabella, superciliary arches, supraorbital margin and notch or foramen, frontal eminences, orbital plates, frontal sinuses, frontal crest, foramen caecum",
+   "Ossification": "Intramembranous from two primary centres (about week 8); the halves join at the metopic suture, which usually closes between about 3 and 9 months",
+   "Attachments": "Temporalis (temporal fossa), corrugator supercilii, orbicularis oculi (nasal part), falx cerebri (frontal crest), trochlea of superior oblique (trochlear fovea)"
+  },
+  "function": "The frontal bone forms the forehead, the upper rims and roofs of the orbits and most of the anterior cranial fossa, which cradles the frontal lobes. Its thick squama protects the frontal lobes and is hollowed in adults by paired frontal sinuses that drain into the middle meatus of the nose through the frontonasal duct. The supraorbital notch or foramen transmits the supraorbital nerve and vessels to the forehead and scalp, the frontal crest anchors the falx cerebri, and its sutures with twelve neighbouring bones spread impact loads across the vault and face.",
+  "activation": [
+   "Palpation: run a fingertip along the upper orbital rim to find the supraorbital notch about 2.5 cm from the midline; firm pressure here stimulates the supraorbital nerve and is used as a central painful stimulus in Glasgow Coma Scale assessment.",
+   "Sinus examination: firm thumb pressure or gentle percussion over the medial brow elicits tenderness in frontal sinusitis.",
+   "After trauma, palpate along the brow and orbital rims for a step, depression or crepitus, which suggests fracture."
+  ],
+  "pathology": {
+   "injuries": [
+    "Frontal sinus fracture: high-energy blow to the forehead (dashboard, assault); involvement of the posterior table risks CSF leak and meningitis.",
+    "Supraorbital rim fracture: a direct blow to the brow, sometimes with numbness of the forehead from supraorbital nerve injury.",
+    "Pott puffy tumour: frontal sinusitis spreading into the bone (osteomyelitis) with a soft forehead swelling and risk of intracranial abscess.",
+    "Metopic craniosynostosis: premature fusion of the metopic suture producing a keel-shaped, triangular forehead (trigonocephaly)."
+   ],
+   "warningSigns": [
+    "A soft forehead swelling with fever and sinus symptoms, especially in adolescents, may be Pott puffy tumour: same-day emergency care.",
+    "Forehead trauma with clear nasal discharge, a palpable step or flattening of the brow, or visual change needs emergency assessment.",
+    "Severe frontal headache with fever, eyelid swelling, double vision or confusion during sinusitis requires emergency review."
+   ],
+   "prevention": [
+    "Wear helmets with brow coverage and a visor or cage for cycling, hockey, cricket and motorsport.",
+    "Wear seat belts and keep airbags active; unrestrained frontal collisions are a leading cause of frontal sinus fractures.",
+    "Manage chronic rhinosinusitis with saline irrigation once or twice daily and an intranasal steroid, and seek review for symptoms lasting over 12 weeks.",
+    "Wear eye and face protection for squash, racquetball and industrial work to reduce orbital rim and brow injuries."
+   ]
+  },
+  "related": [
+   "frontal_lobe",
+   "parietal_bone",
+   "ethmoid_bone",
+   "nasal_bone",
+   "occipitofrontalis"
+  ]
+ },
+ {
+  "id": "parietal_bone",
+  "name": "Parietal Bone",
+  "latin": "Os parietale",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Cranial Vault",
+  "parent": "neurocranium",
+  "sided": true,
+  "aliases": [
+   "parietal",
+   "side of skull",
+   "top of skull",
+   "crown of head",
+   "parietal eminence",
+   "parietal tuber",
+   "temporal lines",
+   "superior temporal line",
+   "vertex",
+   "parietal foramen"
+  ],
+  "facts": {
+   "Type": "Flat, quadrilateral bone of the cranial vault (paired)",
+   "Articulations": "Opposite parietal, frontal, occipital, temporal and sphenoid (greater wing)",
+   "Key landmarks": "Parietal eminence, superior and inferior temporal lines, parietal foramen, grooves for the superior sagittal sinus and middle meningeal vessels, frontal, sphenoidal, occipital and mastoid angles",
+   "Ossification": "Intramembranous from centres near the parietal eminence (about week 7-8)",
+   "Attachments": "Temporalis (below the inferior temporal line), temporal fascia (superior temporal line); the epicranial aponeurosis glides over it"
+  },
+  "function": "The paired parietal bones form most of the roof and upper side walls of the cranium, meeting each other at the sagittal suture, the frontal bone at the coronal suture, the occipital bone at the lambdoid suture and the temporal squama at the squamous suture. Their smooth, curved plates protect the parietal lobes, and their inner surfaces are grooved along the midline by the superior sagittal sinus and laterally by the branching middle meningeal vessels. The anteroinferior (sphenoidal) angle contributes to the pterion, where the skull is thin and the frontal branch of the middle meningeal artery is vulnerable to fracture.",
+  "activation": [
+   "Palpation: the parietal eminence is the widest point of the skull above and behind the ear; the superior temporal line is a faint ridge that becomes easier to find while clenching, as temporalis tightens below it.",
+   "Clench test: bite firmly and feel temporalis bulge over the lower parietal and temporal regions, then relax fully.",
+   "Infant head shape from above (vertex view): positional plagiocephaly gives a parallelogram-shaped head with the ear on the flat side pushed forward, whereas lambdoid synostosis gives a trapezoid shape with the ear pulled back; persistent asymmetry needs review."
+  ],
+  "pathology": {
+   "injuries": [
+    "Parietal skull fracture: the most common vault fracture, usually linear, from falls and blows to the side of the head.",
+    "Extradural haematoma: a fracture near the pterion or across the meningeal grooves tears the middle meningeal artery.",
+    "Cephalohaematoma: a subperiosteal bleed over a parietal bone in newborns after prolonged or instrumental delivery, limited by the suture lines.",
+    "Positional plagiocephaly: one-sided flattening of the parieto-occipital region from a persistent head position in infancy."
+   ],
+   "warningSigns": [
+    "After a blow to the side of the head, brief recovery followed by increasing headache, drowsiness or one-sided weakness suggests extradural haematoma: emergency.",
+    "A boggy scalp swelling with a palpable dip after trauma, particularly in infants under 1 year, needs urgent assessment for fracture.",
+    "A newborn scalp swelling that crosses suture lines and keeps spreading, with pallor or a fast heart rate, may be a subgaleal haemorrhage: emergency."
+   ],
+   "prevention": [
+    "Wear helmets for cycling, skating, climbing and on construction sites; side-impact protection matters because the temporoparietal region is thin.",
+    "Childproof the home with stair gates and window locks, and never leave infants alone on raised surfaces, since falls cause most infant parietal fractures.",
+    "Alternate the infant's head position in the cot and give daily supervised tummy time to prevent positional flattening."
+   ]
+  },
+  "related": [
+   "parietal_lobe",
+   "frontal_bone",
+   "occipital_bone",
+   "temporal_bone",
+   "temporalis",
+   "middle_meningeal_artery"
+  ]
+ },
+ {
+  "id": "occipital_bone",
+  "name": "Occipital Bone",
+  "latin": "Os occipitale",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Occiput and Skull Base",
+  "parent": "neurocranium",
+  "sided": false,
+  "aliases": [
+   "occipital",
+   "occiput",
+   "back of head",
+   "back of the skull",
+   "foramen magnum",
+   "occipital condyle",
+   "occipital condyles",
+   "inion",
+   "external occipital protuberance",
+   "nuchal lines",
+   "superior nuchal line",
+   "clivus",
+   "basiocciput",
+   "hypoglossal canal",
+   "Inca bone",
+   "interparietal bone"
+  ],
+  "facts": {
+   "Type": "Unpaired bone with a flat squamous part and irregular basilar and condylar parts",
+   "Articulations": "Parietals, temporals, sphenoid (spheno-occipital synchondrosis) and atlas (atlanto-occipital joints)",
+   "Key landmarks": "Foramen magnum, occipital condyles, hypoglossal canals, condylar canals, jugular notch, clivus, pharyngeal tubercle, external and internal occipital protuberances, nuchal lines, grooves for transverse and sigmoid sinuses",
+   "Ossification": "Upper (interparietal) squama intramembranous, the rest endochondral; four parts at birth (squama, two lateral, basilar) fuse by about 6-7 years; spheno-occipital synchondrosis fuses in adolescence (about 13-18 years)",
+   "Attachments": "Trapezius, semispinalis capitis, splenius capitis, sternocleidomastoid, rectus capitis posterior major and minor, obliquus capitis superior, longus capitis, rectus capitis anterior and lateralis, occipital belly of occipitofrontalis, ligamentum nuchae, tectorial membrane, alar ligaments"
+  },
+  "function": "The occipital bone forms the back and much of the base of the cranium, cupping the cerebellum and occipital lobes in the posterior cranial fossa. The foramen magnum transmits the lower medulla and its meninges, the vertebral arteries and the spinal roots of the accessory nerve, and the occipital condyles beside it rock on the atlas at the atlanto-occipital joints for nodding (about 20 degrees of flexion-extension). The hypoglossal canals carry CN XII, the jugular notch helps form the jugular foramen, the sloping clivus supports the brainstem, and the external surface is the main anchor of the postural neck extensors and suboccipital muscles.",
+  "activation": [
+   "Palpation: the external occipital protuberance (inion) is the midline bump at the back of the head; the superior nuchal line runs laterally from it towards the mastoid process.",
+   "Craniocervical flexion training: lying supine with a pressure biofeedback cuff under the neck, nod the chin gently in stages from 22 to 30 mmHg, 10 holds of 10 s, to train the deep flexors acting at the occiput-atlas joint.",
+   "Neck extensor endurance: prone head-lift holds with the chin tucked, 3x20-30 s, load the muscles that attach to the nuchal lines.",
+   "Suboccipital release: lie supine with fingertips under the occipital ridge and let the head rest on them for 1-2 minutes to ease suboccipital tension."
+  ],
+  "pathology": {
+   "injuries": [
+    "Occipital condyle fracture: high-energy axial loading or lateral bending, often with craniocervical junction injury and lower cranial nerve palsies.",
+    "Atlanto-occipital dislocation: high-energy distraction injury (often with hyperextension) in road collisions, commoner in children because of their large heads and shallow condyles; frequently fatal.",
+    "Chiari malformation: cerebellar tonsils descending through a small posterior fossa and foramen magnum, causing cough headache and spinal cord symptoms.",
+    "Tonsillar herniation (coning): raised intracranial pressure forcing the cerebellar tonsils into the foramen magnum and compressing the medulla."
+   ],
+   "warningSigns": [
+    "Neck pain after major trauma with limb numbness, weakness or difficulty swallowing: keep the neck still and call emergency services.",
+    "Headache triggered by coughing or straining, with balance problems, hand numbness or swallowing difficulty, warrants neurological review.",
+    "Severe headache with vomiting, falling consciousness, a slow pulse and irregular breathing suggests raised pressure and coning: emergency."
+   ],
+   "prevention": [
+    "Use rear-facing child car seats for as long as possible (at least to 15 months under R129, ideally longer) to reduce craniocervical distraction injuries.",
+    "For posture-related occipital headaches: chin nods (10x10 s daily for 6 weeks) plus upper back endurance work.",
+    "Desk ergonomics: screen at eye level and breaks every 30-45 minutes reduce sustained suboccipital loading.",
+    "Neck strengthening for collision sports: 4-direction isometrics 3x10-15 s, 2-3x/week."
+   ]
+  },
+  "related": [
+   "occipital_lobe",
+   "cerebellum",
+   "vertebra_c1",
+   "trapezius",
+   "semispinalis_capitis",
+   "hypoglossal_nerve"
+  ]
+ },
+ {
+  "id": "temporal_bone",
+  "name": "Temporal Bone",
+  "latin": "Os temporale",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Temple, Ear and Skull Base",
+  "parent": "neurocranium",
+  "sided": true,
+  "aliases": [
+   "temporal",
+   "temple bone",
+   "mastoid",
+   "mastoid process",
+   "mastoid air cells",
+   "petrous bone",
+   "petrous temporal",
+   "petrous part",
+   "styloid process",
+   "zygomatic process",
+   "external acoustic meatus",
+   "ear canal bone",
+   "internal acoustic meatus",
+   "carotid canal",
+   "stylomastoid foramen",
+   "mandibular fossa",
+   "glenoid fossa",
+   "articular eminence",
+   "asterion",
+   "temporal fossa",
+   "tegmen tympani"
+  ],
+  "facts": {
+   "Type": "Irregular bone (paired) with squamous, petrous (petromastoid), tympanic and styloid parts",
+   "Articulations": "Parietal, occipital, sphenoid, zygomatic, and mandible (temporomandibular joint)",
+   "Key landmarks": "Zygomatic process, mandibular fossa, articular tubercle, external and internal acoustic meatus, mastoid process and antrum, styloid process, stylomastoid foramen, carotid canal, jugular fossa, arcuate eminence, tegmen tympani",
+   "Ossification": "Squama and tympanic ring intramembranous; petrous part endochondral (otic capsule); styloid from second-arch cartilage; mastoid process forms after about age 2",
+   "Attachments": "Temporalis, masseter (zygomatic arch), sternocleidomastoid, splenius capitis, longissimus capitis, posterior belly of digastric, styloglossus, stylohyoid, stylopharyngeus; stylohyoid and stylomandibular ligaments"
+  },
+  "function": "Each temporal bone forms part of the side wall and base of the skull and houses the whole organ of hearing and balance: the bony external acoustic meatus, the middle ear cavity with its ossicles, and the cochlea and semicircular canals inside the petrous part, one of the densest bones in the body. It transmits the facial and vestibulocochlear nerves (internal acoustic meatus), the internal carotid artery (carotid canal) and, with the occipital bone, the internal jugular vein and CN IX-XI (jugular foramen); the facial nerve exits at the stylomastoid foramen. Its mandibular fossa and articular tubercle form the upper half of the temporomandibular joint, and the mastoid and styloid processes anchor neck, tongue and pharyngeal muscles.",
+  "activation": [
+   "Palpation: feel the mastoid process behind the earlobe while turning the head to the opposite side (sternocleidomastoid tightens on it), and follow the zygomatic arch forward from in front of the ear.",
+   "Jaw palpation: place fingertips just in front of the tragus and open the mouth; the condyle slides forward out of the mandibular fossa onto the articular tubercle.",
+   "Hearing screen: Rinne and Weber tests with a 512 Hz tuning fork (the Rinne fork is placed on the mastoid) separate conductive from sensorineural hearing loss.",
+   "Facial nerve check: raise the eyebrows, close the eyes tightly, smile and puff the cheeks; weakness after temporal trauma suggests nerve injury within the bone."
+  ],
+  "pathology": {
+   "injuries": [
+    "Temporal bone fracture: lateral or occipital blows; fractures that breach the otic capsule cause sensorineural deafness, vertigo and facial palsy.",
+    "Acute mastoiditis: middle ear infection spreading into the mastoid air cells, mostly in young children.",
+    "Cholesteatoma: an expanding keratinising skin cyst in the middle ear that erodes the ossicles, the facial canal and the tegmen.",
+    "Extradural haematoma: fracture of the thin squama near the pterion lacerating the middle meningeal artery."
+   ],
+   "warningSigns": [
+    "After a head injury: bleeding or clear fluid from the ear, bruising behind the ear, facial weakness, sudden deafness or vertigo needs emergency care.",
+    "Redness, swelling and tenderness behind the ear with the ear pushed forward and fever suggests mastoiditis: same-day emergency assessment.",
+    "Persistent foul-smelling ear discharge with hearing loss, especially with dizziness or facial twitching, warrants prompt ENT review."
+   ],
+   "prevention": [
+    "Seek review if ear pain and fever persist beyond 2-3 days; routine childhood pneumococcal vaccination is associated with fewer severe ear infections and mastoiditis.",
+    "Wear helmets that cover the temples and ears (cycling, hurling, cricket, motorsport) to protect the thin squama and petrous bone.",
+    "Keep cotton buds out of the ear canal and have long-standing discharge assessed rather than self-treating.",
+    "Protect hearing with earplugs or earmuffs above 85 dB to preserve the cochlea housed in the petrous bone."
+   ]
+  },
+  "related": [
+   "temporal_lobe",
+   "temporomandibular_disc",
+   "auditory_ossicles",
+   "facial_nerve",
+   "sternocleidomastoid",
+   "mandible"
+  ]
+ },
+ {
+  "id": "sphenoid_bone",
+  "name": "Sphenoid Bone",
+  "latin": "Os sphenoidale",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Skull Base",
+  "parent": "neurocranium",
+  "sided": false,
+  "aliases": [
+   "sphenoid",
+   "butterfly bone",
+   "wasp bone",
+   "keystone bone",
+   "sella turcica",
+   "Turkish saddle",
+   "pituitary fossa",
+   "hypophyseal fossa",
+   "sphenoid sinus",
+   "greater wing",
+   "lesser wing",
+   "pterygoid process",
+   "pterygoid plates",
+   "pterygoid hamulus",
+   "optic canal",
+   "superior orbital fissure",
+   "foramen rotundum",
+   "foramen spinosum",
+   "clinoid processes",
+   "pterion",
+   "foramen ovale of the sphenoid"
+  ],
+  "facts": {
+   "Type": "Irregular, unpaired, pneumatised bone: body, paired greater and lesser wings, and pterygoid processes",
+   "Articulations": "12 bones: frontal, occipital, ethmoid, vomer and paired parietals, temporals, zygomatics and palatines",
+   "Key landmarks": "Sella turcica, anterior and posterior clinoid processes, sphenoid sinuses, optic canal, superior orbital fissure, foramina rotundum, ovale and spinosum, pterygoid canal, medial and lateral pterygoid plates, hamulus",
+   "Ossification": "Mostly endochondral (body, lesser wings, roots of greater wings); outer greater wings and pterygoid plates intramembranous; about 14 centres",
+   "Attachments": "Lateral and medial pterygoids, tensor veli palatini, superior constrictor (hamulus), temporalis (greater wing), common tendinous ring of the rectus muscles, levator palpebrae superioris, superior oblique; sphenomandibular ligament (spine)"
+  },
+  "function": "The sphenoid is the keystone of the cranial base, a butterfly-shaped bone that articulates with every other cranial bone and locks the neurocranium to the facial skeleton. Its body houses the sphenoid sinuses and carries the sella turcica, which holds the pituitary gland, with the cavernous sinuses and internal carotid arteries on either side and the optic chiasm just above. The lesser wings carry the optic canals, the gap between the wings forms the superior orbital fissure for CN III, IV, V1 and VI, the greater wings pass V2, V3 and the middle meningeal artery (foramina rotundum, ovale and spinosum), and the pterygoid plates anchor the pterygoid muscles that move the jaw.",
+  "activation": [
+   "Clinical testing of the nerves that pass through the sphenoid: visual acuity and fields (optic canal), eye movements in an H pattern (superior orbital fissure) and facial sensation in the three trigeminal zones.",
+   "Lateral pterygoid activation: slowly protrude the jaw and glide it side to side against light finger resistance, 5-10 repetitions, loading the muscle from the greater wing and lateral pterygoid plate.",
+   "Palpation: the greater wing lies under the soft temple region at the pterion, about 4 cm above the zygomatic arch and 3.5 cm behind the frontozygomatic suture."
+  ],
+  "pathology": {
+   "injuries": [
+    "Pituitary adenoma: a tumour in the sella turcica that expands the fossa and compresses the optic chiasm, classically causing bitemporal hemianopia.",
+    "Skull base fracture through the sphenoid: high-energy trauma risking carotid injury, CSF rhinorrhoea and cranial nerve palsies.",
+    "Sphenoid sinusitis: an easily missed deep infection with vertex or retro-orbital headache that can spread to the cavernous sinus.",
+    "Superior orbital fissure syndrome: fracture or mass at the fissure causing paralysed eye movements, ptosis and forehead numbness."
+   ],
+   "warningSigns": [
+    "Gradual loss of peripheral vision on both sides or new hormonal symptoms needs urgent review; sudden severe headache with visual loss (pituitary apoplexy) is an emergency.",
+    "Headache with fever, eyelid swelling, a bulging eye or double vision suggests spreading sinus infection or cavernous sinus thrombosis: emergency.",
+    "A clear, watery drip from one nostril after head trauma or skull base surgery may be a CSF leak: urgent assessment."
+   ],
+   "prevention": [
+    "Report progressive visual field loss early; optometric visual field testing can detect chiasmal compression before it is noticed.",
+    "Manage chronic sinus disease with saline irrigation and intranasal steroids, and seek review for headaches that do not respond to treatment.",
+    "Head protection and seat belts reduce high-energy skull base fractures.",
+    "After transsphenoidal pituitary surgery avoid nose blowing, straining and drinking through straws for the period the surgical team advises, typically 2-4 weeks."
+   ]
+  },
+  "related": [
+   "pituitary_gland",
+   "optic_nerve",
+   "oculomotor_nerve",
+   "trigeminal_nerve",
+   "lateral_pterygoid",
+   "middle_meningeal_artery"
+  ]
+ },
+ {
+  "id": "ethmoid_bone",
+  "name": "Ethmoid Bone",
+  "latin": "Os ethmoidale",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Between the Orbits",
+  "parent": "neurocranium",
+  "sided": false,
+  "aliases": [
+   "ethmoid",
+   "sieve bone",
+   "cribriform plate",
+   "crista galli",
+   "perpendicular plate",
+   "ethmoid sinus",
+   "ethmoid sinuses",
+   "ethmoidal air cells",
+   "ethmoidal labyrinth",
+   "lamina papyracea",
+   "orbital plate",
+   "superior nasal concha",
+   "middle nasal concha",
+   "superior turbinate",
+   "middle turbinate",
+   "uncinate process",
+   "ethmoidal bulla",
+   "ostiomeatal complex"
+  ],
+  "facts": {
+   "Type": "Irregular, unpaired, light pneumatised bone: cribriform plate, perpendicular plate and two labyrinths",
+   "Articulations": "13 bones: frontal, sphenoid, vomer and paired nasals, maxillae, lacrimals, palatines and inferior nasal conchae (plus the septal cartilage)",
+   "Key landmarks": "Crista galli, cribriform plate, perpendicular plate, anterior, middle and posterior ethmoidal air cells, orbital plate (lamina papyracea), superior and middle conchae, uncinate process, ethmoidal bulla",
+   "Ossification": "Endochondral from three centres: one per labyrinth (fetal months 4-5) and one for the perpendicular plate (first year); fused by about age 2",
+   "Attachments": "Falx cerebri (crista galli), septal cartilage, nasal mucoperiosteum; olfactory nerve filaments pass through the cribriform plate"
+  },
+  "function": "The ethmoid is a delicate, cube-shaped bone in the centre of the face between the orbits, forming the roof, upper septum and much of the side walls of the nasal cavity and the medial walls of the orbits. Its horizontal cribriform plate, perforated like a sieve, transmits the olfactory nerve filaments to the olfactory bulbs and carries the crista galli for the falx cerebri, and its perpendicular plate forms the upper bony nasal septum. Its labyrinths contain the ethmoidal air cells and bear the superior and middle nasal conchae and the uncinate process, which shape airflow and form the ostiomeatal complex through which the frontal, maxillary and anterior ethmoid sinuses drain.",
+  "activation": [
+   "Smell test: with one nostril closed and eyes shut, identify familiar odours such as coffee or peppermint (not ammonia) to test the olfactory fibres crossing the cribriform plate.",
+   "Nasal endoscopy is the clinical way to inspect the middle turbinate and ostiomeatal complex; looking into the nostril shows only the front of the middle concha.",
+   "Saline irrigation (150-250 mL per side, 1-2x daily, head tilted forward over a sink) clears the ethmoid drainage pathways."
+  ],
+  "pathology": {
+   "injuries": [
+    "Cribriform plate fracture: anterior skull base or naso-orbito-ethmoid trauma causing loss of smell, CSF rhinorrhoea and meningitis risk.",
+    "Medial orbital wall blowout fracture: blunt orbital trauma breaking the lamina papyracea, sometimes with orbital emphysema after nose blowing.",
+    "Ethmoid sinusitis with orbital cellulitis: infection crossing the paper-thin lamina papyracea, especially in children.",
+    "Nasal polyps and chronic rhinosinusitis: inflammatory mucosal disease centred on the ethmoid labyrinth, causing blockage and smell loss."
+   ],
+   "warningSigns": [
+    "Eyelid swelling with pain on eye movement, reduced vision, a bulging eye or double vision during a cold or sinusitis: emergency (orbital cellulitis).",
+    "A persistent, clear, salty nasal drip that is worse when leaning forward after head injury or sinus surgery may be a CSF leak: urgent assessment.",
+    "One-sided nasal blockage with bleeding, smell loss or facial numbness lasting over 3 weeks warrants urgent ENT referral to exclude a tumour."
+   ],
+   "prevention": [
+    "Do not blow the nose for about 10 days after a facial or orbital fracture, to avoid forcing air into the orbit.",
+    "Chronic rhinosinusitis: daily saline irrigation plus a regular intranasal corticosteroid, aimed away from the septum.",
+    "Treat allergic rhinitis and avoid smoking, both of which impair mucociliary clearance of the ethmoid cells.",
+    "Facial protection in contact sports and seat belt use reduce naso-orbito-ethmoid injuries."
+   ]
+  },
+  "related": [
+   "olfactory_nerve",
+   "frontal_bone",
+   "sphenoid_bone",
+   "vomer"
+  ]
+ },
+ {
+  "id": "viscerocranium",
+  "name": "Viscerocranium (Facial Skeleton)",
+  "latin": "Viscerocranium",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Face",
+  "parent": "skull",
+  "sided": false,
+  "aliases": [
+   "facial skeleton",
+   "facial bones",
+   "face bones",
+   "bones of the face",
+   "splanchnocranium",
+   "midface",
+   "middle third of the face",
+   "facial buttresses",
+   "piriform aperture",
+   "anterior nasal aperture",
+   "Le Fort fracture",
+   "Le Fort fractures",
+   "facial fracture",
+   "infratemporal fossa"
+  ],
+  "facts": {
+   "Type": "14 bones: paired nasal, lacrimal, zygomatic, maxillary, palatine bones and inferior nasal conchae, plus the unpaired vomer and mandible",
+   "Articulations": "Fibrous sutures with each other and the neurocranium; mandible via synovial temporomandibular joints; teeth by gomphoses",
+   "Key landmarks": "Orbits (shared with the cranium), piriform aperture, bony nasal cavity, hard palate, alveolar arches, zygomatic arches, maxillary sinuses, pterygopalatine and infratemporal fossae",
+   "Ossification": "Almost entirely intramembranous, from neural-crest mesenchyme of the frontonasal prominence and first pharyngeal arch; the inferior nasal concha is endochondral (nasal capsule), and the mandible forms beside Meckel cartilage",
+   "Growth": "Face grows downward and forward with sinus expansion and tooth eruption; vertical growth continues into late adolescence",
+   "Attachments": "Muscles of facial expression, muscles of mastication, buccinator, suprahyoid and extrinsic tongue muscles"
+  },
+  "function": "The viscerocranium is the facial skeleton: 14 bones that frame the orbits, nasal cavity and mouth, carry the teeth and give the face its shape. The fixed upper face is built like a frame of thick vertical buttresses (nasomaxillary, zygomaticomaxillary and pterygomaxillary) and horizontal bars (supraorbital, infraorbital and palatal) that carry chewing forces up to the cranial base, joined by thin plates and air-filled sinuses that keep the face light and crumple to absorb impact. The mandible, the only freely movable bone of the skull, completes the lower face, and the muscles of facial expression and mastication attach across the whole complex.",
+  "activation": [
+   "Systematic palpation: trace the orbital rims, nasal bridge, zygomatic arches, cheekbones and lower border of the mandible on both sides at once, feeling for asymmetry, steps or tenderness.",
+   "Occlusion check: close the teeth together gently and slide side to side; a bite that suddenly feels different after facial trauma suggests a maxillary or mandibular fracture.",
+   "Sensory screen: light touch over the forehead, cheek and chin tests the three trigeminal divisions that exit through facial foramina (supraorbital, infraorbital and mental).",
+   "Chewing firm whole foods loads the facial buttresses through masseter and temporalis; regular pain-free chewing may help maintain alveolar bone."
+  ],
+  "pathology": {
+   "injuries": [
+    "Le Fort fractures: high-energy frontal impact separating the maxilla from the skull base along classic lines, horizontal above the teeth (I), pyramidal through the nose and orbits (II) or complete craniofacial separation (III).",
+    "Zygomaticomaxillary complex (tripod) fracture: a blow to the cheek breaking the zygoma at its sutures, with flattening of the cheek and numbness of the cheek and upper lip.",
+    "Nasal and naso-orbito-ethmoid fractures: direct blows to the central face from assaults, sport and collisions.",
+    "Cleft lip and palate: failure of the facial processes or palatal shelves to fuse in weeks 4-12 of pregnancy, affecting about 1 in 700 births."
+   ],
+   "warningSigns": [
+    "After facial trauma, noisy or obstructed breathing, heavy bleeding into the mouth or a mobile upper jaw needs emergency care.",
+    "Double vision, reduced vision or a sunken or bulging eye after a blow to the face requires same-day emergency assessment.",
+    "A changed bite, inability to close the mouth or numbness of the cheek, lip or chin after injury suggests fracture: urgent maxillofacial review."
+   ],
+   "prevention": [
+    "Use helmets with full-face guards or visors for motorsport, hockey and cricket batting, and seat belts with active airbags in vehicles.",
+    "Wear a custom-fitted mouthguard in contact and collision sports to spread blows across the dental arches.",
+    "Avoiding smoking in pregnancy and taking folic acid before conception and in early pregnancy may modestly lower the risk of orofacial clefts.",
+    "Do not blow the nose for about 10 days after a midface or orbital fracture, to avoid forcing air into the tissues."
+   ]
+  },
+  "related": [
+   "maxilla",
+   "mandible",
+   "zygomatic_bone",
+   "masseter",
+   "trigeminal_nerve"
+  ]
+ },
+ {
+  "id": "nasal_bone",
+  "name": "Nasal Bone",
+  "latin": "Os nasale",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Bridge of the Nose",
+  "parent": "viscerocranium",
+  "sided": true,
+  "aliases": [
+   "nasal bones",
+   "nose bone",
+   "bridge of the nose",
+   "nasal bridge",
+   "broken nose",
+   "nasal fracture",
+   "internasal suture",
+   "frontonasal suture",
+   "rhinion",
+   "nasal hump",
+   "dorsal hump",
+   "keystone area"
+  ],
+  "facts": {
+   "Type": "Small oblong flat bone (paired), thick and narrow above, thin and wide below",
+   "Articulations": "Frontal, ethmoid (perpendicular plate), opposite nasal bone and frontal process of the maxilla; upper lateral cartilages attach beneath its lower edge",
+   "Key landmarks": "Nasion (frontonasal suture), internasal suture, rhinion (lower end of the internasal suture), nasal foramen, internal groove for the anterior ethmoidal nerve",
+   "Ossification": "Intramembranous from one centre each, around weeks 8-10",
+   "Attachments": "Procerus (from fascia over its lower part); the upper lateral nasal cartilages tuck beneath its lower edge (keystone area)"
+  },
+  "function": "The paired nasal bones form the bony bridge of the nose, the upper third of the nasal dorsum, and with the maxillae frame the upper margin of the piriform aperture. Their thin lower edges overlap the upper lateral cartilages at the keystone area, which supports the cartilaginous middle third of the nose and the internal nasal valve. A groove on the inner surface carries the external nasal branch of the anterior ethmoidal nerve, which emerges between the bone and the upper lateral cartilage to supply the skin of the nasal tip. Their prominent, unsupported position makes them the most frequently fractured bones of the face.",
+  "activation": [
+   "Palpation: run a finger down the bridge from the nasion; the hard nasal bones give way to mobile cartilage about one-third of the way down the nose.",
+   "After a nasal injury, look down from above the head (bird's-eye view) for deviation and inspect inside the nostrils for a dark septal swelling.",
+   "Spectacle check: glasses nose pads rest on the nasal bones and frontal processes of the maxillae; pressure marks or pain after an injury suggest bone tenderness."
+  ],
+  "pathology": {
+   "injuries": [
+    "Nasal fracture: the commonest facial fracture; lateral blows deviate the nose and frontal blows flatten or splay the bones.",
+    "Septal haematoma: bleeding between the septal cartilage and its lining after nasal trauma, which can destroy the cartilage within days.",
+    "Naso-orbito-ethmoid fracture: high-energy central facial impact driving the nasal bones back between the orbits, with a flattened, widened nasal bridge.",
+    "Saddle nose deformity: collapse of nasal support after septal haematoma or abscess, cocaine use or granulomatosis with polyangiitis."
+   ],
+   "warningSigns": [
+    "A nosebleed that does not stop after 15-20 minutes of continuous firm pressure needs emergency care.",
+    "Both nostrils blocked by a soft swelling, worsening pain or fever after a nasal injury suggests septal haematoma or abscess: same-day assessment.",
+    "Clear watery discharge, widened space between the eyes or double vision after a nasal blow needs emergency assessment."
+   ],
+   "prevention": [
+    "Nosebleed first aid: sit up and lean forward, pinch the soft part of the nose for 10-15 minutes without letting go, and do not tip the head back.",
+    "Wear face guards or visors in cricket, hockey and combat sports, and consider protective masks when returning to contact sport after a nasal fracture (often 4-6 weeks).",
+    "Have a deviated nose reviewed within about 5-7 days of injury: closed reduction works best before the bones set at around 2 weeks."
+   ]
+  },
+  "related": [
+   "frontal_bone",
+   "maxilla",
+   "ethmoid_bone",
+   "procerus",
+   "nasalis"
+  ]
+ },
+ {
+  "id": "lacrimal_bone",
+  "name": "Lacrimal Bone",
+  "latin": "Os lacrimale",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Medial Wall of the Orbit",
+  "parent": "viscerocranium",
+  "sided": true,
+  "aliases": [
+   "lacrimal",
+   "tear bone",
+   "lacrimal fossa",
+   "lacrimal sac fossa",
+   "fossa for the lacrimal sac",
+   "posterior lacrimal crest",
+   "lacrimal hamulus",
+   "nasolacrimal canal",
+   "tear duct bone",
+   "dacryocystorhinostomy",
+   "DCR"
+  ],
+  "facts": {
+   "Type": "Smallest and most fragile facial bone: a thin, fingernail-sized plate (paired)",
+   "Articulations": "Frontal, ethmoid (orbital plate), maxilla (frontal process and orbital surface) and inferior nasal concha",
+   "Key landmarks": "Posterior lacrimal crest, lacrimal groove (forms the lacrimal sac fossa with the maxilla), lacrimal hamulus, descending process to the nasolacrimal canal",
+   "Ossification": "Intramembranous from one centre around week 12",
+   "Attachments": "Lacrimal part of orbicularis oculi (Horner muscle) on the posterior lacrimal crest; lacrimal fascia; lacrimal sac sits in its fossa"
+  },
+  "function": "The lacrimal bone forms the front of the medial wall of each orbit, just behind the frontal process of the maxilla. Together they form the fossa for the lacrimal sac, which collects tears from the canaliculi, and below this the lacrimal bone, maxilla and inferior nasal concha form the nasolacrimal canal that carries the nasolacrimal duct to the inferior meatus of the nose. The lacrimal part of orbicularis oculi arises from its posterior crest and squeezes and expands the sac with each blink, pumping tears into the nose. Because it is paper-thin, it is the bone surgeons remove (with part of the maxilla) to create a new tear drainage route in dacryocystorhinostomy.",
+  "activation": [
+   "Palpation: press gently just inside the inner corner of the eye against the bony medial orbital rim (anterior lacrimal crest of the maxilla); the lacrimal bone lies immediately behind it.",
+   "Regurgitation test: gentle pressure over the lacrimal sac in a watery eye; reflux of mucus or pus from the puncta indicates a blocked duct.",
+   "Fluorescein dye disappearance test: a drop of dye should clear from the tear film within about 5 minutes if drainage through the nasolacrimal canal is normal."
+  ],
+  "pathology": {
+   "injuries": [
+    "Nasolacrimal duct obstruction: congenital (an imperforate membrane at the valve of Hasner, in up to about 1 in 10 newborns) or acquired with age, causing a constantly watery eye.",
+    "Acute dacryocystitis: infection of a blocked lacrimal sac, producing a tender red swelling below the inner corner of the eye.",
+    "Naso-orbito-ethmoid fracture: disrupts the lacrimal sac fossa and canal and the medial canthal tendon, causing persistent tearing and a widened inner eye corner.",
+    "Medial orbital wall fracture: blunt trauma breaking the lacrimal bone and lamina papyracea, sometimes with orbital air after nose blowing."
+   ],
+   "warningSigns": [
+    "A painful, red swelling below the inner corner of the eye with fever, eyelid swelling or reduced vision needs same-day assessment, as it can progress to orbital cellulitis.",
+    "A bluish swelling at the inner corner of a newborn's eye (dacryocystocele), especially with breathing or feeding difficulty, needs prompt paediatric review.",
+    "Bloody tears or a firm, painless lump at the inner corner of the eye warrants urgent referral to exclude a lacrimal sac tumour."
+   ],
+   "prevention": [
+    "Infant tear duct massage (Crigler massage): press firmly downward over the lacrimal sac with a clean fingertip, 5-10 strokes, 2-4 times a day; about 90 percent of congenital blockages resolve by 12 months.",
+    "Warm compresses and lid hygiene help a chronically watery eye, but persistent watering in adults should be assessed for a blocked duct.",
+    "Wear polycarbonate eye protection in racquet sports and DIY to reduce medial orbital wall injuries."
+   ]
+  },
+  "related": [
+   "maxilla",
+   "ethmoid_bone",
+   "orbicularis_oculi",
+   "bony_orbit",
+   "nasolacrimal_duct",
+   "lacrimal_gland"
+  ]
+ },
+ {
+  "id": "zygomatic_bone",
+  "name": "Zygomatic Bone",
+  "latin": "Os zygomaticum",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Cheek",
+  "parent": "viscerocranium",
+  "sided": true,
+  "aliases": [
+   "zygoma",
+   "cheekbone",
+   "cheek bone",
+   "malar bone",
+   "malar eminence",
+   "zygomatic arch",
+   "frontal process of zygomatic bone",
+   "temporal process",
+   "lateral orbital tubercle",
+   "Whitnall tubercle",
+   "marginal tubercle",
+   "zygomaticofacial foramen",
+   "zygomaticotemporal foramen",
+   "tripod fracture",
+   "ZMC fracture",
+   "frontozygomatic suture"
+  ],
+  "facts": {
+   "Type": "Irregular quadrangular bone (paired) with frontal, temporal and maxillary processes",
+   "Articulations": "Frontal, sphenoid (greater wing), temporal (zygomatic process, forming the zygomatic arch) and maxilla",
+   "Key landmarks": "Malar eminence, frontal and temporal processes, orbital surface, lateral orbital (Whitnall) tubercle, marginal tubercle, zygomatico-orbital, zygomaticofacial and zygomaticotemporal foramina",
+   "Ossification": "Intramembranous, usually from one centre (sometimes three) around week 8",
+   "Attachments": "Masseter (lower border and arch), zygomaticus major and minor, part of levator labii superioris, temporal fascia (frontal process and arch), lateral palpebral ligament (Whitnall tubercle)"
+  },
+  "function": "The zygomatic bone forms the prominence of the cheek, the lateral wall and lateral floor of the orbit, and the front half of the zygomatic arch, which bridges the temporal fossa. It is a strong buttress that carries chewing forces from the maxilla up to the frontal bone and back to the temporal bone, and the arch gives origin to masseter, the most powerful jaw-closing muscle. The zygomaticofacial and zygomaticotemporal nerves (from the zygomatic branch of V2) pass through small foramina to the skin of the cheek and temple. Its projection largely determines facial width and the contour of the cheek.",
+  "activation": [
+   "Palpation: follow the cheekbone back from the lower outer orbital rim along the zygomatic arch to just in front of the ear.",
+   "Clench test: bite firmly with fingers just below the arch and feel masseter harden beneath it, then relax fully.",
+   "Fracture screen: view the face from above the forehead to compare cheek projection, and check eye movements and cheek sensation on both sides."
+  ],
+  "pathology": {
+   "injuries": [
+    "Zygomaticomaxillary complex fracture: a blow to the cheek separating the zygoma at the frontozygomatic suture, arch, orbital floor and maxillary buttress, with a flattened cheek and numbness from infraorbital nerve injury.",
+    "Isolated zygomatic arch fracture: a side-on blow depressing the arch onto the coronoid process of the mandible, limiting mouth opening.",
+    "Orbital floor involvement: displacement of the zygoma enlarges the orbit, causing double vision or a sunken eye (enophthalmos)."
+   ],
+   "warningSigns": [
+    "Double vision, reduced vision or pain on eye movement after a blow to the cheek needs same-day emergency eye and maxillofacial assessment.",
+    "Difficulty opening the mouth or a visible dent in the side of the face after injury suggests a depressed arch fracture: urgent review.",
+    "Numbness of the cheek, side of the nose, upper lip and upper teeth after facial trauma indicates infraorbital nerve involvement and needs prompt assessment."
+   ],
+   "prevention": [
+    "Wear helmets with face protection for cricket batting, hockey, hurling and motorsport.",
+    "After a cheekbone fracture, avoid nose blowing for about 10 days, sleep off the injured side and avoid contact sport for at least 6 weeks or as advised.",
+    "Seat belts and airbags greatly reduce midface fractures in road collisions."
+   ]
+  },
+  "related": [
+   "maxilla",
+   "temporal_bone",
+   "frontal_bone",
+   "masseter",
+   "zygomaticus_major"
+  ]
+ },
+ {
+  "id": "maxilla",
+  "name": "Maxilla",
+  "latin": "Maxilla",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Upper Jaw and Midface",
+  "parent": "viscerocranium",
+  "sided": true,
+  "aliases": [
+   "maxillae",
+   "maxillary bone",
+   "upper jaw",
+   "upper jawbone",
+   "upper jaw bone",
+   "maxillary sinus",
+   "antrum of Highmore",
+   "palatine process",
+   "alveolar process",
+   "maxillary alveolus",
+   "infraorbital foramen",
+   "infraorbital canal",
+   "canine fossa",
+   "anterior nasal spine",
+   "incisive canal",
+   "premaxilla",
+   "maxillary tuberosity",
+   "anterior lacrimal crest"
+  ],
+  "facts": {
+   "Type": "Irregular pneumatised bone (paired): body with frontal, zygomatic, palatine and alveolar processes",
+   "Articulations": "Frontal, ethmoid, nasal, lacrimal, zygomatic, palatine, vomer, inferior nasal concha and opposite maxilla (occasionally sphenoid)",
+   "Key landmarks": "Maxillary sinus, infraorbital margin, groove, canal and foramen, canine fossa and eminence, anterior nasal spine, alveolar process with 8 sockets, maxillary tuberosity, palatine process, incisive canal, nasolacrimal groove, anterior lacrimal crest",
+   "Ossification": "Intramembranous from centres appearing in weeks 6-7 (including a premaxillary part); the sinus starts in fetal life and enlarges with eruption of the permanent teeth",
+   "Attachments": "Masseter (zygomatic process), medial pterygoid superficial head (tuberosity), buccinator (alveolar process by the molars), orbicularis oculi, levator labii superioris, levator anguli oris, nasalis, depressor septi nasi, inferior oblique of the eye (orbital floor)"
+  },
+  "function": "The paired maxillae form the upper jaw and the centre of the face: they make up most of the hard palate, the floor of each orbit, the floor and lateral walls of the nasal cavity, and the alveolar arch that holds the 16 upper teeth. Each body contains the maxillary sinus, the largest paranasal sinus (about 15 mL in adults), which drains into the middle meatus through an ostium high on its medial wall, so it relies on cilia rather than gravity to drain. The infraorbital nerve (V2) runs forward in the orbital floor and emerges at the infraorbital foramen to supply the cheek, upper lip and side of the nose, while the superior alveolar nerves supply the upper teeth. The roots of the upper premolars and molars often sit just beneath, or project into, the sinus floor, so dental infection can cause sinusitis and sinusitis can mimic toothache.",
+  "activation": [
+   "Palpation: feel the infraorbital rim, the infraorbital foramen about 1 cm below its midpoint, and through the mouth the canine fossa and maxillary tuberosity behind the last upper molar.",
+   "Sinus check: gentle finger pressure over the cheek or jumping on the spot provokes aching of several upper back teeth together in maxillary sinusitis.",
+   "Infraorbital nerve test: compare light touch on both cheeks, upper lips and the sides of the nose; reduced sensation after injury suggests orbital floor or cheek fracture."
+  ],
+  "pathology": {
+   "injuries": [
+    "Le Fort fractures: high-energy frontal impacts separating the maxilla from the skull, leaving a mobile upper jaw and a changed bite.",
+    "Odontogenic maxillary sinusitis: infection from upper premolar or molar roots or dental work spreading into the sinus, typically one-sided with foul discharge.",
+    "Oroantral communication: an opening between the mouth and the maxillary sinus after extraction of an upper molar whose roots project into the sinus.",
+    "Cleft palate and alveolus: failure of the palatine processes or the premaxilla to fuse in early pregnancy."
+   ],
+   "warningSigns": [
+    "Cheek swelling with fever, eye swelling or visual change after toothache or sinusitis needs emergency care.",
+    "One-sided nasal blockage with bloody discharge, loosening teeth, ill-fitting dentures or cheek numbness lasting more than 3 weeks needs urgent referral to exclude sinonasal cancer.",
+    "A mobile upper jaw, a changed bite or double vision after facial trauma requires urgent maxillofacial assessment."
+   ],
+   "prevention": [
+    "Twice-daily fluoride toothpaste and prompt treatment of decay in the upper back teeth reduce dental-source sinusitis.",
+    "After an upper molar extraction, follow sinus precautions for about 1-2 weeks: no nose blowing, sneeze with the mouth open and avoid straws.",
+    "Chronic rhinosinusitis: saline irrigation 1-2 times daily plus an intranasal corticosteroid; seek review for symptoms beyond 12 weeks.",
+    "Use dust extraction and respiratory protection when working with hardwood or leather dust, which raises sinonasal cancer risk."
+   ]
+  },
+  "related": [
+   "zygomatic_bone",
+   "palatine_bone",
+   "upper_molars",
+   "masseter"
+  ]
+ },
+ {
+  "id": "palatine_bone",
+  "name": "Palatine Bone",
+  "latin": "Os palatinum",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Back of the Hard Palate and Nasal Wall",
+  "parent": "viscerocranium",
+  "sided": true,
+  "aliases": [
+   "palatine",
+   "palate bone",
+   "horizontal plate",
+   "perpendicular plate of the palatine bone",
+   "posterior nasal spine",
+   "greater palatine foramen",
+   "lesser palatine foramina",
+   "pyramidal process",
+   "orbital process",
+   "sphenopalatine foramen",
+   "pterygopalatine fossa"
+  ],
+  "facts": {
+   "Type": "L-shaped irregular bone (paired): horizontal and perpendicular plates with pyramidal, orbital and sphenoidal processes",
+   "Articulations": "Maxilla, sphenoid, ethmoid, inferior nasal concha, vomer and opposite palatine bone",
+   "Key landmarks": "Horizontal plate (back of the hard palate), posterior nasal spine, greater and lesser palatine foramina, conchal and ethmoidal crests, sphenopalatine notch, pyramidal process, orbital process at the orbital apex",
+   "Ossification": "Intramembranous from one centre in the perpendicular plate around week 8",
+   "Attachments": "Palatine aponeurosis and palatopharyngeus (posterior border of the horizontal plate), musculus uvulae (posterior nasal spine), medial pterygoid (pyramidal process)"
+  },
+  "function": "Each palatine bone is a slender L-shaped bone at the back of the nasal cavity. Its horizontal plate forms roughly the back third of the hard palate, to which the soft palate is anchored, and its perpendicular plate forms part of the lateral nasal wall, the medial wall of the pterygopalatine fossa and, via the orbital process, a small part of the orbital floor. The greater palatine foramen, opposite the third molar, transmits the greater palatine nerve and vessels to the hard palate, and the lesser palatine foramina carry the lesser palatine nerves to the soft palate. Its sphenopalatine notch, closed by the sphenoid, forms the sphenopalatine foramen through which the sphenopalatine artery, the main supply of the back of the nasal cavity, and the nasopalatine nerve enter the nose.",
+  "activation": [
+   "Run the tongue tip back along the roof of the mouth: the firm hard palate ends at the horizontal plates of the palatine bones, where the soft palate begins.",
+   "Say a sustained 'ah': the soft palate lifts from the posterior border of the hard palate and the uvula rises in the midline (tests the vagus nerve).",
+   "Dental anaesthesia: a greater palatine nerve block is given just in front of the foramen, medial to the second or third upper molar, to numb the back of the hard palate."
+  ],
+  "pathology": {
+   "injuries": [
+    "Cleft palate: failure of the palatal shelves to fuse, often involving the palatine bones and causing feeding and speech problems.",
+    "Posterior epistaxis: bleeding from the sphenopalatine artery as it enters the nose through the sphenopalatine foramen, typically in older adults with hypertension or on anticoagulants.",
+    "Palatal fracture: a sagittal split of the hard palate accompanying Le Fort fractures from high-energy facial impact.",
+    "Torus palatinus: a benign, slow-growing bony lump along the midline palatal suture that may interfere with dentures."
+   ],
+   "warningSigns": [
+    "Heavy bleeding running down the back of the throat that does not stop after 15-20 minutes of firm nasal pressure needs emergency care.",
+    "Milk coming out of a baby's nose, poor sucking or nasal-sounding speech in a child warrants paediatric review for a cleft or submucous cleft palate.",
+    "A lump or ulcer on the palate that is enlarging, bleeding or present for more than 3 weeks needs urgent dental or ENT review."
+   ],
+   "prevention": [
+    "Reduce nosebleed risk with nasal saline gel or humidified air in dry conditions, good blood pressure control and medication review with a clinician.",
+    "Avoiding smoking in pregnancy and taking folic acid before conception may modestly reduce cleft risk.",
+    "Have a palatal torus assessed before dentures are made, and see a dentist for any denture sores that fail to heal within 2 weeks."
+   ]
+  },
+  "related": [
+   "maxilla",
+   "sphenoid_bone",
+   "vomer",
+   "tensor_veli_palatini"
+  ]
+ },
+ {
+  "id": "inferior_nasal_concha",
+  "name": "Inferior Nasal Concha",
+  "latin": "Concha nasalis inferior",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Lateral Wall of the Nasal Cavity",
+  "parent": "viscerocranium",
+  "sided": true,
+  "aliases": [
+   "inferior turbinate",
+   "inferior turbinate bone",
+   "inferior concha",
+   "nasal turbinate",
+   "turbinates",
+   "turbinate hypertrophy",
+   "swollen turbinates",
+   "inferior meatus",
+   "nasal cycle"
+  ],
+  "facts": {
+   "Type": "Thin, scroll-shaped independent bone (paired), curling down from the lateral nasal wall; largest of the three conchae",
+   "Articulations": "Maxilla, lacrimal, ethmoid (uncinate process) and palatine (perpendicular plate)",
+   "Key landmarks": "Lacrimal, ethmoidal and maxillary processes; inferior meatus beneath it, into which the nasolacrimal duct opens",
+   "Ossification": "Endochondral from one centre about the fifth fetal month",
+   "Size": "About 4 cm long in adults",
+   "Attachments": "Thick vascular mucoperiosteum containing venous erectile (cavernous) tissue"
+  },
+  "function": "The inferior nasal concha is a separate bone, unlike the superior and middle conchae, which are parts of the ethmoid. Covered by thick erectile mucosa, it projects into the airway to warm and humidify inspired air, slow and spread the airflow over the mucosa, and filter particles, and together with the nasal valve it generates most of the resistance to nasal breathing. Its mucosa swells and shrinks alternately on the two sides every few hours (the nasal cycle) under autonomic control. The nasolacrimal duct opens into the inferior meatus beneath its front part, so tears drain under it.",
+  "activation": [
+   "Anterior rhinoscopy: lifting the nasal tip and shining a light into the nostril shows the pink front end of the inferior turbinate on the lateral wall.",
+   "Nasal cycle check: hold a cold mirror under the nostrils while breathing out; the smaller fog patch marks the side whose turbinate is currently engorged.",
+   "Saline irrigation (150-250 mL per side, 1-2 times daily) washes the turbinate mucosa and reduces congestion in rhinitis.",
+   "Aerobic exercise produces sympathetic shrinkage of the turbinate mucosa, temporarily opening the nose."
+  ],
+  "pathology": {
+   "injuries": [
+    "Inferior turbinate hypertrophy: chronic swelling from allergic or non-allergic rhinitis, or compensatory enlargement opposite a deviated septum, causing nasal obstruction.",
+    "Rhinitis medicamentosa: rebound turbinate swelling after using decongestant sprays for more than about 5-7 days.",
+    "Empty nose syndrome: a paradoxical sensation of blockage after over-aggressive turbinate reduction surgery.",
+    "Nasal foreign body: small objects pushed into the nose by children commonly lodge beside or under the inferior turbinate."
+   ],
+   "warningSigns": [
+    "One-sided blockage with bloody or foul-smelling discharge lasting more than 3 weeks needs urgent ENT assessment.",
+    "In a child, a one-sided smelly nasal discharge suggests a foreign body: prompt same-week review, sooner if it is a button battery or magnet (emergency).",
+    "A heavy nosebleed that will not stop after 15-20 minutes of firm pressure needs emergency care."
+   ],
+   "prevention": [
+    "Limit topical decongestant sprays to no more than 5-7 days in a row.",
+    "Allergic rhinitis: a daily intranasal corticosteroid for at least 2-4 weeks, aimed away from the septum, plus allergen avoidance.",
+    "Avoid tobacco smoke and use saline irrigation in dusty or dry environments."
+   ]
+  },
+  "related": [
+   "ethmoid_bone",
+   "maxilla",
+   "nasolacrimal_duct",
+   "palatine_bone",
+   "lacrimal_bone"
+  ]
+ },
+ {
+  "id": "vomer",
+  "name": "Vomer",
+  "latin": "Vomer",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Nasal Septum",
+  "parent": "viscerocranium",
+  "sided": false,
+  "aliases": [
+   "vomer bone",
+   "ploughshare bone",
+   "plowshare bone",
+   "nasal septum",
+   "bony nasal septum",
+   "deviated septum",
+   "deviated nasal septum",
+   "septal deviation",
+   "septal spur",
+   "ala of vomer",
+   "choanae",
+   "posterior nasal apertures",
+   "choanal atresia"
+  ],
+  "facts": {
+   "Type": "Thin, flat, trapezoid unpaired bone forming the back and lower part of the bony nasal septum",
+   "Articulations": "Sphenoid (rostrum), ethmoid (perpendicular plate), both maxillae, both palatine bones; septal cartilage in front",
+   "Key landmarks": "Alae (clasp the sphenoidal rostrum), free posterior border dividing the choanae, groove for the nasopalatine nerve and vessels",
+   "Ossification": "Intramembranous from two lamellae (from about week 8) on each side of the septal cartilage, fusing by puberty",
+   "Attachments": "Septal mucoperiosteum; septal cartilage in the anterior groove"
+  },
+  "function": "The vomer forms the back and lower part of the nasal septum, joining the perpendicular plate of the ethmoid above and the septal cartilage in front to divide the nasal cavity into two passages. Its free posterior border separates the two posterior nasal openings (choanae) into the nasopharynx. The nasopalatine nerve and the septal branch of the sphenopalatine artery run down grooves on its sides to the incisive canal, supplying the septum and the front of the hard palate. Its junctions with the cartilage and the palate are common sites of septal deviations and spurs.",
+  "activation": [
+   "Anterior rhinoscopy shows the front of the septum; the vomer and its posterior border at the choanae are seen with a nasal endoscope.",
+   "Airflow comparison: close one nostril at a time and breathe in gently; a consistently weaker side may reflect septal deviation or turbinate swelling.",
+   "Dental anaesthesia: a nasopalatine block at the incisive papilla behind the upper central incisors numbs the nerve that runs along the vomer."
+  ],
+  "pathology": {
+   "injuries": [
+    "Deviated nasal septum: developmental or traumatic bending of the septum, often with a spur at the vomer-cartilage junction, causing one-sided obstruction.",
+    "Choanal atresia: congenital bony or membranous blockage of the posterior nasal opening (about 1 in 5,000-8,000 births), sometimes part of CHARGE syndrome.",
+    "Septal perforation: a hole through the septum after septal surgery, cocaine use, chronic nose picking or granulomatosis with polyangiitis."
+   ],
+   "warningSigns": [
+    "A newborn with noisy breathing and blue spells that improve with crying and worsen during feeding needs emergency care (possible bilateral choanal atresia).",
+    "Soft swelling blocking both nostrils after a nasal injury needs same-day assessment for septal haematoma.",
+    "Whistling on breathing, crusting and recurrent bleeding from the septum warrant ENT review."
+   ],
+   "prevention": [
+    "Avoid intranasal drug use and repeated nose picking; keep the septal lining moist with saline sprays or gels.",
+    "Consider septoplasty only when obstruction persists after an adequate trial of medical treatment, such as 3 months of intranasal steroid.",
+    "Wear facial protection in contact sports to prevent traumatic septal deviation."
+   ]
+  },
+  "related": [
+   "ethmoid_bone",
+   "sphenoid_bone",
+   "maxilla",
+   "palatine_bone"
+  ]
+ },
+ {
+  "id": "mandible",
+  "name": "Mandible",
+  "latin": "Mandibula",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Lower Jaw",
+  "parent": "viscerocranium",
+  "sided": false,
+  "aliases": [
+   "jaw",
+   "jawbone",
+   "jaw bone",
+   "lower jaw",
+   "lower jawbone",
+   "chin",
+   "chin bone",
+   "mental protuberance",
+   "mandibular condyle",
+   "condylar process",
+   "condyle",
+   "coronoid process",
+   "ramus",
+   "angle of the jaw",
+   "gonion",
+   "mandibular notch",
+   "mandibular foramen",
+   "mandibular canal",
+   "mental foramen",
+   "lingula",
+   "mylohyoid line",
+   "genial tubercles",
+   "mental spines",
+   "alveolar ridge",
+   "symphysis menti",
+   "broken jaw",
+   "jaw fracture"
+  ],
+  "facts": {
+   "Type": "Largest and strongest facial bone; unpaired U-shaped body with two vertical rami; the only freely movable skull bone",
+   "Articulations": "Both temporal bones at the temporomandibular joints (via articular discs); lower teeth by gomphoses",
+   "Key landmarks": "Symphysis menti, mental protuberance, mental foramen (below the second premolar), oblique line, mylohyoid line, mental spines, digastric fossa, ramus, angle, mandibular foramen and lingula, mandibular canal, coronoid process, mandibular notch, condylar head and neck, pterygoid fovea",
+   "Ossification": "Mainly intramembranous beside Meckel cartilage from about week 6; secondary condylar cartilage is a major growth site; the two halves fuse at the symphysis during the first year",
+   "Attachments": "Masseter, temporalis (coronoid), medial pterygoid (inner angle), lateral pterygoid (pterygoid fovea), anterior digastric, mylohyoid, geniohyoid, genioglossus, buccinator, depressor anguli oris, depressor labii inferioris, mentalis, platysma; sphenomandibular and stylomandibular ligaments"
+  },
+  "function": "The mandible is the lower jaw, the only freely movable bone of the skull, carrying the 16 lower teeth in its alveolar part. Its condyles articulate with the temporal bones at the two temporomandibular joints, which move together: the condyles first rotate for about the first 20-25 mm of opening and then slide forward onto the articular eminences, giving a normal maximal opening of about 40-55 mm. The muscles of mastication (all supplied by the mandibular nerve, V3) close, protrude and grind the jaw with molar bite forces of several hundred newtons, while the suprahyoid muscles open it. The inferior alveolar nerve enters the mandibular foramen, runs through the mandibular canal to supply the lower teeth and leaves partly as the mental nerve to the lower lip and chin, and the mental spines and mylohyoid line anchor the tongue and floor of the mouth, which is why lifting the jaw forward opens the airway.",
+  "activation": [
+   "Opening range: measure maximal mouth opening between the incisor edges; about 40 mm or more (roughly three of the person's fingers stacked vertically) is normal.",
+   "Controlled opening drill: with the tongue resting on the roof of the mouth, open slowly in front of a mirror keeping the jaw midline, 6 repetitions 6 times a day (part of the Rocabado 6x6 programme).",
+   "Isometric jaw strengthening: hold the mouth slightly open and resist opening, closing and side-to-side movement with a hand, 5 seconds each, 5 repetitions.",
+   "First-aid jaw thrust: pushing the angles of the mandible forward lifts the tongue off the back of the throat to open the airway of an unconscious person."
+  ],
+  "pathology": {
+   "injuries": [
+    "Mandibular fracture: commonly at the condyle, angle or body from assaults, falls and sport; because the jaw is ring-shaped, a blow to the chin often also fractures one or both condyles.",
+    "TMJ dislocation (open lock): the condyle slips in front of the articular eminence during a wide yawn, dental procedure or seizure, leaving the mouth stuck open.",
+    "Osteonecrosis of the jaw: exposed, non-healing jaw bone after antiresorptive drugs (bisphosphonates, denosumab) or head and neck radiotherapy, often triggered by extractions.",
+    "Inferior alveolar or lingual nerve injury: numbness of the lower lip, chin or tongue after wisdom tooth removal, implants or fractures."
+   ],
+   "warningSigns": [
+    "After a jaw injury, a bite that feels wrong, inability to close the teeth, a numb lower lip or bruising under the tongue suggests a fracture: same-day maxillofacial assessment.",
+    "A jaw stuck open that cannot be closed needs emergency department care for reduction.",
+    "Swelling under the jaw spreading to both sides with a raised tongue, drooling, or difficulty swallowing or breathing needs emergency care (Ludwig angina).",
+    "Exposed bone in the mouth that has not healed after 8 weeks in someone taking antiresorptive drugs or after head and neck radiotherapy needs prompt dental review."
+   ],
+   "prevention": [
+    "Wear a custom-fitted mouthguard and face protection in contact and combat sports.",
+    "Have a dental check and complete any needed extractions before starting antiresorptive therapy or head and neck radiotherapy.",
+    "If prone to dislocation, support the chin with a fist when yawning and limit mouth opening to about two fingers' width.",
+    "TMD self-care: soft diet during flares, avoid gum chewing and nail biting, and keep the jaw relaxed with lips together and teeth apart."
+   ]
+  },
+  "related": [
+   "temporal_bone",
+   "temporomandibular_disc",
+   "masseter",
+   "temporalis",
+   "inferior_alveolar_nerve",
+   "lower_molars"
+  ]
+ },
+ {
+  "id": "temporomandibular_disc",
+  "name": "Temporomandibular Joint (Articular Disc)",
+  "latin": "Articulatio temporomandibularis; Discus articularis",
+  "layer": 6,
+  "system": "Skeletal System - Joint (Synovial)",
+  "region": "Head - In Front of the Ear",
+  "parent": "skull",
+  "sided": true,
+  "aliases": [
+   "TMJ",
+   "temporomandibular joint",
+   "jaw joint",
+   "TMJ disc",
+   "articular disc of the TMJ",
+   "jaw meniscus",
+   "TMD",
+   "temporomandibular disorder",
+   "jaw clicking",
+   "clicking jaw",
+   "locked jaw",
+   "closed lock",
+   "disc displacement",
+   "bilaminar zone",
+   "retrodiscal tissue"
+  ],
+  "facts": {
+   "Type": "Biconcave fibrocartilage disc dividing a bicondylar synovial (hinge-and-glide) joint into upper and lower compartments",
+   "Articulations": "Mandibular fossa and articular tubercle of the temporal bone above; condyle of the mandible below",
+   "Key landmarks": "Thick anterior band (about 2 mm) and posterior band (about 3 mm), thin intermediate zone (about 1 mm), bilaminar zone (retrodiscal tissue)",
+   "Attachments": "Medial and lateral poles of the condyle, joint capsule, superior head of lateral pterygoid (partly) in front, bilaminar retrodiscal laminae behind",
+   "Movement": "Rotation in the lower compartment, forward gliding in the upper compartment; normal maximal opening about 40-55 mm",
+   "Innervation": "Auriculotemporal nerve with masseteric and deep temporal branches (V3)",
+   "Blood supply": "Superficial temporal artery and maxillary artery branches (deep auricular, anterior tympanic)"
+  },
+  "function": "The temporomandibular joint links the mandibular condyle to the temporal bone just in front of the ear, and its articular disc of dense fibrocartilage acts as a mobile socket that keeps the incongruent bony surfaces matched throughout movement. In early opening the condyle rotates under the disc (lower compartment), and in wider opening, protrusion and side-to-side chewing the condyle and disc glide forward together onto the articular eminence (upper compartment). The two joints always move together, and the articular surfaces are covered by fibrocartilage rather than hyaline cartilage, which allows remodelling throughout life. Behind the disc, the vascular and well-innervated bilaminar zone has an elastic upper layer that helps return the disc on closing, and it is a common source of pain when the disc displaces forward.",
+  "activation": [
+   "Palpation: place fingertips just in front of the tragus and open slowly; the lateral pole of the condyle rotates, then slides forward under the fingers.",
+   "Rocabado 6x6x6 programme: tongue resting on the palate, controlled hinge opening, rhythmic stabilisation, chin tucks and posture correction, 6 repetitions of each, 6 times a day.",
+   "Straight-line opening: open slowly in front of a mirror, keeping the lower incisors centred and stopping before any click, 10 repetitions twice daily.",
+   "Isometric jaw holds: gently resist opening and side glides with a hand for 5 seconds, 5 repetitions each, to build control without loading the disc painfully."
+  ],
+  "pathology": {
+   "injuries": [
+    "Anterior disc displacement with reduction: the disc sits in front of the condyle when closed and pops back on opening, producing a reciprocal click.",
+    "Disc displacement without reduction (closed lock): the disc stays forward and blocks translation, limiting opening to about 25-35 mm with deviation towards the affected side.",
+    "Myofascial temporomandibular disorder: overload of the masticatory muscles from clenching, bruxism or stress, causing aching jaw and temples.",
+    "TMJ osteoarthritis or inflammatory arthritis (rheumatoid, juvenile idiopathic): grating crepitus, pain and stiffness, and in children reduced jaw growth."
+   ],
+   "warningSigns": [
+    "A jaw stuck open that cannot be closed needs emergency department care.",
+    "New jaw pain on chewing in someone over 50 with headache, scalp tenderness or visual disturbance needs same-day assessment for giant cell arteritis.",
+    "Jaw or neck aching with exertion, chest pressure, breathlessness or sweating may be cardiac pain: call emergency services.",
+    "Jaw joint swelling with fever, or a changed bite after trauma, needs urgent same-day review."
+   ],
+   "prevention": [
+    "Jaw rest position: lips together, teeth apart and tongue resting on the palate; check it several times a day to break daytime clenching.",
+    "During flares use a soft diet, avoid gum chewing, nail biting and wide yawns (support the chin), and apply heat or cold for 10-15 minutes.",
+    "For night-time grinding with jaw pain, ask a dentist about a hard, full-coverage occlusal splint.",
+    "Address sleep, stress and neck posture, which strongly influence masticatory muscle pain."
+   ]
+  },
+  "related": [
+   "mandible",
+   "temporal_bone",
+   "lateral_pterygoid",
+   "masseter"
+  ]
+ },
+ {
+  "id": "bony_orbit",
+  "name": "Bony Orbit (Eye Socket)",
+  "latin": "Orbita",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Orbit",
+  "parent": "skull",
+  "sided": true,
+  "aliases": [
+   "orbit",
+   "eye socket",
+   "orbital cavity",
+   "orbital floor",
+   "orbital roof",
+   "medial orbital wall",
+   "lateral orbital wall",
+   "orbital rim",
+   "orbital margin",
+   "orbital apex",
+   "blowout fracture",
+   "orbital blowout fracture",
+   "inferior orbital fissure",
+   "infraorbital groove"
+  ],
+  "facts": {
+   "Type": "Four-sided pyramidal bony cavity (paired) built from 7 bones, base forward and apex at the optic canal",
+   "Composition": "Roof: frontal and lesser wing of sphenoid; lateral wall: zygomatic and greater wing of sphenoid; floor: maxilla, zygomatic, palatine; medial wall: maxilla, lacrimal, ethmoid, sphenoid body",
+   "Key landmarks": "Optic canal, superior and inferior orbital fissures, infraorbital groove and canal, lacrimal sac fossa, lacrimal gland fossa, trochlear fovea, anterior and posterior ethmoidal foramina, lateral orbital tubercle",
+   "Size": "About 30 mL volume; opening about 40 mm wide and 35 mm high; depth about 45 mm",
+   "Contents": "Eyeball, extraocular muscles, orbital fat, lacrimal gland, optic nerve, CN III, IV, V1 and VI, ophthalmic artery and veins"
+  },
+  "function": "Each bony orbit is a pyramid-shaped socket that protects the eyeball, anchors the extraocular muscles (most arise from the common tendinous ring at the apex) and transmits the nerves and vessels of the eye. The optic canal carries the optic nerve and ophthalmic artery, the superior orbital fissure carries CN III, IV, VI, the branches of V1 and the superior ophthalmic vein, and the inferior orbital fissure carries the infraorbital and zygomatic nerves. The rim is thick and strong, while the floor over the maxillary sinus and the paper-thin medial wall (lamina papyracea) give way first under blunt force, decompressing the orbit and helping to protect the eyeball itself.",
+  "activation": [
+   "Palpation: trace the whole orbital rim with a fingertip, feeling for steps, especially at the frontozygomatic suture and along the infraorbital margin.",
+   "Eye movement test: follow a target through an H pattern; restricted upward gaze with double vision after trauma suggests floor entrapment.",
+   "Sensory check: compare cheek and upper lip sensation on both sides to test the infraorbital nerve in the orbital floor.",
+   "Visual acuity and pupil check (including a swinging-light test) after any orbital injury screens for optic nerve compromise."
+  ],
+  "pathology": {
+   "injuries": [
+    "Orbital floor blowout fracture: a ball or fist striking the eye raises orbital pressure and breaks the floor, causing double vision on looking up, a sunken eye and cheek numbness.",
+    "Trapdoor fracture in children: an elastic floor snaps back and traps the inferior rectus, sometimes with a white, quiet eye but nausea, vomiting and a slow heart rate (oculocardiac reflex).",
+    "Retrobulbar haemorrhage: bleeding behind the eye after trauma or surgery raises orbital pressure and can cause permanent vision loss within about 90-120 minutes.",
+    "Orbital cellulitis: infection spreading from the ethmoid sinuses through the thin medial wall, mostly in children."
+   ],
+   "warningSigns": [
+    "After eye trauma, loss of vision, a tense, painful, bulging eye or inability to move the eye needs emergency care immediately.",
+    "A child with vomiting, a slow pulse and restricted eye movement after a blow to the eye needs emergency surgical assessment.",
+    "Eyelid swelling with fever, pain on eye movement or blurred vision needs emergency assessment for orbital cellulitis."
+   ],
+   "prevention": [
+    "Wear polycarbonate eye protection for squash, racquetball, paintball, DIY and industrial work.",
+    "After an orbital fracture, avoid nose blowing for about 10 days and heavy straining until cleared by the treating team.",
+    "Seek early treatment for sinusitis with eyelid swelling in children."
+   ]
+  },
+  "related": [
+   "maxilla",
+   "ethmoid_bone",
+   "sphenoid_bone",
+   "eye",
+   "optic_nerve",
+   "inferior_rectus"
+  ]
+ },
+ {
+  "id": "hyoid_bone",
+  "name": "Hyoid Bone",
+  "latin": "Os hyoideum",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Neck - Anterior (Above the Larynx)",
+  "sided": false,
+  "aliases": [
+   "hyoid",
+   "tongue bone",
+   "lingual bone",
+   "U-shaped bone",
+   "body of hyoid",
+   "greater horn",
+   "lesser horn",
+   "greater cornu",
+   "lesser cornu",
+   "hyoid fracture",
+   "hyoid bursitis"
+  ],
+  "facts": {
+   "Type": "U-shaped bone with a body and paired greater and lesser horns; the only bone with no bony articulation",
+   "Articulations": "None with other bones; suspended by muscles, the stylohyoid ligaments and the thyrohyoid membrane; small joints between body and horns",
+   "Key landmarks": "Body (level of C3), greater horns (palpable on each side), lesser horns at the body-greater horn junction",
+   "Ossification": "Cartilage from the 2nd and 3rd pharyngeal arches; six centres, body and greater horns around birth, lesser horns around puberty; horns often fuse to the body in middle age",
+   "Attachments": "Mylohyoid, geniohyoid, stylohyoid, digastric (fascial sling), hyoglossus, middle constrictor, genioglossus (lowest fibres), sternohyoid, omohyoid, thyrohyoid; stylohyoid ligament, thyrohyoid membrane, hyoepiglottic ligament"
+  },
+  "function": "The hyoid is a horseshoe-shaped bone floating in the front of the neck at the level of C3, between the mandible and the thyroid cartilage, held in place only by muscles and ligaments. It is the anchor for the tongue base and the platform from which the suprahyoid muscles lift the larynx and open the jaw while the infrahyoid muscles stabilise and depress it. During swallowing it moves roughly 1-2 cm up and forward, pulling the larynx under the tongue base, tilting the epiglottis over the airway and helping open the upper oesophageal sphincter. Its position also helps keep the pharyngeal airway open and shapes the vocal tract for speech.",
+  "activation": [
+   "Palpation: tilt the chin up slightly and find the hard U-shaped bone in the angle between chin and neck, above the thyroid cartilage; swallow and feel it rise.",
+   "Shaker (head lift) exercise: lying flat, lift the head to look at the toes without raising the shoulders, 3 holds of 60 seconds with 60 seconds rest, then 30 consecutive lifts, 3 times a day for 6 weeks.",
+   "Chin tuck against resistance (CTAR): seated, squeeze a small rubber ball between the chin and upper chest, 3 holds of 60 seconds then 30 quick repetitions, once daily, to strengthen the suprahyoid muscles.",
+   "Mendelsohn manoeuvre: during a swallow, hold the larynx and hyoid at their highest point for 2-5 seconds before relaxing, under speech and language therapy guidance."
+  ],
+  "pathology": {
+   "injuries": [
+    "Hyoid fracture: rare, from direct blows or neck compression; a classic forensic sign of manual strangulation, especially in older people whose hyoid has ossified.",
+    "Thyroglossal duct cyst: a remnant of thyroid descent intimately related to the hyoid body, presenting as a midline neck lump that rises with swallowing and tongue protrusion; removal includes the central hyoid (Sistrunk procedure).",
+    "Eagle syndrome: an elongated styloid process or calcified stylohyoid ligament causing throat pain on swallowing or head turning.",
+    "Reduced hyoid excursion after stroke or head and neck cancer treatment: a key cause of dysphagia and aspiration."
+   ],
+   "warningSigns": [
+    "Any neck compression or strangulation, even without visible marks, with voice change, painful swallowing, breathing difficulty or later stroke symptoms needs emergency assessment.",
+    "A midline neck lump that becomes red, painful or rapidly enlarges needs prompt medical review.",
+    "Coughing or choking with meals, wet-sounding voice after swallowing, weight loss or repeated chest infections warrant a swallowing assessment by a speech and language therapist."
+   ],
+   "prevention": [
+    "Dysphagia rehabilitation: Shaker or chin-tuck-against-resistance exercises daily for about 6 weeks, as prescribed by a speech and language therapist.",
+    "Head and neck cancer: starting prophylactic swallowing exercises before and during radiotherapy helps preserve hyoid movement.",
+    "Eat sitting upright, take small mouthfuls and stay upright for about 30 minutes after meals if swallowing is weak."
+   ]
+  },
+  "related": [
+   "mylohyoid",
+   "digastric",
+   "stylohyoid",
+   "larynx",
+   "thyrohyoid_membrane",
+   "tongue_muscles"
+  ]
+ },
+ {
+  "id": "auditory_ossicles",
+  "name": "Auditory Ossicles (Middle Ear Bones)",
+  "latin": "Ossicula auditus",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Middle Ear (Tympanic Cavity)",
+  "parent": "skull",
+  "sided": true,
+  "aliases": [
+   "ear bones",
+   "ossicles",
+   "middle ear bones",
+   "ossicular chain",
+   "hammer anvil and stirrup",
+   "smallest bones in the body",
+   "ossicular discontinuity",
+   "ossiculoplasty",
+   "incudomallear joint",
+   "incudostapedial joint"
+  ],
+  "facts": {
+   "Type": "Three tiny bones per ear (malleus, incus, stapes), the smallest bones in the body",
+   "Articulations": "Incudomallear (saddle) and incudostapedial (ball-and-socket) synovial joints; stapes footplate held in the oval window by the annular ligament",
+   "Key landmarks": "Malleus handle in the eardrum, incus long and lenticular processes, stapes footplate in the oval window",
+   "Ossification": "Endochondral from pharyngeal arch cartilages (malleus and incus mainly 1st arch, stapes 2nd arch); adult size by birth",
+   "Attachments": "Tensor tympani (malleus, V3) and stapedius (stapes, CN VII); suspensory mallear and incudal ligaments",
+   "Mechanics": "Eardrum-to-footplate area ratio about 17:1 and lever ratio about 1.3:1 give a pressure gain of roughly 20-25 times (about 25-30 dB)"
+  },
+  "function": "The three ossicles form a jointed chain across the air-filled middle ear, carrying vibrations from the tympanic membrane to the oval window of the cochlea. Because sound in air would mostly reflect off the fluid-filled inner ear, the chain acts as an impedance-matching transformer: funnelling force from the large eardrum onto the tiny stapes footplate and adding a small lever advantage raises pressure about 20-fold, recovering roughly 25-30 dB of hearing. Two tiny muscles, tensor tympani on the malleus and stapedius on the stapes, stiffen the chain in the acoustic reflex, damping loud low-frequency sounds and the sound of one's own voice. The ossicles are essentially adult-sized at birth and barely grow afterwards.",
+  "activation": [
+   "Tuning fork tests (512 Hz): in Rinne, the fork heard louder on the mastoid than beside the ear, and in Weber, sound lateralising to the affected ear, suggest a conductive problem in the ossicular chain.",
+   "Tympanometry and acoustic reflex testing measure eardrum and chain mobility and the stapedius reflex in an audiology clinic.",
+   "Swallowing, yawning or a gentle Valsalva (pinch the nose, close the mouth and blow softly) equalises middle ear pressure so the chain can move freely during flights and diving."
+  ],
+  "pathology": {
+   "injuries": [
+    "Otosclerosis: abnormal bone remodelling fixes the stapes footplate, causing progressive conductive hearing loss, often from the 20s-40s and sometimes worse in pregnancy.",
+    "Ossicular discontinuity: separation of the chain (most often at the incus) from temporal bone fracture, a slap or blast to the ear, or a cotton bud pushed through the eardrum.",
+    "Erosion in chronic otitis media and cholesteatoma: the thin long process of the incus is usually destroyed first.",
+    "Congenital ossicular malformations: fused or absent ossicles in conditions such as microtia, Treacher Collins syndrome and branchio-oto-renal syndrome."
+   ],
+   "warningSigns": [
+    "Sudden hearing loss in one ear without an obvious blockage needs same-day medical assessment, as early treatment of sudden sensorineural loss matters.",
+    "Hearing loss with vertigo, bleeding or clear fluid from the ear after head injury, blast exposure or diving needs urgent emergency assessment.",
+    "Persistent foul-smelling ear discharge with gradually worsening hearing warrants prompt ENT review for cholesteatoma."
+   ],
+   "prevention": [
+    "Never insert cotton buds or objects into the ear canal; let wax migrate out naturally or seek ear care for blockage.",
+    "Equalise early and often when descending in aircraft or diving, and avoid diving or flying with a heavy cold where possible.",
+    "Protect hearing with earplugs or earmuffs at sound levels above 85 dB, and have children's persistent ear infections or glue ear reviewed."
+   ]
+  },
+  "related": [
+   "temporal_bone",
+   "tympanic_membrane",
+   "cochlea",
+   "stapedius",
+   "tensor_tympani",
+   "facial_nerve"
+  ]
+ },
+ {
+  "id": "malleus",
+  "name": "Malleus (Hammer)",
+  "latin": "Malleus",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Middle Ear",
+  "parent": "auditory_ossicles",
+  "sided": true,
+  "aliases": [
+   "hammer",
+   "hammer bone",
+   "manubrium of malleus",
+   "handle of malleus",
+   "umbo",
+   "lateral process of malleus",
+   "head of malleus",
+   "mallear fixation"
+  ],
+  "facts": {
+   "Type": "Longest ossicle, about 8 mm: head, neck, handle (manubrium), lateral and anterior processes",
+   "Articulations": "Incus (incudomallear saddle joint); the handle is embedded in the tympanic membrane",
+   "Key landmarks": "Head in the epitympanic recess, handle ending at the umbo, lateral process (a knob seen at otoscopy), anterior process; chorda tympani crosses medial to the upper handle",
+   "Ossification": "Endochondral, mainly from first pharyngeal arch (Meckel) cartilage; anterior process partly intramembranous",
+   "Attachments": "Tensor tympani tendon (upper handle); anterior, superior and lateral mallear ligaments"
+  },
+  "function": "The malleus is the outermost ossicle: its handle is fixed into the inner layer of the eardrum, so it moves with every vibration of the tympanic membrane. Its head sits in the epitympanic recess and articulates with the incus, and the two bones rock together as one unit around an axis through the anterior process of the malleus and the short process of the incus. Tensor tympani pulls the handle inward to tense the eardrum and damp loud, low-pitched sounds, and the handle is the main landmark seen through the eardrum, running from the lateral process down to the umbo.",
+  "activation": [
+   "Otoscopy: pull the ear up and back (in adults) to straighten the canal; the handle of the malleus is the pale streak running down and back to the umbo, with the cone of light anteroinferiorly (about 5 o'clock in the right ear, 7 o'clock in the left).",
+   "Pneumatic otoscopy or a gentle Valsalva shows the eardrum and attached malleus handle moving; absent movement suggests fluid or fixation."
+  ],
+  "pathology": {
+   "injuries": [
+    "Malleus head fixation: tympanosclerosis or bony bridging in the epitympanic recess stiffens the chain and causes conductive hearing loss.",
+    "Retraction pockets and perforations: negative middle ear pressure pulls the eardrum onto the malleus handle and can erode it.",
+    "Malleus handle fracture: rare, from sudden pressure changes or digital trauma to the ear canal."
+   ],
+   "warningSigns": [
+    "A sudden pop with pain, bleeding and muffled hearing after a blow, blast or object in the ear suggests eardrum or ossicle injury: seek review within 24 hours, sooner if dizzy.",
+    "Hearing that remains reduced more than 6 weeks after an ear infection or perforation warrants an audiology and ENT review."
+   ],
+   "prevention": [
+    "Treat persistent eustachian tube dysfunction and glue ear to limit eardrum retraction onto the malleus.",
+    "Avoid slaps or cupped-hand impacts to the ear and keep objects out of the canal."
+   ]
+  },
+  "related": [
+   "incus",
+   "tympanic_membrane",
+   "tensor_tympani",
+   "chorda_tympani",
+   "temporal_bone"
+  ]
+ },
+ {
+  "id": "incus",
+  "name": "Incus (Anvil)",
+  "latin": "Incus",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Middle Ear",
+  "parent": "auditory_ossicles",
+  "sided": true,
+  "aliases": [
+   "anvil",
+   "anvil bone",
+   "body of incus",
+   "short process of incus",
+   "long process of incus",
+   "lenticular process",
+   "incus dislocation",
+   "incus erosion"
+  ],
+  "facts": {
+   "Type": "Middle and heaviest ossicle, shaped like a two-rooted premolar: body, short process and long process ending in the lenticular process",
+   "Articulations": "Malleus head (incudomallear joint) and stapes head (incudostapedial joint, via the lenticular process)",
+   "Key landmarks": "Body in the epitympanic recess, short process in the fossa incudis, long process parallel to and behind the malleus handle, lenticular process",
+   "Ossification": "Endochondral, mainly from first pharyngeal arch (Meckel) cartilage",
+   "Attachments": "Posterior incudal ligament (short process to fossa incudis), superior incudal ligament"
+  },
+  "function": "The incus is the middle link of the chain, receiving vibrations from the malleus at its body and passing them down its long process to the stapes through the tiny lenticular process. It is held mainly by a single short ligament at its short process, so it is the least securely anchored ossicle and the one most often dislocated by head injury. The long process has a fragile end-artery blood supply, which is why it is the first part of the chain to erode in chronic middle ear disease.",
+  "pathology": {
+   "injuries": [
+    "Incus dislocation: the commonest ossicular injury, after temporal bone fractures, blows to the side of the head or slaps to the ear, causing persistent conductive hearing loss.",
+    "Long process erosion: chronic otitis media, retraction pockets and cholesteatoma destroy the long or lenticular process, breaking the chain.",
+    "Incudostapedial joint separation: the most fragile link of the chain, disrupted by blasts, slaps or temporal bone fracture; repaired by ossiculoplasty with a reshaped incus or a titanium or ceramic prosthesis."
+   ],
+   "warningSigns": [
+    "Hearing in one ear that stays muffled weeks after a head injury, even once the eardrum looks healed, warrants ENT and audiology review.",
+    "Recurrent foul-smelling discharge with worsening hearing needs prompt ENT assessment."
+   ],
+   "prevention": [
+    "Wear head protection that covers the ears in collision sports and on construction sites.",
+    "Have chronic or recurrent ear discharge treated early to protect the long process of the incus."
+   ]
+  },
+  "related": [
+   "malleus",
+   "stapes",
+   "temporal_bone",
+   "tympanic_membrane",
+   "chorda_tympani"
+  ]
+ },
+ {
+  "id": "stapes",
+  "name": "Stapes (Stirrup)",
+  "latin": "Stapes",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Head - Middle Ear (Oval Window)",
+  "parent": "auditory_ossicles",
+  "sided": true,
+  "aliases": [
+   "stirrup",
+   "stirrup bone",
+   "stapes footplate",
+   "footplate",
+   "base of stapes",
+   "crura of stapes",
+   "oval window",
+   "fenestra vestibuli",
+   "otosclerosis",
+   "stapedectomy",
+   "stapedotomy",
+   "smallest bone"
+  ],
+  "facts": {
+   "Type": "Smallest bone in the body, about 3 mm tall and weighing about 3 mg: head, neck, anterior and posterior crura, footplate",
+   "Articulations": "Incus (incudostapedial joint); footplate sealed into the oval window by the annular ligament",
+   "Key landmarks": "Head, neck, crura enclosing the obturator foramen, footplate about 3 x 1.4 mm",
+   "Ossification": "Endochondral from second pharyngeal arch (Reichert) cartilage; the vestibular surface of the footplate comes from the otic capsule",
+   "Attachments": "Stapedius tendon (neck), annular ligament (footplate rim)"
+  },
+  "function": "The stapes is the innermost ossicle: its footplate sits in the oval window and rocks in and out like a piston, setting the perilymph of the cochlea in motion and so converting airborne sound into fluid waves. Its small footplate area, compared with the eardrum, provides most of the pressure gain of the middle ear. Stapedius, supplied by the facial nerve, pulls on its neck to stiffen the chain in the acoustic reflex, which is why facial nerve palsy can make ordinary sounds seem painfully loud (hyperacusis). The facial nerve runs in its bony canal just above the oval window, an important relationship in ear surgery.",
+  "activation": [
+   "Acoustic reflex testing: a loud tone in either ear normally triggers stapedius contraction in both ears, detected by tympanometry; absent reflexes suggest stapes fixation or facial nerve weakness.",
+   "Rinne and Weber tests with a 512 Hz fork detect the conductive loss of a fixed stapes; audiometry often shows a characteristic dip at 2 kHz in bone conduction (Carhart notch)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Otosclerosis: spongy new bone fixes the stapes footplate, causing slowly progressive conductive hearing loss and tinnitus, often both ears, with a family history; treated with hearing aids or stapedotomy.",
+    "Perilymph fistula: a leak around the footplate after barotrauma, heavy straining or ear surgery, causing fluctuating hearing loss and vertigo.",
+    "Hyperacusis in Bell palsy: paralysis of stapedius removes damping of the stapes, making sounds uncomfortably loud on the affected side."
+   ],
+   "warningSigns": [
+    "Vertigo with hearing loss after stapes surgery, diving, flying or heavy straining needs urgent ENT assessment.",
+    "Sudden hearing loss in one ear needs same-day medical review.",
+    "Gradually worsening hearing in a young adult, especially with a family history, should be assessed by audiology and ENT."
+   ],
+   "prevention": [
+    "After stapes surgery, avoid nose blowing, heavy lifting, straining and flying for the period advised by the surgeon, often 2-4 weeks.",
+    "When diving, descend slowly and equalise early, and never force a Valsalva against a blocked ear.",
+    "Use hearing protection above 85 dB to preserve the inner ear that the stapes drives."
+   ]
+  },
+  "related": [
+   "incus",
+   "stapedius",
+   "facial_nerve",
+   "cochlea",
+   "temporal_bone"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "teeth",
+  "name": "Teeth",
+  "latin": "Dentes",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Dental Arches",
+  "parent": "skull",
+  "sided": false,
+  "aliases": [
+   "dentition",
+   "dental arches",
+   "permanent teeth",
+   "adult teeth",
+   "baby teeth",
+   "deciduous teeth",
+   "milk teeth",
+   "primary teeth",
+   "teeth",
+   "tooth",
+   "enamel",
+   "dentine",
+   "dentin",
+   "dental pulp",
+   "periodontal ligament",
+   "gomphosis"
+  ],
+  "facts": {
+   "Type": "32 permanent teeth (each quadrant: 2 incisors, 1 canine, 2 premolars, 3 molars) and 20 deciduous teeth (each quadrant: 2 incisors, 1 canine, 2 molars)",
+   "Articulations": "Gomphosis: each root sits in an alveolar socket of maxilla or mandible, held by the periodontal ligament",
+   "Key landmarks": "Crown, neck (cementoenamel junction), root, enamel, dentine, pulp cavity, cementum, apical foramen",
+   "Development": "Enamel from ectoderm, dentine, pulp and cementum from neural-crest mesenchyme; deciduous crowns form in utero and erupt about 6-30 months; permanent teeth erupt about 6-13 years, third molars about 17-25 years",
+   "Innervation": "Upper: anterior, middle and posterior superior alveolar nerves (V2); lower: inferior alveolar nerve and its incisive branch (V3)",
+   "Blood supply": "Superior and inferior alveolar arteries (branches of the maxillary artery)",
+   "Attachments": "Periodontal ligament, gingiva; occlude with the opposing arch"
+  },
+  "function": "Teeth are mineralised structures rooted in the alveolar processes that incise, tear and grind food and contribute to speech and facial form. Each has an enamel-covered crown, dentine core and a pulp of nerves and vessels, anchored by cementum and the periodontal ligament. Upper teeth are supplied by the maxillary nerve and lower by the inferior alveolar nerve (V3), so dental pain can be referred widely across the face.",
+  "activation": [
+   "Brush twice daily for 2 minutes with a fluoride toothpaste using a soft brush angled 45 degrees at the gum line; spit, do not rinse, afterwards.",
+   "Clean between teeth once daily with floss or interdental brushes sized to the gap to remove plaque from surfaces a brush cannot reach.",
+   "Pulp sensibility testing by dentists: cold spray or electric pulp tester; a lingering response suggests irreversible pulpitis.",
+   "Percussion and bite tests (a bite stick such as a Tooth Slooth) localise cracked teeth or apical periodontitis."
+  ],
+  "pathology": {
+   "injuries": [
+    "Dental caries: acid from plaque bacteria fermenting sugars demineralises enamel, then dentine, and may reach the pulp.",
+    "Periodontal disease: plaque-driven gingivitis progressing to loss of attachment and alveolar bone.",
+    "Dental trauma: avulsion, luxation or crown fracture from falls and sport; bruxism causes wear and cracks.",
+    "Dental abscess: pulp necrosis or periodontal infection spreading from the apex to form pus."
+   ],
+   "warningSigns": [
+    "Facial swelling, fever, difficulty swallowing or opening the mouth after a dental infection: emergency, as it can spread to the airway or neck spaces.",
+    "Knocked-out permanent tooth: hold it by the crown, rinse briefly and replant at once, or store it in milk or saliva and get emergency dental care within 30-60 minutes; never replant a baby tooth.",
+    "Persistent toothache, bleeding gums or a loose adult tooth: dental review within days."
+   ],
+   "prevention": [
+    "Fluoride toothpaste (1,350-1,500 ppm for adults) twice daily, sugary snacks and drinks limited to mealtimes, and dental check-ups at the interval your dentist advises (typically 3-24 months, set by risk).",
+    "Wear a fitted mouthguard in contact sports and a night guard if bruxism is diagnosed.",
+    "Stop smoking and manage diabetes, both major risk factors for periodontitis.",
+    "Fissure sealants on the molars of children reduce caries substantially."
+   ]
+  },
+  "related": [
+   "maxilla",
+   "mandible",
+   "masseter",
+   "temporalis",
+   "tongue_muscles",
+   "inferior_alveolar_nerve"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "upper_incisors",
+  "name": "Upper Incisors",
+  "latin": "Dentes incisivi maxillares",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Upper Dental Arch",
+  "parent": "teeth",
+  "sided": true,
+  "aliases": [
+   "maxillary incisors",
+   "upper front teeth",
+   "central incisor",
+   "lateral incisor",
+   "front teeth",
+   "buck teeth",
+   "peg lateral"
+  ],
+  "facts": {
+   "Type": "Maxillary central and lateral incisors (FDI 11, 12, 21, 22): single-rooted, chisel-edged crowns; 4 in the upper arch",
+   "Articulations": "Gomphosis in the premaxillary (incisive) part of the maxillary alveolar process; occlude in front of the lower incisors with about 2-4 mm overbite and overjet",
+   "Key landmarks": "Incisal edge (mamelons on newly erupted teeth), palatal cingulum, single conical root; the central incisor is the widest front tooth",
+   "Development": "Eruption about 7-8 years (central) and 8-9 years (lateral)",
+   "Innervation": "Anterior superior alveolar nerve (V2); palatal gingiva by the nasopalatine nerve"
+  },
+  "function": "The upper incisors cut and shear food against the lower incisors and dominate the smile line, lip support and the articulation of sounds such as f, v and th. The central incisors are the widest front teeth, while the smaller laterals are, after third molars and lower second premolars, the teeth most often congenitally missing or peg-shaped. Their forward, exposed position makes them the teeth most often injured in falls and sport.",
+  "related": [
+   "upper_canines",
+   "lower_incisors",
+   "maxilla",
+   "hard_palate",
+   "teeth"
+  ],
+  "pathology": {
+   "injuries": [
+    "Dental trauma (crown fracture, luxation, avulsion): falls, sport and assaults, especially with a large overjet (protruding upper incisors).",
+    "Missing or peg-shaped lateral incisors: developmental hypodontia affecting roughly 1-2 percent of people.",
+    "Dental erosion: acidic drinks, reflux or recurrent vomiting dissolving the palatal and incisal enamel."
+   ],
+   "warningSigns": [
+    "A knocked-out permanent incisor needs replanting or storage in milk and emergency dental care within 30-60 minutes.",
+    "A fractured incisor with a pink or bleeding spot (pulp exposure), or a tooth pushed out of line, needs same-day dental care.",
+    "An incisor that darkens weeks after a knock, or a gum boil above it, suggests pulp death and needs dental review within days."
+   ],
+   "prevention": [
+    "Wear a custom-fitted mouthguard for contact and stick sports; children with prominent upper incisors benefit most.",
+    "Orthodontic assessment around 7-9 years for a large overjet, which roughly doubles the risk of incisor trauma.",
+    "Keep acidic drinks to mealtimes and have reflux or recurrent vomiting treated to limit palatal erosion."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "lower_incisors",
+  "name": "Lower Incisors",
+  "latin": "Dentes incisivi mandibulares",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Lower Dental Arch",
+  "parent": "teeth",
+  "sided": true,
+  "aliases": [
+   "mandibular incisors",
+   "lower front teeth",
+   "bottom front teeth"
+  ],
+  "facts": {
+   "Type": "Mandibular central and lateral incisors (FDI 31, 32, 41, 42): the smallest permanent teeth, single-rooted with narrow chisel crowns; 4 in the lower arch",
+   "Articulations": "Gomphosis in the anterior mandibular alveolar process; incisal edges occlude behind the upper incisors",
+   "Key landmarks": "Narrow, side-to-side flattened root, sometimes with two canals; thin labial alveolar bone",
+   "Development": "Eruption about 6-7 years (central) and 7-8 years (lateral); with the first permanent molars, the first permanent teeth to appear",
+   "Innervation": "Incisive branch of the inferior alveolar nerve (V3); labial gingiva by the mental nerve, lingual gingiva by the lingual nerve"
+  },
+  "function": "The lower incisors are the smallest permanent teeth; they cut food against the palatal surfaces of the upper incisors and help guide the jaw when biting. Their lingual surfaces sit beside the sublingual caruncles, where the submandibular ducts release saliva, so they collect calculus (tartar) faster than any other teeth. Thin labial bone and gum make them prone to recession, and they tend to crowd gradually through adult life.",
+  "related": [
+   "lower_canines",
+   "upper_incisors",
+   "mandible",
+   "inferior_alveolar_nerve",
+   "teeth"
+  ],
+  "pathology": {
+   "injuries": [
+    "Calculus and periodontitis: mineralised plaque from submandibular saliva building up on the lingual surfaces, causing gum inflammation and bone loss.",
+    "Gingival recession: thin labial bone and gum, forceful brushing or orthodontic movement exposing the roots.",
+    "Late incisor crowding: gradual crowding through the teens and adulthood, including relapse after orthodontic treatment without retention."
+   ],
+   "warningSigns": [
+    "Loose lower front teeth, gums that bleed or recede quickly, or pus at the gum margin warrant dental review within days.",
+    "A loosened or displaced lower incisor after a blow to the chin, especially with a changed bite or chin numbness, needs same-day assessment for a jaw fracture."
+   ],
+   "prevention": [
+    "Clean the lingual surfaces with an angled brush and interdental brushes daily, and have calculus removed at regular hygiene visits.",
+    "Brush with a soft brush and light pressure (electric brushes with pressure sensors help) to limit recession.",
+    "After orthodontics, wear retainers as instructed (often nightly, long term) to prevent relapse."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "upper_canines",
+  "name": "Upper Canines",
+  "latin": "Dentes canini maxillares",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Upper Dental Arch",
+  "parent": "teeth",
+  "sided": true,
+  "aliases": [
+   "maxillary canines",
+   "upper cuspids",
+   "eye teeth",
+   "fangs",
+   "impacted canine",
+   "canine impaction"
+  ],
+  "facts": {
+   "Type": "Maxillary canines (FDI 13, 23): one pointed cusp and the longest root in the mouth (about 17 mm); the longest teeth overall (about 27 mm)",
+   "Articulations": "Gomphosis in the maxillary alveolar process beneath the canine eminence; occlude between the lower canine and first premolar",
+   "Key landmarks": "Canine eminence over the root, prominent palatal cingulum, mesial and distal cusp ridges",
+   "Development": "Eruption about 11-12 years, after the longest eruption path of any tooth, from high beside the nose",
+   "Innervation": "Anterior superior alveolar nerve (V2); palatal gingiva by the nasopalatine and greater palatine nerves"
+  },
+  "function": "The upper canines form the corners of the dental arch, tear food and, by sliding against the lower canines, guide side-to-side jaw movements so that the back teeth separate (canine guidance). Their long roots and the overlying canine eminence support the lip and the corner of the mouth. After third molars they are the teeth most often impacted (about 1-2 percent of people), usually on the palatal side.",
+  "related": [
+   "upper_incisors",
+   "upper_premolars",
+   "lower_canines",
+   "maxilla",
+   "teeth"
+  ],
+  "pathology": {
+   "injuries": [
+    "Impacted canine: failure to erupt, usually palatally, associated with small or missing lateral incisors and crowding.",
+    "Incisor root resorption: an ectopic canine pressing on the lateral incisor root as it tries to erupt.",
+    "Gum recession and cervical wear: forceful brushing over the prominent canine eminence and heavy side-to-side grinding."
+   ],
+   "warningSigns": [
+    "A baby canine still present after about 13-14 years, or no canine bulge felt above the lateral incisor by 10-11 years, warrants dental assessment and imaging.",
+    "A permanent lateral incisor that loosens or tilts while the canine has not erupted suggests root resorption: prompt dental review."
+   ],
+   "prevention": [
+    "Dental check of canine position from about age 10; timely removal of the baby canine in selected children helps the permanent canine erupt.",
+    "Use a soft brush and gentle technique over the canine eminence, and a night guard if bruxism is diagnosed."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "lower_canines",
+  "name": "Lower Canines",
+  "latin": "Dentes canini mandibulares",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Lower Dental Arch",
+  "parent": "teeth",
+  "sided": true,
+  "aliases": [
+   "mandibular canines",
+   "lower cuspids",
+   "lower fangs"
+  ],
+  "facts": {
+   "Type": "Mandibular canines (FDI 33, 43): single pointed cusp and a long single root, slightly narrower than the upper canine",
+   "Articulations": "Gomphosis in the anterior mandibular alveolar process; occlude just in front of the upper canine",
+   "Key landmarks": "Long root, occasionally bifid; less prominent cingulum than the upper canine",
+   "Development": "Eruption about 9-10 years, before the upper canine",
+   "Innervation": "Incisive branch of the inferior alveolar nerve (V3); labial gingiva by the mental nerve"
+  },
+  "function": "The lower canines tear food and, gliding against the upper canines, guide side-to-side jaw movements that spare the back teeth from sideways loads. Their long roots anchor the corners of the lower front arch, and they are often among the last natural teeth retained in old age, making them valuable denture and overdenture abutments.",
+  "related": [
+   "lower_incisors",
+   "lower_premolars",
+   "upper_canines",
+   "mandible",
+   "teeth"
+  ],
+  "pathology": {
+   "injuries": [
+    "Crowding and displacement: lack of space in the lower front segment, often together with the incisors.",
+    "Gum recession: thin labial bone over the prominent root, forceful brushing or orthodontic movement.",
+    "Wear facets: side-to-side grinding flattening the cusp tip in bruxism."
+   ],
+   "warningSigns": [
+    "Increasing looseness, pain or gum swelling around a lower canine warrants dental review within days.",
+    "Numbness of the lower lip and chin without injury or dental treatment (numb chin) needs urgent medical assessment."
+   ],
+   "prevention": [
+    "Soft brush with gentle technique and daily interdental cleaning.",
+    "Retainers after orthodontic treatment and a night guard if bruxism is diagnosed."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "upper_premolars",
+  "name": "Upper Premolars",
+  "latin": "Dentes premolares maxillares",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Upper Dental Arch",
+  "parent": "teeth",
+  "sided": true,
+  "aliases": [
+   "maxillary premolars",
+   "upper bicuspids",
+   "bicuspids"
+  ],
+  "facts": {
+   "Type": "Maxillary first and second premolars (FDI 14, 15, 24, 25): two cusps (buccal and palatal); the first usually has two roots, the second usually one",
+   "Articulations": "Gomphosis in the maxillary alveolar process; occlude between the lower premolars and first molar",
+   "Key landmarks": "Mesial concavity on the first premolar crown and root; second premolar root apex often close to the maxillary sinus floor",
+   "Development": "Eruption about 10-11 years (first) and 10-12 years (second), replacing the deciduous molars",
+   "Innervation": "Middle superior alveolar nerve (V2) when present, otherwise the anterior and posterior superior alveolar nerves; palatal gingiva by the greater palatine nerve"
+  },
+  "function": "The upper premolars crush and grind food between the canines and molars and support the cheeks at the corners of the smile. They replace the deciduous molars, and the first premolars are the teeth most often removed to create space in orthodontic treatment. The second premolar root may lie close to the maxillary sinus floor, so its infection or extraction can involve the sinus.",
+  "related": [
+   "upper_canines",
+   "upper_molars",
+   "maxilla",
+   "teeth"
+  ],
+  "pathology": {
+   "injuries": [
+    "Cusp fracture: biting hard foods on teeth weakened by large fillings, especially the narrow-necked first premolar.",
+    "Orthodontic extraction: first premolars commonly removed to relieve crowding or reduce protrusion.",
+    "Odontogenic sinusitis: infection from a premolar root spreading into the maxillary sinus."
+   ],
+   "warningSigns": [
+    "Sharp pain on biting that eases on release suggests a cracked tooth: dental review within days.",
+    "Toothache with cheek or eye swelling and fever needs same-day emergency care."
+   ],
+   "prevention": [
+    "Ask about cuspal coverage (onlay or crown) for premolars with large fillings to reduce fracture risk.",
+    "Avoid chewing ice, hard sweets and pen tops, and treat decay early."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "lower_premolars",
+  "name": "Lower Premolars",
+  "latin": "Dentes premolares mandibulares",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Lower Dental Arch",
+  "parent": "teeth",
+  "sided": true,
+  "aliases": [
+   "mandibular premolars",
+   "lower bicuspids"
+  ],
+  "facts": {
+   "Type": "Mandibular first and second premolars (FDI 34, 35, 44, 45): the first has a large buccal and a small lingual cusp, the second two or three cusps; usually single-rooted",
+   "Articulations": "Gomphosis in the mandibular alveolar process; occlude just in front of the corresponding upper premolars",
+   "Key landmarks": "Mental foramen usually below or between the premolar roots",
+   "Development": "Eruption about 10-12 years (first) and 11-12 years (second), replacing the deciduous molars",
+   "Innervation": "Inferior alveolar nerve (V3); buccal gingiva by the mental nerve, lingual gingiva by the lingual nerve"
+  },
+  "function": "The lower premolars grind food and share load between the canines and molars, replacing the deciduous molars. The mental foramen and nerve lie just below their roots, a landmark for mental nerve blocks and a structure at risk in implant surgery. The lower second premolar is congenitally absent in roughly 2-3 percent of people, often leaving a retained baby molar.",
+  "related": [
+   "lower_canines",
+   "lower_molars",
+   "mandible",
+   "inferior_alveolar_nerve",
+   "teeth"
+  ],
+  "pathology": {
+   "injuries": [
+    "Hypodontia: congenital absence of the lower second premolar, with a retained baby molar that may sink below the bite (infraocclusion).",
+    "Mental nerve injury: implant placement, surgery or infection near the mental foramen causing lower lip and chin numbness.",
+    "Caries and cracked cusps: food trapping between teeth and heavy chewing loads."
+   ],
+   "warningSigns": [
+    "Lower lip or chin numbness after dental treatment needs prompt review by the treating dentist; numbness without any cause needs urgent medical assessment.",
+    "Swelling under the jaw with fever or difficulty swallowing after toothache needs emergency care."
+   ],
+   "prevention": [
+    "Dental radiographs around 8-10 years can detect missing premolars early enough to plan keeping or removing the baby molar.",
+    "Daily interdental cleaning and fluoride toothpaste protect the contact areas."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "upper_molars",
+  "name": "Upper Molars",
+  "latin": "Dentes molares maxillares",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Upper Dental Arch",
+  "parent": "teeth",
+  "sided": true,
+  "aliases": [
+   "maxillary molars",
+   "upper back teeth",
+   "upper wisdom teeth",
+   "upper third molars",
+   "upper first molar",
+   "upper six year molar",
+   "cusp of Carabelli"
+  ],
+  "facts": {
+   "Type": "Maxillary first, second and third molars (FDI 16-18, 26-28): three roots (two buccal, one palatal) and four main cusps; many first molars have an extra cusp of Carabelli",
+   "Articulations": "Gomphosis in the maxillary alveolar process; the mesiobuccal cusp of the first molar normally sits in the buccal groove of the lower first molar (Angle class I)",
+   "Key landmarks": "Oblique ridge, palatal root (the longest), root apices close to or projecting into the maxillary sinus floor, maxillary tuberosity behind",
+   "Development": "Eruption about 6-7 years (first), 12-13 years (second), 17-25 years or never (third)",
+   "Innervation": "Posterior superior alveolar nerve (V2), with the middle superior alveolar nerve to the mesiobuccal root of the first molar; palatal gingiva by the greater palatine nerve"
+  },
+  "function": "The upper molars are the main grinding teeth of the upper arch, crushing food against the lower molars, and the first molar is the reference tooth for classifying the bite. Their roots sit close to or within the maxillary sinus floor, so extraction can open into the sinus (oroantral communication) and dental infection can spread to it. Upper wisdom teeth are often impacted or absent but cause fewer problems than lower ones.",
+  "related": [
+   "upper_premolars",
+   "lower_molars",
+   "maxilla",
+   "masseter",
+   "teeth"
+  ],
+  "pathology": {
+   "injuries": [
+    "First molar caries: deep fissures exposed to plaque from about age 6, making it one of the most decayed teeth in children.",
+    "Oroantral communication: an opening into the maxillary sinus after extraction of a molar whose roots project into it.",
+    "Impacted upper wisdom tooth: lack of space behind the second molar, sometimes causing cheek biting or decay of the neighbouring tooth."
+   ],
+   "warningSigns": [
+    "After an upper molar extraction, air or fluid passing between mouth and nose, or a salty taste with nasal discharge, needs prompt dental review.",
+    "Upper back toothache with cheek or eye swelling and fever needs same-day emergency care."
+   ],
+   "prevention": [
+    "Fissure sealants on the first molars soon after eruption (about 6-7 years) and on the second molars (about 12 years).",
+    "After an upper molar extraction, follow sinus precautions for 1-2 weeks: no nose blowing, sneeze with the mouth open, avoid straws."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "lower_molars",
+  "name": "Lower Molars",
+  "latin": "Dentes molares mandibulares",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Lower Dental Arch",
+  "parent": "teeth",
+  "sided": true,
+  "aliases": [
+   "mandibular molars",
+   "lower back teeth",
+   "lower wisdom teeth",
+   "wisdom teeth",
+   "wisdom tooth",
+   "third molars",
+   "impacted wisdom tooth",
+   "pericoronitis",
+   "dry socket",
+   "lower first molar",
+   "six year molar",
+   "twelve year molar"
+  ],
+  "facts": {
+   "Type": "Mandibular first, second and third molars (FDI 36-38, 46-48): two roots (mesial and distal); the first molar usually has five cusps, the second four",
+   "Articulations": "Gomphosis in the mandibular alveolar process towards the junction of body and ramus",
+   "Key landmarks": "Roots above the mandibular canal (closest at the third molar); lingual nerve against the inner jaw beside the third molar; retromolar pad behind",
+   "Development": "Eruption about 6-7 years (first), 11-13 years (second), 17-25 years or never (third)",
+   "Innervation": "Inferior alveolar nerve (V3); buccal gingiva by the buccal nerve, lingual gingiva by the lingual nerve"
+  },
+  "function": "The lower molars are the largest and strongest grinding teeth, sitting closest to the jaw-closing muscles so they bear the highest bite forces. The lower first molar is among the first permanent teeth to erupt and one of the most frequently decayed and restored. Lower wisdom teeth are the most commonly impacted teeth; their roots lie close to the inferior alveolar canal and the lingual nerve runs just inside the jaw beside them, so both nerves are at risk in third molar surgery.",
+  "related": [
+   "lower_premolars",
+   "upper_molars",
+   "mandible",
+   "inferior_alveolar_nerve",
+   "masseter",
+   "teeth"
+  ],
+  "pathology": {
+   "injuries": [
+    "Impacted lower wisdom tooth: insufficient space behind the second molar, leaving the tooth tilted (often mesioangular) and partly erupted.",
+    "Pericoronitis: infection of the gum flap over a partly erupted wisdom tooth, causing pain, swelling, a bad taste and limited mouth opening.",
+    "Dry socket (alveolar osteitis): loss of the blood clot 2-4 days after extraction, with severe throbbing pain; commoner in smokers.",
+    "Inferior alveolar or lingual nerve injury: lip, chin or tongue numbness after third molar surgery, usually temporary and permanent in under 1 percent."
+   ],
+   "warningSigns": [
+    "Swelling spreading under the jaw or into the neck, difficulty swallowing or breathing, or marked trismus with fever after a wisdom tooth infection: emergency care.",
+    "Severe, worsening pain 2-4 days after an extraction suggests dry socket: dental review within 1-2 days.",
+    "Lip, chin or tongue numbness persisting after the anaesthetic should have worn off: tell the surgeon within days, as early management matters."
+   ],
+   "prevention": [
+    "Wisdom teeth are usually removed for disease such as recurrent pericoronitis or decay rather than routinely (NICE guidance).",
+    "During pericoronitis, rinse with warm salt water and clean gently under the gum flap; seek review if it recurs.",
+    "After extraction avoid smoking, spitting and straws for at least 48-72 hours, and begin gentle salt-water rinses after 24 hours."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "cranial_sutures",
+  "name": "Cranial Sutures",
+  "latin": "Suturae cranii",
+  "system": "Skeletal System - Joint (Fibrous)",
+  "region": "Head - Calvaria",
+  "parent": "neurocranium",
+  "sided": false,
+  "aliases": [
+   "skull sutures",
+   "sutures",
+   "skull joints",
+   "craniosynostosis",
+   "cranial joints",
+   "sutural bones",
+   "wormian bones",
+   "occipitomastoid suture",
+   "parietomastoid suture",
+   "sphenoparietal suture",
+   "sphenosquamous suture",
+   "sphenofrontal suture"
+  ],
+  "facts": {
+   "Type": "Fibrous joints (synarthroses) between skull bones, with a thin layer of connective tissue (Sharpey fibres)",
+   "Articulations": "Coronal, sagittal, lambdoid, squamous, metopic and many facial sutures",
+   "Key landmarks": "Bregma, lambda, pterion, asterion, vertex",
+   "Ossification": "Open in infancy for brain growth and birth moulding; the metopic closes first (about 3-9 months); the others begin fusing from the 20s-40s, and the squamous often stays partly open into old age",
+   "Function": "Allow growth, absorb impact and lock bones into a rigid case"
+  },
+  "function": "Cranial sutures are interlocking fibrous joints that unite the skull bones. They stay flexible during childhood so the skull expands with the growing brain, then fuse progressively in adulthood. Premature fusion (craniosynostosis) distorts skull shape and may raise intracranial pressure.",
+  "activation": [
+   "Clinicians palpate sutures and fontanelles in infants, checking they are flat and not bulging or ridged.",
+   "Head circumference charted at each well-child visit tracks skull and brain growth.",
+   "Imaging (CT with 3D reconstruction) confirms suture fusion when craniosynostosis is suspected.",
+   "Tummy time (supervised, building to 30-60 minutes per day) and varied head position reduce positional flattening."
+  ],
+  "pathology": {
+   "injuries": [
+    "Craniosynostosis: premature fusion of one or more sutures giving scaphocephaly (sagittal), brachycephaly (coronal) or trigonocephaly (metopic).",
+    "Positional plagiocephaly: flattening from sustained head position without suture fusion.",
+    "Diastasis of sutures: widening from raised intracranial pressure in children.",
+    "Sutural (wormian) bones: extra ossicles within sutures, associated with conditions such as osteogenesis imperfecta."
+   ],
+   "warningSigns": [
+    "A bulging fontanelle with fever, vomiting, irritability or drowsiness in an infant: emergency care (possible meningitis or raised intracranial pressure).",
+    "Rapidly increasing head size, or a hard ridge along a suture with an abnormal head shape: prompt paediatric review.",
+    "Persistent head asymmetry beyond a few months: see a paediatrician."
+   ],
+   "prevention": [
+    "Back to sleep, alternate the head position in the cot and give supervised tummy time daily (at least 30 minutes in total for babies not yet crawling).",
+    "Attend all scheduled infant growth checks.",
+    "Early referral to a craniofacial team for suspected craniosynostosis: endoscopic repair works best before about 3-4 months, open vault remodelling is usually done at 6-12 months."
+   ]
+  },
+  "related": [
+   "neurocranium",
+   "parietal_bone",
+   "frontal_bone",
+   "occipital_bone",
+   "temporal_bone"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "coronal_suture",
+  "name": "Coronal Suture",
+  "latin": "Sutura coronalis",
+  "system": "Skeletal System - Joint (Fibrous)",
+  "region": "Head - Calvaria",
+  "parent": "cranial_sutures",
+  "sided": false,
+  "aliases": [
+   "coronal",
+   "frontoparietal suture",
+   "bregma",
+   "brachycephaly",
+   "coronal craniosynostosis",
+   "anterior plagiocephaly"
+  ],
+  "facts": {
+   "Type": "Fibrous suture",
+   "Articulations": "Between the frontal bone and the two parietal bones, running ear to ear over the top of the head",
+   "Ossification": "Usually begins fusing in the 20s-40s (see Cranial Sutures)"
+  },
+  "function": "The coronal suture runs across the vault between the frontal bone and the two parietal bones, ending near the pterion on each side, and meets the sagittal suture at the bregma. Premature fusion on one side causes anterior plagiocephaly (a flattened forehead and raised eyebrow on that side), and fusion on both sides causes brachycephaly; coronal synostosis is often syndromic (Muenke, Crouzon, Apert).",
+  "related": [
+   "frontal_bone",
+   "parietal_bone",
+   "cranial_sutures"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "sagittal_suture",
+  "name": "Sagittal Suture",
+  "latin": "Sutura sagittalis",
+  "system": "Skeletal System - Joint (Fibrous)",
+  "region": "Head - Calvaria",
+  "parent": "cranial_sutures",
+  "sided": false,
+  "aliases": [
+   "sagittal",
+   "interparietal suture",
+   "scaphocephaly"
+  ],
+  "facts": {
+   "Type": "Fibrous suture",
+   "Articulations": "Midline between the two parietal bones from bregma to lambda",
+   "Ossification": "Usually the first major vault suture to begin fusing, from about the 20s-30s"
+  },
+  "function": "The sagittal suture joins the two parietal bones in the midline from the bregma to the lambda, with the superior sagittal sinus lying beneath it. Its premature fusion, usually before birth, is the commonest craniosynostosis (about 40-55 percent of cases) and produces a long, narrow, boat-shaped skull (scaphocephaly).",
+  "related": [
+   "parietal_bone",
+   "cranial_sutures",
+   "occipital_bone"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "lambdoid_suture",
+  "name": "Lambdoid Suture",
+  "latin": "Sutura lambdoidea",
+  "system": "Skeletal System - Joint (Fibrous)",
+  "region": "Head - Calvaria",
+  "parent": "cranial_sutures",
+  "sided": false,
+  "aliases": [
+   "lambdoid",
+   "lambda",
+   "occipitoparietal suture",
+   "posterior plagiocephaly"
+  ],
+  "facts": {
+   "Type": "Fibrous suture",
+   "Articulations": "Between the occipital bone and both parietal bones, shaped like the Greek letter lambda",
+   "Ossification": "Usually begins fusing in the 20s-40s (see Cranial Sutures)"
+  },
+  "function": "The lambdoid suture joins the occipital bone to both parietal bones and meets the sagittal suture at the lambda; it often contains small sutural (wormian) bones. Premature fusion is the rarest single-suture craniosynostosis and gives a trapezoid head with the ear pulled back on the flat side, which distinguishes it from the far commoner positional plagiocephaly.",
+  "related": [
+   "occipital_bone",
+   "parietal_bone",
+   "cranial_sutures"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "squamous_suture",
+  "name": "Squamous Suture",
+  "latin": "Sutura squamosa",
+  "system": "Skeletal System - Joint (Fibrous)",
+  "region": "Head - Calvaria",
+  "parent": "cranial_sutures",
+  "sided": true,
+  "aliases": [
+   "squamosal suture",
+   "temporoparietal suture"
+  ],
+  "facts": {
+   "Type": "Fibrous suture",
+   "Articulations": "Bevelled suture where the squamous part of the temporal bone overlaps the parietal bone, one on each side",
+   "Ossification": "Often remains partly unfused into old age"
+  },
+  "function": "The squamous suture is a long, overlapping (bevelled) suture on each side of the skull where the thin temporal squama overlaps the lower border of the parietal bone. The overlap tolerates slight movement, and the thin bone of this region near the pterion overlies the middle meningeal artery, so fractures here carry a risk of extradural haematoma.",
+  "related": [
+   "temporal_bone",
+   "parietal_bone",
+   "cranial_sutures"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "metopic_suture",
+  "name": "Metopic Suture",
+  "latin": "Sutura frontalis; Sutura metopica",
+  "system": "Skeletal System - Joint (Fibrous)",
+  "region": "Head - Calvaria",
+  "parent": "cranial_sutures",
+  "sided": false,
+  "aliases": [
+   "frontal suture",
+   "metopic",
+   "trigonocephaly",
+   "persistent metopic suture",
+   "metopism"
+  ],
+  "facts": {
+   "Type": "Fibrous suture",
+   "Articulations": "Midline between the two halves of the frontal bone, from the nasion to the bregma",
+   "Ossification": "Usually closes between about 3 and 9 months, the first cranial suture to fuse"
+  },
+  "function": "The metopic suture runs in the midline of the forehead between the two halves of the frontal bone. It normally closes between about 3 and 9 months, the earliest suture to fuse, but persists into adulthood in a minority of people (metopism, roughly 2-10 percent depending on population) and can mimic a fracture on imaging. Premature fusion causes a keel-shaped, triangular forehead (trigonocephaly) with closely set eyes.",
+  "related": [
+   "frontal_bone",
+   "cranial_sutures",
+   "coronal_suture"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "fontanelles",
+  "name": "Fontanelles",
+  "latin": "Fonticuli cranii",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Infant Calvaria",
+  "parent": "neurocranium",
+  "sided": false,
+  "aliases": [
+   "soft spots",
+   "baby soft spot",
+   "fontanels",
+   "fontanel",
+   "sphenoidal fontanelle",
+   "mastoid fontanelle",
+   "anterolateral fontanelle",
+   "posterolateral fontanelle"
+  ],
+  "facts": {
+   "Type": "Membranous gaps between cranial bones in the fetus and infant",
+   "Articulations": "Anterior (frontal and parietal), posterior (parietals and occipital), paired sphenoidal and mastoid",
+   "Key landmarks": "Anterior diamond-shaped, posterior triangular",
+   "Closure": "Posterior by about 2-3 months, sphenoidal by about 6 months, mastoid by about 6-18 months, anterior usually by 12-18 months (range about 4-26 months)"
+  },
+  "function": "Fontanelles are fibrous membrane-filled gaps where several cranial bones meet. They allow the head to compress during birth and the brain to grow rapidly in infancy. Clinicians read them as a window onto intracranial pressure and hydration.",
+  "activation": [
+   "A health professional gently palpates the anterior fontanelle with the baby calm and upright; it should be flat and soft.",
+   "Measure head circumference at routine checks and plot on growth charts.",
+   "Cranial ultrasound can image the brain through the open anterior fontanelle in neonates.",
+   "Read the fontanelle with the baby calm and upright: crying, lying flat or straining makes a normal fontanelle bulge temporarily, and it may pulse gently with the heartbeat."
+  ],
+  "pathology": {
+   "injuries": [
+    "Bulging fontanelle: raised intracranial pressure from meningitis, hydrocephalus or haemorrhage.",
+    "Sunken fontanelle: dehydration.",
+    "Delayed closure: congenital hypothyroidism, rickets, Down syndrome, achondroplasia, cleidocranial dysplasia or raised intracranial pressure.",
+    "Early closure: craniosynostosis or microcephaly."
+   ],
+   "warningSigns": [
+    "Bulging fontanelle with fever, vomiting or drowsiness: emergency care.",
+    "Markedly sunken fontanelle with few wet nappies, a dry mouth or lethargy: urgent same-day care, emergency if the baby is floppy or hard to wake.",
+    "Fontanelle still wide open after 18-24 months: paediatric review."
+   ],
+   "prevention": [
+    "Complete routine immunisations (meningitis vaccines).",
+    "Keep infants hydrated during illness and seek early advice.",
+    "Safe handling and car seats reduce head injuries."
+   ]
+  },
+  "related": [
+   "frontal_bone",
+   "parietal_bone",
+   "occipital_bone",
+   "cranial_sutures",
+   "sphenoid_bone"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "anterior_fontanelle",
+  "name": "Anterior Fontanelle",
+  "latin": "Fonticulus anterior",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Infant Calvaria",
+  "parent": "fontanelles",
+  "sided": false,
+  "aliases": [
+   "bregmatic fontanelle",
+   "anterior soft spot",
+   "soft spot on top of head"
+  ],
+  "facts": {
+   "Type": "Membranous gap (the largest fontanelle)",
+   "Location": "Junction of the coronal, sagittal and metopic sutures (bregma), between the frontal halves and both parietals; diamond-shaped, about 2-3 cm across at birth",
+   "Closure": "Usually 12-18 months (range about 4-26 months)"
+  },
+  "function": "The largest fontanelle, a diamond-shaped membrane between the two frontal halves and the two parietal bones that usually closes by 12-18 months. It is the fontanelle clinicians feel to judge intracranial pressure and hydration, and the acoustic window used for neonatal cranial ultrasound.",
+  "related": [
+   "frontal_bone",
+   "parietal_bone",
+   "coronal_suture"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "posterior_fontanelle",
+  "name": "Posterior Fontanelle",
+  "latin": "Fonticulus posterior",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Infant Calvaria",
+  "parent": "fontanelles",
+  "sided": false,
+  "aliases": [
+   "lambdoid fontanelle",
+   "occipital fontanelle",
+   "soft spot at back of head"
+  ],
+  "facts": {
+   "Type": "Membranous gap",
+   "Location": "Junction of the sagittal and lambdoid sutures (lambda), between the parietal bones and the occipital bone; triangular, usually under 1 cm",
+   "Closure": "By about 2-3 months; may be almost closed at birth"
+  },
+  "function": "A small triangular gap at the back of the head that usually closes by 2-3 months; during labour, feeling for it helps judge the position of the baby's head. A large or persistently open posterior fontanelle can be a sign of congenital hypothyroidism or raised intracranial pressure.",
+  "related": [
+   "occipital_bone",
+   "parietal_bone",
+   "lambdoid_suture"
+  ]
+ },
+ {
+  "layer": 6,
+  "id": "anterior_cranial_fossa",
+  "name": "Anterior Cranial Fossa",
+  "latin": "Fossa cranii anterior",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Cranial Base",
+  "parent": "neurocranium",
+  "sided": false,
+  "aliases": [
+   "anterior fossa",
+   "anterior skull base",
+   "olfactory fossa",
+   "planum sphenoidale",
+   "raccoon eyes",
+   "panda eyes"
+  ],
+  "facts": {
+   "Type": "Shallowest of the three cranial fossae, lying over the orbits and nasal cavity",
+   "Composition": "Orbital plates of the frontal bone, cribriform plate of the ethmoid, lesser wings and front of the body (planum) of the sphenoid",
+   "Key landmarks": "Crista galli, cribriform plate, foramen caecum, frontal crest, anterior and posterior ethmoidal foramina, anterior clinoid processes at its back edge",
+   "Contents": "Frontal lobes, olfactory bulbs and tracts, anterior ethmoidal nerves and vessels"
+  },
+  "function": "The anterior cranial fossa is the shallow front floor of the cranial cavity, supporting the frontal lobes and, in the midline grooves beside the crista galli, the olfactory bulbs. Its orbital plates form the thin orbital roofs, and its cribriform plate is perforated by the olfactory nerve filaments, making it the weakest part of the skull base and the commonest site of CSF leak into the nose. Fractures here cause loss of smell, CSF rhinorrhoea and periorbital (raccoon-eye) bruising.",
+  "related": [
+   "frontal_bone",
+   "ethmoid_bone",
+   "sphenoid_bone",
+   "frontal_lobe",
+   "olfactory_nerve"
+  ],
+  "pathology": {
+   "injuries": [
+    "Anterior skull base fracture: frontal impacts breaking the orbital roofs or cribriform plate, causing CSF rhinorrhoea, loss of smell and periorbital bruising.",
+    "Olfactory groove meningioma: a slow-growing tumour over the cribriform plate, causing smell loss and personality change.",
+    "Spontaneous CSF leak: a defect in the cribriform plate, often associated with raised intracranial pressure and obesity."
+   ],
+   "warningSigns": [
+    "A clear, salty nasal drip (worse on leaning forward), raccoon eyes or loss of smell after head injury: emergency department.",
+    "Fever, neck stiffness or severe headache in anyone with a known or suspected CSF leak suggests meningitis: emergency."
+   ],
+   "prevention": [
+    "Wear seat belts and helmets; frontal impacts cause most anterior fossa fractures.",
+    "With a suspected CSF leak, avoid nose blowing, straining and heavy lifting until assessed, and follow the treating team's advice on pneumococcal vaccination."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "middle_cranial_fossa",
+  "name": "Middle Cranial Fossa",
+  "latin": "Fossa cranii media",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Cranial Base",
+  "parent": "neurocranium",
+  "sided": false,
+  "aliases": [
+   "middle fossa",
+   "foramen lacerum",
+   "trigeminal impression",
+   "carotid groove",
+   "Battle sign"
+  ],
+  "facts": {
+   "Type": "Butterfly-shaped fossa, deeper than the anterior: a central sellar part and two deep lateral parts",
+   "Composition": "Body and greater wings of the sphenoid, squamous and petrous parts of the temporal bones, anteroinferior angles of the parietal bones",
+   "Key landmarks": "Sella turcica, optic canals, superior orbital fissures, foramina rotundum, ovale, spinosum and lacerum, carotid groove, trigeminal impression, arcuate eminence, tegmen tympani, grooves of the middle meningeal vessels",
+   "Contents": "Temporal lobes, pituitary gland, cavernous sinuses with the internal carotid arteries and CN III, IV, V1, V2 and VI, trigeminal ganglion"
+  },
+  "function": "The middle cranial fossa holds the temporal lobes in its deep lateral parts and the pituitary gland in the central sella turcica, flanked by the cavernous sinuses. It transmits the optic nerves (optic canals), CN III, IV, V1 and VI (superior orbital fissure), V2 (foramen rotundum), V3 (foramen ovale) and the middle meningeal artery (foramen spinosum), while the internal carotid artery passes from the carotid canal over the cartilage-filled foramen lacerum. Fractures here, often through the thin squama and petrous temporal bone, can tear the middle meningeal artery, injure the facial and vestibulocochlear nerves, or damage the carotid artery and cavernous sinus.",
+  "related": [
+   "sphenoid_bone",
+   "temporal_bone",
+   "temporal_lobe",
+   "pituitary_gland",
+   "middle_meningeal_artery",
+   "trigeminal_nerve"
+  ],
+  "pathology": {
+   "injuries": [
+    "Middle fossa (petrous temporal) fracture: lateral blows causing blood behind the eardrum, CSF otorrhoea, Battle sign, hearing loss and facial palsy.",
+    "Extradural haematoma: a squamous fracture tearing the middle meningeal artery in its grooves.",
+    "Carotid-cavernous fistula: a skull base fracture tearing the internal carotid artery inside the cavernous sinus, causing a red, bulging, pulsating eye and a bruit.",
+    "Pituitary and parasellar tumours: masses in or beside the sella compressing the optic chiasm or cavernous sinus nerves."
+   ],
+   "warningSigns": [
+    "Blood or clear fluid from the ear, bruising behind the ear or new facial weakness after head injury: emergency department.",
+    "A lucid interval followed by worsening headache, drowsiness or one-sided weakness after a blow to the temple: call emergency services.",
+    "A red, bulging eye with double vision or a whooshing noise in the head days or weeks after head trauma needs urgent assessment."
+   ],
+   "prevention": [
+    "Head protection covering the temples (cycling, hurling, cricket, motorsport) and seat belts reduce lateral skull base fractures.",
+    "After a temporal or skull base fracture, keep water out of the ear and avoid nose blowing until cleared by the treating team."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "posterior_cranial_fossa",
+  "name": "Posterior Cranial Fossa",
+  "latin": "Fossa cranii posterior",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Cranial Base",
+  "parent": "neurocranium",
+  "sided": false,
+  "aliases": [
+   "posterior fossa",
+   "cerebellar fossa",
+   "infratentorial compartment",
+   "jugular foramen",
+   "internal occipital protuberance"
+  ],
+  "facts": {
+   "Type": "Largest and deepest of the three cranial fossae, roofed by the tentorium cerebelli",
+   "Composition": "Mostly the occipital bone; posterior surfaces of the petrous and mastoid parts of the temporal bones; dorsum sellae and clivus in front; mastoid angles of the parietal bones",
+   "Key landmarks": "Foramen magnum, clivus, internal acoustic meatus, jugular foramen, hypoglossal canal, condylar canal, internal occipital protuberance and crest, grooves for the transverse and sigmoid sinuses",
+   "Contents": "Cerebellum, pons and medulla, intracranial parts of CN V-XII, vertebral and basilar arteries, transverse and sigmoid sinuses"
+  },
+  "function": "The posterior cranial fossa is the largest and deepest fossa, holding the cerebellum, pons and medulla beneath the tentorium cerebelli. The foramen magnum transmits the medulla where it becomes the spinal cord, with the vertebral arteries; the jugular foramen carries the internal jugular vein and CN IX-XI, the hypoglossal canal CN XII, and the internal acoustic meatus CN VII and VIII. Space is tight and CSF leaves the fourth ventricle through narrow outlets, so tumours, bleeds or swelling here quickly cause hydrocephalus and herniation of the cerebellar tonsils through the foramen magnum.",
+  "related": [
+   "occipital_bone",
+   "temporal_bone",
+   "cerebellum",
+   "brainstem",
+   "vertebra_c1"
+  ],
+  "pathology": {
+   "injuries": [
+    "Occipital (posterior fossa) fracture: falls onto the back of the head; may tear the transverse or sigmoid sinus or extend into the jugular foramen with lower cranial nerve palsies.",
+    "Chiari malformation: a small posterior fossa with cerebellar tonsils herniating through the foramen magnum.",
+    "Cerebellar haemorrhage or infarct: swelling in the confined fossa compressing the brainstem and blocking CSF flow.",
+    "Posterior fossa tumours: medulloblastoma and pilocytic astrocytoma in children, metastases in adults, often presenting with hydrocephalus."
+   ],
+   "warningSigns": [
+    "Sudden severe headache with vomiting, unsteadiness or inability to walk, slurred speech or drowsiness: call emergency services.",
+    "Early-morning headaches with vomiting and new clumsiness in a child need urgent same-day assessment.",
+    "After a fall onto the back of the head, increasing drowsiness, hoarseness or difficulty swallowing needs emergency care."
+   ],
+   "prevention": [
+    "Falls prevention (strength and balance training, removing home hazards) and helmets reduce occipital fractures.",
+    "Good blood pressure control lowers the risk of cerebellar haemorrhage."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "id": "hard_palate",
+  "name": "Hard Palate",
+  "latin": "Palatum osseum",
+  "system": "Skeletal System - Axial",
+  "region": "Head - Roof of the Mouth",
+  "parent": "viscerocranium",
+  "sided": false,
+  "aliases": [
+   "bony palate",
+   "roof of the mouth",
+   "palatal vault",
+   "high-arched palate",
+   "cleft palate",
+   "incisive foramen",
+   "incisive fossa",
+   "median palatine suture",
+   "palatal torus",
+   "torus palatinus"
+  ],
+  "facts": {
+   "Type": "Bony plate separating the mouth from the nasal cavity",
+   "Composition": "Palatine processes of the maxillae (anterior two-thirds) and horizontal plates of the palatine bones (posterior third)",
+   "Key landmarks": "Incisive fossa, median palatine suture, greater and lesser palatine foramina, posterior nasal spine",
+   "Ossification": "Intramembranous; the primary palate forms by about week 6, and the palatal shelves fuse from about weeks 8-9, completing by about week 12",
+   "Attachments": "Palatal mucoperiosteum, palatine aponeurosis of the soft palate and palatopharyngeus (posterior border), musculus uvulae (posterior nasal spine)"
+  },
+  "function": "The hard palate forms the floor of the nasal cavity and roof of the mouth, allowing breathing and chewing to occur at the same time. It is built from the palatine processes of the maxillae and the horizontal plates of the palatine bones and is the rigid surface the tongue presses against during speech and swallowing.",
+  "activation": [
+   "Tongue-to-palate resting posture (tip behind the upper incisors, suction hold) and swallowing exercises are used in myofunctional therapy.",
+   "Clinicians inspect the palate for clefts, a high arch or tori.",
+   "Speech assessment: nasal air escape on plosive sounds suggests velopharyngeal or palatal insufficiency.",
+   "Greater palatine nerve blocks anaesthetise the posterior palate during dentistry."
+  ],
+  "pathology": {
+   "injuries": [
+    "Cleft palate: failure of the palatal shelves to elevate or fuse between about weeks 8 and 12, linked to genetic factors, maternal smoking and some anticonvulsants.",
+    "Torus palatinus: a benign, slow-growing midline bony outgrowth, partly genetic, that can ulcerate under dentures or hard foods.",
+    "Palatal fracture: high-energy midface impact splitting the palate sagittally, usually with Le Fort fractures.",
+    "Oronasal fistula: breakdown of a cleft repair or trauma leaving a hole between mouth and nose, with nasal regurgitation and hypernasal speech."
+   ],
+   "warningSigns": [
+    "Feeding difficulty or nasal regurgitation in an infant: paediatric review.",
+    "Non-healing palatal ulcer for over 3 weeks: see a dentist or doctor to exclude cancer.",
+    "Facial trauma with a mobile upper jaw and malocclusion: emergency care."
+   ],
+   "prevention": [
+    "Folic acid before and during early pregnancy and avoiding smoking reduce cleft risk.",
+    "Dentures should be removed at night and cleaned to prevent candida stomatitis.",
+    "Early multidisciplinary cleft repair (around 6-12 months) supports speech."
+   ]
+  },
+  "related": [
+   "maxilla",
+   "palatine_bone",
+   "vomer",
+   "teeth",
+   "soft_palate_muscles",
+   "tongue_muscles"
+  ]
+ }
+]

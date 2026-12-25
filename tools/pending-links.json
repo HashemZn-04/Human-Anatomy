@@ -1,0 +1,490 @@
+{
+ "rhomboids": [
+  "dorsal_scapular_artery"
+ ],
+ "multifidus": [
+  "zygapophysial_joint_capsules"
+ ],
+ "multifidus_lumborum": [
+  "erector_spinae_aponeurosis"
+ ],
+ "multifidus_cervicis": [
+  "zygapophysial_joint_capsules"
+ ],
+ "hand_intrinsic_muscles": [
+  "extensor_expansion"
+ ],
+ "thenar_muscles": [
+  "carpal_tunnel"
+ ],
+ "opponens_pollicis": [
+  "anterior_oblique_ligament_thumb",
+  "dorsoradial_ligament_thumb"
+ ],
+ "adductor_pollicis": [
+  "thumb_ulnar_collateral_ligament"
+ ],
+ "hypothenar_muscles": [
+  "ulnar_canal"
+ ],
+ "palmaris_brevis": [
+  "ulnar_canal"
+ ],
+ "abductor_digiti_minimi_hand": [
+  "extensor_expansion"
+ ],
+ "opponens_digiti_minimi": [
+  "finger_cmc_ligaments"
+ ],
+ "lumbricals_hand": [
+  "extensor_expansion",
+  "midpalmar_space"
+ ],
+ "first_lumbrical_hand": [
+  "thenar_space"
+ ],
+ "second_lumbrical_hand": [
+  "extensor_expansion"
+ ],
+ "third_lumbrical_hand": [
+  "midpalmar_space"
+ ],
+ "fourth_lumbrical_hand": [
+  "extensor_expansion"
+ ],
+ "palmar_interossei": [
+  "extensor_expansion"
+ ],
+ "first_palmar_interosseous": [
+  "extensor_expansion"
+ ],
+ "second_palmar_interosseous": [
+  "extensor_expansion"
+ ],
+ "dorsal_interossei_hand": [
+  "extensor_expansion"
+ ],
+ "wrist_ligaments": [
+  "hand_ligaments"
+ ],
+ "palmar_radiocarpal_ligament": [
+  "carpal_tunnel"
+ ],
+ "radial_collateral_ligament_wrist": [
+  "anatomical_snuffbox"
+ ],
+ "triangular_fibrocartilage_complex": [
+  "sixth_extensor_compartment"
+ ],
+ "ulnar_collateral_ligament_wrist": [
+  "sixth_extensor_compartment"
+ ],
+ "radiate_carpal_ligament": [
+  "carpal_tunnel"
+ ],
+ "pisohamate_ligament": [
+  "ulnar_canal"
+ ],
+ "frontalis": [
+  "supraorbital_nerve"
+ ],
+ "circumorbital_muscles": [
+  "eyelids"
+ ],
+ "orbicularis_oculi": [
+  "eyelids"
+ ],
+ "corrugator_supercilii": [
+  "supraorbital_nerve"
+ ],
+ "medial_palpebral_ligament": [
+  "eyelids"
+ ],
+ "lateral_palpebral_ligament": [
+  "eyelids"
+ ],
+ "nasal_muscles": [
+  "nose"
+ ],
+ "nasalis": [
+  "nose"
+ ],
+ "depressor_septi_nasi": [
+  "nose"
+ ],
+ "levator_labii_superioris": [
+  "infraorbital_nerve"
+ ],
+ "levator_anguli_oris": [
+  "infraorbital_nerve"
+ ],
+ "orbicularis_oris": [
+  "lips"
+ ],
+ "auricular_muscles": [
+  "auricle"
+ ],
+ "auricularis_posterior": [
+  "posterior_auricular_artery",
+  "auricle"
+ ],
+ "intrinsic_auricular_muscles": [
+  "auricle",
+  "posterior_auricular_artery"
+ ],
+ "helicis_major": [
+  "auricle"
+ ],
+ "helicis_minor": [
+  "auricle"
+ ],
+ "tragicus": [
+  "auricle"
+ ],
+ "antitragicus": [
+  "auricle"
+ ],
+ "transverse_auricular_muscle": [
+  "auricle"
+ ],
+ "oblique_auricular_muscle": [
+  "auricle"
+ ],
+ "mastication_muscles": [
+  "mandibular_nerve"
+ ],
+ "masseter": [
+  "mandibular_nerve"
+ ],
+ "temporalis": [
+  "mandibular_nerve"
+ ],
+ "lateral_pterygoid": [
+  "mandibular_nerve"
+ ],
+ "medial_pterygoid": [
+  "mandibular_nerve"
+ ],
+ "pterygospinous_ligament": [
+  "mandibular_nerve"
+ ],
+ "inferior_oblique": [
+  "ciliary_ganglion"
+ ],
+ "levator_palpebrae_superioris": [
+  "eyelids"
+ ],
+ "superior_tarsal_muscle": [
+  "superior_cervical_ganglion",
+  "eyelids"
+ ],
+ "inferior_tarsal_muscle": [
+  "eyelids"
+ ],
+ "genioglossus": [
+  "lingual_artery"
+ ],
+ "hyoglossus": [
+  "lingual_artery"
+ ],
+ "styloglossus": [
+  "lingual_artery"
+ ],
+ "superior_longitudinal_muscle_of_tongue": [
+  "lingual_artery"
+ ],
+ "inferior_longitudinal_muscle_of_tongue": [
+  "lingual_artery"
+ ],
+ "soft_palate_muscles": [
+  "pharyngeal_plexus"
+ ],
+ "tensor_veli_palatini": [
+  "mandibular_nerve"
+ ],
+ "levator_veli_palatini": [
+  "pharyngeal_plexus"
+ ],
+ "musculus_uvulae": [
+  "pharyngeal_plexus"
+ ],
+ "palatopharyngeus": [
+  "pharyngeal_plexus"
+ ],
+ "pharyngeal_muscles": [
+  "pharyngeal_plexus"
+ ],
+ "superior_pharyngeal_constrictor": [
+  "pharyngeal_plexus"
+ ],
+ "salpingopharyngeus": [
+  "pharyngeal_plexus"
+ ],
+ "middle_ear_muscles": [
+  "tympanic_cavity"
+ ],
+ "tensor_tympani": [
+  "mandibular_nerve",
+  "otic_ganglion"
+ ],
+ "stapedius": [
+  "tympanic_cavity"
+ ],
+ "vastus_medialis": [
+  "medial_patellofemoral_ligament",
+  "vastoadductor_membrane"
+ ],
+ "proximal_hamstring_tendon": [
+  "ischial_bursa"
+ ],
+ "posterior_cruciate_ligament": [
+  "posterior_meniscofemoral_ligament"
+ ],
+ "superficial_posterior_leg_compartment": [
+  "deep_transverse_fascia_of_leg"
+ ],
+ "suprahyoid_muscles": [
+  "mandibular_nerve"
+ ],
+ "digastric": [
+  "mandibular_nerve"
+ ],
+ "digastric_anterior_belly": [
+  "mandibular_nerve"
+ ],
+ "mylohyoid": [
+  "mandibular_nerve"
+ ],
+ "geniohyoid": [
+  "lingual_artery"
+ ],
+ "longus_capitis": [
+  "superior_cervical_ganglion"
+ ],
+ "rectus_capitis_posterior_minor": [
+  "dura_mater"
+ ],
+ "cricothyroid": [
+  "superior_thyroid_artery"
+ ],
+ "subscapularis": [
+  "subscapular_bursa"
+ ],
+ "flexor_carpi_ulnaris": [
+  "cubital_tunnel_retinaculum"
+ ],
+ "flexor_digitorum_superficialis": [
+  "carpal_tunnel"
+ ],
+ "deep_forearm_flexors": [
+  "anterior_interosseous_artery"
+ ],
+ "flexor_pollicis_longus": [
+  "carpal_tunnel"
+ ],
+ "pronator_quadratus": [
+  "anterior_interosseous_artery"
+ ],
+ "thyroid_lobe": [
+  "superior_thyroid_artery"
+ ],
+ "thyroid_isthmus": [
+  "inferior_thyroid_vein"
+ ],
+ "epiglottis": [
+  "epiglottic_vallecula"
+ ],
+ "quadrangular_membrane": [
+  "piriform_recess"
+ ],
+ "hyoepiglottic_ligament": [
+  "epiglottic_vallecula"
+ ],
+ "aryepiglottic_folds": [
+  "piriform_recess"
+ ],
+ "lower_urinary_tract": [
+  "pelvic_splanchnic_nerves"
+ ],
+ "bladder_fundus": [
+  "vagina"
+ ],
+ "detrusor_muscle": [
+  "pelvic_splanchnic_nerves",
+  "inferior_hypogastric_plexus"
+ ],
+ "internal_urethral_sphincter": [
+  "external_urethral_sphincter",
+  "hypogastric_nerves"
+ ],
+ "median_umbilical_ligament": [
+  "medial_umbilical_ligament",
+  "peritoneum"
+ ],
+ "urethra": [
+  "external_urethral_sphincter",
+  "perineal_body"
+ ],
+ "male_urethra": [
+  "external_urethral_sphincter"
+ ],
+ "intramural_urethra": [
+  "prostate_transition_zone"
+ ],
+ "prostatic_urethra": [
+  "prostate_transition_zone"
+ ],
+ "membranous_urethra": [
+  "external_urethral_sphincter",
+  "bulbourethral_gland",
+  "perineal_membrane"
+ ],
+ "spongy_urethra": [
+  "bulb_of_penis",
+  "bulbospongiosus"
+ ],
+ "female_urethra": [
+  "vagina",
+  "external_urethral_sphincter",
+  "paraurethral_gland",
+  "vaginal_vestibule"
+ ],
+ "right_atrium": [
+  "sinoatrial_node"
+ ],
+ "left_atrium": [
+  "pulmonary_veins"
+ ],
+ "left_auricle": [
+  "middle_cerebral_artery"
+ ],
+ "interatrial_septum": [
+  "atrioventricular_node"
+ ],
+ "interventricular_septum": [
+  "atrioventricular_bundle",
+  "bundle_branches"
+ ],
+ "tricuspid_valve": [
+  "atrioventricular_node"
+ ],
+ "papillary_muscles": [
+  "purkinje_fibers"
+ ],
+ "septomarginal_trabecula": [
+  "bundle_branches"
+ ],
+ "fibrous_skeleton_of_heart": [
+  "atrioventricular_bundle"
+ ],
+ "pericardium": [
+  "pericardiacophrenic_artery"
+ ],
+ "fibrous_pericardium": [
+  "mediastinal_pleura"
+ ],
+ "oblique_pericardial_sinus": [
+  "pulmonary_veins"
+ ],
+ "endocardium": [
+  "purkinje_fibers"
+ ],
+ "vertebra_c1": [
+  "transverse_ligament_of_atlas"
+ ],
+ "vertebra_c2": [
+  "alar_ligaments",
+  "transverse_ligament_of_atlas"
+ ],
+ "interpubic_disc": [
+  "uterus"
+ ],
+ "talus": [
+  "deltoid_ligament"
+ ],
+ "metatarsal_2": [
+  "lisfranc_ligament"
+ ],
+ "metatarsal_3": [
+  "plantar_digital_nerves"
+ ],
+ "foot_distal_phalanx_1": [
+  "nails"
+ ],
+ "os_intermetatarseum": [
+  "lisfranc_ligament"
+ ],
+ "neurocranium": [
+  "dura_mater"
+ ],
+ "frontal_bone": [
+  "supraorbital_nerve"
+ ],
+ "ethmoid_bone": [
+  "olfactory_bulb",
+  "nasal_cavity"
+ ],
+ "viscerocranium": [
+  "nasal_cavity"
+ ],
+ "nasal_bone": [
+  "nasal_cavity"
+ ],
+ "zygomatic_bone": [
+  "infraorbital_nerve"
+ ],
+ "maxilla": [
+  "maxillary_sinus",
+  "infraorbital_nerve"
+ ],
+ "palatine_bone": [
+  "sphenopalatine_artery",
+  "greater_palatine_nerve"
+ ],
+ "inferior_nasal_concha": [
+  "nasal_cavity"
+ ],
+ "vomer": [
+  "nasal_cavity",
+  "nasopalatine_nerve"
+ ],
+ "temporomandibular_disc": [
+  "auriculotemporal_nerve"
+ ],
+ "upper_molars": [
+  "maxillary_sinus"
+ ],
+ "anterior_cranial_fossa": [
+  "olfactory_bulb"
+ ],
+ "hand_phalanges": [
+  "finger_flexor_pulleys"
+ ],
+ "thumb_ulnar_sesamoid": [
+  "thumb_ulnar_collateral_ligament"
+ ],
+ "hand_proximal_phalanx_1": [
+  "thumb_ulnar_collateral_ligament"
+ ],
+ "hand_proximal_phalanx_2": [
+  "finger_flexor_pulleys"
+ ],
+ "hand_proximal_phalanx_3": [
+  "finger_flexor_pulleys"
+ ],
+ "hand_middle_phalanx_2": [
+  "finger_flexor_pulleys"
+ ],
+ "hand_middle_phalanx_3": [
+  "finger_flexor_pulleys"
+ ],
+ "hand_middle_phalanx_4": [
+  "finger_flexor_pulleys"
+ ],
+ "hand_middle_phalanx_5": [
+  "finger_flexor_pulleys"
+ ],
+ "hand_distal_phalanx_4": [
+  "finger_flexor_pulleys"
+ ]
+}

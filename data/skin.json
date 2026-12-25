@@ -1,0 +1,55 @@
+[
+ {
+  "id": "skin",
+  "name": "Skin",
+  "latin": "Cutis",
+  "layer": 1,
+  "system": "Integumentary System",
+  "region": "Whole Body",
+  "aliases": [
+   "skin",
+   "epidermis",
+   "dermis",
+   "integument",
+   "cutaneous",
+   "hypodermis"
+  ],
+  "function": "The skin is the body's largest organ, forming a barrier against pathogens, ultraviolet radiation, chemicals and water loss through the stratum corneum. The dermis provides tensile strength via collagen and elastin, while eccrine sweat glands and dermal blood flow regulate body temperature. The hypodermis insulates, stores energy and cushions underlying structures. Cutaneous receptors (Meissner, Pacinian, Merkel, Ruffini, free nerve endings) signal touch, vibration, stretch, pain and temperature, and keratinocytes synthesize vitamin D3 under UVB exposure.",
+  "activation": [
+   "Heat acclimatization: 60-90 min of exercise in the heat daily for 10-14 days, hydrating and building up gradually, raises sweat rate and lowers sweat sodium loss.",
+   "Regular aerobic training improves cutaneous microvascular function and skin blood flow responses to heat stress.",
+   "Brief, sensible sun exposure supports vitamin D synthesis; never let skin redden or burn, and protect skin during prolonged exposure.",
+   "Graded friction (progressive barefoot walking, barbell or climbing grip work) thickens palmar and plantar epidermis over weeks; avoid barefoot walking with diabetes or reduced foot sensation.",
+   "Sensory re-education after nerve injury uses textured surfaces, vibration and two-point discrimination drills to retrain cutaneous perception."
+  ],
+  "pathology": {
+   "injuries": [
+    "Abrasion (road rash): shear friction against a rough surface strips epidermis and variable depth of dermis.",
+    "Laceration: sharp or blunt force splits the skin; depth determines risk to underlying tendons, nerves and vessels.",
+    "Burns including sunburn: thermal, electrical, chemical or UV energy damages skin, graded superficial, partial or full thickness.",
+    "Friction blisters and pressure injuries: repetitive shear separates epidermal layers; sustained pressure over bony prominences causes ischaemic tissue death."
+   ],
+   "warningSigns": [
+    "Spreading redness, warmth, red streaks, pus or fever around a wound suggests infection; rapid spread or severe pain out of proportion to the wound needs emergency care.",
+    "A new or changing mole (ABCDE: asymmetry, border, colour, diameter over 6 mm, evolving) or a sore that will not heal needs prompt medical review.",
+    "Burns larger than the person's palm need medical assessment; full-thickness, electrical, chemical or circumferential burns, or burns on the face, hands, feet, genitals or major joints, need emergency care.",
+    "Sudden widespread hives with lip or tongue swelling or breathing difficulty indicates anaphylaxis: call emergency services."
+   ],
+   "prevention": [
+    "Broad-spectrum SPF 30+ sunscreen applied 15-30 min before exposure and reapplied every 2 h and after swimming or sweating.",
+    "Blister prevention: moisture-wicking socks, well-fitted shoes, and taping or lubricating hot spots before long runs or hikes.",
+    "Wound care: irrigate with clean running water, cover with a moist dressing, and keep tetanus immunization current per national schedule (often a booster every 10 years, sooner for dirty wounds).",
+    "Pressure-injury prevention: reposition regularly (commonly at least every 2 h) when immobile, use pressure-redistributing surfaces and inspect bony prominences daily."
+   ]
+  },
+  "related": [
+   "median_nerve",
+   "ulnar_nerve",
+   "radial_nerve",
+   "spinal_cord",
+   "parietal_lobe",
+   "hypothalamus"
+  ],
+  "sided": false
+ }
+]

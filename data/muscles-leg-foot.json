@@ -1,0 +1,1206 @@
+[
+ {
+  "id": "gastrocnemius",
+  "name": "Gastrocnemius",
+  "latin": "Musculus gastrocnemius",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Calf",
+  "parent": "triceps_surae",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "calf",
+   "calves",
+   "gastroc",
+   "calf muscle",
+   "tennis leg"
+  ],
+  "facts": {
+   "Origin": "Medial head: popliteal surface of the femur above the medial condyle; lateral head: lateral surface of the lateral femoral condyle",
+   "Insertion": "Middle part of the posterior calcaneal tuberosity via the calcaneal (Achilles) tendon",
+   "Innervation": "Tibial nerve (S1-S2)",
+   "Blood supply": "Medial and lateral sural arteries from the popliteal artery",
+   "Action": "Ankle plantarflexion; assists knee flexion"
+  },
+  "function": "The superficial two-headed calf muscle: the medial head arises from the posterior femur above the medial condyle and the lateral head from the lateral femoral condyle; both join the soleus to form the calcaneal tendon, inserting on the posterior calcaneus. Innervated by the tibial nerve (S1-S2). It plantarflexes the ankle and assists knee flexion, generating propulsion in walking, running and jumping, and acts most powerfully when the knee is extended.",
+  "activation": [
+   "Standing calf raise with straight knees: rise fully over the big toe, pause, then lower slowly below step level.",
+   "Single-leg calf raise off a step: about 25 controlled reps is a common strength benchmark.",
+   "Skipping, jump rope and pogo hops: stiff ankles and short, quick ground contacts.",
+   "Uphill walking and sprinting emphasise push-off; bent-knee seated raises shift the work to soleus instead."
+  ],
+  "pathology": {
+   "injuries": [
+    "Medial gastrocnemius strain (tennis leg): sudden push-off with the knee extended and ankle dorsiflexed, typical in middle-aged racquet players.",
+    "Exercise-associated calf cramps from neuromuscular fatigue during prolonged or intense exercise.",
+    "Chronic exertional compartment syndrome: exercise-induced pressure rise in the posterior compartments causing calf pain that settles with rest.",
+    "Reduced calf flexibility and ankle dorsiflexion, associated with Achilles tendinopathy and plantar heel pain."
+   ],
+   "warningSigns": [
+    "Calf swelling, warmth, redness and tenderness after flights, surgery or immobility: possible deep vein thrombosis, seek same-day care; with breathlessness or chest pain call emergency services.",
+    "Severe escalating pain, tightness and numbness after trauma: possible acute compartment syndrome, seek emergency care.",
+    "Calf pain on walking that settles with rest (claudication) may signal arterial disease: arrange medical review.",
+    "Sudden sensation of being kicked in the calf with inability to rise on tiptoe: seek same-day assessment for Achilles or gastrocnemius rupture."
+   ],
+   "prevention": [
+    "Calf raise programme: 3x15 straight-knee and 3x15 bent-knee, 3x/week, progressing to single-leg and loaded.",
+    "Wall calf stretch with knee straight (gastrocnemius) and bent (soleus): 3x30 s each, daily.",
+    "Increase running volume and intensity gradually, avoiding sudden spikes, and warm up with skips and ankle hops.",
+    "Return from strain via graded loading: isometrics, then slow calf raises, then plyometrics and running."
+   ]
+  },
+  "related": [
+   "femur",
+   "calcaneal_tendon",
+   "soleus",
+   "calcaneus",
+   "tibial_nerve",
+   "popliteal_artery"
+  ]
+ },
+ {
+  "id": "soleus",
+  "name": "Soleus",
+  "latin": "Musculus soleus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Lower Leg",
+  "parent": "triceps_surae",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "calf muscle",
+   "deep calf",
+   "soleus muscle",
+   "second heart",
+   "lower calf"
+  ],
+  "facts": {
+   "Origin": "Posterior fibular head and upper quarter of the fibula, soleal line and middle third of the medial tibial border, and the tendinous arch between them",
+   "Insertion": "Posterior calcaneal tuberosity via the calcaneal tendon",
+   "Innervation": "Tibial nerve (S1-S2)",
+   "Blood supply": "Sural branches of the popliteal artery; posterior tibial and fibular arteries",
+   "Action": "Ankle plantarflexion with the knee bent or straight; postural control of forward tibial lean"
+  },
+  "function": "Arises from the posterior fibular head and upper fibula, the soleal line and middle third of the medial tibial border, and a tendinous arch between them, then joins the gastrocnemius to form the calcaneal (Achilles) tendon inserting on the calcaneus. It is innervated by the tibial nerve (S1-S2). A fatigue-resistant, slow-twitch-dominant plantar flexor, it remains effective with the knee bent, controls forward tibial lean in standing and gait, and its venous sinuses act as a calf muscle pump returning blood to the heart.",
+  "activation": [
+   "Bent-knee calf raises: with knees flexed about 30-90 degrees, rise onto the toes and lower slowly; cue 'push through the big toe'.",
+   "Seated calf raise machine or loaded seated heel raises with 3-second lowering bias soleus over gastrocnemius.",
+   "Single-leg bent-knee heel raises to fatigue are used clinically to benchmark calf endurance in runners.",
+   "Walking and ankle pumps engage the calf muscle pump, increasing venous return during prolonged sitting or bed rest.",
+   "Clinical test: the Thompson (calf squeeze) test checks continuity of the soleus-gastrocnemius-Achilles complex."
+  ],
+  "pathology": {
+   "injuries": [
+    "Soleus strain: repetitive running load or fatigue, often in older runners, causes gradual-onset deep calf tightness rather than a dramatic tear.",
+    "Achilles tendinopathy: rapid training increases overload the shared calcaneal tendon of the soleus and gastrocnemius.",
+    "Medial tibial stress syndrome: repetitive running load causes a bone stress reaction along the medial tibia, where the soleus and deep crural fascia attach, producing diffuse shin pain.",
+    "Deep vein thrombosis: immobility, surgery or long travel promotes clots in the soleal veins, a common starting site."
+   ],
+   "warningSigns": [
+    "One-sided calf swelling, warmth, redness or tenderness needs urgent assessment for DVT; chest pain or breathlessness needs emergency services.",
+    "A sudden snap at the back of the ankle with weak push-off warrants same-day assessment for Achilles rupture.",
+    "Calf pain on walking relieved by rest, with cold feet or weak pulses, warrants vascular assessment.",
+    "Severe calf pain with tense swelling after trauma needs emergency care for compartment syndrome."
+   ],
+   "prevention": [
+    "Calf capacity training: bent- and straight-knee calf raises, 3 sets of 12-25 reps, 2-3 times weekly; heavy slow resistance for tendinopathy.",
+    "Soleus stretch: bent-knee wall calf stretch, 30 s x 3 per side, after training.",
+    "Progress running load gradually and allow recovery after hills, speed work and mileage increases.",
+    "During long travel, ankle pumps and walking breaks every 1-2 hours reduce venous stasis."
+   ]
+  },
+  "related": [
+   "gastrocnemius",
+   "calcaneal_tendon",
+   "tibia",
+   "fibula",
+   "tibial_nerve",
+   "heart"
+  ]
+ },
+ {
+  "id": "calcaneal_tendon",
+  "name": "Achilles Tendon",
+  "latin": "Tendo calcaneus",
+  "layer": 2,
+  "system": "Muscular System - Tendon",
+  "region": "Posterior Ankle",
+  "parent": "triceps_surae",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "achilles",
+   "achilles tendon",
+   "heel cord",
+   "calcaneal tendon",
+   "heel tendon"
+  ],
+  "facts": {
+   "Attachments": "Gastrocnemius and soleus aponeuroses to the middle part of the posterior calcaneal tuberosity; about 15 cm long",
+   "Function": "Transmits triceps surae force for plantarflexion and stores and returns elastic energy in gait",
+   "Clinical test": "Thompson (Simmonds) calf-squeeze test; Matles knee-flexion test; palpable gap"
+  },
+  "function": "The thickest and strongest tendon in the body, formed by the merging aponeuroses of gastrocnemius and soleus; its fibres twist up to about 90 degrees as they descend to insert on the middle part of the posterior calcaneal tuberosity. Driven by the triceps surae (tibial nerve, S1-S2), it is wrapped in paratenon rather than a synovial sheath and has a poorly vascularised zone 2-6 cm above the insertion. It transmits plantarflexion force and stores and returns elastic energy, bearing roughly 6-12 times body weight in running.",
+  "activation": [
+   "Eccentric heel drops off a step, straight and bent knee: rise on two legs, lower slowly on one.",
+   "Heavy slow resistance calf raises, seated and standing, with 3 s up and 3 s down.",
+   "Isometric calf-raise holds, such as 5x30-45 s at mid-range, as a low-irritability starting point when pain limits other loading.",
+   "Plyometric progression (pogo hops, skipping, bounding) to restore spring-like stiffness once strength returns."
+  ],
+  "pathology": {
+   "injuries": [
+    "Mid-portion Achilles tendinopathy: overuse and rapid training-load increases in runners, 2-6 cm above the insertion.",
+    "Insertional tendinopathy and retrocalcaneal bursitis: compression at the heel, often with a Haglund prominence.",
+    "Acute Achilles rupture: sudden push-off or unexpected forced dorsiflexion, typically in recreational athletes aged 30-50.",
+    "Tendinopathy or rupture associated with fluoroquinolone antibiotics or corticosteroids (local injection or systemic use), which weaken tendon collagen."
+   ],
+   "warningSigns": [
+    "Sudden snap or feeling of being kicked in the heel with inability to rise on tiptoe: seek same-day emergency assessment (calf squeeze test).",
+    "Palpable gap in the tendon or rapidly increasing swelling and bruising.",
+    "New heel or tendon pain while taking fluoroquinolone antibiotics: contact the prescriber promptly.",
+    "Morning stiffness and pain persisting beyond a few weeks despite reduced load, or a thickened, nodular tendon: seek physiotherapy or sports-medicine review."
+   ],
+   "prevention": [
+    "Alfredson protocol: 3x15 eccentric heel drops with straight knee and 3x15 with bent knee, 2x/day for 12 weeks.",
+    "Heavy slow resistance (Beyer): 3-4 sets progressing from 15 to 6 reps, 3x/week for 12 weeks.",
+    "For insertional tendinopathy, perform heel drops to floor level only, avoiding dropping below the step.",
+    "Increase training load gradually, avoid sudden spikes in volume, speed or hill work, and change footwear such as minimalist shoes progressively."
+   ]
+  },
+  "related": [
+   "gastrocnemius",
+   "soleus",
+   "calcaneus",
+   "plantar_fascia",
+   "tibial_nerve",
+   "subtendinous_calcaneal_bursa"
+  ]
+ },
+ {
+  "id": "tibialis_anterior",
+  "name": "Tibialis Anterior",
+  "latin": "Musculus tibialis anterior",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Lower Leg",
+  "parent": "anterior_leg_compartment",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "shin muscle",
+   "tib anterior",
+   "front shin",
+   "shin splints muscle",
+   "foot drop muscle",
+   "ta"
+  ],
+  "facts": {
+   "Origin": "Lateral tibial condyle, upper two-thirds of the lateral tibial surface, interosseous membrane and crural fascia",
+   "Insertion": "Medial and plantar surfaces of the medial cuneiform and base of the first metatarsal",
+   "Innervation": "Deep fibular nerve (L4-L5)",
+   "Blood supply": "Anterior tibial artery",
+   "Action": "Ankle dorsiflexion and inversion of the foot; dynamic support of the medial longitudinal arch"
+  },
+  "function": "Arises from the lateral condyle and upper two-thirds of the lateral tibial surface and the interosseous membrane, and inserts on the medial cuneiform and base of the first metatarsal. It is innervated by the deep fibular (peroneal) nerve (L4-L5). It dorsiflexes the ankle and inverts the foot, clears the toes during swing, eccentrically controls lowering of the forefoot after heel strike, and supports the medial longitudinal arch.",
+  "activation": [
+   "Tibialis raises: lean back against a wall with heels forward and lift the toes and forefoot toward the shins; cue 'slow up, slower down'.",
+   "Band dorsiflexion: seated, pull the foot up against a band anchored in front, with 2-3 s lowering.",
+   "Heel walking: walk on the heels with the toes lifted for 20-30 m.",
+   "Clinical test: resisted dorsiflexion and heel walking assess tibialis anterior and the deep fibular nerve; marked weakness appears as foot drop."
+  ],
+  "pathology": {
+   "injuries": [
+    "Anterior shin splints: repetitive eccentric loading in running, especially downhill or after sudden mileage increases, irritates the muscle and its tibial attachment.",
+    "Chronic exertional compartment syndrome: exercise-induced pressure rise in the anterior compartment causes predictable aching, tightness and sometimes foot numbness.",
+    "Acute compartment syndrome: tibial fracture or crush injury raises compartment pressure, threatening muscle and nerve viability.",
+    "Foot drop: common fibular nerve compression at the fibular neck (leg crossing, casts, knee injury) or L5 radiculopathy weakens dorsiflexion."
+   ],
+   "warningSigns": [
+    "Escalating shin pain out of proportion to injury, pain on passive toe stretch or tense swelling needs emergency care for acute compartment syndrome.",
+    "New foot drop or toe dragging warrants prompt medical evaluation; with back pain and bladder or bowel changes it needs emergency care.",
+    "Focal bony shin tenderness or pain at rest or at night warrants imaging for tibial stress fracture.",
+    "Calf swelling, warmth and redness needs same-day assessment for deep vein thrombosis; sudden breathlessness or chest pain needs emergency services."
+   ],
+   "prevention": [
+    "Increase running volume gradually and avoid sudden spikes; the often-cited 10% weekly guide is a rule of thumb rather than a proven limit.",
+    "Tibialis and calf strengthening: tib raises and calf raises, 3 sets of 15-25 reps, 2-3 times weekly.",
+    "Ankle dorsiflexion mobility: knee-to-wall lunge stretch, 30 s x 3 per side, aiming for roughly 10 cm or more toe-to-wall range.",
+    "Vary running surfaces and replace running shoes once cushioning is visibly worn, often cited as every 500-800 km."
+   ]
+  },
+  "related": [
+   "tibia",
+   "medial_cuneiform",
+   "metatarsal_1",
+   "deep_fibular_nerve",
+   "anterior_tibial_artery",
+   "superior_extensor_retinaculum_of_ankle"
+  ]
+ },
+ {
+  "id": "plantar_fascia",
+  "name": "Plantar Fascia",
+  "latin": "Aponeurosis plantaris",
+  "layer": 2,
+  "system": "Connective Tissue - Fascia",
+  "region": "Sole of Foot",
+  "parent": "fascia_of_leg_and_foot",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "plantar fasciitis",
+   "plantar aponeurosis",
+   "arch ligament",
+   "heel pain",
+   "plantar fascia"
+  ],
+  "facts": {
+   "Attachments": "Medial process of the calcaneal tuberosity to the plantar plates, flexor tendon sheaths and proximal phalanges of all five toes via digital slips",
+   "Function": "Tie-rod support of the medial longitudinal arch; windlass mechanism stiffens the foot at push-off",
+   "Clinical test": "Windlass test: passive big-toe dorsiflexion in standing reproduces heel pain"
+  },
+  "function": "A thick fibrous aponeurosis arising mainly from the medial process of the calcaneal tuberosity and fanning into five slips that attach to the plantar plates and proximal phalanges of the toes. It supports the medial longitudinal arch as a tie-rod, and through the windlass mechanism toe dorsiflexion during push-off tightens it, raising the arch and converting the foot into a rigid lever. It also stores and returns elastic energy during gait, and is mechanically linked to the calcaneal tendon, so calf tightness increases its strain.",
+  "activation": [
+   "Plantar fascia-specific stretch: seated, pull the toes back toward the shin until tension is felt in the arch, 10 s x 10, especially before first morning steps.",
+   "High-load heel raises with a towel under the toes (Rathleff protocol) load the fascia via the windlass mechanism; 3 s up, 2 s hold, 3 s down.",
+   "Short-foot exercise and towel scrunches train the intrinsic foot muscles that share arch support with the fascia.",
+   "Clinical test: the windlass test, passive big-toe extension in standing, reproduces heel pain in plantar fasciopathy."
+  ],
+  "pathology": {
+   "injuries": [
+    "Plantar fasciitis (fasciopathy): degenerative change at the heel attachment causing first-step heel pain; risk factors include higher body weight, prolonged standing, running load and limited ankle dorsiflexion.",
+    "Plantar fascia rupture: forceful push-off, sometimes after prior corticosteroid injection, causes a pop with acute arch pain and bruising.",
+    "Plantar fibromatosis (Ledderhose disease): benign nodules within the arch portion of the fascia, related to Dupuytren's disease.",
+    "Calcaneal stress fracture: overload in runners and military recruits can mimic plantar fascia heel pain."
+   ],
+   "warningSigns": [
+    "Heel pain with numbness, burning or tingling in the sole warrants assessment for tarsal tunnel syndrome or nerve entrapment.",
+    "Heel swelling, redness or fever, or pain after a puncture wound, needs urgent same-day assessment for infection.",
+    "Pain on squeezing the sides of the heel, or pain at rest and at night, warrants imaging for stress fracture.",
+    "A red, hot, swollen foot or a non-healing sole wound in someone with diabetes needs urgent medical review."
+   ],
+   "prevention": [
+    "Plantar fascia-specific stretch (10 x 10 s) and calf stretches (30 s x 3), up to 3 times daily.",
+    "High-load strength training: single-leg heel raises with a towel under the toes, 12RM progressing to 8RM, every other day for 12 weeks.",
+    "Supportive cushioned footwear, avoiding prolonged barefoot standing on hard floors during flare-ups; heel cups or prefabricated orthoses can offload the fascia.",
+    "Manage running and standing load gradually and maintain a healthy body weight."
+   ]
+  },
+  "related": [
+   "calcaneus",
+   "calcaneal_tendon",
+   "gastrocnemius",
+   "flexor_digitorum_brevis",
+   "abductor_hallucis",
+   "lateral_plantar_nerve"
+  ]
+ },
+ {
+  "id": "leg_muscles",
+  "name": "Muscles of the Leg",
+  "latin": "Musculi cruris",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Leg (Crus)",
+  "sided": true,
+  "aliases": [
+   "lower leg muscles",
+   "shin and calf muscles",
+   "crural muscles",
+   "leg compartments"
+  ],
+  "facts": {
+   "Compartments": "Anterior (extensor), lateral (fibular), superficial posterior and deep posterior (flexor)",
+   "Innervation": "Deep fibular (anterior), superficial fibular (lateral) and tibial nerves (posterior), roots L4-S2",
+   "Blood supply": "Anterior tibial, posterior tibial and fibular arteries, all from the popliteal artery",
+   "Action": "Dorsiflexion and plantarflexion of the ankle, inversion and eversion of the foot, flexion and extension of the toes"
+  },
+  "function": "The thirteen muscles between knee and ankle are wrapped by the crural fascia and divided by the interosseous membrane, the anterior and posterior intermuscular septa and the deep transverse fascia into four osteofascial compartments, each with its own nerve and artery. They move the ankle, subtalar and toe joints: the posterior (calf) group supplies most of the propulsive force of gait, while the anterior and lateral groups clear the foot in swing and steady it on uneven ground. Because the compartments are tight and inelastic, the leg is the commonest site of compartment syndrome.",
+  "activation": [
+   "Standing straight-knee and seated bent-knee calf raises for the posterior compartment: 3 x 12-20, full range, 2-3 s lowering.",
+   "Tibialis raises against a wall or band dorsiflexion for the anterior compartment: 3 x 15-20.",
+   "Banded eversion and inversion: seated, turn the sole out or in against a band, 3 x 15 each, for the lateral and deep posterior groups.",
+   "Single-leg balance on a firm then a soft surface, 3 x 30-60 s, trains all four compartments together for ankle control."
+  ],
+  "pathology": {
+   "injuries": [
+    "Acute compartment syndrome: tibial fracture, crush injury or reperfusion raises pressure in a closed compartment, most often the anterior.",
+    "Chronic exertional compartment syndrome: reversible exercise-induced pressure rise, mainly anterior and lateral, in runners and military recruits.",
+    "Medial tibial stress syndrome (shin splints): repetitive running load at the posteromedial tibial border where soleus, flexor digitorum longus and the deep crural fascia attach.",
+    "Calf muscle strains: medial gastrocnemius and soleus tears during sprinting, jumping or push-off."
+   ],
+   "warningSigns": [
+    "Pain out of proportion to the injury, pain on passive stretch of the toes, tense swelling or numbness after a fracture or crush: emergency care for acute compartment syndrome.",
+    "One-sided calf swelling, warmth and tenderness: same-day assessment for deep vein thrombosis; breathlessness or chest pain needs emergency services.",
+    "New foot drop or sudden loss of push-off power: prompt medical assessment for nerve or tendon injury."
+   ],
+   "prevention": [
+    "Progress running volume and intensity gradually, avoiding abrupt spikes in weekly load.",
+    "Strength-train all compartments 2-3 times a week: calf raises with straight and bent knee, tibialis raises and band eversion and inversion.",
+    "Calf stretching with the knee straight and bent, 3 x 30 s, plus knee-to-wall dorsiflexion mobility work.",
+    "Replace worn running shoes and vary running surfaces."
+   ]
+  },
+  "related": [
+   "tibia",
+   "fibula",
+   "tibial_nerve",
+   "common_fibular_nerve",
+   "popliteal_artery",
+   "crural_fascia"
+  ]
+ },
+ {
+  "id": "anterior_leg_compartment",
+  "name": "Anterior Compartment of the Leg",
+  "latin": "Compartimentum cruris anterius",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Lower Leg",
+  "parent": "leg_muscles",
+  "sided": true,
+  "aliases": [
+   "extensor compartment of the leg",
+   "shin muscles",
+   "anterior compartment",
+   "dorsiflexors"
+  ],
+  "facts": {
+   "Muscles": "Tibialis anterior, extensor hallucis longus, extensor digitorum longus, fibularis tertius",
+   "Boundaries": "Lateral surface of the tibia, interosseous membrane, anterior intermuscular septum, fibula and crural fascia",
+   "Innervation": "Deep fibular nerve (L4-S1)",
+   "Blood supply": "Anterior tibial artery",
+   "Action": "Ankle dorsiflexion and toe extension; tibialis anterior also inverts and fibularis tertius everts the foot"
+  },
+  "function": "The extensor compartment in front of the interosseous membrane, bounded by tibia, fibula, the anterior intermuscular septum and a thick crural fascia; the deep fibular nerve and anterior tibial vessels run down on the membrane between its muscles. Its four muscles dorsiflex the ankle and extend the toes, lifting the foot in swing phase and, working eccentrically, lowering the forefoot to the ground after heel strike. Its unyielding walls make it the compartment most vulnerable to acute and exertional compartment syndrome.",
+  "activation": [
+   "Tibialis raises: back against a wall with heels about 30 cm forward, lift the forefoot toward the shins, 3 x 15-25 with a slow lowering.",
+   "Toe extension against a band looped over the toes, 3 x 15, keeping the ankle neutral.",
+   "Heel walking for 2-3 x 20-30 m with the toes held high.",
+   "Clinical test: heel walking and resisted ankle dorsiflexion and big-toe extension screen the deep fibular nerve and the L4-L5 roots."
+  ],
+  "pathology": {
+   "injuries": [
+    "Anterior chronic exertional compartment syndrome: predictable aching and tightness after a fixed running distance, sometimes with numbness in the first web space.",
+    "Acute anterior compartment syndrome after tibial shaft fracture, crush or prolonged limb compression.",
+    "Foot drop: common or deep fibular nerve injury at the fibular neck, or L5 radiculopathy.",
+    "Anterior shin splints from downhill running or sudden mileage increases."
+   ],
+   "warningSigns": [
+    "Escalating pain, pain on passive toe flexion or numbness between the first two toes after injury: emergency care for compartment syndrome.",
+    "Sudden foot drop: prompt medical assessment; with back pain and bladder or bowel change, emergency care.",
+    "Shin pain that persists at rest with a focal tender spot on the tibia: assessment for stress fracture."
+   ],
+   "prevention": [
+    "Build running load gradually and limit downhill running early in a training block.",
+    "Tibialis raises and band dorsiflexion, 3 x 15-20, 2-3 times a week.",
+    "Avoid prolonged leg crossing and tight casts or straps that press on the fibular neck.",
+    "For exertional symptoms, gait retraining toward a shorter stride and about 5-10% higher cadence can reduce anterior compartment load."
+   ]
+  },
+  "related": [
+   "tibialis_anterior",
+   "extensor_digitorum_longus",
+   "deep_fibular_nerve",
+   "anterior_tibial_artery",
+   "interosseous_membrane_of_leg",
+   "tibia"
+  ]
+ },
+ {
+  "id": "extensor_hallucis_longus",
+  "name": "Extensor Hallucis Longus",
+  "latin": "Musculus extensor hallucis longus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Lower Leg",
+  "parent": "anterior_leg_compartment",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "EHL",
+   "big toe extensor",
+   "long extensor of the great toe",
+   "extensor hallucis"
+  ],
+  "facts": {
+   "Origin": "Middle half of the medial surface of the fibula and the adjacent interosseous membrane",
+   "Insertion": "Dorsal surface of the base of the distal phalanx of the great toe",
+   "Innervation": "Deep fibular nerve (L5-S1)",
+   "Blood supply": "Anterior tibial artery",
+   "Action": "Extension of the great toe; assists ankle dorsiflexion and inversion"
+  },
+  "function": "A thin muscle hidden between tibialis anterior and extensor digitorum longus in the upper leg that becomes superficial in the lower third, its tendon crossing in front of the ankle and lying lateral to the tibialis anterior tendon on the dorsum; the dorsalis pedis pulse is felt just lateral to it. It extends the great toe, helps lift the foot in swing and keeps the hallux clear of the ground. Because big-toe extension depends mainly on the L5 root, its strength is the classic bedside test of L5 function.",
+  "activation": [
+   "Big-toe lifts: keep the lesser toes and forefoot on the floor and raise only the big toe, 3 x 10-15 with a 2 s hold.",
+   "Resisted hallux extension with a light band looped over the big toe, 2-3 x 15.",
+   "Toe yoga: alternate lifting the big toe alone and the lesser toes alone, 2 x 10.",
+   "Clinical test: resisted big-toe extension with the ankle neutral; weakness suggests L5 radiculopathy or deep fibular nerve injury."
+  ],
+  "pathology": {
+   "injuries": [
+    "EHL tendon laceration on the dorsum of the foot from dropped glass, knives or lawnmower injuries, causing a dropped big toe.",
+    "L5 radiculopathy from lumbar disc herniation or foraminal stenosis, with weak big-toe extension.",
+    "Extensor tenosynovitis from tight lacing, ski boots or overuse, giving pain and crepitus over the anterior ankle.",
+    "Spontaneous or attritional rupture, rare, associated with steroid injections or rheumatoid arthritis."
+   ],
+   "warningSigns": [
+    "Sudden inability to lift the big toe after a cut to the foot: same-day assessment for tendon repair.",
+    "Weak big-toe extension with back pain and saddle numbness or bladder change: emergency care for cauda equina syndrome.",
+    "Progressive weakness of the big toe and ankle without pain: prompt neurological assessment."
+   ],
+   "prevention": [
+    "Protective footwear when using lawnmowers and handling glass or heavy objects.",
+    "Lace shoes without excessive pressure over the dorsum of the foot; pad tight ski or skate boots.",
+    "Include toe-extension and toe-yoga drills in foot strength routines 2-3 times a week."
+   ]
+  },
+  "related": [
+   "fibula",
+   "foot_distal_phalanx_1",
+   "deep_fibular_nerve",
+   "anterior_tibial_artery",
+   "superior_extensor_retinaculum_of_ankle",
+   "dorsalis_pedis_artery"
+  ]
+ },
+ {
+  "id": "extensor_digitorum_longus",
+  "name": "Extensor Digitorum Longus",
+  "latin": "Musculus extensor digitorum longus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Lower Leg",
+  "parent": "anterior_leg_compartment",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "EDL",
+   "long toe extensor",
+   "toe extensor",
+   "extensor digitorum longus pedis"
+  ],
+  "facts": {
+   "Origin": "Lateral tibial condyle, upper three-quarters of the medial surface of the fibula, interosseous membrane, anterior intermuscular septum and crural fascia",
+   "Insertion": "Four tendons into the dorsal digital expansions of toes 2-5, reaching the bases of the middle and distal phalanges",
+   "Innervation": "Deep fibular nerve (L5-S1)",
+   "Blood supply": "Anterior tibial artery",
+   "Action": "Extension of the lateral four toes; ankle dorsiflexion and eversion of the foot"
+  },
+  "function": "The superficial, lateral muscle of the anterior compartment, a long unipennate muscle whose tendon passes under both extensor retinacula, looped by the inferior one, and splits into four slips for the lesser toes. Each slip forms a dorsal expansion that is joined by the extensor digitorum brevis tendon (toes 2-4), lumbricals and interossei. It extends the toes, dorsiflexes the ankle and, with fibularis tertius, everts the foot, helping keep the toes clear of the ground in swing.",
+  "activation": [
+   "Toe lifts: heel and forefoot on the floor, raise all the lesser toes, 3 x 15 with a 2 s hold.",
+   "Banded dorsiflexion with eversion: anchor a band toward the inside, pull the foot up and out, 3 x 15.",
+   "Heel walking, 2-3 x 20-30 m.",
+   "Clinical test: resisted extension of the lesser toes; the tendons stand out on the dorsum of the foot."
+  ],
+  "pathology": {
+   "injuries": [
+    "Extensor tendinopathy or tenosynovitis on the dorsum from tight shoes, lacing or hill running.",
+    "Anterior compartment syndrome, acute or exertional, affecting the whole extensor group.",
+    "Weakness in deep or common fibular nerve palsy, producing foot drop with toe drag.",
+    "Clawing or hammer toes when the toe extensors overpower weakened intrinsic muscles, as in neuropathy."
+   ],
+   "warningSigns": [
+    "Tense, very painful shin with pain on passive toe flexion: emergency care for compartment syndrome.",
+    "Foot drop or toe dragging: prompt medical assessment.",
+    "Swelling and redness along the tendons with fever: same-day medical review for infection."
+   ],
+   "prevention": [
+    "Loosen or skip-lace over painful areas of the dorsum.",
+    "Progress hill and trail running gradually.",
+    "Balance toe extensor and intrinsic foot strengthening, 2-3 times a week."
+   ]
+  },
+  "related": [
+   "fibula",
+   "tibia",
+   "deep_fibular_nerve",
+   "anterior_tibial_artery",
+   "inferior_extensor_retinaculum_of_ankle",
+   "extensor_digitorum_brevis"
+  ]
+ },
+ {
+  "id": "fibularis_tertius",
+  "name": "Fibularis Tertius",
+  "latin": "Musculus fibularis tertius",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Lower Leg",
+  "parent": "anterior_leg_compartment",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "peroneus tertius",
+   "third fibular muscle",
+   "fibularis III",
+   "peroneus III"
+  ],
+  "facts": {
+   "Origin": "Distal third of the medial surface of the fibula and the adjacent interosseous membrane, continuous with extensor digitorum longus",
+   "Insertion": "Dorsal surface of the base and shaft of the fifth metatarsal",
+   "Innervation": "Deep fibular nerve (L5-S1)",
+   "Blood supply": "Anterior tibial artery",
+   "Action": "Ankle dorsiflexion and eversion of the foot"
+  },
+  "function": "A partly separated lower lateral part of extensor digitorum longus, found only in humans and absent in roughly 5-10% of people. Despite its name it lies in the anterior compartment and is supplied by the deep fibular nerve, not the superficial fibular nerve that serves the other fibular muscles. It dorsiflexes and everts the foot, helping to level the sole and clear the lateral foot in swing, and may help limit sudden inversion.",
+  "activation": [
+   "Banded dorsiflexion with eversion: band anchored medially, lift the foot up and out, 3 x 15.",
+   "Heel walking with the feet turned slightly out, 2 x 20 m.",
+   "Clinical test: palpate the tendon lateral to the extensor digitorum longus tendons on the dorsum while the foot dorsiflexes and everts against resistance."
+  ],
+  "pathology": {
+   "injuries": [
+    "Strain or tendinopathy with inversion ankle sprains, when the tendon is stretched over the lateral midfoot.",
+    "Weakness in deep fibular nerve palsy with the rest of the anterior compartment.",
+    "Anatomical absence, usually of no functional consequence but relevant when it is sought as a tendon graft."
+   ],
+   "warningSigns": [
+    "Inability to bear weight four steps after an ankle twist, or tenderness at the base of the fifth metatarsal: same-day assessment for fracture (Ottawa rules).",
+    "Foot drop after a knee injury or leg crossing: prompt medical assessment."
+   ],
+   "prevention": [
+    "Complete balance and eversion strength rehabilitation after every ankle sprain.",
+    "Include dorsiflexion-eversion band work in ankle programmes, 2-3 times a week."
+   ]
+  },
+  "related": [
+   "extensor_digitorum_longus",
+   "fibula",
+   "metatarsal_5",
+   "deep_fibular_nerve",
+   "fibularis_brevis",
+   "anterior_tibial_artery"
+  ]
+ },
+ {
+  "id": "lateral_leg_compartment",
+  "name": "Lateral Compartment of the Leg",
+  "latin": "Compartimentum cruris laterale",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Lateral Lower Leg",
+  "parent": "leg_muscles",
+  "sided": true,
+  "aliases": [
+   "fibular compartment",
+   "peroneal compartment",
+   "peroneal muscles",
+   "evertors"
+  ],
+  "facts": {
+   "Muscles": "Fibularis longus and fibularis brevis",
+   "Boundaries": "Lateral surface of the fibula, anterior and posterior intermuscular septa and crural fascia",
+   "Innervation": "Superficial fibular nerve (L5-S2)",
+   "Blood supply": "Branches of the anterior tibial artery and perforating branches of the fibular artery",
+   "Action": "Eversion of the foot; weak plantarflexion; support of the lateral and transverse arches"
+  },
+  "function": "A narrow compartment along the lateral fibula, between the anterior and posterior intermuscular septa, containing the two fibular (peroneal) muscles and the superficial fibular nerve; the common fibular nerve divides within it at the fibular neck. Their tendons share a sheath behind the lateral malleolus under the superior fibular retinaculum and separate at the fibular trochlea of the calcaneus. They are the main evertors of the foot and dynamic lateral ankle stabilisers that react to sudden inversion, while fibularis longus also steadies the first ray and the transverse arch.",
+  "activation": [
+   "Banded eversion: seated with a band round the forefoot anchored to the inside, turn the sole outward, 3 x 15-20 with a 2 s return.",
+   "Single-leg balance on foam or a wobble board, 3 x 30-60 s, eyes open and then closed.",
+   "Lateral hops and side shuffles once pain-free, 3 x 10-20 s.",
+   "Clinical test: resisted eversion with the ankle plantarflexed; pain or weakness suggests fibular tendon pathology or superficial fibular nerve injury."
+  ],
+  "pathology": {
+   "injuries": [
+    "Fibular tendinopathy and longitudinal split tears of fibularis brevis behind the lateral malleolus, often with chronic ankle instability or a cavovarus foot.",
+    "Fibular tendon subluxation or dislocation: forced dorsiflexion with fibular contraction tears the superior fibular retinaculum.",
+    "Lateral chronic exertional compartment syndrome in runners.",
+    "Superficial fibular nerve entrapment where it pierces the crural fascia about 10-12 cm above the lateral malleolus."
+   ],
+   "warningSigns": [
+    "Painful snapping of tendons over the lateral malleolus after an ankle injury: prompt sports-medicine or orthopaedic review.",
+    "Weak eversion with numbness over the top of the foot: prompt assessment for fibular nerve injury.",
+    "Severe, tense lateral leg pain after trauma: emergency care for compartment syndrome."
+   ],
+   "prevention": [
+    "Complete balance and eversion strength rehabilitation after every ankle sprain; supervised proprioceptive training for 6-12 weeks reduces recurrence.",
+    "Banded eversion 3 x 15-20 and single-leg balance work, 3 times a week.",
+    "Brace or tape the ankle for sport in the first year after a sprain.",
+    "Address a symptomatic cavovarus foot with footwear or lateral-wedge orthoses."
+   ]
+  },
+  "related": [
+   "fibularis_longus",
+   "fibularis_brevis",
+   "superficial_fibular_nerve",
+   "common_fibular_nerve",
+   "fibula",
+   "superior_fibular_retinaculum"
+  ]
+ },
+ {
+  "id": "fibularis_longus",
+  "name": "Fibularis Longus",
+  "latin": "Musculus fibularis longus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Lateral Lower Leg",
+  "parent": "lateral_leg_compartment",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "peroneus longus",
+   "long fibular muscle",
+   "peroneal muscle",
+   "PL"
+  ],
+  "facts": {
+   "Origin": "Head and upper two-thirds of the lateral surface of the fibula, intermuscular septa and crural fascia",
+   "Insertion": "Plantar surfaces of the medial cuneiform and lateral side of the base of the first metatarsal",
+   "Innervation": "Superficial fibular nerve (L5-S2)",
+   "Blood supply": "Anterior tibial and fibular arteries",
+   "Action": "Eversion and weak plantarflexion of the foot; plantarflexes the first ray and supports the transverse and lateral arches"
+  },
+  "function": "The superficial fibular muscle, whose long tendon passes behind the lateral malleolus (behind fibularis brevis), below the fibular trochlea, then turns into the groove on the cuboid and crosses the sole obliquely to the base of the first metatarsal. A sesamoid, the os peroneum, sits in the tendon at the cuboid in about 20% of feet. It everts the foot and presses the first metatarsal head into the ground, forming with tibialis anterior a sling under the midfoot that supports the arches and stabilises the leg over the foot in single-leg stance.",
+  "activation": [
+   "Banded eversion with the ankle plantarflexed, 3 x 15-20, 2 s return.",
+   "Single-leg calf raise keeping pressure through the big-toe joint (no rolling out), 3 x 10-15.",
+   "Single-leg balance with arm or ball perturbations, 3 x 30-45 s.",
+   "Clinical test: resisted eversion with plantarflexion and palpation of the tendon behind the lateral malleolus and at the cuboid groove."
+  ],
+  "pathology": {
+   "injuries": [
+    "Fibularis longus tendinopathy or tear at the cuboid groove or fibular trochlea, often with a cavovarus foot.",
+    "Painful os peroneum syndrome: fracture or diastasis of the os peroneum, or attrition of the tendon around it.",
+    "Fibular tendon dislocation with superior fibular retinaculum tears.",
+    "Weakness from common or superficial fibular nerve injury at the fibular neck."
+   ],
+   "warningSigns": [
+    "Sudden lateral foot pain with weak eversion after a twisting injury: prompt orthopaedic review for tendon rupture or os peroneum fracture.",
+    "Visible tendon snapping over the lateral malleolus: prompt sports-medicine review.",
+    "Numbness over the dorsum of the foot with weak eversion: prompt neurological assessment."
+   ],
+   "prevention": [
+    "Eversion strength and balance training, 2-3 times a week, especially after ankle sprains.",
+    "Footwear or orthoses with lateral support for symptomatic high-arched feet.",
+    "Gradual increase in trail running and cutting sports volume."
+   ]
+  },
+  "related": [
+   "fibula",
+   "medial_cuneiform",
+   "metatarsal_1",
+   "cuboid",
+   "superficial_fibular_nerve",
+   "long_plantar_ligament"
+  ]
+ },
+ {
+  "id": "fibularis_brevis",
+  "name": "Fibularis Brevis",
+  "latin": "Musculus fibularis brevis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Lateral Lower Leg",
+  "parent": "lateral_leg_compartment",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "peroneus brevis",
+   "short fibular muscle",
+   "PB",
+   "peroneal brevis"
+  ],
+  "facts": {
+   "Origin": "Lower two-thirds of the lateral surface of the fibula and the intermuscular septa",
+   "Insertion": "Tuberosity on the lateral side of the base of the fifth metatarsal",
+   "Innervation": "Superficial fibular nerve (L5-S2)",
+   "Blood supply": "Fibular artery and branches of the anterior tibial artery",
+   "Action": "Eversion of the foot; weak plantarflexion; limits sudden inversion"
+  },
+  "function": "Lies deep to fibularis longus on the lower fibula; its tendon runs directly against the retromalleolar groove of the fibula, in front of the longus tendon, then above the fibular trochlea to the base of the fifth metatarsal. It is the most effective evertor of the foot and a key dynamic restraint against inversion sprains. Its position, pressed between the bony groove and the longus tendon, explains its typical longitudinal split tears.",
+  "activation": [
+   "Banded eversion with the ankle in neutral, 3 x 15-20.",
+   "Single-leg balance on an unstable surface, 3 x 30-60 s.",
+   "Lateral line hops, 3 x 15-20 s, once pain-free.",
+   "Clinical test: resisted eversion while palpating the tendon behind the lateral malleolus and down to the fifth metatarsal base."
+  ],
+  "pathology": {
+   "injuries": [
+    "Longitudinal split tear of the fibularis brevis tendon in the retromalleolar groove, associated with chronic ankle instability, a low-lying muscle belly or an accessory fibularis quartus.",
+    "Avulsion fracture of the base of the fifth metatarsal (pseudo-Jones fracture) during sudden inversion, distinct from the Jones fracture of the metaphyseal-diaphyseal junction.",
+    "Fibular tenosynovitis after ankle sprains or from rigid footwear.",
+    "Tendon subluxation after superior fibular retinaculum injury."
+   ],
+   "warningSigns": [
+    "Bony tenderness at the base of the fifth metatarsal after an ankle twist: same-day X-ray (Ottawa foot rules).",
+    "Persistent lateral ankle swelling and pain more than 6 weeks after a sprain: specialist review for a tendon tear.",
+    "Painful clicking behind the lateral malleolus: prompt sports-medicine review."
+   ],
+   "prevention": [
+    "Eversion and balance rehabilitation after every lateral ankle sprain, for at least 6-12 weeks.",
+    "Brace or tape for high-risk sports in the first year after injury.",
+    "Gradual load progression on uneven terrain."
+   ]
+  },
+  "related": [
+   "fibula",
+   "metatarsal_5",
+   "superficial_fibular_nerve",
+   "fibularis_longus",
+   "superior_fibular_retinaculum",
+   "fibular_artery"
+  ]
+ },
+ {
+  "id": "superficial_posterior_leg_compartment",
+  "name": "Superficial Posterior Compartment of the Leg",
+  "latin": "Compartimentum cruris posterius, pars superficialis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Lower Leg",
+  "parent": "leg_muscles",
+  "sided": true,
+  "aliases": [
+   "calf compartment",
+   "superficial calf muscles",
+   "superficial flexor compartment",
+   "superficial posterior compartment"
+  ],
+  "facts": {
+   "Muscles": "Gastrocnemius, soleus (together the triceps surae) and plantaris",
+   "Boundaries": "Crural fascia behind; deep transverse fascia of the leg in front",
+   "Innervation": "Tibial nerve (S1-S2)",
+   "Blood supply": "Sural arteries from the popliteal artery; posterior tibial and fibular arteries",
+   "Action": "Ankle plantarflexion; gastrocnemius and plantaris also flex the knee"
+  },
+  "function": "The calf proper, separated from the deep posterior compartment by the deep transverse fascia and containing gastrocnemius, soleus and the slender plantaris. All three end on the posterior calcaneal tuberosity, directly or through the calcaneal tendon, and all are supplied by the tibial nerve. The group provides most of the propulsive power for walking, running and jumping, and the venous sinuses within soleus and gastrocnemius form the calf muscle pump that drives blood back up the leg.",
+  "activation": [
+   "Straight-knee standing calf raise off a step, 3 x 12-20, emphasises gastrocnemius.",
+   "Seated or bent-knee calf raise, 3 x 12-20, emphasises soleus.",
+   "Pogo hops and skipping, 3 x 20-30 s, train the elastic stiffness of the calf and Achilles unit.",
+   "Clinical test: single-leg heel-raise test to fatigue; fewer than about 20-25 repetitions or a clear side-to-side difference suggests weakness."
+  ],
+  "pathology": {
+   "injuries": [
+    "Calf strain, most often of the medial head of gastrocnemius (tennis leg) or of soleus in older runners.",
+    "Achilles tendinopathy and rupture of the shared calcaneal tendon.",
+    "Deep vein thrombosis starting in the soleal and gastrocnemial venous sinuses.",
+    "Superficial posterior chronic exertional compartment syndrome, less common than the anterior form."
+   ],
+   "warningSigns": [
+    "One-sided calf swelling, warmth, redness and tenderness: same-day assessment for DVT; chest pain or breathlessness needs emergency services.",
+    "A sudden kick-like pain at the back of the heel with weak push-off: same-day assessment for Achilles rupture.",
+    "Cramping calf pain on walking that settles with rest: medical review for peripheral arterial disease."
+   ],
+   "prevention": [
+    "Calf strength programme 2-3 times a week with straight- and bent-knee raises, progressively loaded.",
+    "Calf stretches with the knee straight and bent, 3 x 30 s.",
+    "Increase running speed, hill work and jumping volume gradually.",
+    "Calf pumping and walking breaks every 1-2 hours on long journeys."
+   ]
+  },
+  "related": [
+   "triceps_surae",
+   "plantaris",
+   "tibial_nerve",
+   "popliteal_artery",
+   "calcaneus"
+  ]
+ },
+ {
+  "id": "triceps_surae",
+  "name": "Triceps Surae",
+  "latin": "Musculus triceps surae",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Calf",
+  "parent": "superficial_posterior_leg_compartment",
+  "sided": true,
+  "aliases": [
+   "calf muscles",
+   "calves",
+   "gastrocnemius-soleus complex",
+   "gastroc-soleus",
+   "triceps surae muscle"
+  ],
+  "facts": {
+   "Origin": "Gastrocnemius: medial and lateral femoral condyles; soleus: fibular head, upper fibula, soleal line and medial border of the tibia",
+   "Insertion": "Posterior calcaneal tuberosity via the calcaneal (Achilles) tendon",
+   "Innervation": "Tibial nerve (S1-S2)",
+   "Blood supply": "Sural arteries from the popliteal artery; posterior tibial and fibular arteries",
+   "Action": "Ankle plantarflexion; gastrocnemius also flexes the knee"
+  },
+  "function": "The three-headed calf muscle formed by the two heads of gastrocnemius and the soleus, which unite in the calcaneal tendon. Gastrocnemius crosses both knee and ankle and is rich in fast-twitch fibres for powerful push-off, whereas soleus crosses only the ankle, is mostly slow-twitch and maintains upright posture by restraining forward sway of the tibia over the foot. Together they produce most plantarflexion torque, absorb load on landing and store and return elastic energy through the Achilles tendon; the ankle jerk reflex (S1) tests this unit.",
+  "activation": [
+   "Standing straight-knee and seated bent-knee calf raises, 3 x 12-20 each, 2-3 times a week.",
+   "Single-leg calf raise off a step with a 3 s lowering, progressed with a backpack or dumbbell.",
+   "Hopping, skipping and bounding for elastic power once strength is adequate.",
+   "Clinical test: ankle jerk reflex (S1) and the Thompson calf-squeeze test for tendon continuity."
+  ],
+  "pathology": {
+   "injuries": [
+    "Medial gastrocnemius strain (tennis leg) during push-off on an extended knee.",
+    "Soleus strain with high-volume running, giving gradual deep calf tightness.",
+    "Achilles tendinopathy and complete rupture of the calcaneal tendon.",
+    "Calf contracture (equinus) limiting dorsiflexion, linked to plantar heel pain, forefoot overload and diabetic foot ulcers."
+   ],
+   "warningSigns": [
+    "A sudden snap at the back of the heel with inability to rise on tiptoe: same-day emergency assessment.",
+    "One-sided calf swelling and tenderness, especially after travel or surgery: same-day DVT assessment; breathlessness needs emergency services.",
+    "Tense, severely painful calf after injury: emergency care for compartment syndrome."
+   ],
+   "prevention": [
+    "Progressive calf loading: straight- and bent-knee raises, 3 x 15-25, 2-3 times a week.",
+    "Wall calf stretches knee straight and bent, 3 x 30 s each, daily if tight.",
+    "Plyometric progression (pogo hops, skipping) before return to running and jumping sports.",
+    "Avoid sudden jumps in training volume, speed or hill work."
+   ]
+  },
+  "related": [
+   "gastrocnemius",
+   "soleus",
+   "calcaneal_tendon",
+   "tibial_nerve",
+   "calcaneus",
+   "plantaris"
+  ]
+ },
+ {
+  "id": "plantaris",
+  "name": "Plantaris",
+  "latin": "Musculus plantaris",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Knee and Calf",
+  "parent": "superficial_posterior_leg_compartment",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "plantaris muscle",
+   "plantaris tendon",
+   "freshman's nerve",
+   "plantaris longus"
+  ],
+  "facts": {
+   "Origin": "Lower lateral supracondylar line of the femur above the lateral head of gastrocnemius, and the oblique popliteal ligament",
+   "Insertion": "Posterior calcaneus, medial to or blending with the calcaneal tendon",
+   "Innervation": "Tibial nerve (S1-S2)",
+   "Blood supply": "Sural branches of the popliteal artery",
+   "Action": "Weak knee flexion and ankle plantarflexion; proprioceptive role"
+  },
+  "function": "A small fusiform muscle belly behind the lateral femoral condyle with the longest tendon in the body, which runs between gastrocnemius and soleus to the medial side of the Achilles tendon. It is absent in roughly 5-20% of legs, depending on the population studied. Its contribution to force is minimal; its high density of muscle spindles suggests a proprioceptive role, and its tendon is a common graft for tendon and ligament reconstruction. Its long thin tendon is nicknamed the freshman's nerve because students mistake it for a nerve.",
+  "activation": [
+   "Straight-knee calf raises, 3 x 12-20, load plantaris with gastrocnemius.",
+   "Prone or seated leg curl with the ankle dorsiflexed, 3 x 10-12.",
+   "Clinical test: rarely tested alone; ultrasound or MRI identifies the tendon beside the Achilles in midportion tendinopathy."
+  ],
+  "pathology": {
+   "injuries": [
+    "Plantaris rupture: sudden calf pain during push-off, a mimic of medial gastrocnemius strain or partial Achilles tear.",
+    "Plantaris involvement in medial midportion Achilles tendinopathy, where its tendon adheres to and compresses the Achilles.",
+    "Plantaris strain with associated anterior cruciate ligament or posterolateral knee injuries."
+   ],
+   "warningSigns": [
+    "Sudden calf pain with swelling and bruising: same-day assessment to exclude Achilles rupture and deep vein thrombosis.",
+    "Inability to rise on tiptoe after calf injury: same-day assessment.",
+    "Medial Achilles pain persisting beyond 3 months despite loading: sports-medicine review."
+   ],
+   "prevention": [
+    "Progressive calf strengthening, 2-3 times a week.",
+    "Warm up with calf raises and skips before explosive sport.",
+    "Manage Achilles tendon load with heavy slow resistance programmes when symptoms start."
+   ]
+  },
+  "related": [
+   "femur",
+   "gastrocnemius",
+   "calcaneal_tendon",
+   "tibial_nerve",
+   "popliteal_artery",
+   "calcaneus"
+  ]
+ },
+ {
+  "id": "deep_posterior_leg_compartment",
+  "name": "Deep Posterior Compartment of the Leg",
+  "latin": "Compartimentum cruris posterius, pars profunda",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Deep Posterior Lower Leg",
+  "parent": "leg_muscles",
+  "sided": true,
+  "aliases": [
+   "deep calf muscles",
+   "deep flexor compartment",
+   "deep posterior compartment",
+   "long toe flexors"
+  ],
+  "facts": {
+   "Muscles": "Popliteus, flexor digitorum longus, flexor hallucis longus, tibialis posterior",
+   "Boundaries": "Posterior tibia, interosseous membrane and fibula in front; deep transverse fascia behind",
+   "Innervation": "Tibial nerve (L4-S3)",
+   "Blood supply": "Posterior tibial and fibular arteries",
+   "Action": "Plantarflexion and inversion of the foot, toe flexion, medial arch support; popliteus unlocks the knee"
+  },
+  "function": "Lies between the interosseous membrane and the deep transverse fascia and carries the tibial nerve and posterior tibial and fibular vessels. Three of its muscles send long tendons behind the medial malleolus through the tarsal tunnel, in order from front to back: tibialis posterior, flexor digitorum longus, the posterior tibial artery and veins, the tibial nerve and flexor hallucis longus (Tom, Dick And Very Nervous Harry); popliteus acts only at the knee. Together they invert and plantarflex the foot, flex the toes for grip and push-off, and are the main dynamic supports of the medial longitudinal arch.",
+  "activation": [
+   "Banded inversion with the ankle slightly plantarflexed, 3 x 15-20.",
+   "Single-leg calf raise ensuring the heel swings inward at the top, 3 x 10-15.",
+   "Toe curls against a resistance band or towel scrunches, 2-3 x 1 min.",
+   "Clinical test: single-leg heel raise; normal heel inversion at the top indicates a functioning tibialis posterior."
+  ],
+  "pathology": {
+   "injuries": [
+    "Tibialis posterior tendon dysfunction leading to progressive collapsing (flat) foot deformity in middle-aged adults.",
+    "Medial tibial stress syndrome and tibial stress fractures along the posteromedial border.",
+    "Flexor hallucis longus tenosynovitis behind the talus in ballet dancers (dancer's tendinitis).",
+    "Deep posterior compartment syndrome after tibial fracture, easily missed because the compartment is buried."
+   ],
+   "warningSigns": [
+    "Pain on passive toe extension, a tense calf and numbness of the sole after a leg fracture: emergency care for compartment syndrome.",
+    "Progressive flattening of one arch with medial ankle pain and swelling: prompt foot and ankle review.",
+    "Burning or numbness in the sole with medial ankle pain: assessment for tarsal tunnel syndrome."
+   ],
+   "prevention": [
+    "Tibialis posterior loading with banded inversion and calf raises, 3 x 15, 3 times a week.",
+    "Toe flexor and intrinsic foot strengthening (short-foot exercise, toe curls).",
+    "Gradual running progression with adequate energy intake and bone health to reduce stress injuries.",
+    "Supportive footwear or arch orthoses for early tibialis posterior tendon symptoms."
+   ]
+  },
+  "related": [
+   "tibialis_posterior",
+   "flexor_digitorum_longus",
+   "flexor_hallucis_longus",
+   "popliteus",
+   "tibial_nerve",
+   "posterior_tibial_artery"
+  ]
+ },
+ {
+  "id": "popliteus",
+  "name": "Popliteus",
+  "latin": "Musculus popliteus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Knee",
+  "parent": "deep_posterior_leg_compartment",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "popliteus muscle",
+   "knee unlocker",
+   "popliteus tendon",
+   "key of the knee"
+  ],
+  "facts": {
+   "Origin": "Popliteal groove on the lateral surface of the lateral femoral condyle (intracapsular), with fibres from the lateral meniscus and the fibular head via the popliteofibular ligament",
+   "Insertion": "Posterior surface of the tibia above the soleal line",
+   "Innervation": "Tibial nerve (L4-S1)",
+   "Blood supply": "Inferior medial and lateral genicular arteries from the popliteal artery",
+   "Action": "Unlocks the extended knee by laterally rotating the femur on the fixed tibia (medially rotating the tibia when the foot is free); retracts the lateral meniscus"
+  },
+  "function": "A flat triangular muscle forming the floor of the lower popliteal fossa; its tendon arises inside the knee capsule, passes between the lateral meniscus and the fibular collateral ligament, and is enclosed by a recess of synovium. At the start of flexion from full extension it rotates femur and tibia out of the screw-home locked position, and it draws the posterior horn of the lateral meniscus backward so it is not trapped. With the popliteofibular ligament it is a key part of the posterolateral corner, resisting external rotation and posterior tibial translation.",
+  "activation": [
+   "Seated tibial internal rotation against a band looped round the forefoot with the knee bent 90 degrees, 3 x 15.",
+   "Slow eccentric downhill walking or step-downs with control of knee rotation, 3 x 10.",
+   "Single-leg squats to 30-45 degrees with the knee tracking over the second toe, 3 x 8-10.",
+   "Clinical test: resisted tibial internal rotation and palpation of the tendon just in front of the fibular collateral ligament with the leg in the figure-4 position."
+  ],
+  "pathology": {
+   "injuries": [
+    "Popliteus tendinopathy: posterolateral knee pain with downhill running or hiking.",
+    "Popliteus tendon avulsion or tear in posterolateral corner injuries, usually with cruciate ligament tears.",
+    "Popliteus muscle strain from hyperextension or twisting injuries.",
+    "Entrapment of the popliteal vessels by an anomalous popliteus or gastrocnemius slip (popliteal artery entrapment syndrome), causing claudication in young athletes."
+   ],
+   "warningSigns": [
+    "Knee giving way with posterolateral pain after a twisting or hyperextension injury: prompt orthopaedic review for posterolateral corner injury.",
+    "Calf pain, cold foot or numbness during exercise in a young athlete: vascular assessment for popliteal artery entrapment.",
+    "Sudden calf swelling behind the knee: same-day assessment to distinguish a ruptured Baker's cyst from deep vein thrombosis."
+   ],
+   "prevention": [
+    "Reduce downhill running volume when posterolateral knee pain starts, then reintroduce gradually.",
+    "Strengthen hip abductors and external rotators to limit knee valgus and rotation, 2-3 times a week.",
+    "Complete neuromuscular and rotational control training after knee ligament injury."
+   ]
+  },
+  "related": [
+   "femur",
+   "tibia",
+   "lateral_meniscus",
+   "lateral_collateral_ligament",
+   "tibial_nerve",
+   "popliteal_artery"
+  ]
+ },
+ {
+  "id": "tibialis_posterior",
+  "name": "Tibialis Posterior",
+  "latin": "Musculus tibialis posterior",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Deep Posterior Lower Leg",
+  "parent": "deep_posterior_leg_compartment",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "posterior tibial muscle",
+   "tib post",
+   "PTT",
+   "posterior tibial tendon",
+   "tibialis posticus"
+  ],
+  "facts": {
+   "Origin": "Posterior surface of the interosseous membrane and adjacent posterior surfaces of the tibia (below the soleal line) and fibula",
+   "Insertion": "Tuberosity of the navicular and plantar medial cuneiform, with slips to the sustentaculum tali, other cuneiforms, cuboid and bases of metatarsals 2-4",
+   "Innervation": "Tibial nerve (L4-L5)",
+   "Blood supply": "Posterior tibial and fibular arteries",
+   "Action": "Inversion and plantarflexion of the foot; main dynamic support of the medial longitudinal arch; controls pronation in stance"
+  },
+  "function": "The deepest muscle of the calf, lying on the interosseous membrane; its tendon crosses beneath flexor digitorum longus above the ankle, runs in a groove behind the medial malleolus and fans out under the midfoot to almost every tarsal bone except the talus. It inverts the foot, locks the transverse tarsal joint so the foot becomes a rigid lever for push-off, and eccentrically controls pronation after heel strike. A hypovascular zone of the tendon behind and below the medial malleolus is where degeneration usually begins.",
+  "activation": [
+   "Banded inversion: seated, cross the leg, band anchored laterally, turn the sole inward with the ankle slightly pointed, 3 x 15-20.",
+   "Single-leg calf raise holding a small ball between the heels or emphasising heel inversion at the top, 3 x 10-15.",
+   "Isometric inversion holds against a wall or band, 5 x 30-45 s, for irritable tendons.",
+   "Clinical test: single-leg heel raise (inability or lack of heel inversion is abnormal) and the too-many-toes sign viewed from behind."
+  ],
+  "pathology": {
+   "injuries": [
+    "Tibialis posterior tendon dysfunction: degenerative tendinopathy and elongation, commonest in women over 40 with obesity, hypertension or diabetes, leading to progressive collapsing foot deformity.",
+    "Acute tendon rupture or laceration, or tendon subluxation from the retromalleolar groove.",
+    "Symptomatic accessory navicular, where part of the tendon inserts into an accessory ossicle.",
+    "Medial tibial stress syndrome, with traction from its fibres and the deep crural fascia on the posteromedial tibia."
+   ],
+   "warningSigns": [
+    "One arch flattening over weeks to months with medial ankle swelling: prompt foot and ankle review, as early treatment works better.",
+    "New inability to rise onto tiptoe on one leg: prompt assessment.",
+    "A red, hot, swollen midfoot in someone with diabetes or neuropathy: urgent same-day review for infection or Charcot foot."
+   ],
+   "prevention": [
+    "Eccentric and concentric inversion loading, 3 x 15, 3 times a week, for 10-12 weeks in early tendinopathy.",
+    "Arch-supporting footwear or medial-posted orthoses and a walking boot for flare-ups.",
+    "Weight management and calf stretching to reduce midfoot load.",
+    "Hip and foot strengthening for runners with excessive pronation."
+   ]
+  },
+  "related": [
+   "tibia",
+   "fibula",
+   "navicular",
+   "plantar_calcaneonavicular_ligament",
+   "tibial_nerve",
+   "flexor_retinaculum_of_ankle"
+  ]
+ },
+ {
+  "id": "flexor_digitorum_longus",
+  "name": "Flexor Digitorum Longus",
+  "latin": "Musculus flexor digitorum longus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Deep Posterior Lower Leg",
+  "parent": "deep_posterior_leg_compartment",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "FDL",
+   "long toe flexor",
+   "flexor digitorum longus pedis",
+   "long flexor of the toes"
+  ],
+  "facts": {
+   "Origin": "Posterior surface of the tibia below the soleal line, medial to tibialis posterior, and fascia over tibialis posterior",
+   "Insertion": "Plantar bases of the distal phalanges of toes 2-5",
+   "Innervation": "Tibial nerve (L5-S2)",
+   "Blood supply": "Posterior tibial artery",
+   "Action": "Flexion of the lateral four toes; plantarflexion and inversion of the foot; supports the longitudinal arches"
+  },
+  "function": "Arises from the back of the tibia and crosses superficial to tibialis posterior just above the ankle (crural chiasm), so its tendon lies second in the tarsal tunnel. In the sole it crosses superficial to flexor hallucis longus at the master knot of Henry, receives quadratus plantae, gives origin to the four lumbricals and splits into tendons that perforate those of flexor digitorum brevis. It flexes all joints of the lesser toes, gripping the ground during push-off and balance, and helps support the arch.",
+  "activation": [
+   "Towel scrunches or toe curls against a band, 2-3 x 1 min or 3 x 15.",
+   "Calf raises finishing through the toes, 3 x 12-15.",
+   "Barefoot single-leg balance, 3 x 30-60 s.",
+   "Clinical test: resisted flexion of the distal interphalangeal joints of the lesser toes."
+  ],
+  "pathology": {
+   "injuries": [
+    "Flexor digitorum longus tendinopathy or tenosynovitis behind the medial malleolus, often accompanying tibialis posterior dysfunction.",
+    "Tarsal tunnel syndrome, where swelling of its sheath can compress the tibial nerve.",
+    "Claw and hammer toes from imbalance between long flexors and weakened intrinsic muscles.",
+    "Medial tibial stress syndrome at its tibial origin."
+   ],
+   "warningSigns": [
+    "Burning, tingling or numbness in the sole with medial ankle pain: medical assessment for tarsal tunnel syndrome.",
+    "Rapidly developing toe deformity with numbness in both feet: medical review for neuropathy.",
+    "Tense, painful calf with pain on passive toe extension after injury: emergency care."
+   ],
+   "prevention": [
+    "Toe flexor and intrinsic foot strengthening 3 times a week.",
+    "Footwear with adequate toe-box depth to avoid fixed toe deformities.",
+    "Gradual running load progression to protect the posteromedial tibia."
+   ]
+  },
+  "related": [
+   "tibia",
+   "quadratus_plantae",
+   "lumbricals_foot",
+   "flexor_hallucis_longus",
+   "tibial_nerve",
+   "posterior_tibial_artery"
+  ]
+ },
+ {
+  "id": "flexor_hallucis_longus",
+  "name": "Flexor Hallucis Longus",
+  "latin": "Musculus flexor hallucis longus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Deep Posterior Lower Leg",
+  "parent": "deep_posterior_leg_compartment",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "FHL",
+   "big toe flexor",
+   "long flexor of the great toe",
+   "dancer's tendon"
+  ],
+  "facts": {
+   "Origin": "Lower two-thirds of the posterior surface of the fibula, interosseous membrane and posterior intermuscular septum",
+   "Insertion": "Plantar base of the distal phalanx of the great toe",
+   "Innervation": "Tibial nerve (L5-S2)",
+   "Blood supply": "Fibular and posterior tibial arteries",
+   "Action": "Flexion of the great toe; plantarflexion of the ankle; supports the medial longitudinal arch and powers toe-off"
+  },
+  "function": "The bulkiest deep calf muscle, arising from the fibula with fibres reaching almost to the ankle. Its tendon grooves the posterior process of the talus between the medial and lateral tubercles, passes under the sustentaculum tali, crosses deep to flexor digitorum longus at the master knot of Henry and runs between the two hallux sesamoids. It provides the final push from the big toe at toe-off, acts like a bowstring under the medial arch and is essential for rising onto the toes in dance and sprinting.",
+  "activation": [
+   "Big-toe press: push only the big toe into the floor while lifting the lesser toes, 3 x 10 with a 5 s hold.",
+   "Resisted big-toe flexion with a band or towel, 3 x 15.",
+   "Calf raises driving through the big toe, 3 x 12-15.",
+   "Clinical test: resisted flexion of the hallux interphalangeal joint; pain behind the medial ankle with passive hallux extension in ankle dorsiflexion suggests tenosynovitis."
+  ],
+  "pathology": {
+   "injuries": [
+    "Dancer's tendinitis: FHL tenosynovitis or stenosis in the fibro-osseous tunnel behind the talus from repeated en pointe and demi-pointe positions.",
+    "Posterior ankle impingement with an os trigonum or a prominent posterior talar process, often with FHL irritation.",
+    "Hallux saltans: triggering of the big toe from a nodule in the FHL tendon.",
+    "Tendon laceration in the sole or rupture, causing loss of active big-toe flexion."
+   ],
+   "warningSigns": [
+    "Inability to bend the tip of the big toe after a cut or injury: same-day assessment.",
+    "Posterior ankle pain with locking of the big toe that persists despite rest: sports-medicine review.",
+    "Severe calf pain with tense swelling after a fracture: emergency care for compartment syndrome."
+   ],
+   "prevention": [
+    "Graduated pointe-work progression and technique coaching for dancers, avoiding sickling and forcing the turnout.",
+    "Big-toe flexor strengthening, 3 x 15, 3 times a week.",
+    "Calf and posterior ankle mobility work, avoiding repeated forced end-range plantarflexion when symptomatic."
+   ]
+  },
+  "related": [
+   "fibula",
+   "talus",
+   "foot_distal_phalanx_1",
+   "hallux_sesamoids",
+   "tibial_nerve",
+   "fibular_artery"
+  ]
+ }
+]

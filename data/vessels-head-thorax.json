@@ -1,0 +1,54 @@
+[
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "latin": "Aorta",
+  "layer": 4,
+  "system": "Cardiovascular System",
+  "region": "Thorax and Abdomen",
+  "aliases": [
+   "aorta",
+   "aortic arch",
+   "aaa",
+   "aortic aneurysm",
+   "aortic dissection",
+   "main artery"
+  ],
+  "function": "The aorta is the largest artery, carrying oxygenated blood from the left ventricle through the ascending aorta, arch, descending thoracic and abdominal segments before bifurcating into the common iliac arteries at L4. Its elastic wall stretches in systole and recoils in diastole (the Windkessel effect), smoothing pulsatile flow and maintaining diastolic pressure for coronary perfusion. Baroreceptors in the arch signal via the vagus nerve to regulate blood pressure, while its branches supply the head, upper limbs, viscera and lower limbs.",
+  "activation": [
+   "Aerobic exercise raises cardiac output and aortic flow, and regular training is associated with reduced arterial stiffness and better endothelial function.",
+   "Breath-holding and straining (Valsalva) during maximal lifts sharply raise blood pressure and aortic wall stress; exhaling through the effort limits this.",
+   "Postural and blood pressure changes stimulate aortic arch baroreceptors, triggering reflex adjustments in heart rate and vascular tone.",
+   "Clinically, blood pressure in both arms, abdominal palpation and ultrasound or CT angiography assess the aorta."
+  ],
+  "pathology": {
+   "injuries": [
+    "Abdominal aortic aneurysm from degenerative wall weakening, strongly linked to smoking, older age, male sex, family history and hypertension.",
+    "Aortic dissection: an intimal tear lets blood split the wall layers, associated with hypertension, Marfan syndrome, bicuspid aortic valve and extreme straining.",
+    "Atherosclerosis causing aortoiliac occlusive disease, leg claudication and distal embolism.",
+    "Traumatic aortic injury at the isthmus from rapid deceleration in road collisions or falls from height."
+   ],
+   "warningSigns": [
+    "Sudden severe tearing chest or back pain, especially with collapse or a pulse or blood pressure difference between arms: call emergency services.",
+    "Sudden severe abdominal or back pain with fainting in someone with a known or suspected aneurysm is an emergency.",
+    "A suddenly cold, pale, painful or numb leg, or leg weakness with back pain, is an emergency (possible embolism or dissection).",
+    "A pulsating abdominal mass or new unexplained back pain in an older smoker warrants prompt medical review."
+   ],
+   "prevention": [
+    "Stop smoking and keep blood pressure within guideline targets, the key modifiable risks for aneurysm and dissection.",
+    "One-time ultrasound screening for abdominal aortic aneurysm is offered to men around age 65 in many programmes, particularly smokers.",
+    "At least 150 minutes of moderate aerobic exercise per week to support vascular health.",
+    "Marfan features or a family history of dissection warrant specialist aortic imaging; with known dilation, avoid maximal isometric and Valsalva lifting, using moderate loads with continuous breathing."
+   ]
+  },
+  "related": [
+   "heart",
+   "kidneys",
+   "diaphragm",
+   "esophagus",
+   "vagus_nerve",
+   "vertebral_column"
+  ],
+  "sided": false
+ }
+]

@@ -1,0 +1,1806 @@
+[
+ {
+  "id": "back_muscles",
+  "name": "Muscles of the Back",
+  "latin": "Musculi dorsi",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Back and Posterior Neck",
+  "sided": true,
+  "aliases": [
+   "back muscles",
+   "dorsal muscles",
+   "posterior chain",
+   "paraspinal and scapular muscles",
+   "upper back muscles",
+   "lower back muscles"
+  ],
+  "facts": {
+   "Origin": "Occiput, ligamentum nuchae, spinous and transverse processes C1-S5, ribs, iliac crest and sacrum",
+   "Insertion": "Clavicle, scapula, humerus, ribs, vertebrae, occipital bone and mastoid process",
+   "Innervation": "Extrinsic layers: accessory nerve, dorsal scapular, thoracodorsal and intercostal nerves; intrinsic layer: dorsal rami of spinal nerves",
+   "Blood supply": "Occipital, transverse cervical, dorsal scapular, vertebral, deep cervical, posterior intercostal, subcostal, lumbar and lateral sacral arteries",
+   "Action": "Move and stabilise the scapula and humerus, assist respiration, and extend, side-bend, rotate and stabilise the spine and head"
+  },
+  "function": "The back muscles are arranged in three layers. The superficial layer (trapezius, latissimus dorsi, rhomboids, levator scapulae) connects the upper limb to the trunk; the intermediate layer (serratus posterior superior and inferior) attaches to the ribs; and the deep or intrinsic layer, from splenius down to the tiny segmental muscles, is supplied by dorsal rami and acts directly on the spine and head. Together with the thoracolumbar fascia and the abdominal wall they hold the trunk upright against gravity, transfer load between the upper limb, spine and pelvis, and fine-tune motion at each vertebral segment.",
+  "activation": [
+   "Hip-hinge deadlift (Romanian or trap-bar): brace, push the hips back and keep the bar close with a neutral spine; 3-5 sets of 5-8, 1-2x/week.",
+   "Chest-supported or bent-over row: set the shoulder blades back and down before the elbows bend; 3x8-12.",
+   "Bird-dog: on hands and knees reach the opposite arm and leg without tilting the pelvis, hold 8-10 s; 3x6-8 per side.",
+   "45-degree back extension: hinge at the hips and stop at a straight body line rather than arching; 2-3x10-15."
+  ],
+  "pathology": {
+   "injuries": [
+    "Non-specific low back pain: the leading cause of years lived with disability worldwide; usually no single pathoanatomical source, with muscle, fascia, facet joints and disc all candidates.",
+    "Muscle strain: sudden eccentric load or an awkward lift, especially combined flexion and rotation.",
+    "Myofascial pain and trigger points: sustained postures, deconditioning and psychosocial stress.",
+    "Paraspinal atrophy and fatty infiltration with chronic pain, ageing and inactivity."
+   ],
+   "warningSigns": [
+    "Back pain with new bladder or bowel dysfunction, saddle numbness or weakness in both legs suggests cauda equina syndrome: go to the emergency department immediately.",
+    "Back pain with fever, unexplained weight loss, a history of cancer, IV drug use, immunosuppression or constant night pain: seek urgent medical assessment.",
+    "Back pain after significant trauma, or after a minor fall in someone with osteoporosis: seek same-day assessment to exclude fracture."
+   ],
+   "prevention": [
+    "Exercise, alone or combined with education, is the best-supported way to prevent episodes of low back pain; aim for at least 150 minutes of activity per week.",
+    "Trunk endurance training (curl-up, side plank, bird-dog) 2-3x/week, building hold times gradually.",
+    "Lift with the load close to the body and avoid combined flexion and twisting under load, especially when fatigued.",
+    "Break up prolonged sitting every 30-45 minutes with a short walk or posture change."
+   ]
+  },
+  "related": [
+   "vertebral_column",
+   "thoracolumbar_fascia",
+   "erector_spinae",
+   "rib_cage",
+   "scapula",
+   "spinal_nerves"
+  ]
+ },
+ {
+  "id": "superficial_back_muscles",
+  "name": "Superficial Back Muscles",
+  "latin": "Musculi dorsi superficiales",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper and Mid Back",
+  "parent": "back_muscles",
+  "sided": true,
+  "aliases": [
+   "extrinsic back muscles",
+   "appendicular back muscles",
+   "scapular back muscles",
+   "spinoscapular and spinohumeral muscles"
+  ],
+  "facts": {
+   "Origin": "Occiput, ligamentum nuchae, spinous processes C7-T12, transverse processes C1-C4, thoracolumbar fascia, iliac crest and lower ribs",
+   "Insertion": "Lateral clavicle, scapular spine, acromion and medial border, and the intertubercular groove of the humerus",
+   "Innervation": "Spinal accessory nerve (CN XI), dorsal scapular nerve (C4-C5), thoracodorsal nerve (C6-C8), C3-C4 cervical plexus",
+   "Blood supply": "Transverse cervical, dorsal scapular, occipital, thoracodorsal and posterior intercostal arteries",
+   "Action": "Elevate, retract, rotate and depress the scapula; extend, adduct and medially rotate the humerus"
+  },
+  "function": "These muscles lie on the back but are not true back muscles developmentally: they migrated from the limb and neck regions, which is why they are supplied by the accessory nerve and branches of the brachial and cervical plexuses rather than by dorsal rami. Trapezius and latissimus dorsi form the outer sheet, with rhomboid major, rhomboid minor and levator scapulae beneath trapezius. They anchor the scapula and humerus to the axial skeleton and steer the scapula through elevation, retraction and rotation so the glenoid stays under the moving arm.",
+  "activation": [
+   "Prone Y-T-W raises: lie face down, thumbs up, set the shoulder blades down and back before lifting the arms; 2-3x10-12 of each letter.",
+   "Seated cable row with a 1-2 s squeeze of the shoulder blades at the end of each pull; 3x10-12.",
+   "Lat pulldown or pull-up that starts with a small shoulder-blade depression before the elbows bend; 3x6-10.",
+   "Desk scapular setting: gently draw the shoulder blades back and down for 5 s, 10 reps, several times a day."
+  ],
+  "pathology": {
+   "injuries": [
+    "Scapular dyskinesis: altered scapular position or motion from weakness, fatigue or nerve injury, associated with subacromial shoulder pain.",
+    "Nerve palsies: spinal accessory (trapezius), dorsal scapular (rhomboids, levator scapulae) or thoracodorsal (latissimus dorsi) injury causing characteristic winging or weakness.",
+    "Neck-shoulder myalgia from sustained low-level static loading at desks or workbenches.",
+    "Strains from heavy pulling, throwing and climbing."
+   ],
+   "warningSigns": [
+    "New scapular winging, shoulder drop or inability to raise the arm overhead: see a doctor for nerve assessment.",
+    "Shoulder-blade or upper back pain with chest pressure, breathlessness or sweating may be cardiac: call emergency services.",
+    "Neck or interscapular pain with arm weakness, numbness or tingling: seek medical review for cervical radiculopathy."
+   ],
+   "prevention": [
+    "Balance pushing with pulling in training, with at least as many rowing sets as pressing sets.",
+    "Scapular stabiliser programme (rows, Y-T-W raises, serratus punches) 2-3x/week, 2-3 sets of 10-15.",
+    "Ergonomic set-up with the screen at eye level and the forearms supported."
+   ]
+  },
+  "related": [
+   "trapezius",
+   "latissimus_dorsi",
+   "rhomboids",
+   "levator_scapulae",
+   "scapula",
+   "accessory_nerve"
+  ]
+ },
+ {
+  "id": "trapezius",
+  "name": "Trapezius",
+  "latin": "Musculus trapezius",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper Back and Neck",
+  "parent": "superficial_back_muscles",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "traps",
+   "trap",
+   "upper traps",
+   "shrug muscle",
+   "trapezius muscle"
+  ],
+  "facts": {
+   "Origin": "External occipital protuberance, medial third of superior nuchal line, ligamentum nuchae, spinous processes and supraspinous ligaments C7-T12",
+   "Insertion": "Posterior border of lateral third of clavicle, medial acromion and upper crest of scapular spine",
+   "Innervation": "Spinal accessory nerve (CN XI) motor; C3-C4 ventral rami (proprioception)",
+   "Blood supply": "Superficial branch of transverse cervical artery, occipital artery, dorsal scapular artery and dorsal branches of posterior intercostal arteries",
+   "Action": "Upper fibres elevate and upwardly rotate the scapula; middle fibres retract it; lower fibres depress and upwardly rotate it; bilateral upper fibres extend the head"
+  },
+  "function": "Large triangular muscle arising from the external occipital protuberance, superior nuchal line, ligamentum nuchae and spinous processes of C7-T12, inserting on the lateral third of the clavicle, acromion and scapular spine. Motor supply is the spinal accessory nerve (CN XI), with proprioceptive fibres from C3-C4. Upper fibres elevate and upwardly rotate the scapula, middle fibres retract it, and lower fibres depress and upwardly rotate it, working with serratus anterior to allow full overhead reach.",
+  "activation": [
+   "Barbell or dumbbell shrugs: lift the shoulders straight up toward the ears, pause 1-2 s, avoid rolling the shoulders.",
+   "Prone or incline Y raise for lower fibres: thumbs up, arms at about 135 degrees, draw shoulder blades down and back.",
+   "Face pulls and prone T raises for middle fibres: squeeze the shoulder blades together without shrugging.",
+   "Overhead press and farmer's carries: allow full scapular upward rotation at lockout and stand tall under load."
+  ],
+  "pathology": {
+   "injuries": [
+    "Upper trapezius myalgia (neck-shoulder myofascial pain): linked to sustained low-level static loading in desk or assembly work, low task variation and psychosocial stress.",
+    "Spinal accessory nerve palsy: injury during posterior triangle neck surgery or lymph node biopsy, causing shoulder droop and lateral scapular winging.",
+    "Acute strain or whiplash-associated injury from sudden neck acceleration-deceleration in collisions.",
+    "Scapular dyskinesis associated with middle and lower trapezius weakness, often accompanying subacromial shoulder pain."
+   ],
+   "warningSigns": [
+    "Neck pain with arm numbness, tingling or weakness suggests cervical nerve root compression: seek medical assessment.",
+    "Shoulder drooping, scapular winging or inability to shrug or raise the arm overhead after neck surgery or trauma.",
+    "Neck pain after significant trauma with midline bony tenderness, or with fever, severe headache and neck stiffness: seek emergency care.",
+    "Upper back or left shoulder pain with chest tightness or breathlessness may be cardiac: call emergency services."
+   ],
+   "prevention": [
+    "Workstation set-up with the screen at eye level and forearms supported, plus regular posture changes or micro-breaks every 30-45 minutes.",
+    "Neck-shoulder strengthening (shrugs, prone Y, T and W raises) 3x12-15, 3x/week; specific strength training reduces neck-shoulder pain in office workers.",
+    "Upper trapezius stretch, ear toward opposite shoulder with gentle hand assist: 3x30 s per side, daily.",
+    "Carry loads in two-strap backpacks and avoid prolonged one-shoulder carrying."
+   ]
+  },
+  "related": [
+   "skull",
+   "vertebral_column",
+   "clavicle",
+   "scapula",
+   "deltoid",
+   "sternocleidomastoid"
+  ]
+ },
+ {
+  "id": "latissimus_dorsi",
+  "name": "Latissimus Dorsi",
+  "latin": "Musculus latissimus dorsi",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Mid and Lower Back",
+  "parent": "superficial_back_muscles",
+  "sided": true,
+  "depth": 1,
+  "aliases": [
+   "lats",
+   "lat",
+   "wings",
+   "latissimus",
+   "back muscle"
+  ],
+  "facts": {
+   "Origin": "Spinous processes T7-T12, thoracolumbar fascia, posterior third of iliac crest, ribs 9/10-12 and often the inferior angle of the scapula",
+   "Insertion": "Floor of the intertubercular sulcus of the humerus",
+   "Innervation": "Thoracodorsal nerve (C6-C8)",
+   "Blood supply": "Thoracodorsal artery (from subscapular artery); dorsal perforators of posterior intercostal and lumbar arteries",
+   "Action": "Extends, adducts and medially rotates the humerus; depresses the shoulder girdle; raises the trunk toward the fixed arm"
+  },
+  "function": "Broad, flat muscle arising from the spinous processes of T7-T12, the thoracolumbar fascia, posterior iliac crest, lower three or four ribs and often the inferior scapular angle, spiralling to insert in the floor of the intertubercular groove of the humerus. Supplied by the thoracodorsal nerve (C6-C8). It extends, adducts and medially rotates the humerus, depresses the shoulder girdle, pulls the trunk upward in climbing, and contributes to lumbopelvic stability through the thoracolumbar fascia.",
+  "activation": [
+   "Pull-ups and lat pulldowns: start by drawing the shoulder blades down, drive elbows toward the hips, chest up to the bar.",
+   "Barbell, dumbbell or cable rows: hinge with a neutral spine and pull the elbow toward the back pocket.",
+   "Straight-arm cable pulldown: arms nearly straight, sweep the bar to the thighs to isolate the lats from the biceps.",
+   "Dumbbell pullover: control the overhead stretch while keeping the ribs down."
+  ],
+  "pathology": {
+   "injuries": [
+    "Latissimus dorsi strain or tendon avulsion: forceful eccentric loading in baseball pitching, water skiing, gymnastics or climbing.",
+    "Thoracodorsal nerve injury during axillary surgery, weakening arm extension and adduction.",
+    "Lat tightness limiting overhead shoulder flexion, causing compensatory lumbar hyperextension during overhead lifts.",
+    "Myofascial pain in the posterior axilla from repetitive pulling, rowing or swimming."
+   ],
+   "warningSigns": [
+    "Sudden sharp posterior armpit pain during throwing with bruising and loss of the posterior axillary fold: seek early sports-medicine review.",
+    "Persistent weakness pulling the arm down or back after injury or surgery.",
+    "Flank or back pain with fever, urinary symptoms or pain unchanged by movement may be renal: seek medical care.",
+    "Pain under the shoulder blade with chest pain, breathlessness or sweating may be cardiac or pulmonary: call emergency services."
+   ],
+   "prevention": [
+    "Kneeling bench or doorway lat stretch with arms overhead: 3x30 s, daily.",
+    "Progress throwing volume through a structured interval throwing programme alongside posterior-chain strengthening.",
+    "Eccentric pull-up negatives or slow pulldowns: 3x5-8 with 3-5 s lowering, 2x/week.",
+    "Warm up with scapular pull-ups and light straight-arm pulldowns, 2x10 each, before heavy pulling."
+   ]
+  },
+  "related": [
+   "vertebral_column",
+   "pelvis",
+   "humerus",
+   "brachial_plexus",
+   "pectoralis_major",
+   "triceps_brachii"
+  ]
+ },
+ {
+  "id": "rhomboids",
+  "name": "Rhomboid Muscles",
+  "latin": "Musculi rhomboidei",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper Back (Interscapular)",
+  "parent": "superficial_back_muscles",
+  "sided": true,
+  "aliases": [
+   "rhomboids",
+   "rhomboid",
+   "rhomboid muscles",
+   "rhombs"
+  ],
+  "facts": {
+   "Origin": "Lower ligamentum nuchae and spinous processes C7-T5 with their supraspinous ligaments",
+   "Insertion": "Medial border of the scapula from the root of the spine to the inferior angle",
+   "Innervation": "Dorsal scapular nerve (C4-C5)",
+   "Blood supply": "Dorsal scapular artery and dorsal perforating branches of the upper posterior intercostal arteries",
+   "Action": "Retract, elevate and downwardly rotate the scapula; hold its medial border against the chest wall"
+  },
+  "function": "Rhomboid minor and rhomboid major are two flat quadrilateral sheets lying deep to trapezius, running inferolaterally from the upper thoracic spinous processes to the medial (vertebral) border of the scapula; they are often partly fused. Supplied by the dorsal scapular nerve, they retract and downwardly rotate the scapula, balance serratus anterior to keep the medial border flat on the ribcage, and act eccentrically to control protraction in throwing, punching and pushing.",
+  "activation": [
+   "Chest-supported or seated row: start by pulling the shoulder blades together and slightly down, pause 2 s; 3x10-12.",
+   "Prone T raise with the arms at 90 degrees and thumbs up; 3x12-15.",
+   "Band pull-apart: straight arms at shoulder height, pull the band to the chest without shrugging; 3x15.",
+   "Clinical test: hand on the hip, press the elbow backward against resistance while the examiner palpates along the medial scapular border."
+  ],
+  "pathology": {
+   "injuries": [
+    "Rhomboid strain: forceful retraction or eccentric overload in rowing, throwing, serving or sudden overhead reaching.",
+    "Dorsal scapular nerve entrapment, often where the nerve pierces scalenus medius, causing interscapular aching and mild medial winging.",
+    "Interscapular myofascial pain from prolonged forward-head, rounded-shoulder sitting.",
+    "Rib stress fracture or costovertebral joint irritation in rowers, which can mimic rhomboid pain."
+   ],
+   "warningSigns": [
+    "Sudden tearing pain between the shoulder blades with chest pain or collapse (possible aortic dissection) or with breathlessness: call emergency services.",
+    "Interscapular pain with arm weakness, numbness or tingling: seek medical assessment for cervical nerve root compression.",
+    "Persistent interscapular pain with night pain, fever or weight loss: see a doctor."
+   ],
+   "prevention": [
+    "Increase rowing and pulling volume by no more than about 10% per week.",
+    "Thoracic extension mobility over a foam roller for 1-2 minutes daily.",
+    "Scapular retraction endurance work, 3x15-20, 3x/week."
+   ]
+  },
+  "related": [
+   "rhomboid_major",
+   "rhomboid_minor",
+   "dorsal_scapular_nerve",
+   "scapula",
+   "serratus_anterior"
+  ]
+ },
+ {
+  "id": "rhomboid_major",
+  "name": "Rhomboid Major",
+  "latin": "Musculus rhomboideus major",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper Back (Interscapular)",
+  "parent": "rhomboids",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "rhomboideus major",
+   "greater rhomboid"
+  ],
+  "facts": {
+   "Origin": "Spinous processes and supraspinous ligaments of T2-T5",
+   "Insertion": "Medial border of the scapula from the root of the spine to the inferior angle",
+   "Innervation": "Dorsal scapular nerve (C4-C5)",
+   "Blood supply": "Dorsal scapular artery; dorsal branches of upper posterior intercostal arteries",
+   "Action": "Retracts, elevates and downwardly rotates the scapula; fixes it to the thoracic wall"
+  },
+  "function": "The larger and lower rhomboid, a quadrilateral sheet from the spinous processes of T2-T5 to the medial border of the scapula between the root of the spine and the inferior angle, often attaching through a tendinous arch. Supplied by the dorsal scapular nerve (C4-C5), it retracts the scapula, lifts it slightly and rotates the glenoid downward. Its pull on the lower medial border counterbalances serratus anterior and lower trapezius as the arm is lowered from overhead.",
+  "related": [
+   "rhomboid_minor",
+   "dorsal_scapular_nerve",
+   "scapula",
+   "thoracic_vertebrae",
+   "trapezius"
+  ]
+ },
+ {
+  "id": "rhomboid_minor",
+  "name": "Rhomboid Minor",
+  "latin": "Musculus rhomboideus minor",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper Back (Interscapular)",
+  "parent": "rhomboids",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "rhomboideus minor",
+   "lesser rhomboid"
+  ],
+  "facts": {
+   "Origin": "Lower ligamentum nuchae and spinous processes of C7-T1",
+   "Insertion": "Smooth triangular area on the medial border of the scapula at the root of the spine",
+   "Innervation": "Dorsal scapular nerve (C4-C5)",
+   "Blood supply": "Dorsal scapular artery",
+   "Action": "Retracts, elevates and downwardly rotates the scapula"
+  },
+  "function": "Small band lying just above rhomboid major, separated from it by a thin fascial plane, running from the lower ligamentum nuchae and the spinous processes of C7 and T1 to the medial border of the scapula at the root of its spine. Supplied by the dorsal scapular nerve (C4-C5), it works with rhomboid major and levator scapulae to retract and elevate the scapula and rotate the glenoid downward.",
+  "related": [
+   "rhomboid_major",
+   "levator_scapulae",
+   "nuchal_ligament",
+   "scapula",
+   "dorsal_scapular_nerve"
+  ]
+ },
+ {
+  "id": "levator_scapulae",
+  "name": "Levator Scapulae",
+  "latin": "Musculus levator scapulae",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterolateral Neck",
+  "parent": "superficial_back_muscles",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "levator scap",
+   "levator",
+   "neck-shoulder muscle",
+   "shoulder blade lifter"
+  ],
+  "facts": {
+   "Origin": "Posterior tubercles of the transverse processes of C1-C4",
+   "Insertion": "Medial border of the scapula from the superior angle to the root of the spine",
+   "Innervation": "Dorsal scapular nerve (C5) and cervical plexus branches (C3-C4)",
+   "Blood supply": "Dorsal scapular, transverse cervical and ascending cervical arteries",
+   "Action": "Elevates the scapula and rotates the glenoid downward; with the scapula fixed, extends, side-bends and rotates the neck to the same side"
+  },
+  "function": "Strap-like muscle descending from the transverse processes of the atlas, axis and C3-C4 to the medial border of the scapula above the root of the spine, its fibres twisting as they descend. It forms part of the muscular floor of the posterior triangle, lying deep to sternocleidomastoid above and trapezius below. It elevates the scapula and turns the glenoid downward with the rhomboids, and when the shoulder is fixed it extends and side-bends the cervical spine and turns it to the same side.",
+  "activation": [
+   "Shrugs with a slight backward lean of the head work levator scapulae with upper trapezius; 3x12-15.",
+   "Stretch: sit on one hand, turn the head 45 degrees away and look down toward the opposite armpit with gentle hand overpressure; 3x30 s per side.",
+   "Clinical: resisted shoulder elevation with the neck side-bent to the same side, palpating just above the superior angle of the scapula."
+  ],
+  "pathology": {
+   "injuries": [
+    "Levator scapulae syndrome (myofascial pain at the superior angle): sustained phone or screen posture, awkward sleeping position or one-shoulder bag carrying.",
+    "Acute torticollis (wry neck): painful spasm with restricted rotation, often noticed on waking.",
+    "Superomedial scapular bursitis or snapping scapula at its insertion from repetitive overhead activity.",
+    "Strain in whiplash or sudden head turning."
+   ],
+   "warningSigns": [
+    "Neck pain with fever, severe headache, sensitivity to light or inability to bend the chin to the chest: seek emergency care (possible meningitis).",
+    "Neck pain with arm weakness, numbness, clumsy hands or unsteady walking: seek prompt medical assessment.",
+    "Neck pain after trauma with midline tenderness or inability to turn the head 45 degrees each way: seek emergency assessment for fracture."
+   ],
+   "prevention": [
+    "Keep phone and screen at eye level and avoid long periods of combined neck flexion and rotation.",
+    "Daily levator stretch (3x30 s) plus scapular retraction and depression exercises 3x/week.",
+    "Use a pillow that keeps the neck neutral when lying on the side."
+   ]
+  },
+  "related": [
+   "dorsal_scapular_nerve",
+   "cervical_plexus",
+   "scapula",
+   "cervical_vertebrae",
+   "trapezius",
+   "rhomboids"
+  ]
+ },
+ {
+  "id": "intermediate_back_muscles",
+  "name": "Intermediate Back Muscles (Serratus Posterior)",
+  "latin": "Musculi serrati posteriores",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper and Lower Thoracic Back",
+  "parent": "back_muscles",
+  "sided": true,
+  "aliases": [
+   "serratus posterior muscles",
+   "serratus posterior",
+   "respiratory back muscles",
+   "spinocostal muscles"
+  ],
+  "facts": {
+   "Origin": "Ligamentum nuchae and spinous processes C7-T3 (superior); spinous processes T11-L2 via thoracolumbar fascia (inferior)",
+   "Insertion": "Ribs 2-5 (superior) and ribs 9-12 (inferior), just lateral to their angles",
+   "Innervation": "Ventral rami: intercostal nerves T2-T5 (superior) and T9-T12 including the subcostal nerve (inferior)",
+   "Blood supply": "Posterior intercostal, subcostal and lumbar arteries",
+   "Action": "Traditionally elevate the upper ribs and depress the lower ribs; probably mainly proprioceptive"
+  },
+  "function": "Two thin quadrilateral muscles lying between the superficial scapular muscles and the deep intrinsic back muscles. Serratus posterior superior runs down and laterally beneath the rhomboids to the upper ribs, and serratus posterior inferior runs up and laterally beneath latissimus dorsi to the lower four ribs. Both are supplied by ventral rami through the intercostal nerves, marking them as respiratory (hypaxial) muscles rather than true back muscles. Their respiratory effect is small, and anatomical and EMG studies suggest a largely proprioceptive and fascia-tensioning role.",
+  "activation": [
+   "Slow diaphragmatic breathing with lateral and posterior rib expansion: hands on the lower ribs, breathe into the hands; 5-10 breaths, several times daily.",
+   "Engaged indirectly during laboured breathing, such as hill running or rowing intervals; they cannot be isolated with gym exercise.",
+   "Not palpable separately, as they lie deep to the rhomboids and latissimus dorsi."
+  ],
+  "pathology": {
+   "injuries": [
+    "Serratus posterior superior myofascial pain: a deep ache under the upper scapula, sometimes with arm or hand tingling that mimics radiculopathy.",
+    "Strain during violent coughing or sneezing.",
+    "Serratus posterior inferior strain: lower thoracic or flank pain after twisting or lifting."
+   ],
+   "warningSigns": [
+    "Rib-area pain with breathlessness, coughing blood or fever: seek urgent medical care.",
+    "Lower thoracic or flank pain with fever, urinary symptoms or blood in the urine may be renal: see a doctor promptly.",
+    "Sudden chest-wall or upper back pain with breathlessness or chest pressure: call emergency services."
+   ],
+   "prevention": [
+    "Thoracic mobility work (foam-roller extension, open-book rotations) 10 reps per side daily.",
+    "Treat a chronic cough promptly and practise controlled breathing to reduce accessory muscle overuse.",
+    "Progress rotational sport and lifting loads gradually."
+   ]
+  },
+  "related": [
+   "serratus_posterior_superior",
+   "serratus_posterior_inferior",
+   "intercostal_nerves",
+   "rib_cage",
+   "diaphragm",
+   "thoracolumbar_fascia"
+  ]
+ },
+ {
+  "id": "serratus_posterior_superior",
+  "name": "Serratus Posterior Superior",
+  "latin": "Musculus serratus posterior superior",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper Thoracic Back",
+  "parent": "intermediate_back_muscles",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "SPS",
+   "superior serratus posterior"
+  ],
+  "facts": {
+   "Origin": "Lower ligamentum nuchae and spinous processes and supraspinous ligaments of C7-T3",
+   "Insertion": "Upper borders and outer surfaces of ribs 2-5, just lateral to their angles",
+   "Innervation": "Ventral rami of T2-T5 (2nd-5th intercostal nerves)",
+   "Blood supply": "Posterior intercostal arteries (2nd-5th)",
+   "Action": "Elevates ribs 2-5 (weak accessory inspiration); proprioception"
+  },
+  "function": "Thin quadrilateral muscle passing inferolaterally from the lower ligamentum nuchae and upper thoracic spinous processes to the second to fifth ribs, deep to the rhomboids and superficial to splenius and erector spinae. Supplied by the upper intercostal nerves, it is classically described as raising the upper ribs during inspiration, though its contribution is minor. It lies beneath the upper medial scapula and is a recognised source of deep interscapular myofascial pain.",
+  "related": [
+   "serratus_posterior_inferior",
+   "rhomboids",
+   "splenius",
+   "intercostal_nerves",
+   "rib_cage"
+  ]
+ },
+ {
+  "id": "serratus_posterior_inferior",
+  "name": "Serratus Posterior Inferior",
+  "latin": "Musculus serratus posterior inferior",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Thoracolumbar Junction",
+  "parent": "intermediate_back_muscles",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "SPI",
+   "inferior serratus posterior"
+  ],
+  "facts": {
+   "Origin": "Spinous processes and supraspinous ligaments of T11-L2 via the thoracolumbar fascia",
+   "Insertion": "Inferior borders of ribs 9-12, just lateral to their angles",
+   "Innervation": "Ventral rami of T9-T12 (lower intercostal and subcostal nerves)",
+   "Blood supply": "Lower posterior intercostal, subcostal and lumbar arteries",
+   "Action": "Draws ribs 9-12 down and back, steadying them against the pull of the diaphragm; proprioception"
+  },
+  "function": "Broad, thin muscle at the thoracolumbar junction, arising through the posterior layer of the thoracolumbar fascia and running superolaterally in four digitations to the lower four ribs, deep to latissimus dorsi. Supplied by the ninth to twelfth thoracic ventral rami, it depresses and steadies the lower ribs, giving the diaphragm a firm base, and may assist forced expiration and trunk rotation.",
+  "related": [
+   "serratus_posterior_superior",
+   "latissimus_dorsi",
+   "thoracolumbar_fascia",
+   "rib_cage",
+   "intercostal_nerves"
+  ]
+ },
+ {
+  "id": "deep_back_muscles",
+  "name": "Deep (Intrinsic) Back Muscles",
+  "latin": "Musculi dorsi proprii",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Back and Posterior Neck (Paravertebral)",
+  "parent": "back_muscles",
+  "sided": true,
+  "aliases": [
+   "intrinsic back muscles",
+   "true back muscles",
+   "epaxial muscles",
+   "paraspinals",
+   "paraspinal muscles",
+   "spinal extensors"
+  ],
+  "facts": {
+   "Origin": "Sacrum, iliac crest, spinous, transverse and articular processes of the vertebrae, ribs and ligamentum nuchae",
+   "Insertion": "Vertebrae, ribs, occipital bone and mastoid process",
+   "Innervation": "Dorsal (posterior) rami of the spinal nerves, segmentally (C1-S3)",
+   "Blood supply": "Vertebral, occipital, deep cervical, posterior intercostal, subcostal, lumbar and lateral sacral arteries",
+   "Action": "Extend, side-bend and rotate the spine and head; control flexion eccentrically; stiffen individual segments"
+  },
+  "function": "The true or epaxial back muscles develop from the dorsal part of the somites and are the only muscles supplied by dorsal rami. Wrapped in the thoracolumbar and nuchal fascia, they are layered from superficial to deep as splenius, the longitudinal erector spinae columns, the oblique transversospinalis group and the short segmental muscles (interspinales, intertransversarii, levatores costarum), with the suboccipital muscles at the skull base. Long superficial fibres generate extension torque and hold posture, while short deep fibres, densely packed with muscle spindles, control segmental stiffness and supply much of the position sense of the spine.",
+  "activation": [
+   "McGill big three (curl-up, side plank, bird-dog): neutral spine, 10 s holds in a descending pyramid such as 5-3-1 reps, daily or on training days.",
+   "45-degree back extension: hinge at the hips with a neutral spine to a straight body line; 2-3x10-15, adding a plate to progress.",
+   "Romanian deadlift: soft knees, hips back, maintain the lumbar curve; 3x8.",
+   "Clinical: the Biering-Sorensen test (trunk held horizontal off the end of a couch) measures extensor endurance; shorter hold times have been linked to first-time low back pain in men."
+  ],
+  "pathology": {
+   "injuries": [
+    "Paraspinal strain (pulled back): sudden load, a flexion-rotation lift or a slip, followed by protective spasm.",
+    "Atrophy and fatty infiltration, especially of multifidus, after a back pain episode or disc herniation.",
+    "Exertional paraspinal compartment syndrome (rare): extreme exercise raises pressure inside the thoracolumbar fascial envelope, with risk of rhabdomyolysis.",
+    "Camptocormia (bent spine syndrome) from paraspinal myopathy in older adults, Parkinson's disease and inflammatory myopathies."
+   ],
+   "warningSigns": [
+    "Back pain with new bladder or bowel dysfunction, saddle numbness or weakness in both legs: go to the emergency department immediately (possible cauda equina syndrome).",
+    "Severe muscle pain and swelling with dark, cola-coloured urine after intense exercise: seek same-day emergency care (possible rhabdomyolysis).",
+    "Back pain with fever, weight loss, a cancer history or constant night pain: seek urgent medical assessment."
+   ],
+   "prevention": [
+    "Back extensor endurance training (bird-dog, back extensions) 2-3x/week.",
+    "Return to normal activity early after acute back pain; bed rest delays recovery.",
+    "Increase deadlift and lifting loads gradually, with technique coaching.",
+    "Motor control training targeting multifidus and transversus abdominis can help people with recurrent low back pain."
+   ]
+  },
+  "related": [
+   "erector_spinae",
+   "transversospinalis",
+   "splenius",
+   "thoracolumbar_fascia",
+   "spinal_nerves",
+   "vertebral_column"
+  ]
+ },
+ {
+  "id": "splenius",
+  "name": "Splenius Muscles",
+  "latin": "Musculi spinotransversales",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck and Upper Back",
+  "parent": "deep_back_muscles",
+  "sided": true,
+  "aliases": [
+   "splenius",
+   "spinotransversales",
+   "bandage muscles",
+   "neck rotators"
+  ],
+  "facts": {
+   "Origin": "Lower ligamentum nuchae and spinous processes C7-T6",
+   "Insertion": "Mastoid process and lateral superior nuchal line (capitis); posterior tubercles of transverse processes C1-C3 (cervicis)",
+   "Innervation": "Lateral branches of dorsal rami of the middle and lower cervical spinal nerves",
+   "Blood supply": "Muscular branches of the occipital artery; transverse cervical and deep cervical arteries",
+   "Action": "Bilaterally extend the head and neck; unilaterally side-bend and rotate the head and neck to the same side"
+  },
+  "function": "Splenius (Latin for bandage) is the most superficial intrinsic back muscle, a broad sheet that wraps superolaterally around the deeper neck extensors. It arises from the lower ligamentum nuchae and upper thoracic spinous processes deep to trapezius, the rhomboids and serratus posterior superior, then splits into splenius capitis to the skull and splenius cervicis to the upper cervical transverse processes. It is a major head extensor and the main same-side rotator of the head, working with the opposite sternocleidomastoid.",
+  "activation": [
+   "Quadruped or prone head lift with a gentle chin tuck: raise the head to neutral and hold 3 s; 3x10.",
+   "Resisted rotation isometrics: hand on the side of the head, try to turn into it at 20-30% effort; 5x10 s per side.",
+   "Band-resisted neck extension in sitting, band around the back of the head, slow tempo; 2-3x15.",
+   "Clinical: palpate in the upper floor of the posterior triangle while the patient turns the head to the same side against resistance."
+  ],
+  "pathology": {
+   "injuries": [
+    "Whiplash-associated disorder: rapid flexion-extension in rear-end collisions strains splenius and the deeper extensors.",
+    "Cervicogenic headache from splenius capitis trigger points, classically referring to the vertex.",
+    "Acute torticollis with painful restricted rotation.",
+    "Strain from heavy neck-loading sports such as rugby scrummaging, wrestling and motorsport."
+   ],
+   "warningSigns": [
+    "Neck pain after trauma with midline tenderness, numbness, or inability to turn the head 45 degrees each way: emergency assessment for fracture.",
+    "Sudden severe neck pain or headache with dizziness, double vision, slurred speech or unsteadiness may be a vertebral artery dissection: call emergency services.",
+    "Fever with neck stiffness and headache: seek emergency care."
+   ],
+   "prevention": [
+    "Neck strengthening isometrics in all four directions (3x10 s holds, 3x/week) for contact and collision sports.",
+    "Set vehicle head restraints level with the top of the head and close to its back.",
+    "Regular posture breaks and eye-level screens for desk work."
+   ]
+  },
+  "related": [
+   "splenius_capitis",
+   "splenius_cervicis",
+   "nuchal_ligament",
+   "sternocleidomastoid",
+   "occipital_artery",
+   "skull"
+  ]
+ },
+ {
+  "id": "splenius_capitis",
+  "name": "Splenius Capitis",
+  "latin": "Musculus splenius capitis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck",
+  "parent": "splenius",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "splenius of the head",
+   "splenius capitus"
+  ],
+  "facts": {
+   "Origin": "Lower half of the ligamentum nuchae and spinous processes of C7-T3/T4",
+   "Insertion": "Mastoid process and lateral third of the superior nuchal line, deep to sternocleidomastoid",
+   "Innervation": "Lateral branches of dorsal rami of the middle cervical spinal nerves (about C3-C4)",
+   "Blood supply": "Muscular branches of the occipital artery; transverse cervical and deep cervical arteries",
+   "Action": "Bilaterally extends the head; unilaterally side-bends it and turns the face to the same side"
+  },
+  "function": "Broad, flat muscle forming part of the floor of the posterior triangle, running superolaterally from the lower ligamentum nuchae and the spinous processes of C7 to T3 or T4 to the mastoid process and lateral superior nuchal line, beneath sternocleidomastoid. It extends the head when both sides act and turns the face to the same side when one acts, in partnership with the opposite sternocleidomastoid. It covers semispinalis capitis and longissimus capitis and is a common myofascial source of neck pain and headache.",
+  "related": [
+   "splenius_cervicis",
+   "semispinalis_capitis",
+   "sternocleidomastoid",
+   "skull",
+   "occipital_artery"
+  ]
+ },
+ {
+  "id": "splenius_cervicis",
+  "name": "Splenius Cervicis",
+  "latin": "Musculus splenius cervicis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck and Upper Back",
+  "parent": "splenius",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "splenius colli",
+   "splenius of the neck"
+  ],
+  "facts": {
+   "Origin": "Spinous processes of T3-T6",
+   "Insertion": "Posterior tubercles of the transverse processes of C1-C2 (sometimes C3)",
+   "Innervation": "Lateral branches of dorsal rami of the lower cervical spinal nerves",
+   "Blood supply": "Occipital and deep cervical arteries",
+   "Action": "Bilaterally extends the cervical spine; unilaterally side-bends and rotates it to the same side"
+  },
+  "function": "Narrow band lateral and inferior to splenius capitis, running from the spinous processes of T3 to T6 to the posterior tubercles of the transverse processes of the atlas and axis, where its tendons blend with those of levator scapulae. It extends the neck and turns and side-bends it to the same side, stabilising the upper cervical spine during head rotation.",
+  "related": [
+   "splenius_capitis",
+   "levator_scapulae",
+   "vertebra_c1",
+   "vertebra_c2",
+   "thoracic_vertebrae"
+  ]
+ },
+ {
+  "id": "erector_spinae",
+  "name": "Erector Spinae",
+  "latin": "Musculus erector spinae",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Back (Paravertebral, Sacrum to Skull)",
+  "parent": "deep_back_muscles",
+  "sided": true,
+  "aliases": [
+   "spinal erectors",
+   "erectors",
+   "sacrospinalis",
+   "paraspinals",
+   "lower back muscles",
+   "ES",
+   "erector spinae group"
+  ],
+  "facts": {
+   "Origin": "Common tendon from the posterior iliac crest, posterior sacrum, sacroiliac ligaments, spinous processes T11-L5 and supraspinous ligament",
+   "Insertion": "Rib angles, transverse and spinous processes of thoracic and cervical vertebrae, and the mastoid process",
+   "Innervation": "Lateral and intermediate branches of dorsal rami of cervical, thoracic and lumbar spinal nerves",
+   "Blood supply": "Posterior intercostal, subcostal, lumbar, lateral sacral, deep cervical and occipital arteries",
+   "Action": "Bilaterally extend the spine and control forward bending; unilaterally side-bend the trunk"
+  },
+  "function": "The erector spinae is the great longitudinal extensor column on each side of the spine, filling the groove between the spinous processes and the rib angles inside the thoracolumbar fascia. From a thick common tendon over the sacrum and iliac crest it divides into three parallel columns: iliocostalis laterally (to the ribs and lower cervical transverse processes), longissimus in the middle (to the transverse processes and mastoid process) and spinalis medially (spinous process to spinous process). It holds the trunk upright and lowers it eccentrically when bending forward until the flexion-relaxation point near full flexion, where load shifts to ligaments and fascia, and generates most of the extension torque in lifting.",
+  "activation": [
+   "Conventional or trap-bar deadlift: brace, keep the bar close and the lumbar spine neutral; 3-5x3-6 heavy or 3x8-10 moderate, 1-2x/week.",
+   "45-degree back extension: hinge at the hips and stop at a straight body line; 3x12-15, holding a plate to progress.",
+   "Prone alternating arm and leg lifts (superman variation): 3x10 with a 3 s hold.",
+   "Good morning with a light barbell: soft knees, hips back, neutral spine; 3x8-10."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lumbar paraspinal strain: lifting with flexion and rotation, sudden unexpected loading or fatigue.",
+    "Protective spasm secondary to disc, facet joint or sacroiliac pain.",
+    "Reduced extensor endurance and fatty infiltration in chronic low back pain.",
+    "Exertional rhabdomyolysis after unaccustomed high-volume back extension or deadlift sessions."
+   ],
+   "warningSigns": [
+    "Back pain with bladder or bowel changes, saddle numbness or leg weakness: emergency department immediately.",
+    "Severe muscle pain with swelling and dark urine after intense exercise: same-day emergency care.",
+    "Back pain with fever, weight loss, a cancer history or constant night pain: urgent medical review."
+   ],
+   "prevention": [
+    "Progressive back extensor endurance work (bird-dog, back extensions) 2-3x/week.",
+    "Hip-hinge technique practice so the hips, not the lumbar spine, drive forward bending.",
+    "Start any new high-volume eccentric exercise at low volume and build over several sessions.",
+    "Interrupt prolonged sitting or stooped work every 30-45 minutes."
+   ]
+  },
+  "related": [
+   "iliocostalis",
+   "longissimus",
+   "spinalis",
+   "thoracolumbar_fascia",
+   "multifidus",
+   "quadratus_lumborum"
+  ]
+ },
+ {
+  "id": "iliocostalis",
+  "name": "Iliocostalis",
+  "latin": "Musculus iliocostalis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Back (Lateral Paravertebral Column)",
+  "parent": "erector_spinae",
+  "sided": true,
+  "aliases": [
+   "iliocostalis",
+   "lateral erector spinae column",
+   "lateral column"
+  ],
+  "facts": {
+   "Origin": "Common erector spinae tendon (iliac crest, sacrum) and the angles of the lower ribs",
+   "Insertion": "Angles of the ribs, lumbar transverse processes and posterior tubercles of the transverse processes of C4-C6",
+   "Innervation": "Lateral branches of dorsal rami of lower cervical, thoracic and lumbar spinal nerves",
+   "Blood supply": "Lumbar, subcostal, posterior intercostal and deep cervical arteries",
+   "Action": "Extends and side-bends the spine; steadies and depresses the ribs"
+  },
+  "function": "The lateral column of the erector spinae, lying along the rib angles as a chain of overlapping slips from the pelvis to the neck. It is divided into iliocostalis lumborum (pelvis to the lower ribs and lumbar transverse processes), iliocostalis thoracis (lower to upper rib angles) and iliocostalis cervicis (upper ribs to the lower cervical transverse processes). Its lateral position gives it the longest lever arm of the erector columns for side-bending, and its lumbar fascicles also help resist forward shear of the lumbar vertebrae.",
+  "activation": [
+   "Side plank: hips in line with the trunk, 3x20-30 s per side.",
+   "Suitcase carry: walk with a heavy dumbbell in one hand without leaning toward it; 3x20-30 m per side.",
+   "45-degree side-lying (lateral) back raise on a hyperextension bench; 2x10 per side."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lumbar or thoracic paraspinal strain from sudden twisting or lifting.",
+    "Myofascial pain from iliocostalis thoracis that can refer to the chest wall or abdomen and mimic visceral pain.",
+    "Rib-angle pain in rowers and golfers from repetitive rotation."
+   ],
+   "warningSigns": [
+    "Thoracic back pain with chest pain, breathlessness or sweating: call emergency services.",
+    "Flank pain with fever, vomiting or blood in the urine: seek prompt medical care.",
+    "Back pain with bladder or bowel changes or saddle numbness: emergency department immediately."
+   ],
+   "prevention": [
+    "Lateral trunk endurance training (side plank progressions) 3x/week.",
+    "Daily thoracic rotation mobility drills (open books, 10 per side).",
+    "Gradual progression of rotational sport volume such as golf practice and rowing distance."
+   ]
+  },
+  "related": [
+   "iliocostalis_lumborum",
+   "iliocostalis_thoracis",
+   "iliocostalis_cervicis",
+   "erector_spinae",
+   "rib_cage",
+   "quadratus_lumborum"
+  ]
+ },
+ {
+  "id": "iliocostalis_lumborum",
+  "name": "Iliocostalis Lumborum",
+  "latin": "Musculus iliocostalis lumborum",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Lower Back",
+  "parent": "iliocostalis",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "lumbar iliocostalis",
+   "iliocostalis lumborum pars lumbalis"
+  ],
+  "facts": {
+   "Origin": "Common erector spinae tendon: medial iliac crest, posterior sacrum and thoracolumbar fascia",
+   "Insertion": "Inferior borders of the angles of ribs 6/7-12; lumbar fascicles to the tips of the L1-L4 transverse processes",
+   "Innervation": "Lateral branches of dorsal rami of the lower thoracic and lumbar spinal nerves",
+   "Blood supply": "Lumbar, subcostal and lower posterior intercostal arteries",
+   "Action": "Extends and side-bends the lumbar spine; depresses the lower ribs; resists forward shear"
+  },
+  "function": "The lowest and most lateral part of the erector spinae, rising from the common tendon and iliac crest to form the lateral bulge of the lumbar paraspinal mass. Its thoracic fascicles reach the angles of the lower six or seven ribs, while its lumbar fascicles attach to the tips of the upper four lumbar transverse processes and the middle layer of the thoracolumbar fascia. It extends and side-bends the lumbar spine, anchors the lower ribs for forceful expiration, and with the lumbar part of longissimus provides much of the lumbar extension torque in lifting.",
+  "activation": [
+   "Suitcase deadlift (one dumbbell at the side): stay upright without leaning; 3x8 per side.",
+   "Back extension on a 45-degree bench with the hands crossed on the chest; 3x12-15."
+  ],
+  "pathology": {
+   "injuries": [
+    "Acute lumbar strain: lifting with flexion plus rotation or sudden unexpected load, causing one-sided low back pain and spasm.",
+    "Trigger points near the lower rib angles referring pain to the buttock or flank."
+   ],
+   "warningSigns": [
+    "Flank pain with fever or blood in the urine may be renal: see a doctor promptly.",
+    "Low back pain with saddle numbness, bladder or bowel change, or leg weakness: emergency department immediately."
+   ],
+   "prevention": [
+    "Lateral and extensor endurance training (side plank, bird-dog) 2-3x/week.",
+    "Keep loads close and avoid twisting while bent forward."
+   ]
+  },
+  "related": [
+   "iliocostalis_thoracis",
+   "longissimus_thoracis",
+   "thoracolumbar_fascia",
+   "pelvis",
+   "lumbar_vertebrae",
+   "lumbar_arteries"
+  ]
+ },
+ {
+  "id": "iliocostalis_thoracis",
+  "name": "Iliocostalis Thoracis",
+  "latin": "Musculus iliocostalis thoracis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Thoracic Back",
+  "parent": "iliocostalis",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "thoracic iliocostalis",
+   "iliocostalis dorsi",
+   "iliocostalis lumborum pars thoracica"
+  ],
+  "facts": {
+   "Origin": "Upper borders of the angles of ribs 7-12, medial to the insertions of iliocostalis lumborum",
+   "Insertion": "Upper borders of the angles of ribs 1-6 and the transverse process of C7",
+   "Innervation": "Lateral branches of dorsal rami of the thoracic spinal nerves",
+   "Blood supply": "Posterior intercostal arteries",
+   "Action": "Extends and side-bends the thoracic spine; steadies the ribs"
+  },
+  "function": "Middle segment of the iliocostalis column, made of tendinous slips running between the rib angles from the lower six ribs to the upper six ribs and C7. Supplied segmentally by thoracic dorsal rami, it maintains thoracic extension and lateral stability of the ribcage and helps resist the forward-bending moment created by the head and arms.",
+  "related": [
+   "iliocostalis_lumborum",
+   "iliocostalis_cervicis",
+   "rib_cage",
+   "thoracic_vertebrae",
+   "posterior_intercostal_arteries"
+  ]
+ },
+ {
+  "id": "iliocostalis_cervicis",
+  "name": "Iliocostalis Cervicis",
+  "latin": "Musculus iliocostalis cervicis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Lower Posterior Neck and Upper Back",
+  "parent": "iliocostalis",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "cervical iliocostalis",
+   "iliocostalis colli"
+  ],
+  "facts": {
+   "Origin": "Angles of ribs 3-6",
+   "Insertion": "Posterior tubercles of the transverse processes of C4-C6",
+   "Innervation": "Lateral branches of dorsal rami of the lower cervical and upper thoracic spinal nerves",
+   "Blood supply": "Deep cervical, vertebral and upper posterior intercostal arteries",
+   "Action": "Extends and side-bends the lower cervical spine"
+  },
+  "function": "Uppermost part of the iliocostalis column, passing from the angles of the third to sixth ribs to the posterior tubercles of the transverse processes of C4 to C6, alongside the attachments of longissimus cervicis and levator scapulae. It extends and side-bends the lower neck and links thoracic and cervical extensor action.",
+  "related": [
+   "iliocostalis_thoracis",
+   "longissimus_cervicis",
+   "levator_scapulae",
+   "cervical_vertebrae",
+   "rib_cage"
+  ]
+ },
+ {
+  "id": "longissimus",
+  "name": "Longissimus",
+  "latin": "Musculus longissimus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Back (Intermediate Paravertebral Column)",
+  "parent": "erector_spinae",
+  "sided": true,
+  "aliases": [
+   "longissimus",
+   "intermediate erector spinae column",
+   "longissimus muscle"
+  ],
+  "facts": {
+   "Origin": "Common erector spinae tendon, lumbar transverse and accessory processes, upper thoracic transverse processes and lower cervical articular processes",
+   "Insertion": "Thoracic and cervical transverse processes, the lower ribs between tubercle and angle, and the mastoid process",
+   "Innervation": "Lateral (intermediate) branches of dorsal rami of cervical, thoracic and lumbar spinal nerves",
+   "Blood supply": "Lumbar, posterior intercostal, deep cervical and occipital arteries",
+   "Action": "Extends and side-bends the spine; longissimus capitis extends the head and turns it to the same side"
+  },
+  "function": "The longest and largest erector spinae column, lying between iliocostalis and spinalis and reaching from the sacrum to the mastoid process. It is made of longissimus thoracis (including its lumbar fascicles), longissimus cervicis and longissimus capitis, each overlapping the next like links in a chain. The lumbar fascicles, attached to the accessory and transverse processes close to the joints, extend the lumbar spine and draw the vertebrae backwards against forward shear, while the thoracic part carries long tendons that form much of the erector spinae aponeurosis.",
+  "activation": [
+   "Romanian deadlift: soft knees, hips back, bar close, keep the low back neutral; 3x8-10.",
+   "Back extension on a 45-degree bench to a straight body line; 3x12-15.",
+   "Prone head lift with a slight turn to one side (longissimus capitis), 2x8 per side with 3 s holds."
+  ],
+  "pathology": {
+   "injuries": [
+    "Thoracolumbar paraspinal strain from heavy or sudden lifting.",
+    "Whiplash-associated strain of longissimus capitis and cervicis.",
+    "Loss of extensor endurance and fatty change with chronic back pain and inactivity."
+   ],
+   "warningSigns": [
+    "Back pain with bladder or bowel change, saddle numbness or leg weakness: emergency department immediately.",
+    "Neck pain after trauma with midline tenderness or new numbness: emergency assessment.",
+    "Back pain with fever, weight loss or night pain: urgent medical assessment."
+   ],
+   "prevention": [
+    "Hip-hinge practice and gradual load progression for lifting.",
+    "Extensor endurance training (bird-dog, back extension holds) 2-3x/week.",
+    "Neck isometric strengthening for collision sports."
+   ]
+  },
+  "related": [
+   "longissimus_thoracis",
+   "longissimus_cervicis",
+   "longissimus_capitis",
+   "erector_spinae",
+   "iliocostalis",
+   "spinalis"
+  ]
+ },
+ {
+  "id": "longissimus_thoracis",
+  "name": "Longissimus Thoracis",
+  "latin": "Musculus longissimus thoracis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Thoracic and Lumbar Back",
+  "parent": "longissimus",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "longissimus dorsi",
+   "longissimus thoracis et lumborum",
+   "thoracic longissimus"
+  ],
+  "facts": {
+   "Origin": "Common erector spinae tendon, transverse and accessory processes of L1-L5 and the thoracolumbar fascia",
+   "Insertion": "Tips of the transverse processes of all thoracic vertebrae and the lower 9-10 ribs between tubercles and angles",
+   "Innervation": "Lateral (intermediate) branches of dorsal rami of the thoracic and lumbar spinal nerves",
+   "Blood supply": "Posterior intercostal, subcostal and lumbar arteries",
+   "Action": "Extends and side-bends the thoracic and lumbar spine; lumbar fascicles resist forward shear"
+  },
+  "function": "The main and bulkiest part of longissimus, forming the medial half of the paraspinal mass in the thoracolumbar region. Its thoracic fascicles have long caudal tendons that converge on the erector spinae aponeurosis, while its lumbar fascicles run from the lumbar transverse and accessory processes down to the region of the posterior superior iliac spine. It is the principal extensor of the thoracic and lumbar spine in lifting and upright stance, and its lumbar fascicles pull the vertebrae backwards to counter forward shear.",
+  "activation": [
+   "Conventional deadlift: brace and keep the chest proud as the bar leaves the floor; 3-5x3-6, 1-2x/week.",
+   "Bird-dog with slow reach and 8-10 s holds, keeping the pelvis level; 3x6-8 per side."
+  ],
+  "pathology": {
+   "injuries": [
+    "Acute lumbar or thoracolumbar strain with a flexed lift, causing paraspinal spasm and difficulty straightening.",
+    "Extensor fatigue and reduced endurance in prolonged stooped work, associated with back pain."
+   ],
+   "warningSigns": [
+    "Back pain with bladder or bowel change, saddle numbness or leg weakness: emergency department immediately.",
+    "Thoracic pain with fever, weight loss or constant night pain: urgent medical assessment."
+   ],
+   "prevention": [
+    "Build extensor endurance with back extension holds (progress to 60-90 s) 2-3x/week.",
+    "Break up stooped or sitting work every 30-45 minutes."
+   ]
+  },
+  "related": [
+   "longissimus_cervicis",
+   "iliocostalis_lumborum",
+   "multifidus_lumborum",
+   "thoracolumbar_fascia",
+   "lumbar_vertebrae",
+   "thoracic_vertebrae"
+  ]
+ },
+ {
+  "id": "longissimus_cervicis",
+  "name": "Longissimus Cervicis",
+  "latin": "Musculus longissimus cervicis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck and Upper Back",
+  "parent": "longissimus",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "cervical longissimus",
+   "longissimus colli"
+  ],
+  "facts": {
+   "Origin": "Tips of the transverse processes of T1-T5",
+   "Insertion": "Posterior tubercles of the transverse processes of C2-C6",
+   "Innervation": "Lateral branches of dorsal rami of the lower cervical and upper thoracic spinal nerves",
+   "Blood supply": "Deep cervical and upper posterior intercostal arteries",
+   "Action": "Extends and side-bends the cervical spine"
+  },
+  "function": "Slender muscle lying medial to the upper end of longissimus thoracis, passing from the transverse processes of the upper four or five thoracic vertebrae to the posterior tubercles of the transverse processes of C2 to C6. It extends and side-bends the neck, and with longissimus capitis forms a continuous longitudinal strut from the thorax to the skull.",
+  "related": [
+   "longissimus_capitis",
+   "longissimus_thoracis",
+   "iliocostalis_cervicis",
+   "cervical_vertebrae",
+   "deep_cervical_artery"
+  ]
+ },
+ {
+  "id": "longissimus_capitis",
+  "name": "Longissimus Capitis",
+  "latin": "Musculus longissimus capitis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck",
+  "parent": "longissimus",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "trachelomastoid",
+   "longissimus of the head"
+  ],
+  "facts": {
+   "Origin": "Transverse processes of T1-T4/T5 and articular processes of C4/C5-C7",
+   "Insertion": "Posterior margin of the mastoid process, deep to splenius capitis and sternocleidomastoid",
+   "Innervation": "Dorsal rami of the middle and lower cervical spinal nerves",
+   "Blood supply": "Occipital and deep cervical arteries",
+   "Action": "Extends the head; unilaterally side-bends it and turns the face to the same side"
+  },
+  "function": "Slender muscle lying deep to splenius capitis and lateral to semispinalis capitis, running from the upper thoracic transverse processes and lower cervical articular processes to the back of the mastoid process; the older name trachelomastoid describes this course. It extends the head and turns it to the same side, and is the only longissimus division to reach the skull. Like the other upper cervical extensors it is commonly involved in whiplash-associated neck pain.",
+  "related": [
+   "longissimus_cervicis",
+   "splenius_capitis",
+   "semispinalis_capitis",
+   "skull",
+   "occipital_artery"
+  ]
+ },
+ {
+  "id": "spinalis",
+  "name": "Spinalis",
+  "latin": "Musculus spinalis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Back (Medial Paravertebral Column)",
+  "parent": "erector_spinae",
+  "sided": true,
+  "aliases": [
+   "spinalis",
+   "medial erector spinae column",
+   "spinalis muscle"
+  ],
+  "facts": {
+   "Origin": "Spinous processes T11-L2 and C7-T2, and the lower ligamentum nuchae",
+   "Insertion": "Spinous processes T1-T8 and C2-C4; occipital bone (spinalis capitis)",
+   "Innervation": "Dorsal rami of cervical and thoracic spinal nerves",
+   "Blood supply": "Posterior intercostal, lumbar and deep cervical arteries",
+   "Action": "Extends the vertebral column, chiefly in the thoracic region"
+  },
+  "function": "The smallest and most medial erector spinae column, lying directly against the spinous processes and running from spinous process to spinous process. Only spinalis thoracis is consistently well formed; spinalis cervicis is often absent, and spinalis capitis is usually inseparable from semispinalis capitis. It extends the thoracic spine, supports upright posture and adds a medial strut to the erector spinae.",
+  "activation": [
+   "Prone thoracic extension (cobra lift with the hands lightly on the floor), lifting the chest from the upper back; 3x10 with 3 s hold.",
+   "Prone Y raise with the forehead on a towel; 3x12.",
+   "Thoracic extension over a foam roller, 10 slow reps at 2-3 levels."
+  ],
+  "pathology": {
+   "injuries": [
+    "Thoracic paraspinal strain from heavy overhead or rotational loading.",
+    "Postural thoracic pain with sustained slumped sitting and increased kyphosis.",
+    "Extensor weakness contributing to hyperkyphosis in older adults, especially with osteoporotic vertebral fractures."
+   ],
+   "warningSigns": [
+    "Persistent thoracic spine pain, particularly with night pain, weight loss, fever or a cancer history: seek medical assessment.",
+    "Sudden mid-back pain after a minor fall or lift in someone with osteoporosis: see a doctor to exclude vertebral fracture.",
+    "Thoracic pain with chest pain, breathlessness or sweating: call emergency services."
+   ],
+   "prevention": [
+    "Back extensor strengthening, which improves posture and may reduce vertebral fracture risk in osteoporosis; 2-3x/week.",
+    "Regular breaks from slumped sitting.",
+    "Adequate calcium, vitamin D and weight-bearing exercise for bone health."
+   ]
+  },
+  "related": [
+   "spinalis_thoracis",
+   "spinalis_cervicis",
+   "spinalis_capitis",
+   "erector_spinae",
+   "semispinalis",
+   "thoracic_vertebrae"
+  ]
+ },
+ {
+  "id": "spinalis_thoracis",
+  "name": "Spinalis Thoracis",
+  "latin": "Musculus spinalis thoracis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Thoracic Back",
+  "parent": "spinalis",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "spinalis dorsi",
+   "thoracic spinalis"
+  ],
+  "facts": {
+   "Origin": "Spinous processes of T11-L2",
+   "Insertion": "Spinous processes of T1-T4 (variably to T8)",
+   "Innervation": "Dorsal rami of the thoracic spinal nerves",
+   "Blood supply": "Posterior intercostal and lumbar arteries",
+   "Action": "Extends the thoracic spine"
+  },
+  "function": "The constant part of spinalis, a narrow band blended laterally with longissimus thoracis that joins the spinous processes of the thoracolumbar junction to those of the upper thoracic vertebrae. It assists thoracic extension and helps resist kyphotic collapse under load.",
+  "related": [
+   "longissimus_thoracis",
+   "semispinalis_thoracis",
+   "thoracic_vertebrae",
+   "supraspinous_ligament",
+   "posterior_intercostal_arteries"
+  ]
+ },
+ {
+  "id": "spinalis_cervicis",
+  "name": "Spinalis Cervicis",
+  "latin": "Musculus spinalis cervicis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck",
+  "parent": "spinalis",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "spinalis colli",
+   "cervical spinalis"
+  ],
+  "facts": {
+   "Origin": "Lower ligamentum nuchae and spinous processes of C7-T2",
+   "Insertion": "Spinous process of the axis (C2), sometimes also C3-C4",
+   "Innervation": "Dorsal rami of the lower cervical spinal nerves",
+   "Blood supply": "Deep cervical artery",
+   "Action": "Extends the cervical spine"
+  },
+  "function": "An inconstant muscle, often absent, passing from the lower ligamentum nuchae and the spinous processes of C7 to T2 to the spinous process of the axis. When present it assists neck extension alongside semispinalis cervicis.",
+  "related": [
+   "semispinalis_cervicis",
+   "nuchal_ligament",
+   "vertebra_c2",
+   "cervical_vertebrae",
+   "deep_cervical_artery"
+  ]
+ },
+ {
+  "id": "spinalis_capitis",
+  "name": "Spinalis Capitis",
+  "latin": "Musculus spinalis capitis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck",
+  "parent": "spinalis",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "biventer cervicis (when fused)",
+   "spinalis of the head"
+  ],
+  "facts": {
+   "Origin": "Spinous processes of C7-T1 (lower cervical and upper thoracic)",
+   "Insertion": "Occipital bone between the superior and inferior nuchal lines, with semispinalis capitis",
+   "Innervation": "Dorsal rami of the cervical spinal nerves",
+   "Blood supply": "Occipital and deep cervical arteries",
+   "Action": "Extends the head"
+  },
+  "function": "Usually fused with the medial part of semispinalis capitis and not separately identifiable, spinalis capitis runs from the lower cervical and upper thoracic spinous processes to the occipital bone. It acts with semispinalis capitis to extend the head.",
+  "related": [
+   "semispinalis_capitis",
+   "spinalis_cervicis",
+   "skull",
+   "occipital_artery"
+  ]
+ },
+ {
+  "id": "transversospinalis",
+  "name": "Transversospinalis Group",
+  "latin": "Musculi transversospinales",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Back and Posterior Neck (Vertebral Groove)",
+  "parent": "deep_back_muscles",
+  "sided": true,
+  "aliases": [
+   "transversospinales",
+   "transversospinal muscles",
+   "deep paraspinals",
+   "oblique deep back muscles",
+   "semispinalis, multifidus and rotatores"
+  ],
+  "facts": {
+   "Origin": "Dorsal sacrum, posterior superior iliac spine, lumbar mamillary processes, thoracic transverse processes and articular processes of C4-C7",
+   "Insertion": "Laminae and spinous processes of vertebrae 1-6 segments higher, up to the axis, and the occipital bone (semispinalis capitis)",
+   "Innervation": "Medial branches of the dorsal rami of the spinal nerves, segmentally (C1-S3)",
+   "Blood supply": "Occipital, vertebral, deep cervical, posterior intercostal, lumbar and lateral sacral arteries",
+   "Action": "Bilaterally extend the spine and head and stiffen individual segments; unilaterally side-bend to the same side and rotate the vertebrae to the opposite side"
+  },
+  "function": "The transversospinalis muscles fill the vertebral groove between the transverse and spinous processes, deep to the erector spinae, with fascicles running upward and medially from transverse (or mamillary) processes to spinous processes. They are layered by length: semispinalis, the most superficial, spans 4-6 segments and exists only in the thoracic and cervical regions; multifidus spans 2-5 segments and is thickest in the lumbar spine; and the rotatores, the deepest, span one or two segments and are best developed in the thoracic spine. The short, deep fascicles act less as prime movers than as segmental stabilisers and position sensors, controlling intervertebral motion while the erector spinae generates gross extension torque.",
+  "activation": [
+   "Bird-dog with a slow reach: on hands and knees extend the opposite arm and leg without the pelvis tilting or rotating, hold 8-10 s; 3x6-8 per side.",
+   "Lumbar multifidus swell: lying prone over a pillow, gently swell the muscle beside the lower lumbar spinous processes against the thumbs without moving the spine, hold 10 s; 10 reps, then progress to sitting, standing and lifting tasks.",
+   "Four-point kneeling neck extension with the chin gently tucked: lower the head and return it to neutral, then rotate 20-30 degrees each way; 10 slow reps of each for the cervical layers.",
+   "Clinical: ultrasound or MRI cross-sectional area of lumbar multifidus at L4-L5 and L5-S1 is used in research and rehabilitation to gauge atrophy and side-to-side asymmetry."
+  ],
+  "pathology": {
+   "injuries": [
+    "Segmental atrophy and fatty infiltration of multifidus after a back or neck pain episode, disc herniation or whiplash, often persisting after the pain settles.",
+    "Denervation from radiculopathy or facet-joint radiofrequency neurotomy, because each medial branch of the dorsal ramus supplies both the facet joint and the overlying multifidus fascicles.",
+    "Deep paraspinal strain with protective spasm after a sudden flexion-rotation load.",
+    "Iatrogenic injury in midline posterior spinal surgery, where muscle stripping and prolonged retraction can denervate and devascularise multifidus."
+   ],
+   "warningSigns": [
+    "Back pain with new bladder or bowel dysfunction, saddle numbness or weakness in both legs: go to the emergency department immediately (possible cauda equina syndrome).",
+    "Spinal pain with progressive limb weakness or numbness: seek urgent same-day medical assessment.",
+    "Back or neck pain with fever, unexplained weight loss, a cancer history or constant night pain: seek urgent medical review."
+   ],
+   "prevention": [
+    "Specific motor control training of multifidus and transversus abdominis after a first episode of acute low back pain reduced recurrence over 1-3 years in a randomised trial; start early and progress over 6-10 weeks.",
+    "General trunk strength and endurance training 2-3x/week with gradual load increases.",
+    "Return to normal activity early after acute back pain rather than resting in bed.",
+    "Muscle-sparing paramedian or minimally invasive approaches when spinal surgery is needed."
+   ]
+  },
+  "related": [
+   "semispinalis",
+   "multifidus",
+   "rotatores",
+   "erector_spinae",
+   "vertebral_column",
+   "spinal_nerves"
+  ]
+ },
+ {
+  "id": "semispinalis",
+  "name": "Semispinalis",
+  "latin": "Musculus semispinalis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Thoracic Back and Posterior Neck",
+  "parent": "transversospinalis",
+  "sided": true,
+  "aliases": [
+   "semispinalis muscle",
+   "semispinales",
+   "semispinalis group"
+  ],
+  "facts": {
+   "Origin": "Transverse processes of C7-T10 and articular processes of C4-C6",
+   "Insertion": "Spinous processes of C2-T4 and the occipital bone between the superior and inferior nuchal lines",
+   "Innervation": "Medial branches of the dorsal rami of the cervical and thoracic spinal nerves; greater occipital nerve (C2) to semispinalis capitis",
+   "Blood supply": "Occipital, vertebral and deep cervical arteries; dorsal branches of the upper posterior intercostal arteries",
+   "Action": "Bilaterally extend the head, neck and upper thoracic spine; unilaterally side-bend and rotate them to the opposite side"
+  },
+  "function": "The most superficial and longest-fibred layer of the transversospinalis group, present only in the thoracic and cervical regions, with each fascicle crossing 4-6 vertebrae. It comprises semispinalis thoracis, semispinalis cervicis and semispinalis capitis, which together form the thick paramedian cords of the back of the neck either side of the ligamentum nuchae. Semispinalis is the dominant extensor of the head and neck, and its cervical part anchors on the axis to help maintain the cervical lordosis.",
+  "activation": [
+   "Four-point kneeling head lift: keep the chin gently tucked and raise the head from flexion to neutral, hold 3 s; 3x10.",
+   "Seated isometric extension: hands clasped behind the head, press back into them at 30-50% effort without letting the chin poke forward; 5x10 s.",
+   "Band-resisted neck extension in sitting with a slow 3 s return; 2-3x12-15, 2-3x/week.",
+   "Clinical: palpate the paramedian cords just below the occiput during resisted head extension."
+  ],
+  "pathology": {
+   "injuries": [
+    "Occipital neuralgia and cervicogenic headache: the greater occipital nerve pierces semispinalis capitis and can be irritated by muscle tension, trauma or scarring there.",
+    "Cervical dystonia: involuntary contraction of semispinalis and splenius capitis pulls the head backward (retrocollis) and is a common target for botulinum toxin injection.",
+    "Whiplash-associated strain, followed in some people by fatty infiltration of the deep neck extensors.",
+    "Postoperative axial neck pain and loss of lordosis when the semispinalis cervicis attachment to C2 is detached during posterior cervical surgery."
+   ],
+   "warningSigns": [
+    "Sudden severe headache or neck pain reaching maximum within a minute, especially with vomiting, confusion or neck stiffness: call emergency services (possible subarachnoid haemorrhage).",
+    "Neck pain or headache with dizziness, double vision, slurred speech or unsteadiness after neck trauma or manipulation: emergency care for possible vertebral artery dissection.",
+    "Neck pain with arm weakness, clumsy hands or unsteady walking: prompt medical assessment for cervical myelopathy."
+   ],
+   "prevention": [
+    "Deep neck extensor and flexor endurance programme 3x/week for 6-10 weeks in recurrent neck pain.",
+    "Screen at eye level and posture breaks every 30-45 minutes during desk work.",
+    "Neck strengthening isometrics in all directions (3x10 s holds, 3x/week) for contact and collision sports."
+   ]
+  },
+  "related": [
+   "semispinalis_capitis",
+   "semispinalis_cervicis",
+   "semispinalis_thoracis",
+   "greater_occipital_nerve",
+   "nuchal_ligament",
+   "occipital_bone"
+  ]
+ },
+ {
+  "id": "semispinalis_capitis",
+  "name": "Semispinalis Capitis",
+  "latin": "Musculus semispinalis capitis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck",
+  "parent": "semispinalis",
+  "sided": true,
+  "depth": 2,
+  "aliases": [
+   "complexus",
+   "semispinalis of the head",
+   "biventer cervicis (medial part)",
+   "semispinalis capitus"
+  ],
+  "facts": {
+   "Origin": "Tips of the transverse processes of C7-T6 and the articular processes of C4-C6",
+   "Insertion": "Medial area of the occipital bone between the superior and inferior nuchal lines",
+   "Innervation": "Dorsal rami of C1-C6, including the greater occipital nerve (C2), which pierces it",
+   "Blood supply": "Descending branch of the occipital artery, deep cervical artery and muscular branches of the vertebral artery",
+   "Action": "Bilaterally extends the head and upper neck; unilaterally side-bends the head with slight rotation of the face to the opposite side"
+  },
+  "function": "The largest muscle of the back of the neck, a thick vertical sheet either side of the ligamentum nuchae that forms the rounded cords felt beside the midline beneath trapezius, medial to splenius capitis. It runs from the upper thoracic transverse processes and lower cervical articular processes to the occipital bone, roofing over the suboccipital triangle, and its medial part often has a tendinous intersection (biventer cervicis). It has the largest head-extension moment of the neck muscles and holds the head up against gravity during reading and screen work. The greater occipital nerve pierces it close to the skull, and the occipital artery crosses its surface.",
+  "activation": [
+   "Four-point kneeling head nod and lift: keep the chin gently tucked and raise the head from flexion to neutral, hold 3 s; 3x10.",
+   "Seated isometric extension against the clasped hands at 30-50% effort; 5x10 s, progressing to band resistance 3x12.",
+   "Clinical: palpate the paramedian cords below the occiput during resisted extension; tenderness and reproduction of shooting scalp pain at the nerve exit point suggest greater occipital nerve irritation."
+  ],
+  "pathology": {
+   "injuries": [
+    "Greater occipital nerve entrapment where it pierces the muscle, causing occipital neuralgia with shooting or electric pain from the suboccipital area over the back of the scalp.",
+    "Cervicogenic headache from trigger points referring to the temple and above the eye.",
+    "Retrocollis in cervical dystonia, treated with botulinum toxin injected into semispinalis and splenius capitis.",
+    "Strain and later fatty infiltration after whiplash injury."
+   ],
+   "warningSigns": [
+    "Sudden severe headache reaching maximum within a minute: call emergency services.",
+    "Headache with fever, rash, light sensitivity or neck stiffness: emergency care (possible meningitis).",
+    "New headache over age 50 with scalp tenderness, jaw pain on chewing or visual disturbance: same-day medical assessment for giant cell arteritis."
+   ],
+   "prevention": [
+    "Deep cervical extensor endurance work (head nods and rotations in four-point kneeling) 3x/week.",
+    "Raise screens and reading material to eye level and break every 30-45 minutes.",
+    "Use a pillow that keeps the neck neutral during sleep."
+   ]
+  },
+  "related": [
+   "semispinalis_cervicis",
+   "splenius_capitis",
+   "greater_occipital_nerve",
+   "occipital_bone",
+   "suboccipital_muscles",
+   "occipital_artery"
+  ]
+ },
+ {
+  "id": "semispinalis_cervicis",
+  "name": "Semispinalis Cervicis",
+  "latin": "Musculus semispinalis cervicis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck and Upper Back",
+  "parent": "semispinalis",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "semispinalis colli",
+   "semispinalis of the neck"
+  ],
+  "facts": {
+   "Origin": "Tips of the transverse processes of T1-T5/T6",
+   "Insertion": "Spinous processes of C2-C5, chiefly the large bifid spinous process of the axis",
+   "Innervation": "Medial branches of the dorsal rami of the middle and lower cervical spinal nerves",
+   "Blood supply": "Deep cervical, occipital and vertebral arteries",
+   "Action": "Bilaterally extends the cervical spine; unilaterally rotates it to the opposite side"
+  },
+  "function": "Lies deep to semispinalis capitis, running from the upper thoracic transverse processes to the cervical spinous processes, with its largest fascicles inserting on the axis. With multifidus cervicis it forms the deep cervical extensor layer that maintains the cervical lordosis and controls segmental motion during head movement. Its attachment to C2 is a key anchor: detaching it during posterior cervical surgery is associated with loss of lordosis and persistent axial neck pain, so surgeons now try to preserve it.",
+  "activation": [
+   "Four-point kneeling cervical extension: with the chin tucked, lower the neck as a unit and return to neutral, moving from the lower neck; 3x10 slow reps.",
+   "Four-point kneeling rotation with the chin tucked, turning 20-30 degrees each way; 10 reps, 3x/week."
+  ],
+  "pathology": {
+   "injuries": [
+    "Axial neck pain and kyphotic change after laminoplasty or laminectomy that detaches its C2 insertion.",
+    "Reduced endurance and fatty infiltration of the deep cervical extensors in chronic and whiplash-associated neck pain.",
+    "Myofascial pain with sustained forward-head posture."
+   ],
+   "warningSigns": [
+    "Neck pain with arm weakness, numbness, clumsy hands or unsteady walking: prompt medical assessment.",
+    "Neck pain after trauma with midline tenderness or new numbness: emergency assessment."
+   ],
+   "prevention": [
+    "Deep cervical extensor training 3x/week for 6-10 weeks in recurrent neck pain.",
+    "Eye-level screens and regular posture breaks."
+   ]
+  },
+  "related": [
+   "semispinalis_capitis",
+   "multifidus_cervicis",
+   "vertebra_c2",
+   "cervical_vertebrae",
+   "deep_cervical_artery"
+  ]
+ },
+ {
+  "id": "semispinalis_thoracis",
+  "name": "Semispinalis Thoracis",
+  "latin": "Musculus semispinalis thoracis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Upper and Mid Thoracic Back",
+  "parent": "semispinalis",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "semispinalis dorsi",
+   "thoracic semispinalis"
+  ],
+  "facts": {
+   "Origin": "Tips of the transverse processes of T6-T10",
+   "Insertion": "Spinous processes of C6-T4",
+   "Innervation": "Medial branches of the dorsal rami of the upper thoracic and lower cervical spinal nerves",
+   "Blood supply": "Dorsal branches of the posterior intercostal arteries; deep cervical artery",
+   "Action": "Extends the upper thoracic and lower cervical spine and rotates it to the opposite side"
+  },
+  "function": "The thinnest and lowest part of semispinalis, made of slender muscle bellies with long tendons at both ends, passing from the lower thoracic transverse processes to the spinous processes of the cervicothoracic junction. It lies deep to spinalis thoracis and longissimus thoracis and superficial to multifidus thoracis, and helps extend and rotate the upper thoracic spine and resist kyphotic collapse.",
+  "related": [
+   "semispinalis_cervicis",
+   "multifidus_thoracis",
+   "spinalis_thoracis",
+   "thoracic_vertebrae",
+   "posterior_intercostal_arteries"
+  ]
+ },
+ {
+  "id": "multifidus",
+  "name": "Multifidus",
+  "latin": "Musculus multifidus",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Back and Posterior Neck (Sacrum to C2)",
+  "parent": "transversospinalis",
+  "sided": true,
+  "aliases": [
+   "multifidi",
+   "multifidus muscle",
+   "multifidus spinae",
+   "MF",
+   "deep stabiliser"
+  ],
+  "facts": {
+   "Origin": "Dorsal sacrum, erector spinae aponeurosis, posterior superior iliac spine, lumbar mamillary processes, thoracic transverse processes and articular processes of C4-C7",
+   "Insertion": "Spinous processes and laminae of the vertebrae 2-5 segments higher, from L5 up to the axis",
+   "Innervation": "Medial branches of the dorsal rami, each fascicle supplied by the nerve of the segment at its spinous attachment",
+   "Blood supply": "Lateral sacral, iliolumbar, lumbar, posterior intercostal, deep cervical and vertebral arteries",
+   "Action": "Extends (posteriorly rotates) and stabilises individual segments and controls lordosis; weakly side-bends and rotates to the opposite side"
+  },
+  "function": "A series of short, thick, overlapping fascicles filling the vertebral groove from the sacrum to the axis, superficial to the rotatores and deep to semispinalis in the neck and thorax and to the erector spinae aponeurosis in the lumbar region. It is largest in the lumbar spine, where it is the most medial muscle and forms the bulk of the paraspinal mass at the lumbosacral junction, and each fascicle is supplied by a single medial branch of a dorsal ramus. Because its fibres lie close to the centre of rotation and are rich in muscle spindles, multifidus works mainly as a segmental stabiliser, controlling intervertebral shear and lordosis, and it is often inhibited and wasted in people with back pain.",
+  "activation": [
+   "Prone multifidus swell: lie prone over a pillow and gently swell the muscle beside the lower lumbar spinous processes without tilting the pelvis, hold 10 s; 10 reps daily.",
+   "Bird-dog with a slow 3 s reach, keeping the pelvis level; 3x8 per side, progressing to light ankle and wrist weights.",
+   "Bridge with a single-leg march, keeping the pelvis level; 3x8 per side.",
+   "Clinical: ultrasound imaging of thickness change on contraction, or MRI cross-sectional area and fat fraction."
+  ],
+  "pathology": {
+   "injuries": [
+    "Rapid side- and level-specific atrophy after an acute low back pain episode, which does not reliably recover without targeted exercise.",
+    "Fatty infiltration and fibrosis in chronic low back pain, disc degeneration and ageing, associated with poorer function.",
+    "Denervation with nerve root compression or after medial branch radiofrequency neurotomy.",
+    "Damage from stripping and retraction in midline posterior spinal surgery."
+   ],
+   "warningSigns": [
+    "Back pain with saddle numbness, bladder or bowel dysfunction or bilateral leg symptoms: emergency department immediately.",
+    "Back pain with progressive leg weakness or foot drop: urgent same-day medical assessment.",
+    "Back pain with fever, weight loss, a cancer history, IV drug use or constant night pain: urgent medical review."
+   ],
+   "prevention": [
+    "Specific multifidus retraining within the first weeks of an acute episode, progressed into functional and loaded exercise over 8-12 weeks.",
+    "Regular loaded trunk exercise (deadlifts, carries, back extensions) 2-3x/week once pain allows.",
+    "Stay active and avoid bed rest after acute back pain.",
+    "Muscle-sparing surgical approaches where spinal surgery is required."
+   ]
+  },
+  "related": [
+   "multifidus_lumborum",
+   "multifidus_thoracis",
+   "multifidus_cervicis",
+   "transversus_abdominis",
+   "spinal_nerves"
+  ]
+ },
+ {
+  "id": "multifidus_lumborum",
+  "name": "Lumbar Multifidus",
+  "latin": "Musculus multifidus lumborum",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Lower Back and Sacrum",
+  "parent": "multifidus",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "multifidus lumborum",
+   "LM",
+   "lumbar multifidi",
+   "lumbosacral multifidus"
+  ],
+  "facts": {
+   "Origin": "Dorsal sacrum to S4, deep surface of the erector spinae aponeurosis, posterior superior iliac spine, posterior sacroiliac ligaments and the mamillary processes of L1-L5",
+   "Insertion": "Spinous processes and laminae of L1-L5 (and T12), each fascicle crossing 2-5 segments",
+   "Innervation": "Medial branches of the dorsal rami of L1-L5 (and S1)",
+   "Blood supply": "Dorsal branches of the lumbar arteries, iliolumbar and lateral sacral arteries",
+   "Action": "Posteriorly rotates (extends) and stabilises lumbar segments, controls lordosis and resists flexion and shear; minor contralateral rotation"
+  },
+  "function": "The largest and most medial muscle of the lumbosacral region, filling the space between the spinous and mamillary processes and forming a thick mass over the sacrum beneath the erector spinae aponeurosis. Its five overlapping bands are arranged segmentally, each arising from one lumbar spinous process and supplied by that level's medial branch, which also supplies the adjacent facet joints. Its fibres lie close to the axis of rotation, suiting it to controlling lordosis and stiffening segments rather than producing large movements; in laboratory studies it provided about two-thirds of the muscular stiffening of the L4-L5 segment. It is the most studied muscle in back pain because it wastes quickly and specifically after injury.",
+  "activation": [
+   "Prone multifidus swell: lie prone over a pillow and gently swell the muscle beside the L4-L5 spinous processes against the thumbs without tilting the pelvis; 10 reps x 10 s.",
+   "Bird-dog with a slow reach and 8-10 s hold, keeping the pelvis level; 3x6-8 per side.",
+   "Romanian deadlift with a neutral lumbar curve and hips driving back; 3x8-10, 2x/week.",
+   "Clinical: real-time ultrasound of thickness change on contraction, or MRI of cross-sectional area and fat fraction at L4-L5 and L5-S1."
+  ],
+  "pathology": {
+   "injuries": [
+    "Side- and level-specific atrophy after first-episode acute low back pain, detectable within weeks and persisting without targeted exercise.",
+    "Fatty infiltration and fibrosis in chronic low back pain, disc degeneration and older age.",
+    "Denervation atrophy with L5 or S1 radiculopathy, or after medial branch radiofrequency neurotomy of the facet joints.",
+    "Surgical damage from midline posterior lumbar approaches, contributing to failed back surgery syndrome."
+   ],
+   "warningSigns": [
+    "Low back pain with saddle numbness, bladder or bowel dysfunction or bilateral leg symptoms: emergency department immediately (cauda equina syndrome).",
+    "Back pain with progressive leg weakness or foot drop: urgent same-day medical assessment.",
+    "Back pain with fever, weight loss, a cancer history, IV drug use or constant night pain: urgent medical review."
+   ],
+   "prevention": [
+    "Specific multifidus retraining within the first weeks of an acute episode, which reduced recurrence over 1-3 years in a randomised trial (Hides et al., 2001).",
+    "Progress from isolated contraction to loaded functional training (squats, deadlifts, carries) over 8-12 weeks.",
+    "Stay active and avoid bed rest after acute back pain.",
+    "Prefer muscle-sparing paramedian or minimally invasive approaches when lumbar surgery is necessary."
+   ]
+  },
+  "related": [
+   "multifidus_thoracis",
+   "lumbar_vertebrae",
+   "sacrum",
+   "transversus_abdominis",
+   "lumbar_arteries"
+  ]
+ },
+ {
+  "id": "multifidus_thoracis",
+  "name": "Thoracic Multifidus",
+  "latin": "Musculus multifidus thoracis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Thoracic Back",
+  "parent": "multifidus",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "multifidus thoracis",
+   "thoracic multifidi"
+  ],
+  "facts": {
+   "Origin": "Transverse processes of T1-T12",
+   "Insertion": "Spinous processes of the vertebrae 2-4 segments higher, up to C6-C7",
+   "Innervation": "Medial branches of the dorsal rami of the thoracic spinal nerves",
+   "Blood supply": "Dorsal branches of the posterior intercostal arteries",
+   "Action": "Stabilises thoracic segments; extends and rotates the thoracic spine to the opposite side"
+  },
+  "function": "The thinnest part of multifidus, lying in the thoracic vertebral groove deep to semispinalis thoracis and superficial to the rotatores, from which it is hard to separate. Its fascicles pass from the transverse processes to spinous processes two to four levels higher and help control thoracic rotation and extension, while the ribcage provides much of the stability in this region.",
+  "related": [
+   "multifidus_lumborum",
+   "multifidus_cervicis",
+   "rotatores_thoracis",
+   "semispinalis_thoracis",
+   "thoracic_vertebrae"
+  ]
+ },
+ {
+  "id": "multifidus_cervicis",
+  "name": "Cervical Multifidus",
+  "latin": "Musculus multifidus cervicis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck",
+  "parent": "multifidus",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "multifidus cervicis",
+   "cervical multifidi",
+   "deep cervical extensor"
+  ],
+  "facts": {
+   "Origin": "Articular processes and facet joint capsules of C4-C7",
+   "Insertion": "Spinous processes of C2-C5, 2-4 segments higher",
+   "Innervation": "Medial branches of the dorsal rami of the cervical spinal nerves",
+   "Blood supply": "Deep cervical and vertebral arteries; descending branch of the occipital artery",
+   "Action": "Extends and stabilises cervical segments, tenses the facet joint capsules and supports the lordosis; weak contralateral rotation"
+  },
+  "function": "The deepest of the long cervical extensors, lying on the laminae beneath semispinalis cervicis and running from the articular processes of C4-C7 to the spinous processes of the axis and C3-C5. Many of its fibres attach directly into the capsules of the cervical facet joints, so it can tension the capsule as well as stiffen the segment. With semispinalis cervicis it forms the deep extensor sleeve that holds the cervical lordosis and controls segmental motion during head movement; MRI studies show fatty infiltration of these muscles in people with chronic whiplash-associated disorders.",
+  "activation": [
+   "Four-point kneeling craniocervical extension: with the chin tucked, nod the head down and up through the upper neck, then lower and raise the neck as a unit; 10 slow reps of each.",
+   "Four-point kneeling rotation with the chin tucked, turning 20-30 degrees each way; 10 reps.",
+   "Clinical: the prone neck extensor endurance test (head held level with the chin tucked) and ultrasound or MRI of the deep extensors."
+  ],
+  "pathology": {
+   "injuries": [
+    "Fatty infiltration and reduced cross-sectional area after whiplash, associated with persistent pain and disability.",
+    "Facet joint pain, since the medial branches that supply the facet joints also supply cervical multifidus.",
+    "Reduced endurance and delayed activation with chronic neck pain and sustained forward-head posture."
+   ],
+   "warningSigns": [
+    "Neck pain after trauma with midline tenderness, numbness or inability to turn the head 45 degrees each way: emergency assessment.",
+    "Neck pain with arm weakness, clumsy hands, unsteady walking or bladder change: urgent assessment for cord compression."
+   ],
+   "prevention": [
+    "Deep cervical extensor and craniocervical flexor training 3x/week for 6-10 weeks in recurrent neck pain.",
+    "Head restraint level with the top of the head; eye-level screens and regular breaks."
+   ]
+  },
+  "related": [
+   "semispinalis_cervicis",
+   "multifidus_thoracis",
+   "cervical_vertebrae",
+   "deep_cervical_artery"
+  ]
+ },
+ {
+  "id": "rotatores",
+  "name": "Rotatores",
+  "latin": "Musculi rotatores",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Back and Posterior Neck (Deepest Vertebral Groove)",
+  "parent": "transversospinalis",
+  "sided": true,
+  "aliases": [
+   "rotators",
+   "rotatores spinae",
+   "rotatores breves and longi",
+   "short rotators",
+   "rotator muscles of the spine"
+  ],
+  "facts": {
+   "Origin": "Upper and posterior part of the transverse process of each vertebra (mamillary process in the lumbar region)",
+   "Insertion": "Lamina and root of the spinous process of the vertebra one (breves) or two (longi) levels above",
+   "Innervation": "Medial branches of the dorsal rami of the spinal nerves",
+   "Blood supply": "Dorsal branches of the posterior intercostal, lumbar and deep cervical arteries",
+   "Action": "Weakly rotate the vertebra above to the opposite side and extend it; mainly segmental position sense"
+  },
+  "function": "The deepest and shortest layer of the transversospinalis group: small quadrilateral muscles lying directly on the laminae beneath multifidus. Each rotator brevis joins adjacent vertebrae, while each rotator longus skips one level. They are constant and well formed only in the thoracic region; in the cervical and lumbar regions they are irregular and hard to separate from multifidus. Their small size and short lever arms produce little torque, and their very high muscle-spindle density (several times that of multifidus) suggests they act mainly as position and motion sensors for each segment.",
+  "activation": [
+   "Cannot be isolated; they work with multifidus during slow, controlled trunk rotation and segmental control exercises.",
+   "Seated thoracic rotation: arms crossed on the chest, rotate slowly from the mid-back with the pelvis still; 2x10 per side.",
+   "Side-lying open-book rotation: 10 slow reps per side with a 3 s hold at end range."
+  ],
+  "pathology": {
+   "injuries": [
+    "Segmental thoracic pain and stiffness after sudden twisting, often with costovertebral or facet joint irritation.",
+    "Localised deep paraspinal tenderness and protective guarding in thoracic and lumbar pain.",
+    "Atrophy with the other deep paraspinal muscles in chronic spinal pain and after surgery."
+   ],
+   "warningSigns": [
+    "Thoracic spine pain with night pain, fever, weight loss or a cancer history: urgent medical assessment.",
+    "Mid-back pain with chest pain, breathlessness or sweating: call emergency services.",
+    "Back pain after minor trauma in someone with osteoporosis: same-day assessment for vertebral fracture."
+   ],
+   "prevention": [
+    "Daily thoracic rotation mobility (open books, 10 per side).",
+    "Progress rotational sport volume such as golf and throwing gradually.",
+    "Trunk endurance training 2-3x/week."
+   ]
+  },
+  "related": [
+   "rotatores_cervicis",
+   "rotatores_thoracis",
+   "rotatores_lumborum",
+   "multifidus",
+   "thoracic_vertebrae"
+  ]
+ },
+ {
+  "id": "rotatores_cervicis",
+  "name": "Rotatores Cervicis",
+  "latin": "Musculi rotatores cervicis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Posterior Neck",
+  "parent": "rotatores",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "cervical rotatores",
+   "rotatores colli"
+  ],
+  "facts": {
+   "Origin": "Articular and transverse processes of C3-C7",
+   "Insertion": "Laminae and spinous process roots of the vertebra one or two levels above, up to the axis",
+   "Innervation": "Medial branches of the cervical dorsal rami",
+   "Blood supply": "Deep cervical and vertebral arteries",
+   "Action": "Segmental rotation control and proprioception of the cervical spine"
+  },
+  "function": "Small, inconstant muscles in the cervical vertebral groove beneath multifidus cervicis, from which they are often inseparable. Where present they join the articular or transverse processes of one vertebra to the lamina of the vertebra above and add to the dense proprioceptive supply of the neck that helps coordinate head and eye movement.",
+  "related": [
+   "rotatores_thoracis",
+   "multifidus_cervicis",
+   "cervical_vertebrae",
+   "deep_cervical_artery"
+  ]
+ },
+ {
+  "id": "rotatores_thoracis",
+  "name": "Rotatores Thoracis",
+  "latin": "Musculi rotatores thoracis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Thoracic Back",
+  "parent": "rotatores",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "thoracic rotatores",
+   "rotatores thoracis breves et longi"
+  ],
+  "facts": {
+   "Origin": "Upper and posterior part of the transverse processes of T2-T12",
+   "Insertion": "Lower border and lateral surface of the lamina of the vertebra above (breves) or two above (longi), to the root of the spinous process",
+   "Innervation": "Medial branches of the thoracic dorsal rami",
+   "Blood supply": "Dorsal branches of the posterior intercostal arteries",
+   "Action": "Rotate the vertebra above to the opposite side; segmental proprioception"
+  },
+  "function": "The best-developed rotatores, usually 11 pairs on each side, lying directly on the thoracic laminae deep to multifidus thoracis. They suit the thoracic spine, whose facet orientation favours axial rotation, and help sense and control rotation at each segment during walking, throwing and twisting.",
+  "related": [
+   "rotatores_lumborum",
+   "multifidus_thoracis",
+   "thoracic_vertebrae",
+   "posterior_intercostal_arteries"
+  ]
+ },
+ {
+  "id": "rotatores_lumborum",
+  "name": "Rotatores Lumborum",
+  "latin": "Musculi rotatores lumborum",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Lower Back",
+  "parent": "rotatores",
+  "sided": true,
+  "depth": 3,
+  "aliases": [
+   "lumbar rotatores"
+  ],
+  "facts": {
+   "Origin": "Mamillary and transverse processes of the lumbar vertebrae",
+   "Insertion": "Laminae of the vertebra one or two levels above",
+   "Innervation": "Medial branches of the lumbar dorsal rami",
+   "Blood supply": "Dorsal branches of the lumbar arteries",
+   "Action": "Segmental position sense; negligible rotational torque"
+  },
+  "function": "Irregular, poorly defined fascicles in the lumbar vertebral groove, usually indistinguishable from the deepest fibres of lumbar multifidus; some anatomists regard them as part of it. The near-sagittal lumbar facet joints permit only a few degrees of rotation per segment, so their role is mainly proprioceptive rather than producing twisting.",
+  "related": [
+   "rotatores_thoracis",
+   "multifidus_lumborum",
+   "lumbar_vertebrae",
+   "lumbar_arteries"
+  ]
+ }
+]

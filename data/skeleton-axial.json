@@ -1,0 +1,2459 @@
+[
+ {
+  "id": "vertebral_column",
+  "name": "Vertebral Column",
+  "latin": "Columna vertebralis",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Spine",
+  "sided": false,
+  "aliases": [
+   "spine",
+   "backbone",
+   "spinal column",
+   "vertebrae",
+   "discs",
+   "spinal bones"
+  ],
+  "facts": {
+   "Type": "Group: 33 vertebrae and 23 intervertebral discs",
+   "Regions": "7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral and 3-5 (usually 4) fused coccygeal vertebrae",
+   "Curvatures": "Primary kyphoses (thoracic, sacral) present at birth; secondary lordoses (cervical, lumbar) develop with head control and walking",
+   "Length": "About 72 cm in adult men; typically 7-10 cm shorter in women",
+   "Joints": "Intervertebral discs (symphyses), zygapophysial (facet), uncovertebral, atlanto-occipital, atlantoaxial, costovertebral, lumbosacral, sacroiliac and sacrococcygeal joints",
+   "Ossification": "Typical vertebra: three primary centres (centrum and two neural arch halves) from fetal week 7-8; five secondary centres at puberty (spinous tip, two transverse tips, two ring apophyses), fused by about 25",
+   "Ligaments": "Anterior and posterior longitudinal ligaments, ligamenta flava, interspinous, supraspinous, intertransverse and nuchal ligaments"
+  },
+  "function": "The vertebral column of 33 vertebrae (7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral, usually 4 coccygeal) and 23 intervertebral discs supports the head and trunk, transmits load to the pelvis, and protects the spinal cord and nerve roots. Its cervical and lumbar lordoses and thoracic and sacral kyphoses distribute load and absorb shock. Discs, a nucleus pulposus within an annulus fibrosus, spread compressive load, while facet joints guide flexion, extension, lateral flexion and rotation.",
+  "activation": [
+   "Brisk walking or easy running, about 30 min most days: cyclic axial loading is associated with healthier lumbar disc hydration and composition.",
+   "Supervised high-intensity resistance training with a neutral spine (LIFTMOR protocol: deadlifts, back squats and overhead press, 5x5 at about 80-85% of 1RM, twice weekly) increased lumbar spine bone density in postmenopausal women with low bone mass.",
+   "Prone back extensor strengthening: lift the chest a few centimetres with the neck neutral, 2-3x10 with 3-s holds; a back extensor programme has been associated with fewer vertebral fractures in women with osteoporosis.",
+   "Segmental mobility: cat-camel, 5-8 slow cycles, and thoracic rotations maintain motion without loaded end-range flexion."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lumbar disc herniation: repeated flexion under load tears the posterolateral annulus, allowing nucleus to compress and inflame a nerve root (sciatica).",
+    "Spondylolysis: pars interarticularis stress fracture from repetitive hyperextension and rotation in gymnasts, divers and fast bowlers.",
+    "Vertebral compression fracture: osteoporotic bone fails under minor flexion load, or healthy bone under high-energy axial impact.",
+    "Whiplash-associated disorder: rapid acceleration-deceleration of the cervical spine, typically in rear-end collisions."
+   ],
+   "warningSigns": [
+    "Saddle numbness, new bladder or bowel dysfunction, or progressive weakness in both legs suggests cauda equina syndrome: emergency.",
+    "Back pain with fever, unexplained weight loss, a history of cancer, immunosuppression or constant night pain, or sudden pain after a minor strain or fall in someone with osteoporosis or long-term steroid use (possible fracture): urgent assessment.",
+    "Neck pain after trauma with midline tenderness, numbness or limb weakness: keep still and seek emergency care."
+   ],
+   "prevention": [
+    "McGill Big Three daily: curl-up, side plank and bird dog in descending sets of 10-s holds (e.g., 6-4-2 reps per side).",
+    "Lifting: keep the load close, brace, hinge at the hips and progress loads gradually; avoid repeated loaded end-range flexion and twisting, especially soon after waking.",
+    "Stay active during acute low back pain with short, frequent walks as tolerated rather than bed rest, in line with clinical guidelines.",
+    "Deep neck flexor training: chin-tuck holds 10x10 s, progressing to craniocervical flexion with pressure biofeedback (22-30 mmHg)."
+   ]
+  },
+  "related": [
+   "spinal_cord",
+   "skull",
+   "rib_cage",
+   "pelvis",
+   "erector_spinae",
+   "intervertebral_discs"
+  ]
+ },
+ {
+  "id": "rib_cage",
+  "name": "Rib Cage",
+  "latin": "Cavea thoracis",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Thorax",
+  "sided": false,
+  "aliases": [
+   "ribs",
+   "ribcage",
+   "thoracic cage",
+   "thoracic skeleton",
+   "chest cage",
+   "chest wall"
+  ],
+  "facts": {
+   "Type": "Group: osteocartilaginous cage",
+   "Composition": "12 thoracic vertebrae, 12 pairs of ribs with their costal cartilages, and the sternum (manubrium, body, xiphoid process)",
+   "Rib classes": "True ribs 1-7 (vertebrosternal); false ribs 8-10 (vertebrochondral) and 11-12 (floating, vertebral)",
+   "Apertures": "Superior thoracic aperture bounded by T1, the first ribs and the manubrium; inferior aperture closed by the diaphragm",
+   "Joints": "Costovertebral, costotransverse, costochondral, sternocostal, interchondral, manubriosternal and xiphisternal joints",
+   "Movements": "Pump-handle motion of the upper ribs raises the sternum forward; bucket-handle motion of the lower ribs widens the chest; ribs 11-12 move like calipers"
+  },
+  "function": "The thoracic cage of 12 rib pairs, the sternum (manubrium, body, xiphoid process) and costal cartilages encloses the heart, lungs and great vessels and partly shields the liver, spleen and kidneys. Ribs 1-7 (true ribs) reach the sternum through their own costal cartilages; of the false ribs, 8-10 join the cartilage above and 11-12 float free. Pump-handle and bucket-handle rib motion, driven by the diaphragm, intercostals and scalenes, enlarges thoracic volume for breathing, and the cage anchors upper-limb, abdominal and back muscles.",
+  "activation": [
+   "Diaphragmatic and lateral costal breathing, 5-10 min daily: hands on lower ribs, expand sideways without shrugging the shoulders.",
+   "Inspiratory muscle training with a threshold device, e.g., 30 breaths twice daily at about 50% of maximal inspiratory pressure; avoid after recent rib fracture or pneumothorax.",
+   "Push-ups and bench press, 3x8-12, load the sternum and ribs through pectoralis major and serratus anterior pull; rows add latissimus pull on the lower ribs.",
+   "Thoracic mobility: open-book rotations, 2x10 per side, maintain costovertebral and costotransverse joint motion."
+  ],
+  "pathology": {
+   "injuries": [
+    "Rib fracture: direct blunt trauma from falls, contact sport or vehicle crashes; multiple segmental fractures can cause flail chest.",
+    "Rib stress fracture: repetitive muscular pull, classically in rowers (mainly ribs 5-9) and golfers (lead-side ribs 4-6).",
+    "Costochondritis: painful irritation of the costochondral or costosternal junctions (usually ribs 2-5), producing sharp, reproducible anterior chest wall pain.",
+    "Slipping rib syndrome: hypermobile costal cartilages of ribs 8-10 subluxing and irritating intercostal nerves."
+   ],
+   "warningSigns": [
+    "Shortness of breath, coughing blood or paradoxical chest wall movement after trauma suggests pneumothorax or flail chest: emergency.",
+    "Exertional chest pain spreading to the arm, jaw or back, with sweating or nausea, must be treated as cardiac: call emergency services.",
+    "Lower rib injury with abdominal pain, dizziness or shoulder-tip pain may indicate splenic (left) or liver (right) injury: emergency."
+   ],
+   "prevention": [
+    "Rowers and golfers: avoid sudden jumps in training volume and strengthen serratus anterior and scapular stabilizers.",
+    "After rib fracture: deep breathing or incentive spirometry, about 10 breaths every hour while awake, with adequate pain control, to prevent pneumonia.",
+    "Contact sports: wear properly fitted chest and rib protection (e.g., lacrosse, ice hockey, American football).",
+    "Thoracic mobility routine: open books, foam-roller extensions and cat-camel, 2x10 each, 3-5x/week."
+   ]
+  },
+  "related": [
+   "lungs",
+   "heart",
+   "vertebral_column",
+   "diaphragm",
+   "pectoralis_major",
+   "serratus_anterior"
+  ]
+ },
+ {
+  "id": "cervical_vertebrae",
+  "name": "Cervical Vertebrae",
+  "latin": "Vertebrae cervicales",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Neck (Cervical Spine)",
+  "parent": "vertebral_column",
+  "sided": false,
+  "aliases": [
+   "cervical spine",
+   "c-spine",
+   "neck bones",
+   "neck vertebrae",
+   "C1-C7",
+   "cervical vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bones (7)",
+   "Typical vs atypical": "C3-C6 typical; C1 (atlas), C2 (axis) and C7 (vertebra prominens) atypical",
+   "Articulations": "Occipital condyles (C1), atlantoaxial joints, uncovertebral joints (C2-C3 to C6-C7), zygapophysial joints, intervertebral discs from C2-C3 down to C7-T1",
+   "Key landmarks": "Foramina transversaria, anterior and posterior tubercles, bifid spinous processes (C2-C6 commonly), uncinate processes, articular pillars",
+   "Curvature": "Secondary lordosis, appearing as the infant begins to hold up the head at about 3-4 months",
+   "Ossification": "Typical vertebrae from three primary centres (C1 and C2 differ); arch halves fuse in the first years, arches to body at 3-6 years; secondary centres at puberty, fused by about 25",
+   "Motion": "About half of cervical rotation occurs at C1-C2 and most nodding at C0-C1; subaxial flexion-extension is greatest at C5-C6"
+  },
+  "function": "The seven cervical vertebrae form the most mobile region of the spine, carrying the head (about 4.5-5 kg) and protecting the cervical spinal cord and the vertebral arteries, which ascend through the foramina transversaria of C6 to C1. Small, wide bodies with raised uncinate processes, large triangular vertebral foramina and articular pillars whose facets slope about 45 degrees allow flexion-extension, lateral flexion and rotation while guiding coupled motion. The specialised craniovertebral junction (C0-C1-C2) provides most nodding and rotation, and the cervical lordosis balances the head over the trunk.",
+  "activation": [
+   "Craniocervical flexion (chin tuck) lying supine, 10 reps of 10-s holds: nod gently as if saying 'yes' without lifting the head, to train longus colli and longus capitis.",
+   "Neck isometrics in four directions against the hand, 5-10 holds of 5-10 s at about 50% effort, progressing to resistance-band neck work, 2-3x15.",
+   "Active range check: rotation about 70-90 degrees each way, chin to chest in flexion, looking at the ceiling in extension; note asymmetry or reproduced arm symptoms.",
+   "Spurling test (clinician only): extension and side-bending toward the painful side with gentle axial pressure; reproduction of arm pain suggests cervical radiculopathy."
+  ],
+  "pathology": {
+   "injuries": [
+    "Whiplash-associated disorder: acceleration-deceleration in rear-end collisions strains facet joints, discs and muscles; most people recover within weeks to months.",
+    "Cervical spondylosis: age-related disc degeneration with uncovertebral and facet osteophytes narrowing the foramina (radiculopathy) or canal (myelopathy), most often at C5-C6 and C6-C7.",
+    "Cervical fractures and dislocations: diving into shallow water, rugby scrums and tackles, falls in older adults and vehicle crashes; C2 and C5-C7 are the commonest levels.",
+    "Atlantoaxial instability: ligament laxity or erosion in rheumatoid arthritis and Down syndrome lets C1 slip on C2, risking cord compression."
+   ],
+   "warningSigns": [
+    "After trauma: midline neck tenderness, numbness, tingling or weakness, age over 65 or a dangerous mechanism (Canadian C-spine rule) means immobilise and seek emergency care.",
+    "Clumsy hands, dropping objects, unsteady gait or electric shocks down the spine on neck flexion suggest cervical myelopathy: urgent specialist referral.",
+    "Sudden severe neck pain or headache with dizziness, double vision, slurred speech or facial numbness, especially after neck trauma or manipulation, may be arterial dissection: call emergency services."
+   ],
+   "prevention": [
+    "Deep neck flexor and scapular training 3x/week (chin tucks 10x10 s, prone Y and T raises 2x10) is associated with fewer recurrences of neck pain.",
+    "Workstation set-up: top of the screen at eye level, keyboard at elbow height, and a posture break every 30-45 min.",
+    "Adjust the car head restraint so its top is level with the top of the head and close to the back of the head, to reduce whiplash injury.",
+    "Never dive into shallow or unknown water; use correct tackle and scrum technique and neck strengthening in contact sports."
+   ]
+  },
+  "related": [
+   "vertebra_c1",
+   "vertebra_c2",
+   "vertebra_c7",
+   "cervical_intervertebral_discs",
+   "vertebral_artery",
+   "spinal_cord"
+  ]
+ },
+ {
+  "id": "vertebra_c1",
+  "name": "C1 Vertebra (Atlas)",
+  "latin": "Atlas [vertebra cervicalis I]",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Upper Cervical Spine (Craniovertebral Junction)",
+  "parent": "cervical_vertebrae",
+  "sided": false,
+  "aliases": [
+   "atlas",
+   "C1",
+   "first cervical vertebra",
+   "atlas vertebra",
+   "atlas bone",
+   "C-1"
+  ],
+  "facts": {
+   "Type": "Irregular bone; a ring with no body and no spinous process",
+   "Articulations": "Occipital condyles (atlanto-occipital joints), dens of C2 (median atlantoaxial joint), superior facets of C2 (lateral atlantoaxial joints)",
+   "Key landmarks": "Anterior and posterior arches and tubercles, lateral masses with concave superior and flat inferior facets, fovea dentis, groove for the vertebral artery, long transverse processes with foramina transversaria",
+   "Ossification": "Three centres: one per lateral mass (about fetal week 7) spreading into the posterior arch, which fuses at 3-5 years; anterior arch centre in the first year, joining the lateral masses at about 6-8 years",
+   "Attachments": "Longus colli (anterior tubercle), rectus capitis posterior minor (posterior tubercle), rectus capitis anterior and lateralis, obliquus capitis superior and inferior, levator scapulae and splenius cervicis (transverse process), transverse ligament (tubercles on the lateral masses)",
+   "Surface landmark": "Transverse process palpable deep between the mastoid process and the angle of the mandible"
+  },
+  "function": "The atlas is a bony ring that cradles the skull: its concave superior facets receive the occipital condyles at the atlanto-occipital joints, which provide the nodding component of head flexion-extension (the 'yes' nod, roughly 20-25 degrees). Lacking a body, it pivots around the dens of C2, held against the back of its anterior arch by the transverse ligament, so the atlantoaxial joints deliver about half of all cervical rotation (the 'no' movement, about 40 degrees each way). Its wide transverse processes act as levers for the small suboccipital and prevertebral muscles, and the vertebral artery loops across the groove on its posterior arch before entering the skull through the foramen magnum.",
+  "activation": [
+   "Suboccipital nodding: small chin-tuck nods of 10-15 degrees, 10 slow reps, to isolate atlanto-occipital flexion-extension without whole-neck movement.",
+   "Cervical flexion-rotation test (clinician): with the neck fully flexed, rotation is normally about 40-45 degrees each way; less than about 32 degrees suggests C1-C2 dysfunction, as in cervicogenic headache.",
+   "Suboccipital release: lie supine with the base of the skull resting on two fingertips or a soft ball for 1-2 min while breathing slowly.",
+   "Rotation range check in neutral: about 70-90 degrees each way overall, of which roughly half comes from C1-C2."
+  ],
+  "pathology": {
+   "injuries": [
+    "Jefferson fracture: an axial blow to the vertex (diving into shallow water, head striking a car roof) drives the occipital condyles into the ring, bursting the anterior and posterior arches; stability depends on the transverse ligament.",
+    "Isolated posterior arch fracture: hyperextension crushes the arch between the occiput and C2; usually stable.",
+    "Atlantoaxial instability: transverse ligament laxity or erosion in rheumatoid arthritis, Down syndrome or after trauma widens the atlantodental interval (normally under 3 mm in adults, under 5 mm in children).",
+    "Atlantoaxial rotatory subluxation (Grisel syndrome): in children, inflammation after throat infection or ear, nose and throat surgery locks C1 rotated on C2, causing acute torticollis."
+   ],
+   "warningSigns": [
+    "Neck pain after a blow to the top of the head or a diving accident, even without limb symptoms: immobilise and seek emergency care.",
+    "New neck pain with arm or leg tingling, weakness, unsteadiness or occipital headache in rheumatoid arthritis or Down syndrome: urgent assessment for atlantoaxial instability.",
+    "A child with an acutely twisted neck (cock-robin posture) after a throat infection that does not settle within a few days: prompt medical review."
+   ],
+   "prevention": [
+    "Enter unfamiliar water feet first and check the depth before diving.",
+    "People with rheumatoid arthritis or Down syndrome who have neck symptoms need specialist review, with imaging where indicated, before anaesthesia or contact sport.",
+    "Cervicogenic headache: rotation and suboccipital mobility combined with deep neck flexor training (chin tucks 10x10 s daily)."
+   ]
+  },
+  "related": [
+   "vertebra_c2",
+   "occipital_bone",
+   "vertebral_artery",
+   "rectus_capitis_posterior_minor",
+   "spinal_cord"
+  ]
+ },
+ {
+  "id": "vertebra_c2",
+  "name": "C2 Vertebra (Axis)",
+  "latin": "Axis [vertebra cervicalis II]",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Upper Cervical Spine (Craniovertebral Junction)",
+  "parent": "cervical_vertebrae",
+  "sided": false,
+  "aliases": [
+   "axis",
+   "C2",
+   "second cervical vertebra",
+   "odontoid",
+   "dens",
+   "epistropheus"
+  ],
+  "facts": {
+   "Type": "Irregular bone",
+   "Articulations": "Atlas (median atlantoaxial joint with the dens; paired lateral atlantoaxial joints), C3 (C2-C3 disc and zygapophysial joints)",
+   "Key landmarks": "Dens (odontoid process) with anterior and posterior articular facets, large superior articular facets on the body, pars interarticularis, large bifid spinous process (first palpable below the occiput)",
+   "Ossification": "Five primary centres (body, two neural arches and paired dens centres that fuse before birth); dens-body synchondrosis usually fuses by about 6-7 years; secondary centre at the dens tip (ossiculum terminale) appears at 3-6 years and fuses by about 12",
+   "Attachments": "Alar and apical ligaments (dens), tectorial membrane (back of the body), longus colli (front of the body), rectus capitis posterior major and obliquus capitis inferior (spinous process), semispinalis cervicis, multifidus, nuchal ligament"
+  },
+  "function": "The axis provides the pivot for head rotation: its dens projects up into the ring of the atlas, held against the anterior arch by the transverse ligament, so the atlas and skull rotate around it at the median and lateral atlantoaxial joints. Alar ligaments from the sides of the dens to the occipital condyles check excessive rotation, and the tectorial membrane continues the posterior longitudinal ligament up to the skull. Its heavy bifid spinous process anchors suboccipital and deep neck extensors, making C2 the first easily palpable spinous process below the skull and the key load-transfer point from the craniovertebral junction to the lower cervical spine.",
+  "activation": [
+   "Palpation landmark: in the midline just below the occiput, the first firm bony point is the C2 spinous process, which shifts under the fingers during head rotation.",
+   "Rotational mobility: slow, pain-free head turns, 2x10 to each side with the chin level, mainly use C1-C2 rotation around the dens.",
+   "Deep neck flexor and rotator strength: chin-tuck holds 10x10 s and gentle isometric rotation against the hand, 5x10 s each way.",
+   "After trauma the axis is assessed with CT rather than manual testing; manual upper cervical stability tests are reserved for clinicians and used cautiously."
+  ],
+  "pathology": {
+   "injuries": [
+    "Odontoid (dens) fracture: Anderson-D'Alonzo type I (tip avulsion), II (base, commonest and prone to nonunion) or III (into the body); in people over 65 often caused by a ground-level fall onto the face or head.",
+    "Hangman's fracture (traumatic spondylolisthesis of the axis): bilateral pars interarticularis fractures from hyperextension with axial load in crashes or diving; the wide canal here often spares the cord.",
+    "Os odontoideum: a separate ossicle in place of the upper dens, probably after an unrecognised childhood fracture, which can cause atlantoaxial instability.",
+    "Rheumatoid involvement: pannus erodes the dens and transverse ligament, causing atlantoaxial subluxation or upward settling of the dens into the foramen magnum (basilar invagination)."
+   ],
+   "warningSigns": [
+    "Neck pain after a fall onto the face or head in an older adult, even a minor one: seek emergency assessment, as odontoid fractures are often subtle.",
+    "High neck pain with numbness, weakness, breathing difficulty or loss of balance after trauma: do not move the neck; call emergency services.",
+    "Persistent upper neck pain with arm or leg tingling in rheumatoid arthritis: urgent specialist review."
+   ],
+   "prevention": [
+    "Falls prevention in older adults: balance training (e.g., tai chi or Otago exercises 2-3x/week), removal of home hazards and medication review.",
+    "Car occupants: correct head restraint height and seat-belt use reduce hyperextension injuries.",
+    "Type II odontoid fractures need specialist care (collar, halo or surgery); follow immobilisation advice exactly, as early unsupervised movement risks nonunion."
+   ]
+  },
+  "related": [
+   "vertebra_c1",
+   "vertebra_c3",
+   "rectus_capitis_posterior_major",
+   "obliquus_capitis_inferior"
+  ]
+ },
+ {
+  "id": "vertebra_c3",
+  "name": "C3 Vertebra",
+  "latin": "Vertebra cervicalis III",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Cervical Spine",
+  "parent": "cervical_vertebrae",
+  "sided": false,
+  "aliases": [
+   "C3",
+   "third cervical vertebra",
+   "C-3"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical cervical vertebra)",
+   "Articulations": "C2 and C4 via intervertebral discs, uncovertebral joints and zygapophysial joints",
+   "Key landmarks": "Uncinate processes, foramina transversaria, anterior and posterior tubercles, short bifid spinous process buried in the nuchal ligament",
+   "Ossification": "Typical pattern: centrum and two neural arch centres in fetal life; arches fuse to the body at 3-6 years; secondary centres at puberty",
+   "Attachments": "Longus colli and longus capitis, anterior scalene (anterior tubercle), middle scalene and levator scapulae (posterior tubercle), splenius cervicis, multifidus, semispinalis, interspinales",
+   "Surface landmark": "Level of the hyoid bone; the C3 nerve root exits above it at C2-C3"
+  },
+  "function": "C3 is the first typical cervical vertebra: a small, broad body with uncinate processes on its upper surface that articulate with C2 to form the uppermost uncovertebral joints, short pedicles, a large triangular vertebral foramen and a short bifid spinous process. Its transverse processes carry the vertebral artery through the foramen transversarium and a groove for the C3 spinal nerve, which exits above it and contributes, with C4 and C5, to the phrenic nerve. The hyoid bone lies at about this level in the front of the neck.",
+  "related": [
+   "vertebra_c2",
+   "vertebra_c4",
+   "cervical_intervertebral_discs",
+   "levator_scapulae",
+   "phrenic_nerve",
+   "vertebral_artery"
+  ]
+ },
+ {
+  "id": "vertebra_c4",
+  "name": "C4 Vertebra",
+  "latin": "Vertebra cervicalis IV",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Cervical Spine",
+  "parent": "cervical_vertebrae",
+  "sided": false,
+  "aliases": [
+   "C4",
+   "fourth cervical vertebra",
+   "C-4"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical cervical vertebra)",
+   "Articulations": "C3 and C5 via intervertebral discs, uncovertebral joints and zygapophysial joints",
+   "Key landmarks": "Uncinate processes, foramina transversaria, anterior and posterior tubercles, bifid spinous process",
+   "Ossification": "Typical cervical pattern",
+   "Attachments": "Anterior scalene, longus capitis and longus colli (anterior tubercle), middle and posterior scalenes and levator scapulae (posterior tubercle), multifidus, semispinalis, interspinales",
+   "Surface landmark": "Upper border of the thyroid cartilage, near the usual bifurcation of the common carotid artery (C3-C4)"
+  },
+  "function": "C4 is a typical cervical vertebra lying behind the upper thyroid cartilage, close to the level where the common carotid artery usually divides. Its body carries uncinate processes forming uncovertebral joints with C3, and its transverse processes give origin to the anterior, middle and posterior scalenes, longus capitis and levator scapulae. The C4 root, exiting at C3-C4, is the main contributor to the phrenic nerve, so complete cord injury at or above this segment can paralyse the diaphragm and require ventilatory support.",
+  "related": [
+   "vertebra_c3",
+   "vertebra_c5",
+   "phrenic_nerve",
+   "anterior_scalene",
+   "middle_scalene",
+   "cervical_intervertebral_discs"
+  ]
+ },
+ {
+  "id": "vertebra_c5",
+  "name": "C5 Vertebra",
+  "latin": "Vertebra cervicalis V",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Cervical Spine",
+  "parent": "cervical_vertebrae",
+  "sided": false,
+  "aliases": [
+   "C5",
+   "fifth cervical vertebra",
+   "C-5",
+   "vertebra C5"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical cervical vertebra)",
+   "Articulations": "C4 and C6 via intervertebral discs, uncovertebral joints and zygapophysial joints",
+   "Key landmarks": "Uncinate processes, foramina transversaria, anterior and posterior tubercles, articular pillars, bifid spinous process",
+   "Ossification": "Typical cervical pattern",
+   "Attachments": "Anterior scalene, longus capitis and longus colli (anterior tubercle), middle and posterior scalenes (posterior tubercle), multifidus, semispinalis cervicis, interspinales",
+   "Nerve relations": "C5 root exits above it at C4-C5; C6 root exits below it at C5-C6"
+  },
+  "function": "C5 is a typical cervical vertebra at the centre of the cervical lordosis, behind the thyroid cartilage. With C6 it forms the C5-C6 motion segment, which has the greatest flexion-extension range of the lower cervical spine and is therefore the commonest site of disc degeneration, uncovertebral osteophytes and spondylotic narrowing. The C5 root, exiting above it, supplies the deltoid and biceps (shoulder abduction and elbow flexion), contributes to the biceps reflex and serves the skin over the lateral upper arm.",
+  "activation": [
+   "C5 myotome test: resisted shoulder abduction at 90 degrees (deltoid) and resisted elbow flexion with the forearm supinated (biceps), compared side to side.",
+   "Biceps reflex (C5-C6): tap the examiner's thumb placed over the biceps tendon with the elbow relaxed at 90 degrees.",
+   "Mid-cervical mobility: controlled flexion-extension through range, 2x10, keeping the movement pain-free and without arm symptoms."
+  ],
+  "pathology": {
+   "injuries": [
+    "Flexion teardrop fracture: diving into shallow water or high-energy flexion with axial load shears off the anterior-inferior corner of C5 and pushes the body back, often causing anterior cord syndrome.",
+    "C5-C6 spondylosis and disc herniation: degeneration at the most mobile segment compresses the C6 root (thumb and index numbness, weak wrist extension) or the cord.",
+    "C5 palsy: deltoid and biceps weakness developing after cervical decompression surgery in about 5% of patients, usually recovering over months."
+   ],
+   "warningSigns": [
+    "Inability to move or feel the limbs after a diving or tackle injury: do not move the person; call emergency services.",
+    "Progressive weakness of shoulder abduction or elbow flexion, or numbness in both hands: urgent assessment."
+   ],
+   "prevention": [
+    "Feet-first water entry, and heads-up tackling technique with neck strengthening in contact sports.",
+    "Cervical radiculopathy usually improves over 6-12 weeks with activity modification, neck mobility and graded strengthening; seek review if weakness develops."
+   ]
+  },
+  "related": [
+   "vertebra_c4",
+   "vertebra_c6",
+   "cervical_intervertebral_discs",
+   "deltoid",
+   "biceps_brachii",
+   "spinal_cord"
+  ]
+ },
+ {
+  "id": "vertebra_c6",
+  "name": "C6 Vertebra",
+  "latin": "Vertebra cervicalis VI",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Cervical Spine",
+  "parent": "cervical_vertebrae",
+  "sided": false,
+  "aliases": [
+   "C6",
+   "sixth cervical vertebra",
+   "C-6",
+   "vertebra C6"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical cervical vertebra)",
+   "Articulations": "C5 and C7 via intervertebral discs, uncovertebral joints and zygapophysial joints",
+   "Key landmarks": "Large anterior tubercle (carotid or Chassaignac tubercle), foramina transversaria (usual entry point of the vertebral artery), uncinate processes, spinous process sometimes bifid",
+   "Ossification": "Typical cervical pattern",
+   "Attachments": "Anterior scalene, longus capitis and longus colli (anterior tubercle), middle and posterior scalenes (posterior tubercle), multifidus, semispinalis, interspinales",
+   "Surface landmark": "Level of the cricoid cartilage, where the larynx becomes the trachea and the pharynx the oesophagus"
+  },
+  "function": "C6 lies at the level of the cricoid cartilage, where the larynx becomes the trachea and the pharynx becomes the oesophagus, and in about 90% of people the vertebral artery enters its foramen transversarium on the way up to the skull. The large anterior tubercle of its transverse process, the carotid (Chassaignac) tubercle, is the bony point against which the common carotid artery can be compressed and the landmark for stellate ganglion and interscalene brachial plexus blocks. The C6 root, exiting above it at C5-C6, supplies wrist extension and thumb sensation, and the C6-C7 segment below is one of the commonest sites of cervical disc herniation.",
+  "activation": [
+   "C6 myotome test: resisted wrist extension and elbow flexion with the forearm in mid-position (brachioradialis), compared side to side.",
+   "Brachioradialis reflex (C6): tap the radial side of the forearm about 5 cm above the wrist with the forearm resting in mid-position.",
+   "Upper limb neurodynamic test 1 (clinician): shoulder depression and abduction, wrist and finger extension, supination and elbow extension; arm symptoms that change with neck side-bending suggest root irritation."
+  ],
+  "pathology": {
+   "injuries": [
+    "C6-C7 disc herniation: posterolateral prolapse compresses the C7 root, the commonest cervical radiculopathy, causing middle finger numbness, triceps weakness and a reduced triceps reflex.",
+    "C5-C6 herniation compressing the C6 root: radiating arm pain with thumb and index numbness, weak wrist extension and a reduced brachioradialis reflex.",
+    "Facet dislocation at C5-C6 or C6-C7: flexion-distraction in crashes or falls; bilateral dislocation often causes complete spinal cord injury."
+   ],
+   "warningSigns": [
+    "Arm pain with rapidly progressive weakness or muscle wasting: urgent specialist assessment.",
+    "Neck trauma with tingling or weakness in both arms: immobilise and seek emergency care."
+   ],
+   "prevention": [
+    "Break up sustained neck flexion from phone and laptop use every 30-45 min and raise screens to eye level.",
+    "Graded deep neck flexor, scapular and rotator cuff strengthening 2-3x/week once radicular pain settles."
+   ]
+  },
+  "related": [
+   "vertebra_c5",
+   "vertebra_c7",
+   "vertebral_artery",
+   "left_common_carotid_artery",
+   "right_common_carotid_artery",
+   "cervical_intervertebral_discs",
+   "brachial_plexus"
+  ]
+ },
+ {
+  "id": "vertebra_c7",
+  "name": "C7 Vertebra (Vertebra Prominens)",
+  "latin": "Vertebra prominens [vertebra cervicalis VII]",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Cervicothoracic Junction",
+  "parent": "cervical_vertebrae",
+  "sided": false,
+  "aliases": [
+   "vertebra prominens",
+   "C7",
+   "seventh cervical vertebra",
+   "prominent vertebra",
+   "C-7",
+   "bump at the base of the neck"
+  ],
+  "facts": {
+   "Type": "Irregular bone (atypical cervical vertebra)",
+   "Articulations": "C6 above (disc, uncovertebral and zygapophysial joints), T1 below (C7-T1 disc and facet joints); occasionally a cervical rib",
+   "Key landmarks": "Long, non-bifid spinous process ending in a tubercle; large transverse processes with small foramina transversaria (usually only vertebral veins); prominent posterior tubercles",
+   "Ossification": "Typical pattern; the costal element of the transverse process may ossify separately and persist as a cervical rib (about 0.5-1% of people)",
+   "Attachments": "Nuchal ligament, trapezius, rhomboid minor, serratus posterior superior, splenius capitis, interspinales, multifidus, semispinalis; suprapleural membrane and scalenus minimus (when present) from the transverse process",
+   "Surface landmark": "Usually the most prominent spinous process at the base of the neck; on neck extension C6 slides forward under the finger while C7 stays palpable"
+  },
+  "function": "C7, the vertebra prominens, forms the transition from the mobile cervical spine to the rigid thoracic spine. Its long, nearly horizontal, non-bifid spinous process is usually the most visible bump at the base of the neck and anchors the nuchal ligament, trapezius, rhomboid minor, serratus posterior superior and splenius capitis. Its foramina transversaria are small because the vertebral artery normally enters at C6; the C8 nerve root exits below it at C7-T1, and a persistent costal element can form a cervical rib that narrows the thoracic outlet.",
+  "activation": [
+   "Counting landmark: flex the neck and find the most prominent spinous process, then extend; C6 slides away under the finger while C7 remains.",
+   "Cervicothoracic extension: seated chin tuck followed by gentle upper-back extension over the chair back, 10 slow reps, counteracts the forward-head posture that loads this junction.",
+   "Prone Y and T raises, 2x10 with 2-s holds, strengthen the lower trapezius and rhomboids anchored around C7-T1.",
+   "Neurological screen: resisted elbow extension tests the C7 root and resisted finger flexion the C8 root, which exits below this vertebra."
+  ],
+  "pathology": {
+   "injuries": [
+    "Clay-shoveler's fracture: avulsion of the C7 (or C6, T1) spinous process from sudden forceful flexion against contracted neck and back muscles, or a direct blow; stable and usually managed conservatively.",
+    "Cervical rib and neurogenic thoracic outlet syndrome: a rib or fibrous band from C7 compresses the lower trunk of the brachial plexus (C8-T1) or the subclavian artery, causing hand pain, numbness, wasting or arterial symptoms.",
+    "Missed cervicothoracic junction injury: the shoulders obscure C7-T1 on plain radiographs, so CT is often needed after trauma.",
+    "Dowager's hump: a rounded prominence at the cervicothoracic junction from thoracic hyperkyphosis, often with osteoporotic wedge fractures; a soft fat pad here ('buffalo hump') can instead reflect Cushing syndrome or long-term steroid use."
+   ],
+   "warningSigns": [
+    "After neck trauma, pain at the base of the neck with any limb symptoms: emergency assessment with imaging that clearly shows C7-T1.",
+    "A cold, pale or painful hand on arm elevation needs urgent assessment for arterial thoracic outlet compression; a suddenly swollen, heavy, blue arm suggests venous thrombosis: emergency.",
+    "Progressive hand weakness or wasting of the small hand muscles: prompt neurological assessment."
+   ],
+   "prevention": [
+    "Forward-head posture: raise screens, take regular breaks, and train the deep neck flexors (chin tucks 10x10 s) with scapular retraction.",
+    "Neurogenic thoracic outlet symptoms: posture correction, scalene and pectoralis minor stretching (3x30 s) and scapular strengthening, usually for several months before surgery is considered; vascular forms need prompt specialist referral.",
+    "Brace the trunk when lifting and avoid explosive flexion against resistance when the back muscles are fatigued."
+   ]
+  },
+  "related": [
+   "vertebra_c6",
+   "vertebra_t1",
+   "nuchal_ligament",
+   "trapezius",
+   "rhomboid_minor",
+   "brachial_plexus"
+  ]
+ },
+ {
+  "id": "intervertebral_discs",
+  "name": "Intervertebral Discs",
+  "latin": "Disci intervertebrales",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Spine",
+  "parent": "vertebral_column",
+  "sided": false,
+  "aliases": [
+   "spinal discs",
+   "discs",
+   "disks",
+   "IVD",
+   "intervertebral disks",
+   "slipped disc"
+  ],
+  "facts": {
+   "Type": "Fibrocartilaginous symphyses (secondary cartilaginous joints)",
+   "Number": "23: from C2-C3 to L5-S1 (none between the occiput, C1 and C2)",
+   "Structure": "Gelatinous nucleus pulposus inside 15-25 lamellae of annulus fibrosus, bounded above and below by hyaline cartilage endplates",
+   "Proportion": "About a quarter of the length of the presacral column; disc-to-body height ratio roughly 2:5 cervical, 1:5 thoracic, 1:3 lumbar",
+   "Blood supply": "Avascular in adults (the largest avascular structure in the body); nutrition by diffusion through the endplates",
+   "Innervation": "Outer third of the annulus via sinuvertebral (recurrent meningeal) nerves and branches of the grey rami communicantes"
+  },
+  "function": "Each intervertebral disc binds adjacent vertebral bodies into a symphysis that both transmits load and permits motion. The hydrated nucleus pulposus (about 70-90% water in youth, rich in proteoglycan and type II collagen) converts compression into hoop tension in the surrounding annulus fibrosus, whose collagen lamellae run at alternating angles of about 30 degrees to resist torsion, shear and bulging. Discs lose height under load through the day, making people about 1-2 cm shorter by evening, and regain it lying down; with age they dehydrate and fissure, a near-universal process that is often painless.",
+  "activation": [
+   "Walking or easy running, about 30 min most days: cyclic axial loading is associated with better lumbar disc hydration and height on MRI.",
+   "Spinal unloading: lie supine with hips and knees bent to 90 degrees over a chair (90-90 position) for 5-10 min after prolonged standing or sitting.",
+   "Neutral-spine hip hinge: practise with a dowel touching the head, upper back and sacrum, 3x10, so the hips rather than the discs take the bending load.",
+   "Avoid repeated end-range flexion in the first hour after waking, when discs are most hydrated and stiff; walk and mobilise gently first."
+  ],
+  "pathology": {
+   "injuries": [
+    "Disc herniation: nucleus pulposus escapes through an annular fissure, usually posterolaterally where the posterior longitudinal ligament is narrowest, compressing and inflaming a nerve root.",
+    "Degenerative disc disease: dehydration, height loss, fissures and endplate changes that may cause axial pain, instability or stenosis; strongly influenced by genetics.",
+    "Schmorl node: the nucleus herniates vertically through a weakened endplate into the vertebral body, common in the thoracolumbar spine and in Scheuermann disease.",
+    "Discitis: bacterial infection of the disc and adjacent endplates in young children, after spinal procedures, with bloodstream infection or with injection drug use."
+   ],
+   "warningSigns": [
+    "Back or neck pain with fever, night sweats or recent infection, injection drug use or a spinal procedure: urgent assessment for discitis or epidural abscess.",
+    "Limb pain with progressive weakness, or saddle numbness with bladder or bowel changes: emergency assessment.",
+    "Severe radicular pain not controlled by simple analgesia, or not improving after 6-12 weeks: medical review."
+   ],
+   "prevention": [
+    "Stay physically active and avoid smoking, which is linked to faster disc degeneration.",
+    "Break up prolonged sitting every 30-45 min with a short walk or a few standing back extensions.",
+    "Trunk endurance training (McGill curl-up, side plank and bird dog in descending sets of 10-s holds) 3-5x/week to share load across the spine.",
+    "Progress lifting and training loads gradually (around 10% per week) and keep loads close to the body."
+   ]
+  },
+  "related": [
+   "cervical_intervertebral_discs",
+   "thoracic_intervertebral_discs",
+   "lumbar_intervertebral_discs",
+   "vertebral_column",
+   "posterior_longitudinal_ligament",
+   "spinal_cord"
+  ]
+ },
+ {
+  "id": "cervical_intervertebral_discs",
+  "name": "Cervical Intervertebral Discs",
+  "latin": "Disci intervertebrales cervicales",
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "region": "Neck (Cervical Spine)",
+  "parent": "intervertebral_discs",
+  "sided": false,
+  "aliases": [
+   "cervical discs",
+   "neck discs",
+   "C5-C6 disc",
+   "C6-C7 disc",
+   "cervical disc herniation",
+   "slipped disc in the neck"
+  ],
+  "facts": {
+   "Type": "Fibrocartilaginous symphyses",
+   "Number": "6: C2-C3 to C7-T1",
+   "Structure": "Crescentic annulus, thick anteriorly and thin posterolaterally where the uncovertebral joints border the disc; the nucleus becomes largely fibrocartilaginous by middle age",
+   "Shape": "Taller anteriorly, contributing to the cervical lordosis",
+   "Clinical levels": "C5-C6 and C6-C7 are the commonest levels of degeneration and herniation",
+   "Innervation": "Sinuvertebral nerves and branches of the vertebral nerve plexus"
+  },
+  "function": "The six cervical discs, from C2-C3 to C7-T1, are small but tall relative to their vertebral bodies (ratio about 2:5), which gives the neck its large range of motion. Their annulus is crescent-shaped, thick and strong anteriorly but thin posterolaterally, where clefts appear in childhood and develop into the uncovertebral joints, and the nucleus largely turns to fibrocartilage by middle age. They are thicker in front than behind, forming much of the cervical lordosis, and lie directly in front of the exiting nerve roots and the cord, so bulging or osteophytes here readily cause radiculopathy or myelopathy.",
+  "activation": [
+   "Chin tucks (cervical retraction), 10 reps hourly during desk work, ease disc-related neck and arm pain in some people; stop if arm symptoms spread further.",
+   "Neurological screen for the commonly affected roots: C6 (wrist extension, brachioradialis reflex, thumb sensation) and C7 (elbow extension, triceps reflex, middle finger sensation).",
+   "Shoulder abduction relief sign: resting the affected hand on top of the head that eases arm pain suggests cervical root compression.",
+   "Graded cervical isometrics in all directions, 5x10 s at moderate effort, once acute pain settles."
+  ],
+  "pathology": {
+   "injuries": [
+    "Cervical disc herniation: posterolateral prolapse at C5-C6 (C6 root) or C6-C7 (C7 root) causing radiating arm pain, numbness and weakness, typically at 30-50 years of age.",
+    "Cervical spondylosis: disc degeneration with osteophytes narrowing the foramina and canal, producing neck pain, radiculopathy or degenerative cervical myelopathy.",
+    "Traumatic disc disruption: hyperextension (e.g., a fall onto the face in an older adult) can tear the anterior annulus and cause central cord syndrome in a narrowed canal.",
+    "Adjacent segment degeneration: accelerated wear of the discs above or below a cervical fusion."
+   ],
+   "warningSigns": [
+    "Hand clumsiness, difficulty with buttons or handwriting, unsteady gait or bladder urgency suggest myelopathy: urgent specialist referral.",
+    "Arm pain with progressive weakness, or symptoms in both arms: prompt medical assessment.",
+    "Neck pain with fever or a history of injection drug use: urgent assessment for discitis or abscess."
+   ],
+   "prevention": [
+    "Limit sustained neck flexion: hold the phone at eye level and set the top of the screen at eye height.",
+    "Deep neck flexor and scapular strengthening 3x/week (chin-tuck holds 10x10 s, rows 3x12).",
+    "Most cervical radiculopathy improves within 6-12 weeks with conservative care; a soft collar, if used at all, should be used only briefly."
+   ]
+  },
+  "related": [
+   "intervertebral_discs",
+   "vertebra_c5",
+   "vertebra_c6",
+   "vertebra_c7",
+   "posterior_longitudinal_ligament",
+   "brachial_plexus"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "thoracic_vertebrae",
+  "name": "Thoracic Vertebrae",
+  "latin": "Vertebrae thoracicae",
+  "region": "Thoracic Spine",
+  "parent": "vertebral_column",
+  "aliases": [
+   "thoracic spine",
+   "dorsal vertebrae",
+   "mid back",
+   "upper back",
+   "T1-T12"
+  ],
+  "facts": {
+   "Type": "Group: 12 thoracic vertebrae, T1-T12",
+   "Distinguishing features": "Heart-shaped bodies, costal facets on bodies and transverse processes, long inferiorly sloping spinous processes, small round vertebral canal, coronally oriented facets",
+   "Curvature": "Primary kyphosis of about 20-45 degrees (Cobb angle)",
+   "Articulations": "Zygapophysial joints, intervertebral discs, costovertebral and costotransverse joints with 12 pairs of ribs",
+   "Ossification": "Typical vertebral pattern: three primary centres from fetal weeks 7-8, five secondary centres at puberty fused by about 25"
+  },
+  "function": "The twelve thoracic vertebrae form the posterior pillar of the thoracic cage. Each carries costal facets on the body and, for T1-T10, on the transverse process, where the heads and tubercles of the ribs form the costovertebral and costotransverse joints. The coronally oriented facets favour rotation and lateral flexion over flexion-extension, but the ribs and sternum stiffen the region, so most trunk rotation comes from the thoracic spine while most flexion and extension come from the cervical and lumbar spine. The thoracic segments protect the spinal cord, lungs and heart and form the kyphotic curve of the back.",
+  "activation": [
+   "Open-book rotation in side-lying, 2x10 per side, with the eyes following the top hand to mobilise the thoracic facets.",
+   "Thoracic extension over a foam roller at T4-T9, 8-10 slow reps with arms crossed, to counter flexed desk postures.",
+   "Seated or standing cat-camel and thread-the-needle, 8-10 reps, to train segmental rotation without lumbar compensation.",
+   "Prone Y-T-W raises, 2x8 each with 2-s holds, to train mid-back extensors and scapular stabilisers."
+  ],
+  "pathology": {
+   "injuries": [
+    "Scheuermann kyphosis: anterior wedging of three or more adjacent vertebrae of at least 5 degrees each in adolescents, giving a rigid hyperkyphosis.",
+    "Osteoporotic wedge fracture: the commonest vertebral fragility fracture, typically at T7-T8 and T11-L2, often with little trauma and progressive kyphosis.",
+    "Thoracic disc herniation: uncommon but can compress the cord because of the narrow canal and limited cord reserve, causing myelopathy or band-like pain.",
+    "Costovertebral joint dysfunction: pain around the rib-vertebra joints on breathing and rotation, sometimes mimicking visceral pain."
+   ],
+   "warningSigns": [
+    "Mid-back pain with leg weakness, numbness, unsteady gait or bladder or bowel changes: emergency.",
+    "Thoracic back pain with fever, weight loss, a cancer history or severe pain at night: urgent assessment for infection or metastasis.",
+    "Chest or back pain with breathlessness, sweating or radiation to the arm or jaw: call emergency services as it may be cardiac."
+   ],
+   "prevention": [
+    "Break up sitting every 30-45 min and use thoracic extension and rotation drills 3-5x/week.",
+    "Strength training for mid-back extensors and scapular muscles, 2-3x/week (rows, prone Y-T-W).",
+    "Adolescents with a rounded back that does not correct on extension should be assessed for Scheuermann disease.",
+    "Bone health: calcium 1000-1200 mg/day, vitamin D, weight-bearing exercise and no smoking."
+   ]
+  },
+  "related": [
+   "vertebral_column",
+   "rib_cage",
+   "ribs",
+   "thoracic_intervertebral_discs",
+   "spinal_cord",
+   "erector_spinae"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "lumbar_vertebrae",
+  "name": "Lumbar Vertebrae",
+  "latin": "Vertebrae lumbales",
+  "region": "Lumbar Spine",
+  "parent": "vertebral_column",
+  "aliases": [
+   "lumbar spine",
+   "low back",
+   "lower back vertebrae",
+   "L1-L5"
+  ],
+  "facts": {
+   "Type": "Group: 5 lumbar vertebrae, L1-L5",
+   "Distinguishing features": "Massive kidney-shaped bodies, no costal facets, short stout spinous processes, sagittally oriented facets, mammillary and accessory processes, triangular vertebral foramen",
+   "Curvature": "Secondary lordosis of about 40-60 degrees (L1-S1), greater in the lower lumbar segments",
+   "Articulations": "Zygapophysial joints, intervertebral discs, lumbosacral joint with the sacrum, iliolumbar ligaments to the ilium",
+   "Ossification": "Typical pattern with additional mammillary centres; secondary centres fuse by about 25"
+  },
+  "function": "The five lumbar vertebrae are the largest mobile vertebrae and carry the weight of the head, trunk and upper limbs. Their sagittally oriented facet joints allow flexion and extension but resist rotation, and the broad bodies, thick discs and strong ligaments handle compressive loads that can exceed several times body weight in lifting. The vertebral canal is triangular and houses the conus medullaris (ending at about L1-L2) and the cauda equina (the lumbar enlargement of the cord lies higher, behind T9-T12), and the lumbar lordosis balances the trunk over the pelvis.",
+  "activation": [
+   "McGill curl-up, 3 sets in descending holds of 10 s with one knee bent and hands under the lumbar curve, to train anterior trunk endurance without lumbar flexion.",
+   "Side plank, 3x20-30 s per side, to train quadratus lumborum and the lateral trunk.",
+   "Bird dog, 3x6 per side with 8-10 s holds, to train extensor and multifidus control.",
+   "Hip hinge (Romanian deadlift pattern), 3x8-10 with a neutral spine and the load kept close to the legs."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lumbar disc herniation: posterolateral annular tear at L4-L5 or L5-S1 compresses the L5 or S1 root, causing sciatica.",
+    "Spondylolysis and spondylolisthesis: pars interarticularis stress fracture, most often at L5, from repetitive extension in young athletes.",
+    "Lumbar spinal stenosis: degenerative narrowing of the canal causing neurogenic claudication mostly in people over 60.",
+    "Facet joint arthropathy: age-related facet degeneration with extension-provoked axial back pain."
+   ],
+   "warningSigns": [
+    "Saddle numbness, new bladder or bowel dysfunction, or bilateral leg weakness: emergency (cauda equina syndrome).",
+    "Back pain with fever, unexplained weight loss, a history of cancer or constant night pain: urgent assessment.",
+    "Back pain after significant trauma or in an older person with osteoporosis after a minor fall: seek medical assessment for fracture."
+   ],
+   "prevention": [
+    "Trunk endurance training (McGill Big Three) 3-5x/week.",
+    "Hip hinge lifting, loads close to the body, bracing before the lift and avoiding repeated loaded flexion.",
+    "Walking 20-30 min on most days and breaking up prolonged sitting every 30-45 min.",
+    "Hip mobility and gluteal strength (hip flexor stretch 3x30 s, glute bridges 3x12) so the hips rather than the lumbar spine take bending and twisting load."
+   ]
+  },
+  "related": [
+   "vertebral_column",
+   "sacrum",
+   "lumbar_intervertebral_discs",
+   "spinal_cord",
+   "cauda_equina",
+   "erector_spinae"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "ribs",
+  "name": "Ribs",
+  "latin": "Costae",
+  "region": "Thorax",
+  "parent": "rib_cage",
+  "aliases": [
+   "rib bones",
+   "ribcage bones",
+   "12 pairs of ribs",
+   "true ribs",
+   "false ribs",
+   "floating ribs"
+  ],
+  "facts": {
+   "Type": "Group: 12 pairs of flat bones, ribs 1-12",
+   "Classes": "True (vertebrosternal) ribs 1-7; false (vertebrochondral) ribs 8-10; floating (vertebral) ribs 11-12",
+   "Parts": "Head, neck, tubercle, angle, shaft with costal groove, sternal end",
+   "Articulations": "Costovertebral (head) and costotransverse (tubercle) joints; costochondral joints anteriorly",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for head and tubercle at puberty, fused by 20-25 years",
+   "Variants": "Cervical rib in about 0.5-1% of people, lumbar rib, bifid or fused ribs"
+  },
+  "function": "The twelve pairs of ribs form the lateral and posterior walls of the thoracic cage. Each typical rib has a head that articulates with two vertebral bodies (and the disc between them), a neck, a tubercle that articulates with the transverse process, an angle, and a shaft with a costal groove on its inferior border carrying the intercostal vein, artery and nerve. The ribs are mobile levers: the upper ribs swing like pump handles to move the sternum forward and up, the lower ribs like bucket handles to widen the thorax, so rib movement drives breathing while also protecting the thoracic and upper abdominal organs.",
+  "activation": [
+   "Lateral costal breathing: hands on the lower ribs, 5-10 slow breaths expanding sideways, 2-3x/day.",
+   "Side-lying thoracic rotation (open book), 2x10 per side, mobilising the costovertebral joints.",
+   "Rib springing (clinician): gentle posterior-anterior springing over each rib shaft assesses stiffness and reproduces pain from a costovertebral dysfunction or fracture.",
+   "Inspiratory muscle training, about 30 breaths twice daily at around 50% of maximal inspiratory pressure, once any fracture has healed."
+  ],
+  "pathology": {
+   "injuries": [
+    "Rib fracture: direct blow or crush; ribs 4-9 most often, with ribs 1-3 requiring high energy and ribs 10-12 being associated with liver, spleen or kidney injury.",
+    "Flail chest: three or more adjacent ribs broken in two places, producing paradoxical chest movement and respiratory failure.",
+    "Rib stress fracture: repetitive muscular loading in rowers (mainly ribs 5-9), golfers (lead-side ribs 4-6) and throwers.",
+    "Slipping rib syndrome: hypermobile anterior ends of ribs 8-10 that subluxate and irritate intercostal nerves."
+   ],
+   "warningSigns": [
+    "Shortness of breath, coughing blood or paradoxical chest wall movement after trauma: emergency.",
+    "Severe pain after trauma with dizziness, abdominal pain or shoulder-tip pain: emergency (spleen or liver injury).",
+    "Rib pain increasing over weeks in an athlete, or pain with no injury plus weight loss or cancer history: medical assessment."
+   ],
+   "prevention": [
+    "Progress training volume in rowing or throwing by no more than about 10% per week and strengthen serratus anterior.",
+    "After rib fracture: about 10 deep breaths or incentive spirometry every hour while awake, to avoid pneumonia.",
+    "Wear properly fitted chest protection in contact sports.",
+    "Falls prevention in older adults: strength and balance training 3x/week and home hazard checks."
+   ]
+  },
+  "related": [
+   "rib_cage",
+   "costal_cartilages",
+   "sternum",
+   "thoracic_vertebrae",
+   "external_intercostal",
+   "intercostal_nerves"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "sternum",
+  "name": "Sternum",
+  "latin": "Sternum",
+  "region": "Anterior Thorax",
+  "parent": "rib_cage",
+  "aliases": [
+   "breastbone",
+   "chest bone",
+   "breast bone"
+  ],
+  "facts": {
+   "Type": "Group: manubrium, body (gladiolus) and xiphoid process; flat bone",
+   "Length": "About 17 cm in adults, slightly shorter in women",
+   "Joints": "Manubriosternal (sternal angle), xiphisternal, sternoclavicular and seven sternocostal joints",
+   "Landmarks": "Jugular notch, clavicular notches, sternal angle at the T4-T5 level, costal notches, xiphoid process",
+   "Ossification": "Sternebral centres appear between fetal month 5 and the first year and fuse from below upward between puberty and about 25; the xiphoid centre appears from about 3 years and usually fuses with the body after about 40",
+   "Content": "Red bone marrow throughout life, used for marrow aspiration"
+  },
+  "function": "The sternum is the flat midline bone of the anterior chest wall, composed of the manubrium, body and xiphoid process. It receives the costal cartilages of ribs 1-7, articulates with the clavicles, and gives attachment to pectoralis major, sternocleidomastoid, sternohyoid, sternothyroid, rectus abdominis and diaphragm. It protects the heart and great vessels, serves as a pivot for the pump-handle movement of the upper ribs, and its marrow is a site for haematological sampling.",
+  "activation": [
+   "Wall or incline push-ups, 3x10, load the sternum through the pectoral and serratus muscles.",
+   "Sternal precautions after cardiac surgery, as directed by the surgical team: traditionally no lifting, pushing or pulling over about 2-5 kg for 6-8 weeks (many centres now use less restrictive 'keep your move in the tube' guidance), and hug a pillow when coughing.",
+   "Thoracic extension and doorway pec stretch, 3x30 s, to decompress the anterior chest wall.",
+   "Deep diaphragmatic breathing with a hand on the sternum, 5-10 min daily, to feel the sternum rise with the upper ribs."
+  ],
+  "pathology": {
+   "injuries": [
+    "Sternal fracture: direct deceleration blow (seat belt, steering wheel) typically at the manubriosternal junction or body, with possible cardiac contusion.",
+    "Sternoclavicular dislocation: posterior displacement of the clavicle may compress the trachea or great vessels.",
+    "Pectus excavatum and carinatum: a sunken or protruding sternum associated with abnormal costal cartilage growth.",
+    "Sternal wound infection or dehiscence after median sternotomy, particularly in diabetes and obesity."
+   ],
+   "warningSigns": [
+    "Chest pain with breathlessness, sweating or radiation to the arm or jaw: call emergency services.",
+    "Difficulty breathing or swallowing after a blow to the upper chest or a collarbone injury: emergency.",
+    "Fever, redness or discharge, or a clicking sternum after cardiac surgery: contact the surgical team urgently."
+   ],
+   "prevention": [
+    "Always use a seat belt correctly positioned over the chest and pelvis.",
+    "Follow sternal precautions and cardiac rehabilitation exercise protocols after sternotomy.",
+    "Contact sports: use properly fitted chest protectors and avoid ramming head-on tackles."
+   ]
+  },
+  "related": [
+   "rib_cage",
+   "manubrium",
+   "sternal_body",
+   "xiphoid_process",
+   "costal_cartilages",
+   "clavicle"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "costal_cartilages",
+  "name": "Costal Cartilages",
+  "latin": "Cartilagines costales",
+  "region": "Anterior Thorax",
+  "parent": "rib_cage",
+  "aliases": [
+   "rib cartilage",
+   "costal cartilage",
+   "cartilage of the ribs",
+   "chondrocostal"
+  ],
+  "facts": {
+   "Type": "Hyaline cartilage bars, 12 pairs",
+   "Attachments": "Cartilages 1-7 attach to the sternum (1 to the manubrium, 2 at the sternal angle, 3-7 to the sternal body); 8-10 articulate with the cartilage above (interchondral joints); 11-12 end freely in the abdominal wall",
+   "Joints": "Costochondral (rib to cartilage, primary cartilaginous joints) and sternocostal (synovial joints for cartilages 2-7, synchondrosis for cartilage 1)",
+   "Ossification": "Calcify progressively from about the third decade; marginal calcification patterns predominate in men and central patterns in women",
+   "Costal margin": "Formed by cartilages 7-10 with the ends of ribs 11-12 below"
+  },
+  "function": "The costal cartilages are bars of hyaline cartilage that extend each rib anteriorly towards the sternum, giving the thorax its elasticity and permitting the rib movements of breathing. Cartilages 1-7 reach the sternum directly, 8-10 join the cartilage above to form the costal margin, and 11-12 end in the abdominal wall. They lengthen progressively from ribs 1 to 7, store elastic energy during inspiration and are the usual site of costochondritis, Tietze syndrome and slipping rib syndrome. They are also harvested as graft material in reconstructive surgery.",
+  "activation": [
+   "Hooking manoeuvre (clinician): hooking the fingers under the costal margin and pulling forward reproduces pain and a click in slipping rib syndrome.",
+   "Seated side flexion and breathing, 8-10 slow reps per side, to stretch and mobilise the costal margin.",
+   "Costal cartilage palpation: tenderness at several adjacent costochondral junctions suggests costochondritis, whereas swelling at one junction suggests Tietze syndrome.",
+   "Diaphragmatic breathing, 5-10 min, with hands on the lower ribs to feel the cartilages move."
+  ],
+  "pathology": {
+   "injuries": [
+    "Costochondritis: inflammation of the costochondral or sternocostal junctions, usually ribs 2-5, with sharp reproducible chest wall pain.",
+    "Tietze syndrome: painful swelling of one costal cartilage, usually the second or third, usually in young adults.",
+    "Slipping rib syndrome: hypermobile anterior ends of cartilages 8-10 slip under the rib above, irritating the intercostal nerve.",
+    "Costal cartilage fracture: often missed on plain radiographs after chest trauma or vigorous CPR."
+   ],
+   "warningSigns": [
+    "Chest pain with exertion, breathlessness, sweating or radiation to the arm or jaw: treat as cardiac and call emergency services.",
+    "Chest wall pain with fever, redness and a warm swelling: urgent assessment for infection.",
+    "Persistent pain beyond 6 weeks despite conservative care: medical review."
+   ],
+   "prevention": [
+    "Gentle thoracic mobility 3-5x/week: open-book rotations 2x10 per side and a doorway pectoral stretch 3x30 s, staying within comfort.",
+    "Avoid heavy bench pressing or repetitive twisting while symptomatic; return gradually when pain-free.",
+    "Posture breaks during prolonged desk work and avoid tight lower-rib compression from belts and corsets."
+   ]
+  },
+  "related": [
+   "ribs",
+   "sternum",
+   "rib_cage",
+   "manubrium",
+   "sternal_body",
+   "xiphoid_process"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "thoracic_intervertebral_discs",
+  "name": "Thoracic Intervertebral Discs",
+  "latin": "Disci intervertebrales thoracici",
+  "region": "Thoracic Spine",
+  "parent": "intervertebral_discs",
+  "aliases": [
+   "thoracic discs",
+   "mid back discs",
+   "T-spine discs",
+   "thoracic disc herniation"
+  ],
+  "facts": {
+   "Type": "Fibrocartilaginous symphyses",
+   "Number": "12: T1-T2 to T12-L1",
+   "Structure": "Annulus fibrosus around a nucleus pulposus; thin discs with a small disc-to-body height ratio (about 1:5)",
+   "Shape": "Nearly uniform in thickness; the thoracic kyphosis comes mainly from vertebral bodies that are deeper posteriorly",
+   "Clinical levels": "Herniation is uncommon, about three-quarters below T8 and peaking at T11-T12; asymptomatic bulges are common on MRI",
+   "Innervation": "Sinuvertebral nerves and rami from the sympathetic trunk"
+  },
+  "function": "The twelve thoracic discs, from T1-T2 to the thoracolumbar T12-L1 disc, are the thinnest in the column relative to their vertebral bodies, which, with the rib cage, makes the thoracic spine the stiffest region. They are nearly uniform in thickness, the kyphosis coming mainly from vertebral bodies that are deeper behind, and from T1-T2 to T8-T9 the heads of ribs 2-9 articulate across them, with the intra-articular and radiate ligaments of the costovertebral joints attaching to the annulus. They transmit compression and torsion between the thoracic vertebrae and, because the thoracic canal is narrow and the cord has little spare room, a herniation here can cause myelopathy.",
+  "activation": [
+   "Thoracic rotation in quadruped (thread the needle), 2x8 per side, to share motion across the stiff segments.",
+   "Foam-roller thoracic extension, 8-10 slow reps at each level between T4 and T9.",
+   "Seated thoracic extension over a chair back, 10 breaths, to relieve sustained flexion load on the posterior annulus."
+  ],
+  "pathology": {
+   "injuries": [
+    "Thoracic disc herniation: rare, most often T8-T12, causing band-like chest or abdominal pain, myelopathy or radicular pain.",
+    "Schmorl node: nucleus herniates through the endplate, common in the thoracolumbar region and in Scheuermann disease.",
+    "Degenerative disc disease with calcification: calcified thoracic discs are frequently incidental, and calcified herniations can compress the cord.",
+    "Discitis: bacterial infection of the disc and endplates, causing fever and severe night pain."
+   ],
+   "warningSigns": [
+    "Leg weakness, unsteady gait, or bladder or bowel changes with thoracic back pain: emergency.",
+    "Band-like trunk pain with fever, weight loss or a cancer history: urgent assessment.",
+    "Chest pain with breathlessness, sweating or arm pain: emergency, as it may be cardiac."
+   ],
+   "prevention": [
+    "Break up long periods of sitting every 30-45 min and use thoracic extension mobility.",
+    "Strengthen mid-back extensors with rows and prone Y-T-W, 2-3x/week.",
+    "Progress heavy lifting loads gradually and keep a braced, neutral spine."
+   ]
+  },
+  "related": [
+   "intervertebral_discs",
+   "thoracic_vertebrae",
+   "vertebra_t1",
+   "vertebra_t12",
+   "spinal_cord",
+   "posterior_longitudinal_ligament"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "lumbar_intervertebral_discs",
+  "name": "Lumbar Intervertebral Discs",
+  "latin": "Disci intervertebrales lumbales",
+  "region": "Lumbar Spine",
+  "parent": "intervertebral_discs",
+  "aliases": [
+   "lumbar discs",
+   "low back discs",
+   "L4-L5 disc",
+   "L5-S1 disc",
+   "slipped disc",
+   "bulging disc",
+   "sciatica disc"
+  ],
+  "facts": {
+   "Type": "Fibrocartilaginous symphyses",
+   "Number": "5: L1-L2, L2-L3, L3-L4, L4-L5 and the lumbosacral L5-S1 disc",
+   "Structure": "Largest discs, kidney-shaped; annulus with 15-25 lamellae around an eccentric nucleus pulposus; disc-to-body height ratio about 1:3",
+   "Shape": "Wedge-shaped at L4-L5 and L5-S1, taller anteriorly, producing the lumbar lordosis",
+   "Clinical levels": "L4-L5 and L5-S1 account for about 90-95% of lumbar disc herniations",
+   "Innervation": "Outer third of the annulus by sinuvertebral nerves and grey rami communicantes"
+  },
+  "function": "The five lumbar discs are the thickest and bear the highest compressive loads in the column, with the nucleus pulposus converting axial load into annular hoop stress. They are taller in front, especially at L4-L5 and L5-S1, which creates the lumbar lordosis. Lumbar discs are most prone to degeneration and herniation, typically through a posterolateral annular fissure where the posterior longitudinal ligament is thinnest, compressing the traversing nerve root (L5 at L4-L5, S1 at L5-S1), and because of this are the principal structural source of sciatica.",
+  "activation": [
+   "McKenzie extension in lying, 10 reps every 2-3 h, can centralise leg symptoms in some people with a posterior disc derangement; stop if symptoms spread further down the leg.",
+   "Bird dog, 3x6 per side with 8-10 s holds, and side plank 3x20-30 s per side build spinal stability without shear.",
+   "Walking, 20-30 min daily: cyclic loading is associated with better lumbar disc hydration on MRI.",
+   "Slump test and straight leg raise (clinician): reproduction of leg pain on stretch of the sciatic nerve suggests lumbosacral nerve root irritation."
+  ],
+  "pathology": {
+   "injuries": [
+    "Lumbar disc herniation (prolapse, extrusion, sequestration): nucleus escapes through an annular tear, compressing and inflaming the nerve root, usually L4-L5 or L5-S1 in adults aged 30-50.",
+    "Degenerative disc disease: dehydration, loss of height and endplate change that can cause axial pain, instability or foraminal stenosis.",
+    "Annular tear: painful fissure in the outer annulus where the sinuvertebral nerve fibres proliferate, causing deep, aching pain worse with sitting and flexion.",
+    "Modic endplate changes: inflammatory or fatty marrow changes adjacent to a degenerate disc, associated with chronic low back pain."
+   ],
+   "warningSigns": [
+    "Saddle numbness, new bladder or bowel dysfunction, or bilateral leg weakness: emergency (cauda equina syndrome).",
+    "Progressive foot drop or leg weakness: urgent specialist referral.",
+    "Sciatica not improving after 6-12 weeks, or severe pain not controlled by simple analgesia: medical review."
+   ],
+   "prevention": [
+    "Trunk endurance training (McGill Big Three) 3-5x/week.",
+    "Hip hinge lifting, loads kept close, and avoidance of repeated loaded flexion, especially within an hour of waking.",
+    "Stay active during acute episodes with short frequent walks rather than bed rest.",
+    "Stop smoking, keep a healthy weight and break up sitting every 30-45 min."
+   ]
+  },
+  "related": [
+   "intervertebral_discs",
+   "lumbar_vertebrae",
+   "vertebra_l4",
+   "vertebra_l5",
+   "sacrum",
+   "sciatic_nerve"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t1",
+  "name": "T1 Vertebra",
+  "latin": "Vertebra thoracica I",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T1",
+   "T-1",
+   "thoracic vertebra 1",
+   "first thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (transitional between cervical and thoracic)",
+   "Articulations": "C7 above and T2 below via discs and zygapophysial joints; head of rib 1 on a full superior costal facet; head of rib 2 on a small inferior demifacet; tubercle of rib 1 on the transverse costal facet",
+   "Key landmarks": "Nearly horizontal, long spinous process almost as prominent as C7; wide, oval superior surface with small lateral lips resembling cervical uncinate processes; full superior costal facet and inferior demifacet",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Longus colli (inferior oblique part), rhomboid minor and serratus posterior superior (spinous processes, C7-T3 region), trapezius, semispinalis, multifidus, longissimus, levator costae",
+   "Nerve relations": "The T1 nerve root exits below it into the lower trunk of the brachial plexus and passes over the neck of rib 1; the first rib frames the thoracic inlet"
+  },
+  "function": "T1 marks the cervicothoracic junction. Its upper surface is broad and oval with lipped margins, its spinous process long and almost horizontal, and its combination of a full superior costal facet for rib 1 with an inferior demifacet for rib 2 is unique. The T1 root joins C8 to form the lower trunk of the brachial plexus and passes over the neck of rib 1, so a cervical rib, a thickened first rib or a Pancoast tumour at the lung apex can compress it, producing hand weakness and ulnar-side pain; the T1 cord segment also carries much of the sympathetic outflow to the head, so apical lesions may cause Horner syndrome.",
+  "related": [
+   "vertebra_c7",
+   "vertebra_t2",
+   "rib_1",
+   "thoracic_intervertebral_discs",
+   "brachial_plexus",
+   "spinal_cord"
+  ],
+  "activation": [
+   "Thoracic extension over a foam roller or towel at T1-T4, 8-10 slow reps, to restore the stiff cervicothoracic junction.",
+   "Wall angels or prone Y-raises, 3x10 with a gentle chin tuck, recruit lower trapezius and extensors that unload the junction.",
+   "Ulnar-biased upper limb neurodynamic test (ULNT3, clinician): shoulder depression and abduction, wrist and finger extension, forearm pronation and elbow flexion; reproduction of medial forearm and hand symptoms suggests C8-T1 or lower trunk irritation."
+  ],
+  "pathology": {
+   "injuries": [
+    "Thoracic outlet syndrome: first rib, a cervical rib or the scalene triangle compresses the lower trunk or subclavian vessels, giving ulnar-side hand pain and weakness.",
+    "Pancoast (superior sulcus) tumour: apical lung cancer invades the T1 root, sympathetic chain and first rib, causing shoulder pain, hand wasting and Horner syndrome.",
+    "Cervicothoracic junction fracture-dislocation: high-energy flexion injury in falls or road collisions, easily missed on plain films."
+   ],
+   "warningSigns": [
+    "Progressive hand weakness or wasting with shoulder-arm pain and a drooping eyelid or small pupil: urgent assessment for an apical lung tumour.",
+    "Cold, pale or swollen arm, or an arm that becomes painful and discoloured when raised: prompt medical review for thoracic outlet syndrome, emergency if sudden.",
+    "Neck or upper back pain after major trauma: immobilise and seek emergency care."
+   ],
+   "prevention": [
+    "Break up desk work every 30 min with doorway pec stretches (3x30 s) and thoracic extensions.",
+    "Strengthen lower trapezius and serratus anterior (prone Y-raise, wall slide) 3x12, 3x/week.",
+    "Avoid smoking to reduce apical lung cancer risk, and spread carried loads rather than hanging them from one shoulder strap."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t2",
+  "name": "T2 Vertebra",
+  "latin": "Vertebra thoracica II",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T2",
+   "T-2",
+   "thoracic vertebra 2",
+   "second thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical thoracic vertebra)",
+   "Articulations": "Head of rib 2 on its upper demifacet (the lower demifacet of T1 completes the socket); head of rib 3 on its lower demifacet; tubercle of rib 2 on the transverse costal facet",
+   "Key landmarks": "Heart-shaped body with superior and inferior demifacets, long inferiorly directed spinous process, transverse costal facets",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Rhomboid major (spinous processes T2-T5), serratus posterior superior, trapezius, semispinalis thoracis, multifidus, rotatores, levatores costarum, longissimus thoracis",
+   "Surface/level landmark": "Level of the jugular (suprasternal) notch, usually T2-T3"
+  },
+  "function": "T2 is the first fully typical thoracic vertebra, with superior and inferior costal demifacets that, with the intervening disc, form the sockets for the heads of ribs 2 and 3, and a long spinous process sloping steeply downward. The jugular notch of the manubrium usually lies at its level, giving a convenient landmark for the thoracic inlet.",
+  "related": [
+   "vertebra_t1",
+   "vertebra_t3",
+   "thoracic_intervertebral_discs",
+   "rib_2",
+   "spinal_cord",
+   "manubrium"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t3",
+  "name": "T3 Vertebra",
+  "latin": "Vertebra thoracica III",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T3",
+   "T-3",
+   "thoracic vertebra 3",
+   "third thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical thoracic vertebra)",
+   "Articulations": "Heads of ribs 3 (upper demifacet) and 4 (lower demifacet); tubercle of rib 3 on the transverse costal facet",
+   "Key landmarks": "Heart-shaped body, steeply sloping spinous process that overlaps the vertebra below, costal demifacets",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Rhomboid major, serratus posterior superior, trapezius, erector spinae, semispinalis thoracis, multifidus, rotatores",
+   "Surface/level landmark": "Level of the root of the spine of the scapula with the arms at the sides (about T3)"
+  },
+  "function": "T3 is typical of the upper thoracic series: a heart-shaped body, a narrow circular vertebral canal, a long inferiorly directed spinous process that overlaps the vertebra below, and costal demifacets for ribs 3 and 4. Its spinous process lies at the level of the root of the scapular spine, a landmark used to count levels.",
+  "related": [
+   "vertebra_t2",
+   "vertebra_t4",
+   "thoracic_intervertebral_discs",
+   "rib_3",
+   "spinal_cord",
+   "scapula"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t4",
+  "name": "T4 Vertebra",
+  "latin": "Vertebra thoracica IV",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T4",
+   "T-4",
+   "thoracic vertebra 4",
+   "fourth thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical thoracic vertebra)",
+   "Articulations": "Heads of ribs 4 (upper demifacet) and 5 (lower demifacet); tubercle of rib 4 on the transverse costal facet",
+   "Key landmarks": "Heart-shaped body, long downward-sloping spinous process, costal demifacets, transverse costal facets",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Rhomboid major, serratus posterior superior, trapezius, erector spinae, semispinalis thoracis, multifidus, rotatores",
+   "Surface/level landmark": "Level of the sternal angle (T4-T5 disc): the trachea bifurcates at the carina, the aortic arch ends and the azygos vein arches over the right main bronchus"
+  },
+  "function": "T4 lies at the plane of the sternal angle, one of the most useful thoracic landmarks. At about this level the trachea bifurcates, the aortic arch begins and ends, the azygos vein enters the superior vena cava, the thoracic duct crosses to the left and the superior mediastinum meets the inferior mediastinum.",
+  "related": [
+   "vertebra_t3",
+   "vertebra_t5",
+   "rib_4",
+   "manubrium",
+   "trachea",
+   "aortic_arch"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t5",
+  "name": "T5 Vertebra",
+  "latin": "Vertebra thoracica V",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T5",
+   "T-5",
+   "thoracic vertebra 5",
+   "fifth thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical thoracic vertebra)",
+   "Articulations": "Heads of ribs 5 (upper demifacet) and 6 (lower demifacet); tubercle of rib 5 on the transverse costal facet",
+   "Key landmarks": "Heart-shaped body, costal demifacets, long spinous process with slightly less overlap than at T3-T4",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Rhomboid major (lower fibres), trapezius, erector spinae, semispinalis thoracis, multifidus, rotatores",
+   "Surface/level landmark": "Just below the T4-T5 plane through the sternal angle and carina"
+  },
+  "function": "T5 is a typical mid-upper thoracic vertebra with costal demifacets for ribs 5 and 6. The mid-thoracic cord segments have a narrow canal and a sparse blood supply (a watershed region), so spinal lesions here are less well tolerated.",
+  "related": [
+   "vertebra_t4",
+   "vertebra_t6",
+   "thoracic_intervertebral_discs",
+   "rib_5",
+   "spinal_cord",
+   "trachea"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t6",
+  "name": "T6 Vertebra",
+  "latin": "Vertebra thoracica VI",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T6",
+   "T-6",
+   "thoracic vertebra 6",
+   "sixth thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical thoracic vertebra)",
+   "Articulations": "Heads of ribs 6 (upper demifacet) and 7 (lower demifacet); tubercle of rib 6 on the transverse costal facet",
+   "Key landmarks": "Heart-shaped body, costal demifacets, spinous process sloping steeply down",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Trapezius (middle and lower fibres), erector spinae, semispinalis thoracis, multifidus, rotatores",
+   "Surface/level landmark": "Its spinous process tip lies about half a vertebra lower, near the T6-T7 disc (the 'rule of threes' for T4-T6)"
+  },
+  "function": "T6 is a typical mid-thoracic vertebra with costal demifacets for ribs 6 and 7. The middle thoracic segment is the stiffest part of the spine because of the rib cage and the steeply overlapping spinous processes, which limit extension and make rotation the main available movement.",
+  "related": [
+   "vertebra_t5",
+   "vertebra_t7",
+   "thoracic_intervertebral_discs",
+   "rib_6",
+   "spinal_cord",
+   "heart"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t7",
+  "name": "T7 Vertebra",
+  "latin": "Vertebra thoracica VII",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T7",
+   "T-7",
+   "thoracic vertebra 7",
+   "seventh thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical thoracic vertebra)",
+   "Articulations": "Heads of ribs 7 (upper demifacet) and 8 (lower demifacet); tubercle of rib 7 on the transverse costal facet",
+   "Key landmarks": "Heart-shaped body, long spinous process, among the most steeply inclined in the series, with its tip level with the body of T8, costal demifacets",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Trapezius (lower part), latissimus dorsi (spinous processes from T7 down), erector spinae, semispinalis thoracis, multifidus, rotatores",
+   "Surface/level landmark": "The inferior angle of the scapula, with the arms at the sides, lies at about the T7 spinous process"
+  },
+  "function": "T7 is typical of the mid-thoracic spine, with costal demifacets for ribs 7 and 8 and a long spinous process pointing almost straight down and overlapping the vertebra below. The inferior angle of the scapula lies at this level, a quick landmark for counting vertebrae.",
+  "related": [
+   "vertebra_t6",
+   "vertebra_t8",
+   "thoracic_intervertebral_discs",
+   "rib_7",
+   "spinal_cord",
+   "scapula"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t8",
+  "name": "T8 Vertebra",
+  "latin": "Vertebra thoracica VIII",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T8",
+   "T-8",
+   "thoracic vertebra 8",
+   "eighth thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical thoracic vertebra)",
+   "Articulations": "Heads of ribs 8 (upper demifacet) and 9 (lower demifacet); tubercle of rib 8 on the transverse costal facet",
+   "Key landmarks": "Heart-shaped body, long steeply sloping spinous process, costal demifacets, transverse costal facets",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Latissimus dorsi, trapezius (lower fibres), erector spinae, semispinalis thoracis, multifidus, rotatores",
+   "Surface/level landmark": "Level of the caval opening of the diaphragm (T8): the inferior vena cava and branches of the right phrenic nerve pass through the central tendon"
+  },
+  "function": "T8 is a typical lower-mid thoracic vertebra with costal demifacets for ribs 8 and 9. Its level is that of the caval opening in the diaphragm, through which the inferior vena cava and terminal branches of the right phrenic nerve pass.",
+  "related": [
+   "vertebra_t7",
+   "vertebra_t9",
+   "rib_8",
+   "spinal_cord",
+   "diaphragm",
+   "inferior_vena_cava"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t9",
+  "name": "T9 Vertebra",
+  "latin": "Vertebra thoracica IX",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T9",
+   "T-9",
+   "thoracic vertebra 9",
+   "ninth thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (thoracic vertebra, usually with only a superior costal demifacet)",
+   "Articulations": "Head of rib 9 on the upper demifacet (the inferior demifacet is often absent); tubercle of rib 9 on the transverse costal facet",
+   "Key landmarks": "Heart-shaped body, superior demifacet with a variable or absent inferior demifacet, long, steeply sloping spinous process",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Latissimus dorsi, erector spinae, multifidus, rotatores, semispinalis thoracis",
+   "Surface/level landmark": "Level of the xiphisternal joint (T9)"
+  },
+  "function": "T9 usually has only a superior costal demifacet, for the head of rib 9; the inferior demifacet is often absent because rib 10 commonly articulates with T10 alone, and its transverse costal facet receives the tubercle of rib 9. The xiphisternal joint lies at its level, a landmark for the lower border of the heart and the central tendon of the diaphragm.",
+  "related": [
+   "vertebra_t8",
+   "vertebra_t10",
+   "thoracic_intervertebral_discs",
+   "rib_9",
+   "spinal_cord",
+   "xiphoid_process"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t10",
+  "name": "T10 Vertebra",
+  "latin": "Vertebra thoracica X",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T10",
+   "T-10",
+   "thoracic vertebra 10",
+   "tenth thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (transitional thoracic vertebra with a single costal facet)",
+   "Articulations": "Head of rib 10 on a single full facet shared by body and pedicle; tubercle of rib 10 on a transverse costal facet that may be small or absent",
+   "Key landmarks": "Single complete costal facet at the junction of body and pedicle, shorter spinous process with less overlap, larger body and canal",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Trapezius (lower fibres), latissimus dorsi, erector spinae, multifidus, rotatores, levatores costarum",
+   "Surface/level landmark": "Level of the oesophageal hiatus of the diaphragm (T10): the oesophagus, vagal trunks and left gastric vessels pass through"
+  },
+  "function": "T10 has a single complete costal facet, usually only for rib 10, and a shorter, less steeply angled spinous process, the start of the transition to the lumbar form. The oesophageal hiatus of the diaphragm opens at this level, so the oesophagus and vagal trunks pass into the abdomen here.",
+  "related": [
+   "vertebra_t9",
+   "vertebra_t11",
+   "rib_10",
+   "spinal_cord",
+   "diaphragm",
+   "esophagus"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t11",
+  "name": "T11 Vertebra",
+  "latin": "Vertebra thoracica XI",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T11",
+   "T-11",
+   "thoracic vertebra 11",
+   "eleventh thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (transitional thoracic vertebra without transverse costal facets)",
+   "Articulations": "Head of rib 11 on a single large facet on the pedicle and body; rib 11 does not articulate with the transverse process",
+   "Key landmarks": "Large kidney-shaped body, single costal facet on the upper pedicle, short stout spinous process pointing nearly horizontally, no transverse costal facet",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Trapezius (lowest fibres), latissimus dorsi, serratus posterior inferior, erector spinae, multifidus, rotatores",
+   "Surface/level landmark": "Lies behind the upper pole of the kidney and the spleen; the 11th rib is palpable in the flank"
+  },
+  "function": "T11 is a transitional vertebra: a large kidney-shaped body, a single facet on the pedicle for the head of rib 11, no transverse costal facet because the floating 11th rib has no tubercle, and a short, blunt spinous process. Its larger body reflects the increasing load carried by the lower thoracic spine.",
+  "related": [
+   "vertebra_t10",
+   "vertebra_t12",
+   "thoracic_intervertebral_discs",
+   "rib_11",
+   "spinal_cord",
+   "kidneys"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_t12",
+  "name": "T12 Vertebra",
+  "latin": "Vertebra thoracica XII",
+  "region": "Thoracic Spine",
+  "parent": "thoracic_vertebrae",
+  "aliases": [
+   "T12",
+   "T-12",
+   "thoracic vertebra 12",
+   "twelfth thoracic vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (transitional thoracolumbar vertebra)",
+   "Articulations": "Head of rib 12 on a single pedicle facet; inferior articular processes face laterally like lumbar facets and meet the superior processes of L1; no costal facet on the transverse process",
+   "Key landmarks": "Single costal facet, lumbar-type inferior facets, three tubercles on each transverse process (superior, inferior, lateral) corresponding to lumbar mammillary, accessory and transverse processes, short blunt spinous process",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
+   "Attachments": "Trapezius (lowest fibres), latissimus dorsi, serratus posterior inferior, erector spinae, multifidus, rotatores, psoas major (body and T12-L1 disc); the median arcuate ligament of the diaphragm arches in front of the body",
+   "Surface/level landmark": "Level of the aortic hiatus of the diaphragm behind the median arcuate ligament (T12): the aorta, thoracic duct and azygos vein pass into the abdomen"
+  },
+  "function": "T12 is the thoracolumbar hinge: its upper facets face backward like the thoracic spine, whereas its inferior facets face laterally like the lumbar spine, so rotation is restricted below it and stress concentrates at the junction. The aortic hiatus lies in front, behind the median arcuate ligament, transmitting the aorta, thoracic duct and azygos vein. Because it joins the rib-stiffened thoracic spine to the mobile lumbar spine, T12 and L1 are the commonest sites for burst and flexion-distraction injuries.",
+  "related": [
+   "vertebra_t11",
+   "vertebra_l1",
+   "rib_12",
+   "thoracic_intervertebral_discs",
+   "diaphragm",
+   "quadratus_lumborum"
+  ],
+  "activation": [
+   "Thoracolumbar mobility: cat-camel, 8-10 slow cycles, focusing on spreading flexion across T10-L2 rather than only the lumbar spine.",
+   "Bird dog, 3x6 per side with 5-10 s holds, to train segmental extensor control across the thoracolumbar hinge.",
+   "Clinical palpation: gentle fist percussion over the T12-L1 spinous processes that reproduces focal pain suggests a fracture or infection and warrants imaging."
+  ],
+  "pathology": {
+   "injuries": [
+    "Thoracolumbar burst fracture: axial compression with flexion (fall from height, road crash) bursts the vertebral body, risking retropulsion into the canal.",
+    "Chance (flexion-distraction) fracture: a lap-belt injury in a head-on collision splits the posterior elements and body horizontally, often with abdominal injury.",
+    "Osteoporotic wedge compression fracture: a common site of fragility fracture because of load concentration at the thoracolumbar junction.",
+    "Scheuermann kyphosis: wedging of three or more adjacent vertebrae in adolescence, with a rigid kyphosis that can extend to the thoracolumbar region."
+   ],
+   "warningSigns": [
+    "Back pain after a fall or crash with leg weakness, numbness, or loss of bladder or bowel control: emergency.",
+    "New abdominal pain after a lap-belt injury: emergency assessment for associated bowel or pancreatic injury.",
+    "Sudden mid-back pain in an older person or someone on long-term steroids: seek medical assessment for vertebral fracture."
+   ],
+   "prevention": [
+    "Wear a properly fitted three-point seat belt with the lap belt low across the pelvis.",
+    "Bone health: weight-bearing and resistance exercise 3x/week, adequate calcium (1000-1200 mg/day) and vitamin D, and fracture-risk assessment (e.g., FRAX) after 50 when risk factors are present; bone density testing is commonly advised for women from 65 and men from 70.",
+    "Avoid loaded end-range flexion and twisting, and progress lifting loads by no more than about 10% per week."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_l1",
+  "name": "L1 Vertebra",
+  "latin": "Vertebra lumbalis I",
+  "region": "Lumbar Spine",
+  "parent": "lumbar_vertebrae",
+  "aliases": [
+   "L1",
+   "L-1",
+   "lumbar vertebra 1",
+   "first lumbar vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical lumbar vertebra)",
+   "Articulations": "T12 above and L2 below via discs and zygapophysial joints; its superior facets face backward-medially, receiving the lateral-facing inferior processes of T12",
+   "Key landmarks": "Large kidney-shaped body, short stout spinous process with a square end, mammillary and accessory processes, triangular vertebral foramen; the conus medullaris usually ends at its lower border",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres at puberty plus two mammillary centres, all fused by about 25",
+   "Attachments": "Psoas major (body and disc), medial arcuate ligament (body to transverse process), diaphragm (right and left crura, from L1-L3 and L1-L2), quadratus lumborum and transversus abdominis (via thoracolumbar fascia), erector spinae, multifidus, interspinales",
+   "Surface/level landmark": "Transpyloric plane (Addison plane): midway between the jugular notch and pubic symphysis; passes through the pylorus, pancreatic neck, renal hila, gallbladder fundus and origin of the superior mesenteric artery"
+  },
+  "function": "L1 is the first lumbar vertebra and the usual level for the end of the spinal cord at the conus medullaris, below which the cauda equina occupies the dural sac. The transpyloric plane at its level passes through the pylorus, duodenojejunal flexure, pancreatic neck, renal hila, origin of the superior mesenteric artery and tip of the ninth costal cartilage, making L1 a key abdominal landmark. As the first vertebra below the thoracolumbar hinge it is a very common site of burst fracture.",
+  "related": [
+   "vertebra_t12",
+   "vertebra_l2",
+   "lumbar_intervertebral_discs",
+   "spinal_cord",
+   "diaphragm",
+   "psoas_major"
+  ],
+  "activation": [
+   "Dead bug, 3x8 per side with 3-s lowers, keeping the lumbar spine neutral to train deep trunk stabilisers that protect the thoracolumbar junction.",
+   "Side plank from the knees or feet, 3x20-30 s per side, to train quadratus lumborum and the obliques.",
+   "Clinical landmarking: the transpyloric plane (midway between jugular notch and pubic symphysis) locates L1 and the structures at that level."
+  ],
+  "pathology": {
+   "injuries": [
+    "Burst fracture: axial load on a flexed thoracolumbar junction (fall onto the feet, road crash) fractures the body and can retropulse fragments into the canal.",
+    "Conus medullaris syndrome: a lesion (disc, fracture, tumour) at about T12-L1 damages the cord end, with saddle sensory loss, early bladder and bowel failure and mixed upper and lower motor signs.",
+    "Osteoporotic compression fracture: wedge or crush fracture of a weakened body with minor trauma or none at all."
+   ],
+   "warningSigns": [
+    "New bladder or bowel dysfunction, saddle numbness or rapidly progressive leg weakness: emergency.",
+    "Severe back pain after a fall or crash: immobilise and call emergency services.",
+    "Unexplained night pain with weight loss or a cancer history: urgent medical assessment."
+   ],
+   "prevention": [
+    "Land with bent knees in fall-prone activities (climbing, trampolining) and use appropriate harnessing.",
+    "Weight-bearing exercise plus adequate calcium and vitamin D to maintain vertebral bone density.",
+    "Brace before lifting, keep loads close, and avoid training with loaded spinal flexion at end range."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_l2",
+  "name": "L2 Vertebra",
+  "latin": "Vertebra lumbalis II",
+  "region": "Lumbar Spine",
+  "parent": "lumbar_vertebrae",
+  "aliases": [
+   "L2",
+   "L-2",
+   "lumbar vertebra 2",
+   "second lumbar vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical lumbar vertebra)",
+   "Articulations": "L1 above and L3 below via discs and zygapophysial joints",
+   "Key landmarks": "Large body, short stout rectangular spinous process, mammillary and accessory processes, triangular vertebral foramen",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres at puberty plus two mammillary centres, all fused by about 25",
+   "Attachments": "Right crus of the diaphragm (L1-L3), psoas major, quadratus lumborum, erector spinae, multifidus, transversus abdominis via thoracolumbar fascia",
+   "Surface/level landmark": "Level of the cisterna chyli and the lower end of the spinal cord in many people (L1-L2)"
+  },
+  "function": "L2 is a typical lumbar vertebra with a thick, kidney-shaped body, short pedicles, a triangular vertebral foramen and a stout quadrilateral spinous process projecting horizontally. Because the cord ends at about L1-L2, a lumbar puncture needle placed at L3-L4 or L4-L5 lies below the cord in almost all adults. The cisterna chyli and the beginning of the thoracic duct lie in front at about L1-L2.",
+  "related": [
+   "vertebra_l1",
+   "vertebra_l3",
+   "lumbar_intervertebral_discs",
+   "psoas_major",
+   "cauda_equina",
+   "spinal_cord"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_l3",
+  "name": "L3 Vertebra",
+  "latin": "Vertebra lumbalis III",
+  "region": "Lumbar Spine",
+  "parent": "lumbar_vertebrae",
+  "aliases": [
+   "L3",
+   "L-3",
+   "lumbar vertebra 3",
+   "third lumbar vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical lumbar vertebra)",
+   "Articulations": "L2 above and L4 below via discs and zygapophysial joints",
+   "Key landmarks": "Longest transverse processes of the lumbar series, thick body, horizontal quadrilateral spinous process",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres at puberty plus two mammillary centres, all fused by about 25",
+   "Attachments": "Quadratus lumborum, psoas major, erector spinae, multifidus, middle layer of thoracolumbar fascia via the tips of the transverse processes, transversus abdominis",
+   "Surface/level landmark": "Level of the subcostal plane (lowest edge of the costal margin) in many people"
+  },
+  "function": "L3 has the longest transverse processes of the lumbar series, which act as levers for quadratus lumborum, psoas and the thoracolumbar fascia. It sits near the apex of the lumbar lordosis, so it carries large compressive and shear loads. The subcostal plane at about its level, through the lowest edge of the tenth costal cartilage, is a landmark for the origin of the inferior mesenteric artery.",
+  "related": [
+   "vertebra_l2",
+   "vertebra_l4",
+   "lumbar_intervertebral_discs",
+   "quadratus_lumborum",
+   "inferior_mesenteric_artery",
+   "psoas_major"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_l4",
+  "name": "L4 Vertebra",
+  "latin": "Vertebra lumbalis IV",
+  "region": "Lumbar Spine",
+  "parent": "lumbar_vertebrae",
+  "aliases": [
+   "L4",
+   "L-4",
+   "lumbar vertebra 4",
+   "fourth lumbar vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (typical lumbar vertebra)",
+   "Articulations": "L3 above and L5 below via discs and zygapophysial joints",
+   "Key landmarks": "Body wider than tall, short square-ended spinous process, strong articular processes",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres at puberty plus two mammillary centres, all fused by about 25",
+   "Attachments": "Psoas major, quadratus lumborum, iliolumbar ligament (in some people), erector spinae, multifidus, intertransversarii",
+   "Surface/level landmark": "Level of the supracristal plane through the highest points of the iliac crests (Tuffier line) and of the aortic bifurcation; used to locate L3-L4 and L4-L5 for lumbar puncture"
+  },
+  "function": "L4 is the usual level for the aortic bifurcation, with the confluence of the inferior vena cava just below, and for the supracristal plane through the highest points of the iliac crests (Tuffier line), which clinicians use to find the L3-L4 and L4-L5 interspaces for lumbar puncture and spinal anaesthesia. The L4-L5 disc is one of the two most frequently herniated lumbar discs.",
+  "related": [
+   "vertebra_l3",
+   "vertebra_l5",
+   "lumbar_intervertebral_discs",
+   "abdominal_aorta",
+   "cauda_equina",
+   "ilium"
+  ],
+  "activation": [
+   "Bird dog, 3x6 per side with 8-10 s holds, to train lumbar multifidus and erector control at the most mobile segments.",
+   "Hip hinge with a dowel along the spine, 3x10, so L4-L5 motion is limited and the hips take the bending load.",
+   "Straight leg raise (clinician): passive raise of 30-70 degrees reproducing sciatic leg pain suggests L5 or S1 root tension, and a positive crossed test is highly specific for disc herniation."
+  ],
+  "pathology": {
+   "injuries": [
+    "L4-L5 disc herniation: posterolateral prolapse compresses the traversing L5 root (foot drop, great toe extension weakness, dorsal foot numbness) or the exiting L4 root if far lateral.",
+    "Degenerative spondylolisthesis: facet and disc degeneration allow L4 to slip forward on L5, most often in women over 50, causing neurogenic claudication.",
+    "Lumbar spinal stenosis: facet and ligamentum flavum hypertrophy narrows the canal, causing leg pain on standing or walking that eases with sitting."
+   ],
+   "warningSigns": [
+    "Saddle numbness, new loss of bladder or bowel control, or bilateral leg weakness: emergency (cauda equina syndrome).",
+    "Foot drop or progressive leg weakness: urgent medical assessment.",
+    "Leg pain on walking that eases with sitting or leaning forward, lasting weeks: medical review."
+   ],
+   "prevention": [
+    "Hip hinge technique when lifting, loads kept close, bracing before the lift.",
+    "Walking 20-30 min most days and trunk endurance training (McGill Big Three) 3-5x/week.",
+    "Avoid smoking and maintain a healthy weight to slow disc degeneration."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "vertebra_l5",
+  "name": "L5 Vertebra",
+  "latin": "Vertebra lumbalis V",
+  "region": "Lumbar Spine",
+  "parent": "lumbar_vertebrae",
+  "aliases": [
+   "L5",
+   "L-5",
+   "lumbar vertebra 5",
+   "fifth lumbar vertebra"
+  ],
+  "facts": {
+   "Type": "Irregular bone (largest mobile vertebra; transitional)",
+   "Articulations": "L4 above and the sacrum (S1) below via the L5-S1 disc (lumbosacral joint) and zygapophysial joints; tied to the ilium by the iliolumbar ligaments",
+   "Key landmarks": "Wedge-shaped body (taller in front), thick pyramidal transverse processes with iliolumbar ligament attachments, widely spaced inferior articular facets, short spinous process",
+   "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres at puberty plus two mammillary centres, all fused by about 25",
+   "Attachments": "Iliolumbar ligaments (transverse processes to the ilium), psoas major, quadratus lumborum, multifidus, erector spinae, lumbosacral ligaments",
+   "Surface/level landmark": "Near the pelvic brim and the common iliac vessels; the sacral promontory lies just below its anterior inferior edge"
+  },
+  "function": "L5 is the largest mobile vertebra, with a wedge-shaped body that is taller in front and forms the lumbosacral angle at the sacral promontory. Its thick pyramidal transverse processes are tied to the ilium by the iliolumbar ligaments, which resist forward slip and rotation. Because it carries the weight of the trunk onto the sacrum at an oblique angle, L5 is the commonest site of isthmic spondylolisthesis and the L5-S1 disc is the other most frequently herniated lumbar disc.",
+  "related": [
+   "vertebra_l4",
+   "sacrum",
+   "lumbar_intervertebral_discs",
+   "psoas_major",
+   "sciatic_nerve",
+   "iliolumbar_ligament"
+  ],
+  "activation": [
+   "Glute bridge with a posterior pelvic tilt, 3x12 with 2-s holds, to train gluteus maximus with controlled lumbopelvic position.",
+   "Dead bug and pelvic tilts, 3x10, to practise neutral lumbosacral control before loaded lifting.",
+   "Heel and toe walking (clinical screen, 10 steps each): difficulty heel walking suggests ankle dorsiflexor weakness (L4-L5 roots), difficulty toe walking suggests plantar flexor weakness (S1)."
+  ],
+  "pathology": {
+   "injuries": [
+    "Isthmic spondylolisthesis: a pars interarticularis defect lets L5 slip forward on S1, typical in gymnasts, divers, fast bowlers and other young athletes who extend repeatedly.",
+    "L5-S1 disc herniation: compresses the S1 root (ankle reflex loss, calf weakness, lateral foot numbness), or the L5 root if far lateral.",
+    "Lumbosacral transitional vertebra (sacralisation or lumbarisation): a common variant (reported in roughly 4-30% of people depending on definition); an enlarged L5 transverse process articulating with the sacrum is associated with low back pain and degeneration of the disc above (Bertolotti syndrome)."
+   ],
+   "warningSigns": [
+    "Bladder or bowel changes, saddle numbness or both legs weakening: emergency.",
+    "Back pain in a young athlete that stays extension-provoked beyond 2-3 weeks: medical assessment for a pars stress fracture.",
+    "Progressive foot drop or weak plantar flexion: urgent assessment."
+   ],
+   "prevention": [
+    "Gradual training progression and technique coaching in gymnastics, diving and cricket, with load limits for fast bowlers and rest when pain recurs.",
+    "Gluteal, trunk and hip mobility programmes: bridges, side planks (3x20-30 s) and hip flexor stretches (3x30 s).",
+    "Correct hip-hinge lifting technique and avoidance of repeated loaded flexion."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "sacrum",
+  "name": "Sacrum",
+  "latin": "Os sacrum",
+  "region": "Sacrum and Pelvis",
+  "parent": "vertebral_column",
+  "aliases": [
+   "sacral bone",
+   "sacral vertebrae",
+   "S1-S5",
+   "os sacrum",
+   "sacral spine",
+   "base of the spine"
+  ],
+  "facts": {
+   "Type": "Irregular bone; five fused sacral vertebrae (S1-S5), triangular wedge",
+   "Articulations": "L5 (lumbosacral joint) above; coccyx (sacrococcygeal joint) below; ilia at the sacroiliac joints (auricular surface, S1-S3)",
+   "Key landmarks": "Sacral promontory, alae, sacral canal, four pairs of anterior and posterior sacral foramina, median, intermediate and lateral sacral crests, sacral hiatus and cornua, auricular surface, sacral tuberosity",
+   "Ossification": "Each segment has three primary centres (centrum and two neural arches), and S1-S3 add paired costal-element centres for the alae; lateral epiphyses for the auricular surfaces appear at puberty; segments fuse from below upward from the late teens, S1-S2 often completing by 25-30",
+   "Attachments": "Piriformis, gluteus maximus, iliacus (ala), erector spinae and multifidus, thoracolumbar fascia, sacrotuberous, sacrospinous, sacroiliac and iliolumbar ligaments, coccygeus",
+   "Sex differences": "Broader, shorter and less curved in females, giving a wider pelvic inlet and outlet"
+  },
+  "function": "The sacrum is the triangular keystone that links the spine to the pelvis. Its wide base articulates with L5 at the lumbosacral angle, and its large auricular surfaces form the sacroiliac joints with the ilia, which transmit trunk weight to the lower limbs and are locked by strong ligaments. The four pairs of anterior sacral foramina transmit the ventral rami of S1-S4 to the sacral and coccygeal plexuses, the sacral canal contains the cauda equina and filum terminale to about S2 (dural sac ending), and the hiatus is the entry for caudal epidural injection. Its female form is broader, shorter and less curved, favouring childbirth.",
+  "activation": [
+   "Hip bridges, 3x12 with a 2-s hold, load gluteus maximus and stabilise the sacroiliac joints.",
+   "Sacroiliac provocation cluster (clinician): distraction, compression, thigh thrust, sacral thrust and Gaenslen tests; 3 or more of 5 reproducing familiar pain suggests a sacroiliac source.",
+   "Pelvic floor and deep core co-activation, 10 reps with 5-10 s holds, to support sacroiliac force closure.",
+   "Sacral nutation and counternutation: rocking on all fours, 10 slow pelvic tilts, mobilise the lumbosacral joint gently."
+  ],
+  "pathology": {
+   "injuries": [
+    "Sacral insufficiency fracture: low-energy fracture of osteoporotic or radiated bone, producing buttock or groin pain on weight bearing, with an H-shaped (Honda) pattern on bone scan.",
+    "Sacroiliac joint dysfunction: pain over the posterior superior iliac spine and buttock, aggravated by stairs, turning in bed and single leg stance; common in pregnancy.",
+    "Sacroiliitis in axial spondyloarthritis (ankylosing spondylitis): inflammatory back pain with morning stiffness, improving with movement.",
+    "Sacral fracture in pelvic ring injury: high-energy impact with possible sacral nerve root damage (sphincter dysfunction), classified by Denis zones."
+   ],
+   "warningSigns": [
+    "Saddle numbness, new bladder or bowel dysfunction or sexual dysfunction after a fall or fracture: emergency.",
+    "Buttock pain on weight bearing in an elderly or osteoporotic person after a minor fall: medical review for insufficiency fracture.",
+    "Inflammatory back pain (morning stiffness over 30 min, improving with exercise, onset before age 45) lasting over 3 months: rheumatology review."
+   ],
+   "prevention": [
+    "Bone health: weight-bearing exercise, adequate calcium and vitamin D, and osteoporosis review.",
+    "Glute and deep core strength 3x/week to improve load transfer across the sacroiliac joints.",
+    "During pregnancy: avoid asymmetric single-leg loads, use a pelvic support belt if recommended and keep the knees together when turning in bed."
+   ]
+  },
+  "related": [
+   "vertebra_l5",
+   "coccyx",
+   "hip_bone",
+   "pelvis",
+   "sacrotuberous_ligament",
+   "sciatic_nerve"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "coccyx",
+  "name": "Coccyx",
+  "latin": "Os coccygis",
+  "region": "Sacrum and Pelvis",
+  "parent": "vertebral_column",
+  "aliases": [
+   "tailbone",
+   "tail bone",
+   "coccygeal vertebrae",
+   "os coccygis"
+  ],
+  "facts": {
+   "Type": "Irregular bone; 3-5 (usually 4) fused rudimentary coccygeal vertebrae",
+   "Articulations": "Sacrococcygeal joint (a symphysis, often fusing in later life) with the apex of the sacrum; intercoccygeal joints",
+   "Key landmarks": "Coccygeal cornua (articulate with sacral cornua), transverse processes, apex",
+   "Ossification": "One centre per segment; the first appears at birth, the rest from about 1-20 years; segments fuse in adulthood, the first often remaining separate",
+   "Attachments": "Gluteus maximus (lateral margin), levator ani and coccygeus (pelvic surface), anococcygeal body, sacrotuberous and sacrospinous ligaments, external anal sphincter (tip)"
+  },
+  "function": "The coccyx is the vestigial tail of the vertebral column, made of three to five small fused segments. It forms the lowest point of the vertebral column and a tripod with the ischial tuberosities when sitting leaning back. It provides attachment for the pelvic floor muscles (levator ani, coccygeus), the gluteus maximus, and the anococcygeal ligament, supporting the pelvic viscera. In females the coccyx can move backward during childbirth, enlarging the pelvic outlet.",
+  "activation": [
+   "Sitting technique: lean slightly forward so weight rests on the ischial tuberosities rather than the coccyx, and stand up every 20-30 min.",
+   "Pelvic floor relaxation training (reverse Kegel) with diaphragmatic breathing, 5-10 min daily, for tailbone pain with hypertonic pelvic floor.",
+   "Gluteal and piriformis stretches, 3x30 s per side, may ease the muscle tension that often accompanies tailbone pain.",
+   "Clinical test: coccygeal tenderness and movement on rectal examination, with the coccyx moved between thumb and finger, suggests hypermobility or fracture; sitting and standing dynamic radiographs confirm instability."
+  ],
+  "pathology": {
+   "injuries": [
+    "Coccydynia: persistent tailbone pain worse sitting, usually after a fall onto the buttocks, childbirth or from prolonged sitting on hard surfaces.",
+    "Coccygeal fracture or dislocation: from a direct fall in a seated position, with pain on sitting and defecation.",
+    "Pilonidal sinus: hair-containing sinus near the natal cleft, sometimes confused with coccygeal pain.",
+    "Chordoma: rare slow-growing tumour of the sacrum or coccyx arising from notochord remnants."
+   ],
+   "warningSigns": [
+    "Tailbone pain with fever, swelling or discharge at the natal cleft: urgent assessment for infection or abscess.",
+    "Persistent tailbone pain beyond 6-8 weeks, or pain with weight loss and a lump: medical review.",
+    "Numbness around the genitals or anus, or loss of bladder or bowel control: emergency."
+   ],
+   "prevention": [
+    "Use a wedge or ring cushion (a coccyx-relief cushion) on hard surfaces and avoid prolonged sitting without breaks.",
+    "Lean forward when sitting on slippery surfaces and take care on ice or stairs.",
+    "Pelvic floor relaxation and gentle strengthening (e.g., 10 slow contract-and-fully-release cycles), 3x/week, ideally guided by a pelvic health physiotherapist."
+   ]
+  },
+  "related": [
+   "sacrum",
+   "levator_ani",
+   "gluteus_maximus",
+   "pelvis",
+   "sacrotuberous_ligament",
+   "sacrospinous_ligament"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "manubrium",
+  "name": "Manubrium of Sternum",
+  "latin": "Manubrium sterni",
+  "region": "Anterior Thorax",
+  "parent": "sternum",
+  "aliases": [
+   "manubrium",
+   "upper sternum",
+   "handle of the sternum",
+   "jugular notch",
+   "suprasternal notch"
+  ],
+  "facts": {
+   "Type": "Flat bone; quadrangular, widest at the top",
+   "Articulations": "Clavicles at the sternoclavicular joints; costal cartilages 1 (synchondrosis) and upper half of 2; sternal body at the manubriosternal joint (sternal angle)",
+   "Key landmarks": "Jugular (suprasternal) notch, clavicular notches, costal notches 1 and half of 2, sternal angle (Louis), the T2-T3 level at the notch",
+   "Ossification": "One (occasionally two) centres from fetal months 5-6; the manubriosternal joint usually stays unfused throughout life, ossifying in only about 10% of adults, mostly in older age",
+   "Attachments": "Sternocleidomastoid (sternal head), sternohyoid, sternothyroid, pectoralis major (sternocostal head), interclavicular ligament, costal cartilages 1-2"
+  },
+  "function": "The manubrium is the upper, broadest part of the sternum, bearing the jugular notch between its two clavicular notches. It articulates with the clavicles and the first two costal cartilages, and its junction with the body forms the manubriosternal joint, a slightly movable symphysis marked by the palpable sternal angle (of Louis) at T4-T5. This angle marks rib 2, the tracheal bifurcation, the beginning and end of the aortic arch, and the junction between the superior and inferior mediastina. Behind the manubrium lie the great vessels, left brachiocephalic vein, trachea and thymic remnant.",
+  "activation": [
+   "Palpate the jugular notch and slide the fingers 4-5 cm down to find the sternal angle: this locates the second rib and second intercostal space for counting ribs.",
+   "Doorway pectoral stretch, 3x30 s, and scapular retraction, 3x12, to reduce tension on the sternoclavicular joints.",
+   "Sternoclavicular mobilisation: shoulder shrug and circle, 10 reps each, to move the joint without loading."
+  ],
+  "pathology": {
+   "injuries": [
+    "Manubriosternal joint dislocation or fracture: after a seat belt or steering wheel injury; may be associated with upper thoracic spine fracture.",
+    "Sternoclavicular joint dislocation: posterior dislocation can compress the trachea, oesophagus or great vessels.",
+    "Manubriosternal joint arthritis: painful, tender sternal angle, seen in rheumatoid arthritis and ankylosing spondylitis.",
+    "Sternal tumours: primary chondrosarcoma or metastasis can present as a mass over the manubrium."
+   ],
+   "warningSigns": [
+    "Difficulty breathing or swallowing, or neck vein engorgement after a blow to the upper chest or a sternoclavicular injury: emergency.",
+    "Painful lump over the sternum with weight loss or a cancer history: urgent assessment.",
+    "Chest pain with exertion, sweating or arm radiation: emergency, treat as cardiac."
+   ],
+   "prevention": [
+    "Wear a correctly fitted seat belt and avoid tackles with direct sternal contact.",
+    "Shoulder girdle strengthening (rows, face pulls) 3x/week to share load through the clavicle.",
+    "Follow sternal precautions after cardiac surgery."
+   ]
+  },
+  "related": [
+   "sternum",
+   "sternal_body",
+   "clavicle",
+   "costal_cartilages",
+   "rib_1",
+   "vertebra_t4"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "sternal_body",
+  "name": "Body of Sternum",
+  "latin": "Corpus sterni",
+  "region": "Anterior Thorax",
+  "parent": "sternum",
+  "aliases": [
+   "gladiolus",
+   "body of the sternum",
+   "mesosternum",
+   "sternebrae"
+  ],
+  "facts": {
+   "Type": "Flat bone; long narrow plate, about 10 cm",
+   "Articulations": "Manubrium above (sternal angle); xiphoid process below (xiphisternal joint); costal cartilages 2 (lower half) to 7 at costal notches",
+   "Key landmarks": "Transverse ridges marking fusion of four sternebrae, costal notches, xiphisternal joint (T9)",
+   "Ossification": "Four sternebral centres appear between fetal month 5 and the first postnatal year; they fuse from below upward between puberty and about 25",
+   "Attachments": "Pectoralis major (anterior surface), transversus thoracis (lower posterior surface), sternopericardial ligaments, costal cartilages 2-7"
+  },
+  "function": "The body of the sternum is the long central part, formed by four fused sternebrae marked by transverse ridges. Its lateral borders bear costal notches for the cartilages of ribs 2-7, and its posterior surface is separated from the pericardium and heart only by the pleural recesses and loose tissue, so the body lies directly over the heart and is the site of chest compressions. Pectoralis major attaches to its anterior surface and transversus thoracis to its posterior surface.",
+  "activation": [
+   "CPR hand position: heel of the hand on the lower half of the sternal body, 5-6 cm depth at 100-120 compressions per minute (adult).",
+   "Push-up plus, 3x10, trains serratus anterior and pectoralis major, which anchor the sternal body.",
+   "Intercostal stretch with deep breathing, 5-10 slow breaths with a hand on the sternum."
+  ],
+  "pathology": {
+   "injuries": [
+    "Sternal body fracture: transverse fracture with a seat belt or steering wheel impact; may accompany blunt cardiac injury.",
+    "CPR-related fracture: sternal or rib fractures can occur in a large proportion of chest compression recipients; compressions must not be withheld because of that risk.",
+    "Pectus excavatum or carinatum: a sunken or protruding body associated with abnormal costal cartilage growth.",
+    "Sternal wound infection (mediastinitis) after sternotomy."
+   ],
+   "warningSigns": [
+    "Chest pain with shortness of breath, an irregular pulse or collapse after blunt chest trauma: emergency (cardiac contusion).",
+    "Fever, wound discharge or a clicking, unstable sternum after cardiac surgery: contact the surgical team urgently.",
+    "Difficulty breathing with a visibly sunken chest in a child or adult: medical review."
+   ],
+   "prevention": [
+    "Wear a seat belt with the airbag fitted and adjust the seat to keep 25 cm from the steering wheel.",
+    "Follow sternal precautions after sternotomy for 6-8 weeks and attend cardiac rehabilitation.",
+    "Learn CPR and use hands-only technique correctly."
+   ]
+  },
+  "related": [
+   "sternum",
+   "manubrium",
+   "xiphoid_process",
+   "costal_cartilages",
+   "heart",
+   "pectoralis_major"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": false,
+  "id": "xiphoid_process",
+  "name": "Xiphoid Process",
+  "latin": "Processus xiphoideus",
+  "region": "Anterior Thorax",
+  "parent": "sternum",
+  "aliases": [
+   "xiphisternum",
+   "xiphoid",
+   "xiphisternal",
+   "xyphoid process",
+   "ensiform process",
+   "sword-shaped process"
+  ],
+  "facts": {
+   "Type": "Flat bone/cartilage; smallest part of the sternum",
+   "Articulations": "Sternal body at the xiphisternal joint (T9), the seventh costal cartilages sometimes at its sides",
+   "Key landmarks": "Variable shape: pointed, bifid, perforated or deviated; tip at about T10-T11",
+   "Ossification": "Single centre appearing from about 3 years (sometimes much later); ossification is slow and often incomplete, and it commonly fuses with the body after about 40",
+   "Attachments": "Rectus abdominis, transversus abdominis aponeurosis (linea alba), diaphragm (sternal part), external oblique aponeurosis, transversus thoracis"
+  },
+  "function": "The xiphoid process is the small, variably shaped lower tip of the sternum, largely cartilaginous in youth and ossifying gradually through adulthood. The xiphisternal joint, at T9, is the landmark for the upper surface of the liver and the lower border of the heart, and of the central tendon of the diaphragm. Its tip gives attachment to the linea alba, the rectus abdominis, and parts of the diaphragm, and the angle between the xiphoid and the costal margins (the infrasternal angle) is a landmark for chest shape.",
+  "activation": [
+   "Locate the xiphoid: feel the lower end of the sternum with two fingers; the tip is palpable and may move.",
+   "Diaphragmatic breathing, 5-10 slow breaths with a hand on the epigastrium, to move the xiphoid and lower ribs.",
+   "Core bracing exercises such as curl-ups and dead bugs, 3x8-10, load rectus abdominis at the xiphoid."
+  ],
+  "pathology": {
+   "injuries": [
+    "Xiphoidalgia (xiphodynia): pain and tenderness at the tip, aggravated by bending, lifting or eating, often after sternal trauma or heavy exercise.",
+    "Xiphoid process fracture: from a direct blow or chest compression; a displaced tip can injure the liver in CPR.",
+    "Prominent, bifid or angulated xiphoid: a normal variant that may be noticed as a hard epigastric lump and usually needs only reassurance after clinical assessment.",
+    "Cartilage tumours: rare benign or malignant tumours."
+   ],
+   "warningSigns": [
+    "Epigastric pain with sweating, nausea or breathlessness: treat as cardiac or upper gastrointestinal emergency.",
+    "Pain with a painful, growing, firm lump at the tip: medical assessment.",
+    "Pain after a chest compression or abdominal blow with dizziness or rigid abdomen: emergency."
+   ],
+   "prevention": [
+    "Use correct CPR hand placement above the xiphoid, on the lower half of the sternum.",
+    "Avoid pressure on the xiphoid from tight belts or weight lifting harnesses when tender.",
+    "Warm up and progress core exercises gradually and keep the neck neutral during crunches."
+   ]
+  },
+  "related": [
+   "sternum",
+   "sternal_body",
+   "diaphragm",
+   "rectus_abdominis",
+   "liver",
+   "vertebra_t9"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_1",
+  "name": "Rib 1",
+  "latin": "Costa I",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "first rib",
+   "rib 1",
+   "R1",
+   "1st rib"
+  ],
+  "facts": {
+   "Type": "Flat bone (broad, short and flat)",
+   "Class": "True (vertebrosternal)",
+   "Articulations": "Head on a single facet of T1; tubercle on the T1 transverse process; cartilage to the manubrium (first sternocostal synchondrosis)",
+   "Key landmarks": "Shortest, broadest and most curved rib; flat superior and inferior surfaces, scalene tubercle, grooves for the subclavian vein (anterior) and subclavian artery and lower trunk of the brachial plexus (posterior); single head facet",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
+   "Attachments": "Scalenus anterior (scalene tubercle), scalenus medius (behind the subclavian groove), subclavius (at the costochondral junction), first digitation of serratus anterior, intercostal muscles, costoclavicular ligament"
+  },
+  "function": "Rib 1 is the shortest, flattest and most strongly curved rib, lying nearly horizontally at the thoracic inlet. The subclavian vein passes in front of the scalene tubercle, whereas the subclavian artery and the lower trunk of the brachial plexus pass behind it, so it forms the floor of the scalene triangle and is the usual site of thoracic outlet compression. Its apical position beneath the clavicle and strong muscular attachments make fracture uncommon, and a first-rib fracture implies high-energy trauma.",
+  "related": [
+   "vertebra_t1",
+   "vertebra_c7",
+   "rib_2",
+   "costal_cartilages",
+   "ribs",
+   "external_intercostal"
+  ],
+  "activation": [
+   "Scalene and first-rib mobilisation: seated, gentle side-bending away from the side, 5 slow breaths, then deep inhalation with the shoulder relaxed (self-mobilisation).",
+   "Roos elevated arm stress test (EAST, clinician): arms in the 90-degree abduction and external rotation 'stick-up' position, opening and closing the hands for up to 3 min; reproduction of arm symptoms suggests thoracic outlet involvement.",
+   "Scapular upward rotation and elevation training (wall slides finishing with a gentle shrug, 3x10) to stop the shoulder girdle sagging and narrowing the costoclavicular space over the first rib.",
+   "Diaphragmatic breathing, 5-10 min daily, may reduce the accessory scalene work that elevates rib 1."
+  ],
+  "pathology": {
+   "injuries": [
+    "First-rib fracture: a high-energy event (fall from height, road crash) or stress fracture in throwers and weightlifters from scalene pull; risk of subclavian vessel or brachial plexus injury.",
+    "Neurogenic thoracic outlet syndrome: the lower trunk or C8-T1 roots are compressed by a cervical rib or fibrous band against the first rib, causing hand wasting and ulnar-sided symptoms.",
+    "Venous thoracic outlet syndrome (Paget-Schroetter): effort thrombosis of the subclavian vein at the costoclavicular space in young athletes performing repetitive overhead work."
+   ],
+   "warningSigns": [
+    "Sudden swelling, heaviness and blue discoloration of an arm after overhead exertion: emergency (venous thrombosis).",
+    "Cold, pale or pulseless hand, or arm pain with a pulsatile lump above the clavicle: emergency (arterial involvement).",
+    "Progressive hand weakness or wasting with numbness along the ulnar side: urgent assessment."
+   ],
+   "prevention": [
+    "Avoid carrying heavy loads over one shoulder and vary overhead work with rest breaks every 30-45 min.",
+    "Scapular strengthening (rows, wall slides, lower trapezius raises) 3x12, 3x/week and pectoral stretch 3x30 s.",
+    "Competitive throwers and weightlifters: progress volume by no more than about 10% per week."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_2",
+  "name": "Rib 2",
+  "latin": "Costa II",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "second rib",
+   "rib 2",
+   "R2"
+  ],
+  "facts": {
+   "Type": "Flat bone (long, curved, flat)",
+   "Class": "True (vertebrosternal)",
+   "Articulations": "Head on demifacets of T1 and T2; tubercle on the T2 transverse process; cartilage to the sternal angle (second sternocostal joint)",
+   "Key landmarks": "Twice the length of rib 1; tuberosity for serratus anterior on its outer surface; head with two facets; faces more laterally than rib 1",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
+   "Attachments": "Scalenus posterior, serratus anterior (two digitations), serratus posterior superior, intercostal muscles"
+  },
+  "function": "Rib 2 is about twice the length of rib 1 and the first rib with a typical curve. Its cartilage joins the sternum at the sternal angle, so palpating the angle and moving laterally identifies the second rib and intercostal space, the starting point for counting ribs. Its head articulates with T1 and T2 and its tubercle with the T2 transverse process, and the serratus anterior tuberosity lies on its outer surface.",
+  "related": [
+   "vertebra_t2",
+   "vertebra_t1",
+   "rib_3",
+   "costal_cartilages",
+   "ribs",
+   "external_intercostal"
+  ],
+  "activation": [
+   "Palpation: find the sternal angle, then move laterally to the second rib and the second intercostal space, the start for counting ribs (clinician and first-aid use).",
+   "Serratus anterior activation: push-up plus, 3x10, protracting the scapula against the wall, with the rib 2 digitation pulling on the thorax.",
+   "Posterior scalene stretch: side-bending away with the hand on the clavicle, 3x30 s, to ease the upper-rib pull."
+  ],
+  "pathology": {
+   "injuries": [
+    "Rib 2 fracture: uncommon and usually from high-energy trauma, so it should prompt a search for great vessel, brachial plexus or upper thoracic spine injury.",
+    "Tietze syndrome: painful, non-suppurative swelling of the second (or third) costal cartilage, typically in adults under 40; usually self-limiting.",
+    "Upper rib stress fracture: rare, in throwers or after heavy repetitive upper-body work, attributed to scalene and serratus anterior pull."
+   ],
+   "warningSigns": [
+    "Chest or upper back pain after major trauma: emergency (aortic or great vessel injury).",
+    "Arm swelling or discoloration: urgent assessment for subclavian vein or artery compromise.",
+    "Pain with a firm, growing, non-tender swelling: medical review."
+   ],
+   "prevention": [
+    "Wear a seat belt correctly and keep airbags enabled.",
+    "Serratus anterior and scapular stabiliser training 3x/week (push-up plus, wall slides, 3x10).",
+    "Postural breaks every 30-45 min to reduce sustained scalene tension."
+   ]
+  }
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_3",
+  "name": "Rib 3",
+  "latin": "Costa III",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "third rib",
+   "rib 3",
+   "R3"
+  ],
+  "facts": {
+   "Type": "Flat bone (long, curved, flat)",
+   "Class": "True (vertebrosternal)",
+   "Articulations": "Head on demifacets of T2 and T3; tubercle on the T3 transverse process; cartilage to the sternal body",
+   "Key landmarks": "Typical rib: head with two facets and crest, neck, tubercle with articular and non-articular parts, angle, costal groove",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
+   "Attachments": "Pectoralis minor, serratus anterior, serratus posterior superior, levator costae, intercostals, iliocostalis"
+  },
+  "function": "Rib 3 is the first rib with a fully typical structure, with a head of two facets, neck, tubercle, angle and costal groove. Its cartilage attaches to the sternal body, and its outer surface gives origin to pectoralis minor and serratus anterior. The third rib lies behind the upper part of the breast and over the upper lobe of the lung.",
+  "related": [
+   "vertebra_t3",
+   "vertebra_t2",
+   "rib_4",
+   "costal_cartilages",
+   "ribs",
+   "external_intercostal"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_4",
+  "name": "Rib 4",
+  "latin": "Costa IV",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "fourth rib",
+   "rib 4",
+   "R4"
+  ],
+  "facts": {
+   "Type": "Flat bone (long, curved, flat)",
+   "Class": "True (vertebrosternal)",
+   "Articulations": "Head on demifacets of T3 and T4; tubercle on the T4 transverse process; cartilage to the sternal body",
+   "Key landmarks": "Typical rib: head with two facets, neck, tubercle, angle and costal groove; lies under the pectoralis minor",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
+   "Attachments": "Pectoralis minor, serratus anterior, serratus posterior superior, levator costae, intercostals, iliocostalis"
+  },
+  "function": "Rib 4 is a typical rib whose cartilage meets the sternum at the fourth sternal notch; the nipple in men lies at about the fourth intercostal space. It gives attachment to pectoralis minor and serratus anterior, and the fourth and fifth interspaces in the mid-axillary line lie within the safe triangle used for chest drain insertion.",
+  "related": [
+   "vertebra_t4",
+   "vertebra_t3",
+   "rib_5",
+   "costal_cartilages",
+   "ribs",
+   "external_intercostal"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_5",
+  "name": "Rib 5",
+  "latin": "Costa V",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "fifth rib",
+   "rib 5",
+   "R5"
+  ],
+  "facts": {
+   "Type": "Flat bone (long, curved, flat)",
+   "Class": "True (vertebrosternal)",
+   "Articulations": "Head on demifacets of T4 and T5; tubercle on the T5 transverse process; cartilage to the sternal body",
+   "Key landmarks": "Typical rib; ribs 5-9 are the commonest sites of rowing stress fractures",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
+   "Attachments": "Pectoralis minor, serratus anterior, external oblique (first digitation), serratus posterior superior, rectus abdominis (cartilage), iliocostalis"
+  },
+  "function": "Rib 5 is a typical rib lying near the level of the apex beat: the cardiac apex is normally in the left fifth intercostal space in the midclavicular line. The safe triangle for chest drains, bounded by the lateral edges of pectoralis major and latissimus dorsi with its base at about the level of the nipple (fifth intercostal space), lies above it in the mid-axillary line. With ribs 6-9 it is a common site of rowers' stress fracture, attributed to the opposing pulls of serratus anterior and the external oblique.",
+  "related": [
+   "vertebra_t5",
+   "vertebra_t4",
+   "rib_6",
+   "costal_cartilages",
+   "ribs",
+   "external_intercostal"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_6",
+  "name": "Rib 6",
+  "latin": "Costa VI",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "sixth rib",
+   "rib 6",
+   "R6"
+  ],
+  "facts": {
+   "Type": "Flat bone (long, curved, flat)",
+   "Class": "True (vertebrosternal)",
+   "Articulations": "Head on demifacets of T5 and T6; tubercle on the T6 transverse process; cartilage to the lower sternal body",
+   "Key landmarks": "Typical rib: head with two facets, neck, tubercle, angle and costal groove",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
+   "Attachments": "Serratus anterior, external oblique, rectus abdominis (cartilage), levator costae, intercostals, iliocostalis"
+  },
+  "function": "Rib 6 is a typical rib whose cartilage meets the lower sternal body at the sixth sternocostal joint. In the midclavicular line the inferior border of the lung crosses rib 6, while the parietal pleura extends two ribs lower to rib 8; the liver (right) and stomach (left) lie beneath the diaphragm below. Serratus anterior and external oblique attach to its outer surface.",
+  "related": [
+   "vertebra_t6",
+   "vertebra_t5",
+   "rib_7",
+   "costal_cartilages",
+   "ribs",
+   "external_intercostal"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_7",
+  "name": "Rib 7",
+  "latin": "Costa VII",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "seventh rib",
+   "rib 7",
+   "R7"
+  ],
+  "facts": {
+   "Type": "Flat bone (long, curved, flat)",
+   "Class": "True (vertebrosternal)",
+   "Articulations": "Head on demifacets of T6 and T7; tubercle on the T7 transverse process; cartilage to the lowest sternal body near the xiphisternal joint",
+   "Key landmarks": "Longest true rib; typical morphology; its cartilage forms the upper end of the costal margin",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
+   "Attachments": "Serratus anterior, external oblique, rectus abdominis (cartilage), transversus abdominis (cartilage), diaphragm, intercostals"
+  },
+  "function": "Rib 7 is the longest of the true ribs and the last to reach the sternum directly, at the lowest part of the body near the xiphisternal joint. Its cartilage forms the highest point of the costal margin and gives origin to rectus abdominis, with the cartilages of ribs 5-6, and to transversus abdominis and diaphragm on its inner surface. The inferior angle of the scapula usually overlies it.",
+  "related": [
+   "vertebra_t7",
+   "vertebra_t6",
+   "rib_8",
+   "costal_cartilages",
+   "ribs",
+   "external_intercostal"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_8",
+  "name": "Rib 8",
+  "latin": "Costa VIII",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "eighth rib",
+   "rib 8",
+   "R8"
+  ],
+  "facts": {
+   "Type": "Flat bone (long, curved, flat)",
+   "Class": "False (vertebrochondral)",
+   "Articulations": "Head on demifacets of T7 and T8; tubercle on the T8 transverse process; cartilage joins the cartilage of rib 7 (interchondral joint)",
+   "Key landmarks": "Typical morphology but longer and more oblique; first false rib, its cartilage joining the seventh to form part of the costal margin",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
+   "Attachments": "Serratus anterior, external oblique, transversus abdominis (cartilage), diaphragm, intercostals"
+  },
+  "function": "Rib 8 is the first false rib: its cartilage does not reach the sternum but joins that of rib 7, forming part of the costal margin. The inferior limit of the lung in the mid-axillary line crosses the eighth rib. Rib 8 is also a landmark for the lower border of the pleural cavity in the midclavicular line.",
+  "related": [
+   "vertebra_t8",
+   "vertebra_t7",
+   "rib_9",
+   "costal_cartilages",
+   "ribs",
+   "external_intercostal"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_9",
+  "name": "Rib 9",
+  "latin": "Costa IX",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "ninth rib",
+   "rib 9",
+   "R9"
+  ],
+  "facts": {
+   "Type": "Flat bone (long, curved, flat)",
+   "Class": "False (vertebrochondral)",
+   "Articulations": "Head on demifacets of T8 and T9; tubercle on the T9 transverse process; cartilage joins the cartilage of rib 8",
+   "Key landmarks": "Typical morphology; tip of its costal cartilage marks the transpyloric plane lateral to the rectus sheath (Murphy point region)",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
+   "Attachments": "External oblique, serratus anterior (lowest digitation, variable), transversus abdominis, diaphragm, latissimus dorsi, serratus posterior inferior, intercostals"
+  },
+  "function": "Rib 9 is a false rib whose cartilage joins that of rib 8. The tip of the ninth costal cartilage at the lateral border of the rectus sheath marks the transpyloric plane (L1) and, on the right, the gallbladder fundus (Murphy point). Its cartilage forms part of the costal margin between those of ribs 8 and 10.",
+  "related": [
+   "vertebra_t9",
+   "vertebra_t8",
+   "rib_10",
+   "costal_cartilages",
+   "ribs",
+   "external_intercostal"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_10",
+  "name": "Rib 10",
+  "latin": "Costa X",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "tenth rib",
+   "rib 10",
+   "R10"
+  ],
+  "facts": {
+   "Type": "Flat bone (long, curved, flat)",
+   "Class": "False (vertebrochondral)",
+   "Articulations": "Head on a single facet of T10; tubercle on the T10 transverse process (often small); cartilage joins the cartilage of rib 9",
+   "Key landmarks": "Head with a single facet, tubercle often small or absent; lowest part of the costal margin; sometimes loosely attached (slipping rib)",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
+   "Attachments": "External oblique, transversus abdominis, diaphragm, latissimus dorsi, serratus posterior inferior, intercostals"
+  },
+  "function": "Rib 10 is the lowest rib that has a cartilage joined to the cartilage above; its head articulates only with T10, and its cartilage forms the inferior-most point of the costal margin, defining the subcostal plane at L3. Its cartilage is sometimes loosely attached, and hypermobility of ribs 8-10 can cause slipping rib syndrome. At the mid-axillary line the pleural reflection crosses the tenth rib.",
+  "related": [
+   "vertebra_t10",
+   "vertebra_t9",
+   "rib_11",
+   "costal_cartilages",
+   "ribs",
+   "external_intercostal"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_11",
+  "name": "Rib 11",
+  "latin": "Costa XI",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "eleventh rib",
+   "rib 11",
+   "R11",
+   "floating rib"
+  ],
+  "facts": {
+   "Type": "Flat bone (short, floating)",
+   "Class": "Floating (vertebral)",
+   "Articulations": "Head on a single facet of T11; no tubercle and no costotransverse joint; cartilage ends freely in the abdominal wall",
+   "Key landmarks": "Short, with a single head facet, no neck or tubercle, slight angle and a shallow costal groove; tapered anterior end",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head at puberty, fused by 20-25 years",
+   "Attachments": "External and internal oblique, transversus abdominis, latissimus dorsi, serratus posterior inferior, diaphragm, iliocostalis, intercostals"
+  },
+  "function": "Rib 11 is a floating rib: it has a single head facet, no neck or tubercle, and its tapered anterior tip ends free in the lateral abdominal wall. It lies behind the lower part of the pleural cavity, spleen on the left and the liver on the right, and its free tip can be felt in the lateral flank. It gives attachment to the diaphragm, external oblique and iliocostalis.",
+  "related": [
+   "vertebra_t11",
+   "vertebra_t10",
+   "rib_12",
+   "costal_cartilages",
+   "ribs",
+   "diaphragm"
+  ]
+ },
+ {
+  "layer": 6,
+  "system": "Skeletal System - Axial",
+  "sided": true,
+  "id": "rib_12",
+  "name": "Rib 12",
+  "latin": "Costa XII",
+  "region": "Thorax",
+  "parent": "ribs",
+  "aliases": [
+   "twelfth rib",
+   "rib 12",
+   "R12",
+   "floating rib"
+  ],
+  "facts": {
+   "Type": "Flat bone (short, floating)",
+   "Class": "Floating (vertebral)",
+   "Articulations": "Head on a single facet of T12; no tubercle and no articulation with the transverse process; cartilage ends freely in the abdominal wall",
+   "Key landmarks": "Short and variable (may be shorter than rib 1); single head facet, no neck, tubercle or costal groove; shaft slopes down and often ends in a rough pointed tip below the lateral border of erector spinae",
+   "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head at puberty, fused by 20-25 years",
+   "Attachments": "Quadratus lumborum, latissimus dorsi, serratus posterior inferior, diaphragm (lateral arcuate ligament region), external oblique, iliocostalis, lumbocostal ligament"
+  },
+  "function": "Rib 12 is the lowest and most variable rib, often short and sometimes shorter than rib 1. It has no tubercle, neck or costal groove; its lower border gives attachment to quadratus lumborum (medial half) and the lateral arcuate ligament of the diaphragm, and the lumbocostal ligament ties it near its head to the L1 transverse process. It lies behind the lower end of the pleural sac, so incisions or injuries around the 12th rib can open the pleura; the kidney, liver and spleen lie adjacent. It can be absent or very short, a variation that matters when counting levels on imaging.",
+  "related": [
+   "vertebra_t12",
+   "vertebra_t11",
+   "rib_11",
+   "costal_cartilages",
+   "ribs",
+   "diaphragm"
+  ],
+  "activation": [
+   "Quadratus lumborum activation: side plank from the knees, 3x20-30 s per side, which pulls on the 12th rib.",
+   "Side-lying 'banana' stretch and seated lateral flexion, 3x30 s, to ease tension through the rib 12 attachments.",
+   "Costovertebral springing and thoracolumbar rotation, 8-10 slow reps, to mobilise T12-L1 and the floating rib joint."
+  ],
+  "pathology": {
+   "injuries": [
+    "Rib 12 fracture: flank blow in contact sport or a fall; may accompany kidney, liver or spleen injury.",
+    "Twelfth rib syndrome (floating rib pain): contested diagnosis of flank pain from rib tip irritation of the iliohypogastric or subcostal nerve, typically after trauma.",
+    "Pleural injury in flank incisions: the 12th rib marks where the pleura descends, so a subcostal or flank incision close to the rib can cause pneumothorax.",
+    "Hypoplastic or absent rib 12: a relatively common variant that alters level counting at surgery and on imaging."
+   ],
+   "warningSigns": [
+    "Flank pain after a blow with blood in the urine, dizziness or abdominal rigidity: emergency (kidney, spleen or liver injury).",
+    "Shortness of breath after flank trauma or surgery: emergency (pneumothorax).",
+    "Persistent flank pain with fever or urinary symptoms: urgent assessment for kidney infection or stones."
+   ],
+   "prevention": [
+    "Wear flank and rib protection in contact sports.",
+    "Core and lateral trunk strengthening 3x/week (side planks, 3x20-30 s).",
+    "Avoid heavy flank loading from belts or harnesses when tender."
+   ]
+  }
+ }
+]

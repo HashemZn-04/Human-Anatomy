@@ -1,0 +1,60 @@
+# Handoff for Human Anatomy Explorer
+
+Updated 24 December 2026. The mission is a detailed, aligned and inspectable full-body atlas, especially muscles, tendons and nerves. Keep the project inexpensive to run, with native browser modules, local assets and small reproducible tools. Read [README.md](README.md) for launch, interaction and URL examples. The previous [handoff](tools/HANDOFF-phase3.md) and [README](tools/README-phase2.md) are historical records.
+
+## What changed
+
+The default body now comes from two pinned, compatible Z-Anatomy exports. The older procedural rig had many stub regions and two debug probes. Those probes were removed. The old body remains available via `?rig=legacy` for comparison. It is incomplete and has a different coordinate system. The old workflow scripts, BUILD_GUIDE.md, report.sh and shot.sh describe that earlier approach. Changes to `js/parts/` do not update the default body.
+
+Six local GLB layers share a metre scale and a common origin. X increases towards the subject's left, Y points up and Z points forward. The viewer applies one small floor offset to the root. Keep the layers in that common space. The adult male reference has no female counterpart here. The viewer hides the sex selector on this atlas.
+
+The current package includes 2,993 imported source objects before segmentation and schematic additions. The resulting 3,708 mesh parts contain 3,974,689 triangles. There are 2,074 distinct IDs with meshes, a further 195 selectable groups and 184 bidirectional muscle–nerve associations. Direct IDs count both sides together. A muscle name, a head, a tendon surface and a level may be separate selections. See [coverage](models/coverage.json) and [credits](models/CREDITS.md).
+
+| Layer | Direct IDs | Mesh parts |
+| --- | ---: | ---: |
+| Skin | 1 | 1 |
+| Muscle and connective tissue | 793 | 1,601 |
+| Organs and senses | 162 | 206 |
+| Cardiovascular and lymphatic | 517 | 828 |
+| Nervous | 389 | 736 |
+| Skeletal | 212 | 336 |
+
+## Where to work
+
+- `tools/atlas-source.mjs` fetches 25 files from pinned revisions, decodes Draco using local libraries and applies original transforms. It fixes inward winding on affected meshes and replaces a misplaced left ciliary body by reflecting the right. The primary source is the Live Anatomy Atlas export, with its replacement ears and kidneys. Only the skin and muscle reference come from the second export. Consult the [upstream model notes](https://github.com/musi27/live-anatomy-atlas/blob/b1b1a6c8ee0d65a6cf433b65c65514725554f11a/KNOWN_MODEL_ISSUES.md) before changing sources.
+- `tools/atlas-geometry.mjs` preserves the main silhouettes, transfers local shading and fibre data, refines smaller muscle surfaces and separates tendon markings. It splits disconnected components for lumbricals, interossei, short rib elevators, external intercostals, intercostal nerves, roots, ganglia and hallux sesamoids. Component counts are checked. Spinal levels C2 through L2 are inferred by order and vertebral exits, anchored by the first intercostal nerve. Other lumbar and sacral rootlets remain bundled.
+- `tools/atlas-labels.mjs` maps source names to IDs, tissues, layers and groups. `tools/atlas-supplements.mjs` contains estimated paths and landmark anchors in millimetres. Keep the schematic source flag on approximations. Remove the matching reconstruction when adding a better mesh.
+- `tools/build-atlas.mjs` merges labels with 699 authored entries in 24 regional data files, assigns regions and depths and writes the catalogue and coverage report. `tools/atlas-pack.mjs` writes the six gzip-compressed GLBs. Source names, tissue, side, provenance and ID are in each node's extras. For authored entries the regional record is authoritative. During a rebuild each newly authored ID should replace its generated entry. Rebuild before validating.
+- `js/atlas.js` loads, decompresses and shades the layers with local Three.js. Anatomical colours, fibre bands and the distance-dependent nerve enhancement are illustrative. Nerve enhancement goes to zero at close range. `js/app.js` handles rendering on demand, selection, visibility, clipping and comparison. `js/ui.js` handles search, tree, presets and inspector. `js/connections.js` lists selected motor associations. `js/adapter.js` handles optional GLBs.
+- `tools/pending-links.json` preserves unresolved candidate cross-links for review. Check both endpoints and their meaning before restoring any. The older link rewriting tool predates the generated catalogue.
+- `models/index.html` displays the coverage report, isolated schematic links and the Markdown credits. Credit the source exports and retain CC BY-SA 4.0 for adapted model files. Keep software notices alongside the vendored dependencies.
+
+## Build and check
+
+Viewing uses Python 3 and a recent WebGL 2 browser. For the build and the tests use Node 24, tested with 24.20. No npm install is required. Run these commands from the project directory.
+
+```sh
+node tools/build-atlas.mjs --check
+node tools/build-atlas.mjs
+node tools/validate.mjs --links
+node tools/verify-atlas.mjs --fit --all
+node tools/browser-check.mjs
+```
+
+The first command does a dry run. The second overwrites generated model files. Both use the system temporary directory for a cache named human-anatomy-b1b1a6c8-f81491d2. A missing cache requires network access to the pinned GitHub exports. Change the cache key if you change the source revisions. The validation, geometry and browser checks work on the shipped files without a rebuild.
+
+The browser test uses a temporary local server and a separate headless Chrome profile. The default Chrome location is the standard Windows Program Files path. Set the CHROME environment variable to select another installation. It writes [screenshots](tools/previews/) on each run. The interactions live in `tools/views.mjs`. The optional browser query `?report=1` writes a diagnostic JSON block into the page. The browser's outsideSkin helper is for the legacy SDF only. Test the atlas with the Node verifier.
+
+## Current verification and limitations
+
+- The data check passed across 2,369 entries including the generated catalogue. It reports 47 warnings for authored entries without an optional facts table. Most generated entries are labels with metadata. Inherited text and medical advice in older records still need independent clinical review.
+- Geometry validation passed for indices, finite coordinates, selected left and right pairs, anatomy groups, motor references and report counts. All 2,307,746 internal vertices were tested against the skin. No vertex was more than 1.5 mm outside. This test cannot rule out mesh intersections, missing attachments or incorrect nerve paths.
+- The browser test passed in Chrome with WebGL 2. It covers selection by ray and search, side switches, presets, clipping, isolation, hiding, schematic filtering, comparisons in both directions, the coverage page and a mobile viewport. Actual mobile GPU performance remains untested.
+- 55 named selections are explicitly schematic. The coverage file lists 96 individual authored entries without separate meshes. One is sex-specific to female anatomy, leaving 95 in the default male self-test. Four additional grouping IDs have no represented child. The project list is incomplete as an inventory of human anatomy. Some anatomical variants and developmental structures do not belong on a single adult reference.
+- The tendon filter includes labelled surface zones. At shared insertions the boundaries are estimated. Muscle–nerve links can describe partial supply and the terminal path may be absent. The section view shades clipped back faces and can show openings on thin sheets.
+
+## Priorities for further work
+
+1. Compare the geometry to an independent anatomical inventory by region and side. Start with small hand and foot structures, perineal muscles, branch-level cranial and autonomic nerves, joint coverings and separate tendon slips. Track missing structures even when they have no current data entry.
+2. Prefer registered, permissively usable anatomical source meshes when replacing schematics. Review paths against neighbouring bones, muscles and vessels in cross-section. Check origin and insertion with anatomical references before declaring a structure complete.
+3. Expand the educational records and check the older health-related text with qualified reviewers. Keep approximate labels distinct from verified facts. Update the tests, counts and credits with each release.

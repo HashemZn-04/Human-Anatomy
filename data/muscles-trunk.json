@@ -1,0 +1,262 @@
+[
+ {
+  "id": "pectoralis_major",
+  "name": "Pectoralis Major",
+  "latin": "Musculus pectoralis major",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Chest",
+  "aliases": [
+   "pecs",
+   "pec",
+   "pec major",
+   "chest muscle",
+   "pectoral"
+  ],
+  "function": "Fan-shaped muscle with a clavicular head from the medial half of the clavicle and a sternocostal head from the sternum, upper six costal cartilages and external oblique aponeurosis, converging to insert on the lateral lip of the intertubercular groove of the humerus. Innervated by the lateral (C5-C7) and medial (C8-T1) pectoral nerves. It adducts and medially rotates the humerus; the clavicular head flexes the shoulder, the sternocostal head extends the flexed arm, and it assists forced inspiration when the arm is fixed.",
+  "activation": [
+   "Barbell or dumbbell bench press: retract and depress the shoulder blades, lower to mid-chest with elbows about 45-60 degrees from the torso.",
+   "Incline press at 30-45 degrees biases the clavicular head; cue driving the arms up and in toward the midline.",
+   "Push-ups and parallel-bar dips: keep the trunk rigid; a slight forward lean on dips increases sternocostal loading.",
+   "Cable or dumbbell fly: soft elbows, control the stretch, then bring the hands together as if hugging a tree."
+  ],
+  "pathology": {
+   "injuries": [
+    "Pectoralis major tendon rupture: eccentric overload at the bottom of a heavy bench press, usually at the humeral insertion; most common in men aged 20-40, with anabolic steroid use a risk factor.",
+    "Muscle strain at the musculotendinous junction from sudden forceful horizontal abduction, such as tackling or arm-wrestling.",
+    "Insertional tendinopathy (uncommon) from repetitive high-volume pressing with inadequate recovery."
+   ],
+   "warningSigns": [
+    "Sudden pop or tearing sensation during pressing with immediate pain and weakness: seek prompt orthopaedic assessment, as surgical repair is time-sensitive.",
+    "Bruising spreading across the chest and upper arm, loss of the anterior axillary fold, or visible asymmetry when contracting.",
+    "Marked weakness pulling the arm across the body or rotating it inward.",
+    "Chest pain with breathlessness, sweating or radiation to the arm or jaw may be cardiac: call emergency services immediately."
+   ],
+   "prevention": [
+    "Progress pressing loads gradually, warm up with lighter sets, and use a spotter or safety bars for near-maximal sets.",
+    "Keep elbows around 45 degrees and avoid very wide grips with maximal loads to reduce stress at the insertion.",
+    "Doorway pec stretch at 90 and 120 degrees of shoulder abduction: 3x30 s per side, daily.",
+    "Balance pushing with at least equal pulling volume (rows, face pulls) to maintain scapular control."
+   ]
+  },
+  "related": [
+   "clavicle",
+   "rib_cage",
+   "humerus",
+   "brachial_plexus",
+   "deltoid",
+   "latissimus_dorsi"
+  ],
+  "sided": true,
+  "depth": 1
+ },
+ {
+  "id": "rectus_abdominis",
+  "name": "Rectus Abdominis",
+  "latin": "Musculus rectus abdominis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Anterior Abdomen",
+  "aliases": [
+   "abs",
+   "six pack",
+   "abdominals",
+   "stomach muscles",
+   "rectus"
+  ],
+  "function": "Paired strap muscle running from the pubic crest and pubic symphysis to the xiphoid process and costal cartilages 5-7, enclosed in the rectus sheath and segmented by tendinous intersections. Innervated by the thoracoabdominal nerves (T7-T11) and subcostal nerve (T12). It flexes the lumbar spine, posteriorly tilts the pelvis, resists trunk extension during anti-extension tasks, and raises intra-abdominal pressure for forced expiration, coughing and defecation.",
+  "activation": [
+   "Dead bug: exhale fully, keep the lower back gently pressed down, slowly extend opposite arm and leg without the ribs flaring.",
+   "Front plank and ab-wheel rollout: posterior pelvic tilt, ribs down, glutes tight; stop before the lower back sags.",
+   "Crunch or cable crunch: curl the ribcage toward the pelvis segment by segment rather than pulling on the neck.",
+   "Hanging knee or leg raise: initiate by curling the pelvis upward, not just by flexing the hips."
+  ],
+  "pathology": {
+   "injuries": [
+    "Rectus abdominis strain: forceful contraction while the trunk is hyperextended, as in tennis serving, fast bowling or throwing.",
+    "Diastasis recti: widening of the linea alba from stretching during pregnancy or chronic raised intra-abdominal pressure.",
+    "Rectus sheath haematoma: rupture of the epigastric vessels after trauma, violent coughing or anticoagulation, producing a painful abdominal wall mass.",
+    "Athletic pubalgia (core muscle injury): overload of the rectus abdominis and adductor longus attachments at the pubis from repeated cutting, twisting and kicking."
+   ],
+   "warningSigns": [
+    "Rapidly enlarging, tender abdominal wall lump, especially in people on blood thinners: seek urgent assessment.",
+    "Groin or lower-abdominal bulge that will not reduce, becomes tender or occurs with vomiting: possible strangulated hernia, seek emergency care.",
+    "Abdominal pain with fever, a rigid abdomen, vomiting, or pain at rest unrelated to movement suggests a visceral cause: seek urgent medical care.",
+    "Midline doming or coning when sitting up after pregnancy may signal diastasis recti and warrants pelvic-health physiotherapy review."
+   ],
+   "prevention": [
+    "Progress anti-extension work from easier to harder before loaded flexion: dead bug 3x8-10 per side, then plank 3x20-45 s.",
+    "For diastasis recti, retrain transversus abdominis and pelvic floor with a pelvic-health physiotherapist, reintroducing load as midline tension improves.",
+    "Pair core work with the Copenhagen adduction programme to protect the pubic region: 1 set of 3-15 reps per side, 3x/week preseason, then 1x/week in season.",
+    "Build serving and throwing volume gradually and add thoracic mobility drills (open books 2x10 per side)."
+   ]
+  },
+  "related": [
+   "rib_cage",
+   "pelvis",
+   "external_oblique",
+   "spinal_cord",
+   "intestines"
+  ],
+  "sided": true,
+  "depth": 1
+ },
+ {
+  "id": "serratus_anterior",
+  "name": "Serratus Anterior",
+  "latin": "Musculus serratus anterior",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Lateral Chest Wall",
+  "aliases": [
+   "serratus",
+   "boxer's muscle",
+   "boxer muscle",
+   "winged scapula muscle",
+   "serratus anterior"
+  ],
+  "function": "Arises by digitations from the outer surfaces of ribs 1-8 (sometimes 9) and inserts along the costal (anterior) surface of the medial border of the scapula, most densely at the inferior angle. It is supplied by the long thoracic nerve (C5-C7). It protracts the scapula and holds it against the thorax, and its lower fibres work with the trapezius to upwardly rotate and posteriorly tilt the scapula throughout arm elevation, especially overhead.",
+  "activation": [
+   "Push-up plus: at the top of a push-up, push the floor away so the upper back rounds slightly; cue 'spread the shoulder blades around the ribs'.",
+   "Wall slides with a foam roller or towel: slide the forearms up the wall while pressing gently into it; cue 'reach up and around'.",
+   "Serratus punches: supine with a dumbbell or standing with a cable, punch forward and reach further without twisting the trunk.",
+   "Clinical check: a wall push-up reveals medial border scapular winging when the serratus anterior or long thoracic nerve is weak."
+  ],
+  "pathology": {
+   "injuries": [
+    "Long thoracic nerve palsy: traction from heavy shoulder-strap loads, repetitive overhead sport or surgical injury causes medial scapular winging.",
+    "Scapular dyskinesis: weakness or poor timing alters scapular upward rotation, contributing to subacromial pain during overhead work.",
+    "Rib stress fracture: in high-volume rowing, repetitive opposing pull of the serratus anterior and external oblique is thought to stress the lateral ribs.",
+    "Muscle strain: forceful throwing, punching or violent coughing can strain the rib digitations, causing lateral chest wall pain."
+   ],
+   "warningSigns": [
+    "Sudden visible shoulder blade winging with weakness lifting the arm after injury or surgery warrants prompt nerve assessment.",
+    "Lateral chest pain with breathlessness, sweating or coughing blood needs emergency care to exclude cardiac or lung causes.",
+    "Pinpoint rib pain that worsens with deep breathing in a rower or after trauma warrants imaging for fracture.",
+    "A painful band-like rash along a rib warrants prompt medical review for shingles."
+   ],
+   "prevention": [
+    "Progressive scapular stability: push-up plus or serratus punches, 2-3 sets of 10-15 reps, 2-3 times weekly.",
+    "Load management for overhead and rowing athletes: increase weekly training volume gradually and avoid sudden spikes, especially after time off.",
+    "Use two-strap backpacks and avoid prolonged heavy single-shoulder loads to limit traction on the long thoracic nerve.",
+    "Thoracic extension and pectoralis minor mobility, e.g. foam-roller extensions and doorway stretches, 30 s x 3, to support scapular upward rotation."
+   ]
+  },
+  "related": [
+   "scapula",
+   "rib_cage",
+   "trapezius",
+   "brachial_plexus",
+   "external_oblique",
+   "pectoralis_major"
+  ],
+  "sided": true,
+  "depth": 1
+ },
+ {
+  "id": "external_oblique",
+  "name": "External Oblique",
+  "latin": "Musculus obliquus externus abdominis",
+  "layer": 2,
+  "system": "Muscular System",
+  "region": "Lateral Abdominal Wall",
+  "aliases": [
+   "obliques",
+   "external obliques",
+   "side abs",
+   "abdominal oblique",
+   "eo"
+  ],
+  "function": "Arises from the external surfaces of ribs 5-12, interdigitating with the serratus anterior and latissimus dorsi, and runs inferomedially to insert on the anterior half of the iliac crest and, through a broad aponeurosis whose lower border forms the inguinal ligament, on the pubic tubercle and linea alba. It is innervated by the thoracoabdominal nerves (T7-T11) and subcostal nerve (T12). Unilaterally it rotates the trunk to the opposite side and side-bends it to the same side; bilaterally it flexes the trunk, compresses the abdomen and assists forced expiration.",
+  "activation": [
+   "Side plank: stack the shoulder over the elbow and lift the hips in line with the torso; cue 'ribs down toward the pelvis', hold 10-30 s.",
+   "Pallof press: press a band or cable straight out from the chest and resist rotation; cue 'do not let the band turn you'.",
+   "Cross-body or bicycle crunch: bring one shoulder toward the opposite knee while keeping the lower back controlled.",
+   "Suitcase carry: walk holding a weight in one hand without leaning, training anti-lateral-flexion control.",
+   "Forceful exhalation or a cough tightens the lateral abdominal wall, palpable just below the lower ribs."
+  ],
+  "pathology": {
+   "injuries": [
+    "Side strain: forceful trunk rotation in bowling, throwing or batting tears abdominal wall fibres at the lower ribs, most often the internal oblique with external oblique involvement.",
+    "Inguinal hernia: abdominal contents protrude along the inguinal canal, whose anterior wall and superficial ring are formed by the external oblique aponeurosis, producing a groin bulge.",
+    "Athletic pubalgia (inguinal-related groin pain): repetitive cutting and kicking strains the abdominal wall and adductor attachments at the pubis.",
+    "Incisional hernia: abdominal surgery weakens the wall, allowing protrusion through the scar."
+   ],
+   "warningSigns": [
+    "A groin or abdominal bulge that becomes tender, firm, discoloured or irreducible, especially with vomiting, needs emergency care for possible strangulated hernia.",
+    "Sudden severe abdominal pain with rigidity, fever or blood in vomit or stool needs emergency evaluation, as the cause may be visceral.",
+    "Flank pain radiating to the groin with blood in the urine warrants prompt medical review for kidney stones.",
+    "Lateral abdominal pain not improving after 2-3 weeks of relative rest warrants clinical assessment and possible imaging."
+   ],
+   "prevention": [
+    "Progressive core program: side planks 3 x 20-45 s and Pallof presses 3 x 10-12 per side, 2-3 times weekly.",
+    "Graded return to rotational sport: pain-free trunk rotation first, then staged throwing or bowling progressions over several weeks.",
+    "Exhale and brace through heavy lifts rather than prolonged breath-holding where hernia risk is a concern.",
+    "Thoracic rotation mobility: open-book stretch 8-10 reps per side daily to share rotational load away from the abdominal wall."
+   ]
+  },
+  "related": [
+   "rib_cage",
+   "pelvis",
+   "rectus_abdominis",
+   "serratus_anterior",
+   "latissimus_dorsi",
+   "hip_adductors"
+  ],
+  "sided": true,
+  "depth": 1
+ },
+ {
+  "id": "diaphragm",
+  "name": "Diaphragm",
+  "latin": "Diaphragma",
+  "layer": 2,
+  "system": "Muscular System - Respiratory Muscle",
+  "region": "Thoracoabdominal Junction",
+  "aliases": [
+   "breathing muscle",
+   "thoracic diaphragm",
+   "diaphragmatic breathing",
+   "crura",
+   "hiccups muscle"
+  ],
+  "function": "A dome-shaped musculotendinous sheet arising from the xiphoid process, inner surfaces of the lower six costal cartilages and ribs, and the lumbar vertebrae via the right (L1-L3) and left (L1-L2) crura and arcuate ligaments, converging on a central tendon. Its sole motor supply is the phrenic nerve (C3-C5). Contraction flattens the dome, enlarging the thorax to generate most of quiet inspiration; it also raises intra-abdominal pressure for trunk stability and expulsive efforts, and its crura reinforce the lower oesophageal sphincter against reflux.",
+  "activation": [
+   "Diaphragmatic breathing: supine, one hand on the chest and one on the abdomen; inhale through the nose so the lower hand and lower ribs rise first.",
+   "90-90 breathing: lie with feet on a wall, hips and knees at 90 degrees; exhale fully, then inhale expanding the lower ribs sideways and backward.",
+   "Inspiratory muscle training: breathe through a threshold resistance device, commonly at about 30-50% of maximal inspiratory pressure, 30 breaths twice daily.",
+   "Bracing for lifts: inhale into the abdomen and flanks, then brace before the effort to raise intra-abdominal pressure.",
+   "Clinical sign: a sniff test on fluoroscopy or ultrasound shows paradoxical upward movement of a paralysed hemidiaphragm."
+  ],
+  "pathology": {
+   "injuries": [
+    "Phrenic nerve injury: cervical trauma, surgery, tumour or neuralgic amyotrophy paralyses a hemidiaphragm, causing breathlessness on exertion or lying flat.",
+    "Hiatal hernia: widening of the oesophageal hiatus between the crura lets the stomach slide into the chest, promoting reflux.",
+    "Traumatic diaphragmatic rupture: high-energy blunt or penetrating trauma, more often left-sided, allows abdominal organs into the chest.",
+    "Side stitch (exercise-related transient abdominal pain): sharp pain under the ribs during running, thought to involve parietal peritoneal or diaphragmatic irritation."
+   ],
+   "warningSigns": [
+    "Sudden breathlessness, chest pain or severe respiratory distress needs emergency services; new breathlessness when lying flat warrants prompt medical assessment.",
+    "Chest or abdominal pain with breathing difficulty after major trauma needs emergency care to exclude diaphragmatic rupture.",
+    "Hiccups persisting more than 48 hours warrant medical evaluation for an underlying cause.",
+    "Reflux with difficulty swallowing, vomiting blood, black stools or weight loss warrants prompt medical review."
+   ],
+   "prevention": [
+    "Diaphragmatic breathing practice: 5-10 minutes once or twice daily at a slow rate of about 6-10 breaths per minute.",
+    "Inspiratory muscle training: 30 breaths twice daily progressing toward about 50% of maximal inspiratory pressure over 4-6 weeks, with clinician guidance in heart or lung disease.",
+    "Reflux measures: avoid large meals within 2-3 hours of lying down, raise the head of the bed and maintain a healthy body weight to reduce pressure on the hiatus.",
+    "Side stitch prevention: avoid large meals and sugary drinks 1-2 hours before running and build running volume gradually."
+   ]
+  },
+  "related": [
+   "phrenic_nerve",
+   "lungs",
+   "rib_cage",
+   "vertebral_column",
+   "esophagus",
+   "liver"
+  ],
+  "sided": false,
+  "depth": 3
+ }
+]

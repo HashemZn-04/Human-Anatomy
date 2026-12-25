@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<link rel="icon" href="data:,">
+<title>Human Anatomy Explorer</title>
+<link rel="stylesheet" href="css/app.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.js",
+    "three/addons/": "./vendor/addons/",
+    "three-mesh-bvh": "./vendor/bvh.module.js"
+  }
+}
+</script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<canvas id="scene" aria-label="Interactive 3D anatomy model"></canvas>
+
+<aside id="panel" class="glass thin-scroll">
+  <details id="panel-details" open>
+    <summary>
+      <div class="grow">
+        <h1>Human Anatomy Explorer</h1>
+        <p class="sub"><span id="count">0</span> structures · <span id="model-name">Z-Anatomy</span></p>
+      </div>
+      <span class="caret" aria-hidden="true">▾</span>
+    </summary>
+
+    <form id="search-form" autocomplete="off">
+      <label for="search" class="sr-only">Search anatomical structures</label>
+      <input id="search" class="field" list="parts" type="search" placeholder="Find a muscle, nerve or bone…" />
+      <datalist id="parts"></datalist>
+    </form>
+    <div id="study">
+      <div class="section-label">Study views</div>
+      <div id="presets" class="presets">
+        <button type="button" data-study="muscles"><i></i>Muscles</button>
+        <button type="button" data-study="nerves"><i></i>Nerves</button>
+        <button type="button" data-study="tendons"><i></i>Tendons</button>
+        <button type="button" data-study="deep"><i></i>Deep muscle</button>
+        <button type="button" data-study="organs"><i></i>Organs</button>
+        <button type="button" data-study="atlas"><i></i>All layers</button>
+      </div>
+      <details id="tissue-menu">
+        <summary>Fine controls <span id="filter-status"></span></summary>
+        <div id="tissues"></div>
+        <label><input type="checkbox" id="schematics" checked> Include schematic additions</label>
+      </details>
+    </div>
+    <div id="featured" class="chips" hidden></div>
+
+    <h2 class="eyebrow">Anatomical layers</h2>
+    <div id="layers"></div>
+    <p class="hint">Layers below 35% opacity are click-through. <b>Peel</b> strips muscles from the surface inwards.</p>
+    <div class="row" style="margin-top:10px">
+      <span class="grow" style="font-size:12px;color:var(--text-2)">Reproductive anatomy</span>
+      <div id="sex" class="seg" role="group" aria-label="Sex">
+        <button type="button" class="btn sm" data-sex="M" aria-pressed="true">Male</button>
+        <button type="button" class="btn sm" data-sex="F" aria-pressed="false">Female</button>
+      </div>
+    </div>
+
+    <p class="hint" id="origin">Adult male reference · Z-Anatomy &amp; BodyParts3D<br><a href="models/index.html" target="_blank" rel="noopener">Coverage &amp; credits · CC BY-SA 4.0</a></p>
+    <h2 class="eyebrow">Structures</h2>
+    <div id="tree" class="tree thin-scroll"></div>
+
+    <h2 class="eyebrow">Cross-section</h2>
+    <div class="card" style="display:grid;gap:10px">
+      <div class="row">
+        <input id="clip-on" type="checkbox" aria-label="Enable cross-section" />
+        <label for="clip-scope" style="font-weight:500">Slice</label>
+        <select id="clip-scope" class="grow">
+          <option value="head">head &amp; brain</option>
+          <option value="body">whole body</option>
+        </select>
+      </div>
+      <div id="clip-axis" class="grid3" role="group" aria-label="Section plane">
+        <button type="button" data-axis="x" class="btn" aria-pressed="false">Sagittal</button>
+        <button type="button" data-axis="z" class="btn" aria-pressed="false">Coronal</button>
+        <button type="button" data-axis="y" class="btn" aria-pressed="false">Axial</button>
+      </div>
+      <div class="row">
+        <input id="clip-pos" class="grow" type="range" min="0" max="1000" value="500" aria-label="Section position" />
+        <button id="clip-flip" type="button" class="btn sm" aria-pressed="false">Flip</button>
+      </div>
+    </div>
+
+    <h2 class="eyebrow">View</h2>
+    <div id="views" class="grid5">
+      <button type="button" class="btn sm" data-view="front">Front</button>
+      <button type="button" class="btn sm" data-view="back">Back</button>
+      <button type="button" class="btn sm" data-view="left">Left</button>
+      <button type="button" class="btn sm" data-view="right">Right</button>
+      <button type="button" class="btn sm" data-view="top">Top</button>
+    </div>
+    <div class="grid2" style="margin-top:8px">
+      <button id="btn-reset" type="button" class="btn">Reset camera</button>
+      <button id="btn-isolate" type="button" class="btn" disabled>Isolate selected</button>
+    </div>
+    <button id="btn-unhide" type="button" class="btn" style="width:100%;margin-top:8px" hidden>Show hidden</button>
+
+    <h2 class="eyebrow">Model</h2>
+    <div class="grid2">
+      <label class="btn">Load .glb…<input id="model-file" type="file" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" class="sr-only" /></label>
+      <button id="btn-rig" type="button" class="btn" disabled>Restore atlas</button>
+    </div>
+    <p class="hint">Or drop a .glb anywhere, or open with <code>?model=URL</code>. Meshes are matched to the knowledge base by name.</p>
+    <p class="hint">Drag to orbit · right-drag to pan · scroll to zoom · click to inspect<br />Keys: <b>F</b> focus · <b>I</b> isolate · <b>H</b> hide · <b>U</b> unhide all · <b>R</b> reset · <b>1–6</b> layers · <b>Esc</b> clear</p>
+  </details>
+</aside>
+
+<aside id="drawer" class="glass closed" aria-label="Structure inspector">
+  <div class="drawer-head">
+    <div class="grow">
+      <div id="d-badges" class="chips"></div>
+      <div id="d-path" class="chips"></div>
+      <h2 id="d-name"></h2>
+      <p id="d-latin"></p>
+    </div>
+    <button id="d-close" type="button" class="btn" aria-label="Close inspector">✕</button>
+  </div>
+  <div id="d-body" class="thin-scroll"></div>
+  <div class="drawer-foot">
+    <button id="d-focus" type="button" class="btn">Focus</button>
+    <button id="d-isolate" type="button" class="btn">Isolate</button>
+    <button id="d-hide" type="button" class="btn">Hide</button>
+  </div>
+</aside>
+
+<div id="tip" hidden></div>
+<nav id="camera-tools" class="glass" aria-label="Camera controls">
+  <button data-look="front">Front</button><button data-look="back">Back</button>
+  <button data-look="left">Left</button><button data-look="right">Right</button>
+  <button data-look="reset">Reset view</button>
+</nav>
+<div id="toast" hidden role="status"></div>
+<div id="drop" hidden>Drop a .glb model to load it</div>
+<div id="loading" role="status" aria-live="polite">
+  <div class="bar"><i></i></div>
+  <p id="loading-text">Loading…</p>
+  <p id="file-hint" hidden>Browsers block ES modules on <code>file://</code>. Double-click <b>start.cmd</b>, or run <code>python -m http.server 8000</code> in this folder and open <code>http://localhost:8000</code>.</p>
+</div>
+<script>if (location.protocol === 'file:') setTimeout(() => { const l = document.getElementById('loading'); if (!l.classList.contains('done')) document.getElementById('file-hint').hidden = false; }, 2500);</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+// Boot: knowledge base → atlas (with progress) → UI → URL parameters → self-test.
+// URL parameters (handy for sharing a view, and used by the automated screenshot checks):
+//   ?study=muscles|deep|nerves|tendons|organs|atlas    ?rig=legacy   old procedural rig
+//   ?focus=<id>[&side=L|R][&isolate=1]   select & frame a structure or group
+//   ?view=front|back|left|right|top       camera direction        ?solo=<layer>     solo one layer
+//   ?layers=2,6                           visible layers           ?op=1:40,2:100    layer opacity (%)
+//   ?peel=2:1                             peel depth levels        ?sex=F            reproductive anatomy
+//   ?only=muscles-hand,skeleton-upper-limb  show only meshes from these part modules   ?hide=<id>,<id>
+//   ?clip=x:0.5[&scope=body][&flip=1]     cross-section            ?model=<url>      load a .glb
+//   ?parts=skin,nervous-brain             build only these parts   ?report=1         write a JSON report into the page
+//   ?cam=ex,ey,ez,tx,ty,tz                exact camera eye and target (applied last)
+import * as THREE from 'three';
+import { DATA, loadData } from './data.js';
+import { buildRig } from './rig/index.js';
+import { bodySDF } from './rig/body.js';
+import { loadAtlas } from './atlas.js';
+import * as app from './app.js';
+import { setModel, parseName, resolveByKnowledge, resolveMeshName, loadGltf } from './adapter.js';
+import { initUI, onModel, toast, syncLayerUI, syncButtons, study } from './ui.js';
+import { selfTest } from './selftest.js';
+
+const q = new URLSearchParams(location.search), t0 = performance.now(), errors = [];
+addEventListener('error', e => errors.push(String(e.message)));
+addEventListener('unhandledrejection', e => errors.push(String(e.reason?.stack || e.reason)));
+const loading = document.getElementById('loading'), bar = loading.querySelector('.bar i'), text = document.getElementById('loading-text');
+
+let rigReport = null;
+async function loadRig() {
+  loading.classList.remove('done');
+  if (q.get('rig') !== 'legacy') {
+    rigReport = await loadAtlas((fraction, msg) => { bar.style.width = Math.round(fraction*100)+'%'; text.textContent=msg+'…'; },q.get('parts')?.split(','));
+    onModel();
+    loading.classList.add('done');
+    return rigReport;
+  }
+  const { root, report } = await buildRig((f, part) => { bar.style.width = `${Math.round(f * 100)}%`; text.textContent = part ? `Building ${part.replace('-', ' › ')}…` : 'Ready'; }, q.get('parts')?.split(','));
+  setModel(root, 'procedural body', parseName);
+  onModel();
+  loading.classList.add('done');
+  rigReport = report;
+  return report;
+}
+async function loadModel(url, name = decodeURIComponent(String(url).split(/[\\/?#]/).filter(Boolean).pop() || 'model')) {
+  toast(`Loading ${name}…`, 0);
+  try {
+    const root = await loadGltf(url, f => toast(`Loading ${name}… ${Math.round(f * 100)}%`, 0));
+    setModel(root, name, resolveMeshName);
+    onModel();
+    const matched = app.meshes.filter(m => m.userData.id), unmatched = app.meshes.filter(m => !m.userData.id).map(m => m.userData.label);
+    if (unmatched.length) console.info(`[anatomy] ${unmatched.length} meshes not in the knowledge base (map them with a resolver):`, [...new Set(unmatched)]);
+    toast(`${name}: ${matched.length} of ${app.meshes.length} meshes matched to ${new Set(matched.map(m => m.userData.id)).size} structures`, 7000);
+    app.resetCamera();
+  } catch (err) {
+    toast(`Could not load ${name}: ${err.message || err}. Use a self-contained .glb.`, 9000);
+  }
+}
+const loadFile = file => { const url = URL.createObjectURL(file); loadModel(url, file.name).finally(() => URL.revokeObjectURL(url)); };
+
+// Vertices of inner structures that poke out through the skin (> 1.5 mm), per mesh. Procedural body only.
+function outsideSkin() {
+  if (app.model.name !== 'procedural body') return null;
+  const f = bodySDF(), out = [], v = new THREE.Vector3();
+  for (const m of app.meshes) {
+    if (m.userData.layer === 1 || !m.userData.part) continue;
+    const p = m.geometry.attributes.position, step = Math.max(1, Math.floor(p.count / 80));
+    let n = 0, bad = 0, worst = 0;
+    for (let i = 0; i < p.count; i += step, n++) {
+      const d = f(...v.fromBufferAttribute(p, i).toArray());
+      if (d > 0.0015) { bad++; worst = Math.max(worst, d); }
+    }
+    if (bad / n > 0.03) out.push({ mesh: m.name, part: m.userData.part, pct: Math.round((100 * bad) / n), maxMm: Math.round(worst * 1000) });
+  }
+  return out.sort((a, b) => b.maxMm - a.maxMm);
+}
+
+function applyParams() {
+  const list = k => q.get(k)?.split(',').filter(Boolean) ?? [];
+  if (q.has('study')) study(q.get('study'));
+  if (q.has('sex') && app.model.name!=='Z-Anatomy') app.setSex(q.get('sex'));
+  if (q.has('layers')) for (const [n, L] of Object.entries(app.LAYERS)) L.on = list('layers').includes(n);
+  for (const kv of list('op')) { const [n, v] = kv.split(':'); if (app.LAYERS[n]) app.LAYERS[n].opacity = Math.min(1, Math.max(0, v / 100)); }
+  for (const kv of list('peel')) { const [n, v] = kv.split(':'); if (app.LAYERS[n]) app.LAYERS[n].peel = +v; }
+  if (q.has('solo')) app.state.solo = +q.get('solo');
+  if (q.has('only')) { const parts = list('only'); app.meshes.forEach(m => { if (!parts.includes(m.userData.part)) app.state.hidden.add(m); }); }
+  for (const id of list('hide')) app.meshesOf({ id }).forEach(m => app.state.hidden.add(m));
+  if (q.has('clip')) {
+    const [axis, pos] = q.get('clip').split(':');
+    Object.assign(app.clip, { on: true, axis, pos: +(pos ?? 0.5), scope: q.get('scope') || 'body', flip: q.get('flip') === '1' });
+  }
+  syncLayerUI();
+  syncButtons();
+  app.refresh();
+  if (q.has('clip')) app.updateClip(!q.has('focus') && !q.has('view'));
+  if (q.has('focus')) {
+    if (!app.goTo(q.get('focus'), q.get('side'))) toast(`"${q.get('focus')}" is not in the loaded model`);
+    else if (q.get('isolate') === '1') app.toggleIsolate();
+  }
+  if (q.has('view')) setTimeout(() => app.view(q.get('view')), q.has('focus') ? 1100 : 0);
+  if (q.has('cam')) setTimeout(() => { // exact camera: eye x,y,z, target x,y,z
+    const [ex, ey, ez, tx, ty, tz] = list('cam').map(Number);
+    app.finishTween();
+    app.camera.position.set(ex, ey, ez);
+    app.controls.target.set(tx, ty, tz);
+  }, q.has('focus') || q.has('view') ? 2200 : 0);
+  if (q.has('model')) loadModel(q.get('model'));
+}
+
+function fail(err) {
+  console.error(err);
+  loading.classList.remove('done');
+  text.textContent='Unable to load the anatomy atlas. '+err.message;
+  loading.querySelector('.bar').hidden=true;
+  document.getElementById('file-hint').hidden=false;
+  throw err;
+}
+await loadData().catch(fail);
+initUI({ loadFile, loadRig: () => { loadRig().then(() => app.resetCamera()); } });
+app.fitBody();
+app.camera.position.copy(app.HOME.eye);
+await loadRig().catch(fail);
+const test = selfTest();
+applyParams();
+window.anatomy = { ...app, get pickables(){return app.pickables;}, DATA, setModel, loadModel, loadRig, parseName, resolveByKnowledge, resolveMeshName, selfTest, outsideSkin };
+
+if (q.get('report') === '1') {
+  setTimeout(() => {
+    app.finishTween();
+    const leaves = Object.values(DATA).filter(d => !d.children.length);
+    const missing = {};
+    for (const id of test.missing) (missing[DATA[id].part] ??= []).push(id);
+    const report = {
+      bootMs: Math.round(performance.now() - t0), entries: Object.keys(DATA).length, leaves: leaves.length, meshes: app.meshes.length,
+      triangles: app.meshes.reduce((s, m) => s + (m.geometry.index ? m.geometry.index.count : m.geometry.attributes.position.count) / 3, 0),
+      parts: rigReport?.parts, selfTestFails: test.fails, missingMeshes: missing,
+      meshesWithoutData: app.meshes.filter(m => !m.userData.id).map(m => m.name),
+      outsideSkin: outsideSkin(), errors,
+    };
+    const pre = document.createElement('pre');
+    pre.id = 'report';
+    pre.textContent = JSON.stringify(report, null, 1);
+    document.body.append(pre);
+  }, 1500);
+}

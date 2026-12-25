@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas coverage and credits · Human Anatomy Explorer</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{background:#0a101c;color:#dfe9f4;margin:auto;padding:32px 20px 80px;max-width:840px;font:16px/1.6 system-ui,sans-serif}
+a{color:#59ded1;text-underline-offset:3px}h1,h2{line-height:1.16;letter-spacing:-.03em;margin-top:1.5em}
+h1{font-size:clamp(30px,6vw,46px)}h2{font-size:23px}p,ul{color:#b6c7da}
+table,details{background:#121d2e;border:1px solid #2c394c;border-radius:12px;width:100%;margin:14px 0}
+th,td{text-align:right;padding:8px 12px}th:first-child,td:first-child{text-align:left}
+summary{padding:13px;cursor:pointer;font-weight:600}ul{columns:2;padding:0 25px 12px 36px;font-size:14px}li{break-inside:avoid}article{font-size:15px;margin-top:50px;border-top:1px solid #2c394c}article h1{font-size:30px}article h2{font-size:19px}
+@media(max-width:550px){ul{columns:1}th,td{padding:7px;font-size:14px}}
+</style>
+</head>
+<body>
+<a href="../index.html">← Human Anatomy Explorer</a>
+<h1>Atlas coverage</h1>
+<p>This adult male reference is a study aid. Some structures share a surface and some are approximate. The model does not cover every anatomical variation, microscopic nerve ending, tendon slip or fascial plane. It is unsuitable for diagnosis or procedural planning.</p>
+<p id="total"></p>
+<table>
+<thead><tr><th>Tissue</th><th>Named selections</th><th>Mesh parts</th></tr></thead>
+<tbody></tbody>
+</table>
+<p>A named selection can represent a muscle head, a branch, a tendon surface or several structures together. Left and right usually share one name. The mesh count includes both sides and separate parts of the same structure.</p>
+<details><summary id="added">Schematic additions</summary>
+<p style="padding:0 14px">Select a name to open it in isolation. In the viewer, turn off “Include schematic additions” under Fine controls to exclude all these structures.</p>
+<ul id="schematic"></ul></details>
+<details><summary id="absent">Entries without separate geometry</summary>
+<p style="padding:0 14px">These individual entries in the project's original knowledge base have no separate model. Some are subregions of larger objects, sex-specific, developmental or variable. Other structures may be missing from the knowledge base itself.</p>
+<ul id="missing"></ul></details>
+<p><a href="coverage.json">Download coverage data</a> · <a href="CREDITS.md">Source credits in Markdown</a></p>
+<article id="credits"></article>
+<script type="module">
+const get=id=>document.getElementById(id);
+const [stats,credits]=await Promise.all([fetch('coverage.json').then(r=>r.json()),fetch('CREDITS.md').then(r=>r.text())]);
+const count=n=>n.toLocaleString('en-GB');
+get('total').textContent=count(stats.namedTargets)+' names across six layers, plus '+count(stats.selectableWithGroups-stats.namedTargets)+' groups. The model contains '+count(stats.surfaces)+' mesh parts.';
+const labels={muscle:'Muscle',tendon:'Tendons',nerve:'Cranial and peripheral nerves',root:'Spinal roots and ganglia',autonomic:'Autonomic structures',cord:'Spinal cord',brain:'Brain',ligament:'Ligaments and joints',sheath:'Sheaths and bursae',aponeurosis:'Aponeuroses',abdominalSheet:'Abdominal sheets',fascia:'Fascia',bone:'Bones',tooth:'Teeth',cartilage:'Cartilage',artery:'Arteries',vein:'Veins',lymph:'Lymphatic structures',organ:'Organs',sense:'Special senses',larynx:'Larynx',skin:'Skin'};
+for(const [id,name] of Object.entries(labels)){
+  const row=document.querySelector('tbody').insertRow(),{targets,surfaces}=stats.tissues[id];
+  for(const v of [name,targets,surfaces])row.insertCell().textContent=v;
+}
+function list(names,target,link){
+  for(const id of names){
+    const item=document.createElement('li'),el=document.createElement(link?'a':'span');
+    el.textContent=id[0].toUpperCase()+id.slice(1).replaceAll('_',' ');
+    if(link)el.href='../index.html?focus='+encodeURIComponent(id)+'&isolate=1';
+    item.append(el);
+    get(target).append(item);
+  }
+}
+const missing=Object.values(stats.missingByPart).flat().sort();
+get('absent').textContent+= ' ('+missing.length+')';
+get('added').textContent+= ' ('+stats.schematicIds.length+')';
+list(stats.schematicIds,'schematic',true);
+list(missing,'missing',false);
+for(const line of credits.split(/\r?\n/).filter(Boolean)){
+  const block=document.createElement(line.startsWith('## ')?'h2':line.startsWith('# ')?'h1':'p');
+  const content=line.replace(/^#+ /,'');
+  let pos=0;
+  for(const m of content.matchAll(/\[([^\]]+)\]\((https:\/\/[^)]+|\.\.\/vendor\/[^)]+)\)/g)){
+    const a=document.createElement('a');
+    a.href=m[2];a.textContent=m[1];
+    block.append(content.slice(pos,m.index),a);
+    pos=m.index+m[0].length;
+  }
+  block.append(content.slice(pos));
+  get('credits').append(block);
+}
+</script>
+</body>
+</html>
