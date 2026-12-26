@@ -2,7 +2,7 @@
 
 An interactive 3D atlas of an adult male body. Six aligned layers cover skin, the muscular system and connective tissues, organs, circulation, the nervous system and the skeleton. The atlas is for learning. It has not been clinically validated.
 
-[Full body](tools/previews/front.png) · [Chest and shoulder](tools/previews/chest.png) · [Nerves](tools/previews/nerves.png) · [Tendons](tools/previews/tendons.png) · [Muscle and nerve together](tools/previews/pair.png)
+[Brain Explorer](tools/previews/brain.png) · [Neural networks](tools/previews/connectome.png) · [Full body](tools/previews/front.png) · [Chest and shoulder](tools/previews/chest.png) · [Nerves](tools/previews/nerves.png) · [Tendons](tools/previews/tendons.png) · [Muscle and nerve together](tools/previews/pair.png)
 
 ## Open the viewer
 
@@ -18,6 +18,8 @@ Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file d
 4. Try **Tendons** and search for **left Achilles tendon** or **pes anserinus**. Use **Deep muscle** or the muscular layer’s **Peel** slider to uncover deeper structures.
 5. Open **Fine controls** for individual tissue families including ligaments, fascia, aponeuroses, tendon sheaths, spinal roots and autonomic structures. Clear **Include schematic additions** to exclude the extra reconstructions from both the model and search.
 6. Switch on skin and lower its opacity to see the underlying layers. A tick marks 35% on each slider. Below that mark, clicks pass through the layer. The **Cross-section** controls cut the head or whole body along one axis at a time.
+7. Use **Views** to look straight down from the top or up from below. Drag through either pole to keep rotating. The wheel and pinch gestures zoom towards the pointer or the midpoint of your fingers. Use **Reset** to restore the standard orientation.
+8. Choose **Holographic**, [Forest](tools/previews/forest.png) or [Alaska](tools/previews/alaska.png) from the environment control. The browser remembers your selection when storage is available. A link with `?env=` overrides it for that page.
 
 | Control | Action |
 | --- | --- |
@@ -26,6 +28,20 @@ Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file d
 | H / U | Hide selection / show hidden structures |
 | 1–6 | Toggle anatomical layers |
 | R / Esc | Reset camera / clear selection |
+
+## Inspector guidance
+
+The [inspector](tools/previews/biceps.png) gives an explanation, training where applicable, prevention, first steps for symptoms, warning signs and references. In the default atlas, 714 selectable IDs or groups have a direct explanation, 577 use parent context and 978 use regional or tissue guidance. Each advice section can draw from a more specific source. For example, a tendon surface can inherit its muscle's training guidance while keeping tendon-specific precautions. The source links need a connection. Reading the notes works offline.
+
+These are educational examples. A clinician can assess symptoms and advise on safe loading and recovery.
+
+## Brain Explorer
+
+Choose **Brain Explorer** above Study views. On a phone, open the layers control first. **Grey matter & structures** shows 260 surfaces for 142 targets. Pick a surface or look up a region such as [Broca’s area](tools/previews/broca.png). Functional areas use approximate anatomical landmarks. The amygdala and hippocampus use atlas meshes. The nucleus accumbens and substantia nigra use two pairs of schematic markers, controlled by **Include schematic additions** in the body atlas. They are separate from the 55 body atlas additions.
+
+**Neural networks** shows eight functional systems. Choose an individual system, the overview or the [triple-network interaction](tools/previews/triple.png). Hover over a node for its hub name. Select a curve to inspect its network. Each curve illustrates an association between regional centres. The lines encode no measured pathways, signal direction, strength or timing. Network definitions and boundaries vary across studies. Research notes and references accompany the anatomy and networks.
+
+Use **Full Body Atlas** to return to the previous body camera, layer settings, hidden structures, selection and cut.
 
 ## Coverage
 
@@ -49,6 +65,10 @@ Open **Coverage** in the viewer for [sortable tables](tools/previews/coverage.pn
 
 Append a query to the local address shown by the launcher.
 
+- `?mode=brain&brainView=anatomy&focus=broca`
+- `?mode=brain&brainView=networks&network=dmn`
+- `?mode=brain&brainView=networks&network=triple&env=alaska`
+- `?env=forest&view=top`
 - `?study=nerves&focus=brachial_plexus&side=L`
 - `?study=muscles&focus=rotator_cuff&side=R&isolate=1`
 - `?study=tendons&focus=calcaneal_tendon&side=both`
@@ -56,32 +76,37 @@ Append a query to the local address shown by the launcher.
 - `?layers=1,2,6&op=1:15,2:85&peel=2:1`
 - `?study=organs&clip=x:0.5&scope=body`
 
+Environment IDs are `holo`, `forest` and `alaska`. Network IDs are `all`, `triple`, `dmn`, `sn`, `cen`, `dan`, `van`, `smn`, `vn` and `limbic`.
+
 Use **External model** or drop a self-contained GLB onto the page to inspect another model. Imported labels are matched by name when possible. **Restore atlas** reloads the bundled layers. A `?model=URL` link loads the requested model directly and falls back to the atlas if the import fails. Remote files require browser access to the target host.
 
 ## Performance checks
 
-Run `node tools/browser-check.mjs --bench` to measure a fresh Chrome profile without changing the screenshots. For a comparison against the original viewer, use `node tools/browser-check.mjs --bench 03c457b` in a checkout with that commit. The comparison reads the older viewer code from Git and serves it alongside the same local data, vendor files and geometry. It leaves the working tree untouched.
+Run `node tools/browser-check.mjs --bench` to measure a fresh Chrome profile without changing the screenshots. Compare with the previous release using `node tools/browser-check.mjs --bench 3cf3d8e`. The test serves the earlier viewer code alongside the same local data, vendor files and geometry. Use `--bench --profile` for a sampled CPU profile. Profiling adds overhead.
 
-Three alternating runs per version on this Windows machine gave the following medians in headless Chrome. The timings depend on CPU load, browser and graphics hardware.
+Three alternating runs per version on this Windows machine gave the following medians in headless Chrome. Timing varies with processor load, browser and GPU.
 
-| Measurement | Original | Updated |
+| Measurement | Previous release | Current release |
 | --- | ---: | ---: |
-| Navigation to viewer API ready | 4,089 ms | 1,657 ms |
-| Navigation to second animation callback after readiness | 5,340 ms | 2,923 ms |
-| Redraws during 12 pointer moves over empty canvas | 12 | 0 |
-| 200 right biceps mesh lookups | 29.5 ms | 0.3 ms |
-| Right biceps selection, mean of five calls | 130.3 ms | 66.1 ms |
-| Whole-body cut update, mean of 20 calls | 6.15 ms | 1.43 ms |
+| Navigation to viewer API ready | 1,309 ms | 1,127 ms |
+| Navigation to second animation callback after readiness | 2,251 ms | 2,140 ms |
+| Redraws during 12 pointer moves over empty canvas | 0 | 0 |
+| 200 right biceps mesh lookups | 0.3 ms | 0.2 ms |
+| First right biceps selection | 81.3 ms | 47.8 ms |
+| Right biceps selection, mean of five calls | 39.34 ms | 16.56 ms |
+| Whole-body cut update, mean of 20 calls | 1.07 ms | 1.19 ms |
 
-The second callback estimates the first draw. It does not measure display latency. Selection and cut timings cover synchronous work and exclude animation and subsequent GPU rendering. The first selection can still take longer while spatial indexes are being prepared. The median first biceps selection was 168 ms originally and 159 ms after the change.
+The second callback estimates initial drawing. Display latency is outside the measurement. Selection and cut timings cover synchronous work and exclude the animation and subsequent GPU rendering. The first selection depends in part on how much indexing the browser can do in idle time.
 
-The bundled loader streams gzip data, reads typed arrays directly from each layer and reuses the 256 possible shading weights. These views retain the layer buffer until the model is released. Other GLB layouts use the general loader. The viewer caches group membership and section bounds, tests spatial bounds before triangles, and builds picking indexes during idle time or when needed. The selection outline runs when camera movement settles. Search uses indexed names, and the structure tree is built on first opening.
+The bundled loader starts streaming gzip layers while Three.js and the anatomy records load. It reads typed arrays directly from each layer and reuses the 256 possible shading weights. These views retain the layer buffer until the model is released. Other GLB layouts use the general loader. The viewer caches group membership and section bounds, tests spatial bounds before triangles, and builds picking indexes during idle time or when needed. Focus rays stop at the selected surface and stop testing directions that already have too many obstructions. The selection outline runs when camera movement settles. Search uses indexed names, and the structure tree is built on first opening.
 
 These changes keep the viewer offline with no build step. A Rust/WebAssembly port would still need browser code for WebGL, UI rendering and file access. The measurements supported eliminating redundant work in those paths first. No Rust toolchain is required to run the viewer.
 
 ## Project files
 
 - `index.html` and `css/app.css` define the viewer. The import map uses `vendor/`.
-- `js/atlas.js` loads and shades the six compressed GLBs. `js/app.js` controls the scene, picking, isolation, camera and clipping. `js/ui.js` handles the study views, controls and inspector.
-- `js/data.js` combines 24 regional JSON files from `data/` with the generated `models/catalog.json`. A record has an ID, name, layer, part and optional parent. The richer regional records include notes, aliases, optional facts and related IDs. `js/connections.js` contains motor relationships.
+- `js/orbit.js` implements quaternion orbit and cursor-centred zoom. `js/environments.js` handles lighting and the shared sky shader. `js/landscape.js` generates local panoramas on demand.
+- `js/brain.js` and `data/brain-research.json` load on entry to Brain Explorer. They define anatomy profiles, sources, landmark positions, network memberships and illustrative connections.
+- `js/atlas-stream.js` and `js/atlas.js` load and shade the six compressed GLBs. `js/app.js` controls the scene, picking, isolation, camera and clipping. `js/ui.js` handles the study views, controls and inspector.
+- `js/data.js` combines 24 regional JSON files from `data/` with the generated `models/catalog.json`. A record has an ID, name, layer, part and optional parent. The regional records include notes, aliases, optional facts and related IDs. The files in `data/guidance/` add targeted notes for generated IDs, tissue and regional profiles and the reference directory. `js/connections.js` contains motor relationships.
 - `tools/build-atlas.mjs` rebuilds the assets from pinned exports. No build step is required to view the shipped atlas. See [the handoff](HANDOFF.md) for build and verification instructions.

@@ -1,6 +1,6 @@
 # Handoff for Human Anatomy Explorer
 
-Updated 24 December 2026. The mission is a detailed, aligned and inspectable full-body atlas, especially muscles, tendons and nerves. Keep the project inexpensive to run, with native browser modules, local assets and small reproducible tools. Read [README.md](README.md) for launch, interaction and URL examples. The previous [handoff](tools/HANDOFF-phase3.md) and [README](tools/README-phase2.md) are historical records.
+Updated 26 December 2026. The mission is a detailed, aligned and inspectable full-body atlas, especially muscles, tendons and nerves. Keep the project inexpensive to run, with native browser modules, local assets and small reproducible tools. Read [README.md](README.md) for launch, interaction and URL examples. The previous [handoff](tools/HANDOFF-phase3.md) and [README](tools/README-phase2.md) are historical records.
 
 ## What changed
 
@@ -18,6 +18,14 @@ The current package includes 2,993 imported source objects before segmentation a
 | Cardiovascular and lymphatic | 517 | 828 |
 | Nervous | 389 | 736 |
 | Skeletal | 212 | 336 |
+
+## Explorer modes
+
+The body inspector resolves notes in `js/data.js`. Keep direct guidance in the 24 regional files or in `data/guidance/catalog.json` for generated IDs. A rebuild replaces `models/catalog.json`. The guidance overlay survives rebuilds. Move an overlay into the regional record if its ID becomes authored. Shared guidance and links live in `data/guidance/profiles.json` and `data/guidance/references.json`. Check all three tiers after changing region or tissue rules.
+
+`js/brain.js` and `data/brain-research.json` load on first entry. The source layer also includes cord and roots, so isolate with `tissue === 'brain'`. The existing 260 surfaces preserve the source transforms. Two pairs of schematic markers use local coordinates and receive the floor offset once. Network curves join surface centroids on each side. The highlighted areas and connections illustrate research concepts and do not represent a measured connectome. Runtime overlays stay outside the atlas inventory. The viewer disposes of them on exit and restores the body view.
+
+`js/orbit.js` keeps the camera orientation in a quaternion. Use `flyTo` for animated moves and preserve the shared HUD rectangle when changing rails. `js/environments.js` uses one sky program with three lighting rigs. `js/landscape.js` generates the Forest and Alaska panoramas in a worker with a lower-resolution fallback. Invalidate only after a visible change.
 
 ## Where to work
 
@@ -43,11 +51,11 @@ node tools/browser-check.mjs
 
 The first command does a dry run. The second overwrites generated model files. Both use the system temporary directory for a cache named human-anatomy-b1b1a6c8-f81491d2. A missing cache requires network access to the pinned GitHub exports. Change the cache key if you change the source revisions. The validation, geometry and browser checks work on the shipped files without a rebuild.
 
-The browser test uses a temporary local server and a separate headless Chrome profile. The default Chrome location is the standard Windows Program Files path. Set the CHROME environment variable to select another installation. It writes [screenshots](tools/previews/) on each run. The interactions live in `tools/views.mjs`. The optional browser query `?report=1` writes a diagnostic JSON block into the page. The browser's outsideSkin helper is for the legacy SDF only. Test the atlas with the Node verifier.
+The browser test uses a temporary local server and a separate headless Chrome profile. The default Chrome location is the standard Windows Program Files path. Set the CHROME environment variable to select another installation. It writes [screenshots](tools/previews/) on each run. The interactions live in `tools/views.mjs`, `tools/studio-check.mjs`, `tools/brain-check.mjs` and `tools/guidance-check.mjs`. Use `--studio` or `--brain` to run a subset and `--bench` for timings. See the README for the comparison and profiling options. The optional browser query `?report=1` writes a diagnostic JSON block into the page. The browser's outsideSkin helper is for the legacy SDF only. Test the atlas with the Node verifier.
 
 ## Current verification and limitations
 
-- The data check passed across 2,369 entries including the generated catalogue. It reports 47 warnings for authored entries without an optional facts table. Most generated entries are labels with metadata. Inherited text and medical advice in older records still need independent clinical review.
+- The data check passed across 2,369 entries including the generated catalogue. It reports 47 warnings for authored entries without an optional facts table. The inspector tests cover guidance for all 2,269 selections and groups. The brain validator checks mesh mappings, network graphs and source keys. Clinical and neuroscience content still needs independent expert review. Link validation covers internal references and URL format. Remote availability can change.
 - Geometry validation passed for indices, finite coordinates, selected left and right pairs, anatomy groups, motor references and report counts. All 2,307,746 internal vertices were tested against the skin. No vertex was more than 1.5 mm outside. This test cannot rule out mesh intersections, missing attachments or incorrect nerve paths.
 - The browser test passed in Chrome with WebGL 2. It covers selection by ray and search, side switches, presets, clipping, isolation, hiding, schematic filtering, comparisons in both directions, the coverage page and a mobile viewport. Actual mobile GPU performance remains untested.
 - 55 named selections are explicitly schematic. The coverage file lists 96 individual authored entries without separate meshes. One is sex-specific to female anatomy, leaving 95 in the default male self-test. Four additional grouping IDs have no represented child. The project list is incomplete as an inventory of human anatomy. Some anatomical variants and developmental structures do not belong on a single adult reference.

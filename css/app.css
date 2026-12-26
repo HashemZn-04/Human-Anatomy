@@ -508,4 +508,3 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 @media (max-width: 1023px) {
   .brain-mode #panel-details > summary h1::after { content: 'Brain controls'; }
 }
-
