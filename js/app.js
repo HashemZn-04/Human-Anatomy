@@ -1,12 +1,12 @@
 // Core: renderer and scene, view state (layers, isolation, ghosts, hidden, clipping), camera tweening and picking.
 // The DOM lives in ui.js; it subscribes through `hooks`.
 import * as THREE from 'three';
-import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { FreeOrbit, orientation } from './orbit.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { OutlinePass } from 'three/addons/postprocessing/OutlinePass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { createEnvironments } from './environments.js';
 import { computeBoundsTree, disposeBoundsTree, acceleratedRaycast } from 'three-mesh-bvh';
 import { DATA, ancestors, descendants } from './data.js';
 
@@ -39,28 +39,12 @@ renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.localClippingEnabled = true;
 
 export const scene = new THREE.Scene();
-const background = new THREE.Color('#111317');
-// The outline pass tone maps its clear color through ACES too. These linear
-// values map to the same #111317 as the direct render at the default exposure.
-const outlineBackground = new THREE.Color(0.016847, 0.018699, 0.022657);
-scene.background = background;
-const environment = new RoomEnvironment(), pmrem = new THREE.PMREMGenerator(renderer);
-scene.environment = pmrem.fromScene(environment, 0.04).texture;
-environment.dispose();
-pmrem.dispose();
-scene.environmentIntensity = 0.55;
-scene.add(new THREE.HemisphereLight('#dbe7ff', '#3a2a24', 0.9));
-const keyLight = new THREE.DirectionalLight('#ffffff', 1.8);
-keyLight.position.set(2, 4, 3);
-const rimLight = new THREE.DirectionalLight('#7fb4ff', 1.3);
-rimLight.position.set(-3, 2, -3);
-scene.add(keyLight, rimLight);
-
+let needsRender = true;
+export function invalidate() { needsRender = true; }
+export const environments = createEnvironments(renderer, scene, invalidate);
 export const camera = new THREE.PerspectiveCamera(38, 1, 0.01, 20);
 camera.position.copy(HOME.eye);
-export const controls = new OrbitControls(camera, canvas);
-Object.assign(controls, { enableDamping: true, dampingFactor: 0.08, minDistance: 0.03, maxDistance: 7 });
-controls.target.copy(HOME.target);
+export const controls = new FreeOrbit(camera, canvas, HOME.target, reducedMotion);
 
 const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: 4 }));
 composer.addPass(new RenderPass(scene, camera));
@@ -180,26 +164,28 @@ const centerOf = m => new THREE.Box3().setFromObject(m).getCenter(new THREE.Vect
 
 /* ── Camera tween & deep-zoom focus ── */
 let tween = null;
-const _q = new THREE.Quaternion();
-// Orbit (slerp the view direction) rather than lerp the position, so the camera swings around the body, not through it.
-export function flyTo(eye, target, ms = 1000) {
-  if (reducedMotion.matches) {
-    tween = null;
-    camera.position.copy(eye);
-    controls.target.copy(target);
-    setHover(null);
-    needsRender = true;
-    return;
-  }
-  const o0 = camera.position.clone().sub(controls.target), o1 = eye.clone().sub(target), d0 = o0.clone().normalize();
-  tween = { t0: controls.target.clone(), t1: target.clone(), d0, q: new THREE.Quaternion().setFromUnitVectors(d0, o1.clone().normalize()), l0: o0.length(), l1: o1.length(), start: performance.now(), ms };
+const back = new THREE.Vector3(0,0,1);
+export function flyTo(eye, target, ms = 700, square = false) {
+  controls.stop();
+  controls.update();
+  const q0 = camera.quaternion.clone();
+  const q1 = square ? orientation(eye, target) : new THREE.Quaternion().setFromUnitVectors(
+    back.clone().applyQuaternion(q0), eye.clone().sub(target).normalize()).multiply(q0);
+  tween = {
+    t0: controls.target.clone(), t1: target.clone(), q0, q1,
+    l0: controls.getDistance(), l1: Math.max(controls.minDistance,eye.distanceTo(target)),
+    start: performance.now(), ms: Math.max(ms, 1),
+  };
   setHover(null);
+  if (reducedMotion.matches || ms === 0) stepTween(Infinity);
+  invalidate();
 }
 function stepTween(now) {
-  const k = Math.min(1, Math.max(0, (now - tween.start) / tween.ms)), e = k < 0.5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
+  const k = THREE.MathUtils.clamp((now - tween.start) / tween.ms, 0, 1);
+  const e = k < 0.5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
   controls.target.lerpVectors(tween.t0, tween.t1, e);
-  const dir = tween.d0.clone().applyQuaternion(_q.identity().slerp(tween.q, e));
-  camera.position.copy(controls.target).addScaledVector(dir, tween.l0 * (tween.l1 / tween.l0) ** e);
+  camera.quaternion.slerpQuaternions(tween.q0, tween.q1, e);
+  camera.position.copy(controls.target).addScaledVector(back.clone().applyQuaternion(camera.quaternion), tween.l0 * (tween.l1 / tween.l0) ** e);
   if (k === 1) { tween = null; pointer.dirty = pointer.in; }
 }
 controls.addEventListener('start', () => { tween = null; });
@@ -209,7 +195,7 @@ export const hud = { rect: () => ({ left: 0, right: innerWidth, top: 0, bottom: 
 export function fitDistance(radius, margin = 1.25) {
   const f = hud.rect(), t = Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2);
   const frac = Math.max(0.25, Math.min((f.bottom - f.top) / f.h, (camera.aspect * (f.right - f.left)) / f.w));
-  return Math.max((radius / Math.sin(Math.atan(t * frac))) * margin, 0.05);
+  return Math.max((radius / Math.sin(Math.atan(t * frac))) * margin, 0.002);
 }
 
 const DIRS = [[0, 0, 1], [1, 0, 0], [-1, 0, 0], [0, 0, -1], [1, 0, 1], [-1, 0, 1], [1, 0, -1], [-1, 0, -1], [0, 1, 0.3], [0, 0.6, 1], [0.7, 0.6, 0.7], [-0.7, 0.6, 0.7]].map(a => new THREE.Vector3(...a).normalize());
@@ -291,14 +277,14 @@ export function resetCamera() {
   fitBody();
   state.ghosts.clear();
   refresh();
-  flyTo(HOME.eye, HOME.target);
+  flyTo(HOME.eye, HOME.target, 700, true);
 }
-const VIEWS = { front: [0, 0, 1], back: [0, 0, -1], left: [1, 0, 0], right: [-1, 0, 0], top: [0, 1, 0.02] };
+const VIEWS = { front: [0, 0, 1], back: [0, 0, -1], left: [1, 0, 0], right: [-1, 0, 0], top: [0, 1, 0], bottom: [0, -1, 0] };
 export function view(name) {
+  if (!Object.hasOwn(VIEWS, name)) return;
   const d = VIEWS[name];
-  if (!d) return;
   const t = state.sel ? controls.target.clone() : HOME.target.clone(), dist = camera.position.distanceTo(controls.target);
-  flyTo(t.clone().addScaledVector(new THREE.Vector3(...d).normalize(), dist), t, 800);
+  flyTo(t.clone().addScaledVector(new THREE.Vector3(...d).normalize(), dist), t, 600, true);
 }
 
 /* ── Selection & picking ── */
@@ -435,8 +421,7 @@ export function updateClip(viewCut = false) {
   hooks.clip?.();
   if (viewCut && clip.on) {
     const dir = clipPlane.normal.clone().negate();
-    if (clip.axis === 'y') dir.z = 0.15; // tilt a little so OrbitControls keeps its up vector
-    flyTo(center.clone().addScaledVector(dir.normalize(), fitDistance(box.getBoundingSphere(new THREE.Sphere()).radius, 1.1)), center);
+    flyTo(center.clone().addScaledVector(dir.normalize(), fitDistance(box.getBoundingSphere(new THREE.Sphere()).radius, 1.1)), center, 700, true);
   }
 }
 
@@ -491,7 +476,7 @@ export function setModelRoot(root, name, adopt) {
 }
 
 /* ── Loop ── */
-let needsRender=true;
+
 export function resize() {
   needsRender=true;
   const w = Math.max(innerWidth, 1), h = Math.max(innerHeight, 1);
@@ -510,7 +495,7 @@ renderer.setAnimationLoop(now => {
   const moving=!!tween;
   if (tween) stepTween(now);
   const changed=controls.update();
-  camera.near = THREE.MathUtils.clamp(camera.position.distanceTo(controls.target) * 0.02, 0.0005, 0.05); // deep zoom without near-plane clipping
+  camera.near = THREE.MathUtils.clamp(controls.getDistance() * 0.01, 0.00002, 0.05); // deep zoom without near-plane clipping
   const f = hud.rect();
   const x=f.w/2-(f.left+f.right)/2,y=f.h/2-(f.top+f.bottom)/2;
   const shifted=Math.abs(x-viewShift.x)+Math.abs(y-viewShift.y)>.05;
@@ -530,11 +515,9 @@ renderer.setAnimationLoop(now => {
     if(!state.sel?.partner)m.material.emissive.copy(SELECT_COLOR).multiplyScalar(glow);
     else m.material.emissive.copy(m.userData.baseEmissive);
   }
-  if (outlined && !motion) {
-    scene.background = outlineBackground;
-    composer.render();
-    scene.background = background;
-  } else renderer.render(scene,camera);
+  if (outlined && !motion) composer.render();
+  else renderer.render(scene,camera);
+  if (motion || frame.count === 0) hooks.camera?.(90 - controls.getPolarAngle() * 180 / Math.PI);
   frame.count++;
 });
 // Jump straight to the end of any camera move (used by ?report runs and screenshots).

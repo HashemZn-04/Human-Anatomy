@@ -2,7 +2,7 @@
 // URL parameters (handy for sharing a view, and used by the automated screenshot checks):
 //   ?study=combined|muscles|deep|nerves|tendons|organs|skeletal|circulation|atlas    ?rig=legacy   old procedural rig
 //   ?focus=<id>[&side=L|R][&isolate=1]   select & frame a structure or group
-//   ?view=front|back|left|right|top       camera direction        ?solo=<layer>     solo one layer
+//   ?view=front|back|left|right|top|bottom    ?env=holo|forest|alaska    ?solo=<layer>
 //   ?layers=2,6                           visible layers           ?op=1:40,2:100    layer opacity (%)
 //   ?peel=2:1                             peel depth levels        ?sex=F            reproductive anatomy
 //   ?only=muscles-hand,skeleton-upper-limb  show only meshes from these part modules   ?hide=<id>,<id>
@@ -97,16 +97,27 @@ function outsideSkin() {
 function applyParams() {
   const list = k => q.get(k)?.split(',').filter(Boolean) ?? [];
   if (q.has('study')) study(q.get('study'));
-  if (q.has('sex') && app.model.name!=='Z-Anatomy') app.setSex(q.get('sex'));
-  if (q.has('layers')) for (const [n, L] of Object.entries(app.LAYERS)) L.on = list('layers').includes(n);
-  for (const kv of list('op')) { const [n, v] = kv.split(':'); if (app.LAYERS[n]) app.LAYERS[n].opacity = Math.min(1, Math.max(0, v / 100)); }
-  for (const kv of list('peel')) { const [n, v] = kv.split(':'); if (app.LAYERS[n]) app.LAYERS[n].peel = +v; }
-  if (q.has('solo')) app.state.solo = +q.get('solo');
+  if (['M','F'].includes(q.get('sex')) && app.model.name!=='Z-Anatomy') app.setSex(q.get('sex'));
+  const validLayer = n => Object.hasOwn(app.LAYERS,n);
+  const shown = list('layers').filter(validLayer);
+  if (shown.length) for (const [n, L] of Object.entries(app.LAYERS)) L.on = shown.includes(n);
+  for (const kv of list('op')) {
+    const [n,v] = kv.split(':');
+    if (validLayer(n) && Number.isFinite(+v)) app.LAYERS[n].opacity = THREE.MathUtils.clamp(v/100,0,1);
+  }
+  for (const kv of list('peel')) {
+    const [n,v] = kv.split(':');
+    if (validLayer(n) && Number.isInteger(+v)) app.LAYERS[n].peel = THREE.MathUtils.clamp(+v,0,app.LAYERS[n].maxDepth-1);
+  }
+  if (validLayer(q.get('solo'))) app.state.solo = +q.get('solo');
   if (q.has('only')) { const parts = list('only'); app.meshes.forEach(m => { if (!parts.includes(m.userData.part)) app.state.hidden.add(m); }); }
   for (const id of list('hide')) app.meshesOf({ id }).forEach(m => app.state.hidden.add(m));
   if (q.has('clip')) {
     const [axis, pos] = q.get('clip').split(':');
-    Object.assign(app.clip, { on: true, axis, pos: +(pos ?? 0.5), scope: q.get('scope') || 'body', flip: q.get('flip') === '1' });
+    if (['x','y','z'].includes(axis)) Object.assign(app.clip, { on:true, axis,
+      pos:Number.isFinite(+pos) ? THREE.MathUtils.clamp(+pos,0,1) : .5,
+      scope:q.get('scope') === 'head' ? 'head' : 'body', flip:q.get('flip') === '1' });
+    else toast('Unknown section plane. Choose X, Y or Z.');
   }
   syncLayerUI();
   syncButtons();
@@ -118,7 +129,9 @@ function applyParams() {
   }
   if (q.has('view')) setTimeout(() => app.view(q.get('view')), q.has('focus') ? 1100 : 0);
   if (q.has('cam')) setTimeout(() => { // exact camera: eye x,y,z, target x,y,z
-    const [ex, ey, ez, tx, ty, tz] = list('cam').map(Number);
+    const coords = list('cam').map(Number);
+    if (coords.length !== 6 || !coords.every(Number.isFinite)) return toast('Camera coordinates require six numbers.');
+    const [ex, ey, ez, tx, ty, tz] = coords;
     app.finishTween();
     app.camera.position.set(ex, ey, ez);
     app.controls.target.set(tx, ty, tz);
