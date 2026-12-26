@@ -77,10 +77,57 @@ export default async function topics(ev, shot, send, delay, layers) {
   await ok(`(() => { anatomy.select(null); anatomy.goTo('biceps_brachii', 'R'); const m = [...anatomy.state.group][0]; anatomy.showTopic('sciatica'); anatomy.toggleIsolate(); anatomy.select(null);
     return m.material.emissive.equals(m.userData.baseEmissive); })()`, 'No leftover highlight');
 
+  // A view stays open until it is closed. Reset and a stray click lead back to it, and a part is seen from where the reader stands.
+  const click = async (x, y) => { for (const type of ['mousePressed', 'mouseReleased']) await send('Input.dispatchMouseEvent', { type, x, y, button:'left', clickCount:1 }); await ev("anatomy.finishTween(); 0"); };
+  const heading = "anatomy.camera.position.clone().sub(anatomy.controls.target).normalize().toArray()";
+  await ev("anatomy.showTopic('sciatica', 'R'); anatomy.finishTween(); 0");
+  const start = await ev(heading);
+  await ev("$('[data-part=sciatic_nerve]').click(); anatomy.finishTween(); 0");
+  assert.ok((await ev(heading)).every((v, i) => Math.abs(v - start[i]) < .01), 'Opening a part turned the model');
+  const empty = await ev("(() => { const r = anatomy.hud.rect(), at = [r.left + 30, r.top + 120]; return anatomy.hitAt(...at) ? null : at; })()");
+  assert.ok(empty, 'An empty spot to click');
+  await click(...empty);
+  await ok("anatomy.state.sel?.topic === 'sciatica' && anatomy.state.isolated", 'A stray click steps back to the view');
+  await click(...empty);
+  await ok("anatomy.state.sel?.topic === 'sciatica' && anatomy.state.isolated", 'A stray click leaves the view open');
+  await ev("anatomy.view('left'); anatomy.finishTween(); $('#btn-reset').click(); anatomy.finishTween(); 0");
+  await ok("anatomy.state.sel?.topic === 'sciatica' && anatomy.state.sel.side === 'R'", 'Reset keeps the view');
+  assert.ok((await ev(heading)).every((v, i) => Math.abs(v - start[i]) < .01), 'Reset returns to the first angle');
+  await ev("$('#d-close').click(); $('#btn-reset').click(); 0");
+  await ok("!anatomy.state.sel", 'Closing the view');
+  // Show all survives a change of side, and keeps the bursa that the view selected.
+  await ev("anatomy.showTopic('carpal_tunnel', 'L'); $('[data-part=median_nerve]').click(); anatomy.toggleIsolate(); $('#d-side [data-side=R]').focus(); $('#d-side [data-side=R]').click(); 0");
+  await ok("!anatomy.state.isolated && anatomy.state.sel.side === 'R' && document.activeElement.dataset.side === 'R'", 'Changing side after Show all');
+  await ev("anatomy.showTopic('achilles_pain', 'R'); $('[data-part=subtendinous_calcaneal_bursa]').click(); anatomy.toggleIsolate(); 0");
+  await ok("!anatomy.state.isolated && [...anatomy.state.group].every(m => m.visible) && anatomy.state.excluded.has([...anatomy.state.group][0].userData.tissue)", 'Show all keeps the selected bursa');
+
   // Everyday words find a view, and an exact structure name still finds the structure.
   const search = text => ev(`(() => { const s = $('#search'); s.value = ${JSON.stringify(text)}; s.dispatchEvent(new Event('input', { bubbles:true })); $('#parts [role=option]').click(); return anatomy.state.sel.topic ?? anatomy.state.sel.id; })()`);
-  for (const [text, id] of [['funny bone', 'ulnar_nerve_at_the_elbow'], ['tennis elbow', 'outer_elbow_pain'], ['slipped disc', 'sciatica'], ['sciatic nerve', 'sciatic_nerve'], ['carpal tunnel', 'carpal_tunnel']])
+  for (const [text, id] of [['funny bone', 'ulnar_nerve_at_the_elbow'], ['tennis elbow', 'outer_elbow_pain'], ['slipped disc', 'sciatica'], ['sciatic nerve', 'sciatic_nerve'], ['carpal tunnel', 'carpal_tunnel'],
+    ['supras', 'supraspinatus'], ['sciati', 'sciatica'], ['sciatic n', 'sciatic_nerve'], ['knee pain', 'front_of_knee_pain'], ['lateral elbow', 'outer_elbow_pain'], ['frozen shoulder', 'articular_capsule_of_glenohumeral_joint'],
+    ['rotator cuff', 'rotator_cuff'], ['rotator cuff nerves', 'rotator_cuff'], ['supraspinatus tear', 'rotator_cuff'], ['ulnar nerve', 'ulnar_nerve'], ['ecrb', 'extensor_carpi_radialis_brevis'], ['fcr', 'flexor_carpi_radialis'], ['pec minor', 'pectoralis_minor'], ['golfers elbow', 'forearm_flexors'], ['l5 nerve root', 'sciatica']])
     assert.equal(await search(text), id, 'Search for ' + text);
+
+  // The opacity slider still works on tissue faded around a nerve, and a click on faded muscle selects it.
+  await ev("anatomy.select(null); anatomy.goTo('ulnar_nerve', 'R'); anatomy.finishTween(); 0");
+  const faded = await ev(`(() => { const r = anatomy.hud.rect(), a = anatomy;
+    for (let x = r.left + 20; x < r.right; x += 25) for (let y = r.top + 60; y < r.bottom; y += 25) if (!a.hitAt(x, y) && a.hitAt(x, y, [...a.state.ghosts])?.object.userData.tissue === 'muscle' && document.elementFromPoint(x, y).id === 'scene') return [x, y];
+    return null; })()`);
+  await ev("(() => { const s = $('#layers [data-layer=\"2\"] [data-k=opacity]'); s.value = 60; s.dispatchEvent(new Event('input', { bubbles:true })); })()");
+  await ok("anatomy.meshesOf({ id:'biceps_brachii', side:'R' }).filter(m => m.visible).every(m => m.material.opacity === .6)", 'The opacity slider after focusing a nerve');
+  await ev("$('[data-study=combined]').click(); anatomy.goTo('ulnar_nerve', 'R'); anatomy.finishTween(); 0");
+  assert.ok(faded, 'Faded muscle to click');
+  await click(...faded);
+  await ok("anatomy.DATA[anatomy.state.sel?.id]?.layer === 2", 'A click on faded muscle');
+
+  // Another tissue type leaves the selected one alone.
+  await ev("anatomy.goTo('thenar_fascia', 'L'); $('[data-tissue=ligament]').click(); 0");
+  await ok("anatomy.state.sel?.id === 'thenar_fascia' && [...anatomy.state.group].every(m => m.visible)", 'Switching off another tissue type');
+  await ev("$('[data-study=combined]').click(); 0");
+
+  // Brain mode has its own last side.
+  await ev("anatomy.goTo('biceps_brachii', 'R'); anatomy.setMode('brain').then(() => { anatomy.goTo('broca'); anatomy.setMode('body'); return 0; })");
+  await ok("anatomy.state.side === 'R'", 'The last side after brain mode');
 
   // Brain mode puts the view away and brings it back.
   await ev("anatomy.showTopic('carpal_tunnel', 'L'); 0");
@@ -125,13 +172,14 @@ export default async function topics(ev, shot, send, delay, layers) {
   await ev(`$('[data-study=nerves]').click(); anatomy.goTo('biceps_brachii', 'L'); $('[data-pair]').click(); anatomy.finishTween();
     Object.assign(anatomy.clip, { on:true, scope:'body', axis:'y', pos:.7 }); anatomy.updateClip(); 0`);
   const describe = `(() => { const a = anatomy, s = a.state; return JSON.stringify([a.meshes.filter(m => m.visible).length, s.sel.id, s.sel.side, s.sel.partner, s.isolated, [...s.excluded].sort(), a.clip.on, a.clip.axis,
-    a.clip.pos.toFixed(2), Object.values(a.LAYERS).map(l => [l.on, l.opacity.toFixed(2), l.peel]), a.camera.position.toArray().map(v => v.toFixed(2))]); })()`;
+    a.clip.pos.toFixed(2), Object.values(a.LAYERS).map(l => [l.on, l.opacity.toFixed(2), l.peel])]); })()`;
   for (const change of ['0', "anatomy.select(null); anatomy.goTo('femur', 'R'); anatomy.hideSelected(); anatomy.goTo('sartorius', 'R'); anatomy.LAYERS[2].opacity = .5; anatomy.refresh(); anatomy.finishTween(); 0"]) {
     await ev(change);
-    const before = await ev(describe), link = await ev('anatomy.link()');
+    const before = await ev(describe), eye = await ev('anatomy.camera.position.toArray()'), link = await ev('anatomy.link()');
     await go(link);
     await ev('anatomy.finishTween(); 0');
     assert.equal(await ev(describe), before, link);
+    await ok(`anatomy.camera.position.distanceTo({ x:${eye[0]}, y:${eye[1]}, z:${eye[2]} }) < .005`, 'The camera of ' + link);
   }
   console.log('Links to ordinary views passed');
 

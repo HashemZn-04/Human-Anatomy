@@ -307,6 +307,7 @@
    "Ossification": "Cartilage at birth; capitate and hamate first (1-4 months), triquetrum (2-3 y), lunate (3-4 y), scaphoid, trapezium and trapezoid (4-6 y), pisiform last (8-12 y)",
    "Mnemonic": "So Long To Pinky, Here Comes The Thumb (scaphoid, lunate, triquetrum, pisiform, hamate, capitate, trapezoid, trapezium)"
   },
+  "summary": "Eight small bones in two rows form the wrist. They make the floor and sides of the carpal tunnel.",
   "function": "The eight carpal bones lie in two rows: a proximal row (scaphoid, lunate, triquetrum, pisiform) that has no tendon insertions apart from the sesamoid pisiform and moves as an intercalated segment guided by joint shape and ligaments, and a more rigid distal row (trapezium, trapezoid, capitate, hamate) bound tightly to the metacarpals. Between them, the radiocarpal and midcarpal joints share wrist flexion-extension and radial-ulnar deviation, including the oblique dart-thrower's motion used in most daily tasks. The palmar concavity of the carpus, bridged by the flexor retinaculum from the scaphoid and trapezium tubercles to the pisiform and hook of hamate, forms the carpal tunnel for the median nerve and nine flexor tendons.",
   "related": [
    "scaphoid",
@@ -341,6 +342,7 @@
    "Ossification": "Primary centres in the shafts at fetal weeks 8-10; secondary centres at 1.5-3 years; fusion at about 14-19 years",
    "Acceptable fracture angulation (neck)": "About 10-15 degrees for index and middle, 20-30 for ring, 30-40 or more for little (thresholds vary between guidelines)"
   },
+  "summary": "Five long bones form the palm and join the wrist to the fingers and thumb.",
   "function": "The five metacarpals form the skeleton of the palm; each is a miniature long bone with a base articulating with the distal carpal row, a shaft slightly concave on its palmar side and a rounded head that forms the knuckle at the metacarpophalangeal joint. The second and third are almost immobile at their carpometacarpal joints and form the fixed central pillar of the hand, while the fourth and fifth are progressively more mobile, so the ulnar palm can fold around objects and the transverse metacarpal arch deepens in power grip. The first metacarpal is shorter, sits apart and is rotated about 80-90 degrees, and its saddle joint with the trapezium allows opposition of the thumb.",
   "related": [
    "metacarpal_1",
@@ -376,6 +378,7 @@
    "Flexor pulleys": "A1 over MCP, A2 on proximal phalanx, A3 over PIP, A4 on middle phalanx, A5 over DIP; A2 and A4 are the critical ones",
    "Ossification": "Primary centres from fetal week 8 (distal phalanges first, from the tip); one secondary centre at each base appears at 1-3 years and fuses at about 14-18 years"
   },
+  "summary": "Fourteen bones form the fingers and thumb: two in the thumb and three in each finger.",
   "function": "Each hand has 14 phalanges: three in each finger (proximal, middle and distal) and two in the thumb, which lacks a middle phalanx. Each is a miniature long bone with a base, shaft and head; the bicondylar heads and grooved bases make the interphalangeal joints true hinges stabilised by collateral ligaments and thick palmar plates, while annular pulleys bind the flexor tendon sheaths to the palmar shafts (A2 on the proximal and A4 on the middle phalanx being the most important). The distal phalanges end in a flattened tuft that supports the nail bed and fingertip pulp, giving a stable platform for fine touch and precision pinch.",
   "related": [
    "flexor_digitorum_profundus",

@@ -132,6 +132,7 @@
 </aside>
 
 <div id="inspector-tools">
+  <button id="btn-focus" disabled>Focus</button>
   <button id="btn-isolate" disabled>Isolate</button>
   <button id="open-drawer" aria-label="Open inspector" aria-controls="drawer">Inspector <svg class="mirror"><use href="#rail-icon"/></svg></button>
 </div>
@@ -154,6 +155,7 @@
     <p>Human Anatomy Explorer is an educational anatomy atlas. It shows where structures are and how they relate. It does not assess symptoms or recommend treatment.</p>
     <p class="mouse-hint">Drag to orbit · Right-drag to pan · Scroll to zoom</p>
     <p class="touch-hint">Drag to orbit · Two fingers to pan · Pinch to zoom</p>
+    <div id="common-problems"><h3>Common problems</h3><div id="common"></div></div>
     <h3>Inspect a structure</h3>
     <div id="featured"></div>
   </div>
@@ -165,13 +167,15 @@
       <div id="d-badges"></div>
     </header>
     <div id="d-body">
-      <div id="d-side"></div>
-      <div id="d-warning"></div>
-      <div class="actions">
-        <button id="d-focus" title="Focus (F)" aria-keyshortcuts="F">Focus</button>
-        <button id="d-isolate" title="Isolate (I)" aria-keyshortcuts="I"><span>Isolate</span></button>
-        <button id="d-hide" title="Hide (H)" aria-keyshortcuts="H">Hide</button>
+      <div class="controls">
+        <div id="d-side"></div>
+        <div class="actions">
+          <button id="d-focus" title="Focus (F)" aria-keyshortcuts="F">Focus</button>
+          <button id="d-isolate" title="Isolate (I)" aria-keyshortcuts="I"><span>Isolate</span></button>
+          <button id="d-hide" title="Hide (H)" aria-keyshortcuts="H">Hide</button>
+        </div>
       </div>
+      <div id="d-warning"></div>
       <div id="notes"></div>
     </div>
   </div>

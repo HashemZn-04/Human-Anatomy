@@ -595,12 +595,13 @@
     ]
    }
   ],
-  "limits": "The bony point, called the lateral epicondyle, is part of the upper arm bone here and has no label of its own. The tendon is shown healthy.",
+  "limits": "The bony point, called the lateral epicondyle, is part of the upper arm bone here and has no label of its own. In this model the tendon starts 2 to 3 cm above it. The tendon is shown healthy.",
   "redFlags": {
    "emergency": [
     "arm pain came on suddenly with pressure, heaviness or squeezing across your chest",
     "you injured your arm and heard a snap, or the arm has changed shape",
-    "your arm is numb or tingling after an injury"
+    "your arm suddenly feels numb or tingles, or does so after an injury",
+    "numbness or weakness came on suddenly down one side of your body, your face droops or your speech is slurred"
    ],
    "urgent": [
     "you are in a lot of pain",
@@ -617,7 +618,8 @@
    "tendon",
    "radial",
    "armPain",
-   "spRadial"
+   "spRadial",
+   "stroke"
   ],
   "side": "R",
   "reviewed": null
@@ -781,6 +783,9 @@
   "id": "rotator_cuff",
   "name": "Rotator cuff and its nerves",
   "terms": [
+   "rotator cuff",
+   "rotator cuff nerves",
+   "supraspinatus tear",
    "shoulder rotator muscles",
    "rotator cuff tear",
    "rotator cuff injury"
@@ -863,7 +868,8 @@
   "terms": [
    "slipped disc",
    "trapped nerve in the back",
-   "sciatic nerve"
+   "sciatic nerve",
+   "l5 nerve root"
   ],
   "plain": "The sciatic nerve is the thickest nerve in the body. Its fibres leave the lower spine and pass through the buttock, usually under a small muscle called the piriformis. They run down the back of the leg to the foot. The nerve works the hamstrings, the muscles at the back of the thigh. Sciatica is pain, tingling, numbness or weakness along this path when the nerve, or a root that feeds it, is irritated or squeezed. A slipped disc in the lower back is one cause, and there are others. It usually gets better in a few weeks to a few months, but it can last longer or come back.",
   "show": [
@@ -872,6 +878,7 @@
    "cauda_equina",
    "sciatic_nerve",
    "piriformis",
+   "proximal_hamstring_tendon",
    "biceps_femoris",
    "semitendinosus",
    "semimembranosus"

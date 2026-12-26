@@ -64,8 +64,9 @@ export const state = {
   schematics:true, excluded: new Set(['fascia','sheath','abdominalSheet']), solo: null, sex: 'M', isolated: false,
   hovered: null, hoverGroup: new Set(),
   // sel = { id, side, mesh?, partner?, within? } or { topic, side }; group = its meshes.
-  // stage = how solid each mesh is while the selection is isolated.
-  sel: null, group: new Set(), stage: new Map(),
+  // stage = how solid each mesh is while the selection is isolated. side = the last side used.
+  sel: null, group: new Set(), stage: new Map(), side: null,
+  revealed: new Set(), // selected meshes shown although their tissue type is off
   ghosts: new Set(), hidden: new Set(),
 };
 export const clip = { on: false, axis: 'x', pos: 0.5, flip: false, scope: 'head' };
@@ -144,10 +145,15 @@ export function refresh() {
     return;
   }
   pickables = [];
+  const around = new THREE.Box3();
+  if (state.isolated) for (const m of state.group) around.union(atlasBounds.get(m) ?? around);
+  around.expandByScalar(.03);
   for (const m of meshes) {
     const ud = m.userData, L = LAYERS[ud.layer], on = state.solo ? state.solo === ud.layer : L.on;
-    const shown = on && !state.excluded.has(ud.tissue) && !(ud.depth && ud.depth <= L.peel) && !state.hidden.has(m);
-    let o = !present(m) ? 0 : state.isolated ? state.stage.get(m) ?? 0 : shown ? L.opacity : 0;
+    const shown = on && (!state.excluded.has(ud.tissue) || state.revealed.has(m)) && !(ud.depth && ud.depth <= L.peel) && !state.hidden.has(m);
+    // Isolated structures keep faint bones around them, almost gone further away. A ready-made view brings its own setting.
+    const setting = ud.layer === 6 && shown && !state.sel?.topic && !state.sel?.within ? Math.min(atlasBounds.get(m)?.intersectsBox(around) === false ? .012 : .1, L.opacity) : 0;
+    let o = !present(m) ? 0 : state.isolated ? state.stage.get(m) ?? setting : shown ? L.opacity : 0;
     if (state.isolated && state.sel?.topic && state.hidden.has(m)) o = 0;
     if (!state.isolated && state.ghosts.has(m)) o = Math.min(o, GHOST);
     const mat = m.material, transparent = o < 0.999, clipped = clip.on && inScope(m);
@@ -221,7 +227,7 @@ export function fitDistance(radius, margin = 1.25) {
   return Math.max((radius / Math.sin(Math.atan(t * frac))) * margin, 0.002);
 }
 
-const DIRS = [[0, 0, 1], [1, 0, 0], [-1, 0, 0], [0, 0, -1], [1, 0, 1], [-1, 0, 1], [1, 0, -1], [-1, 0, -1], [0, 1, 0.3], [0, 0.6, 1], [0.7, 0.6, 0.7], [-0.7, 0.6, 0.7]].map(a => new THREE.Vector3(...a).normalize());
+const DIRS = [[0, 0, 1], [1, 0, 0], [-1, 0, 0], [0, 0, -1], [1, 0, 1], [-1, 0, 1], [1, 0, -1], [-1, 0, -1], [0, 0.6, -1], [0, 0.6, 1], [0.7, 0.6, 0.7], [-0.7, 0.6, 0.7]].map(a => new THREE.Vector3(...a).normalize());
 const raycaster = new THREE.Raycaster();
 const boxHit = new THREE.Vector3();
 
@@ -241,24 +247,32 @@ function addHits(m,hits) {
   m.raycast(raycaster,hits);
   if (clip.on && m.userData.cap?.visible) m.userData.cap.raycast(raycaster,hits);
 }
-// Pickable meshes hit before the target along 5 rays from eye.
-function occluders(eye, center, radius, group, candidates, limit) {
-  const found = new Set(), view = center.clone().sub(eye).normalize();
-  const right = new THREE.Vector3().crossVectors(view, UP);
-  if (right.lengthSq() < 1e-6) right.set(1, 0, 0);
-  right.normalize();
-  const up = new THREE.Vector3().crossVectors(right, view).normalize();
-  // The five rays all lie in the box covering their endpoints and eye.
-  const region = new THREE.Box3().setFromCenterAndSize(center, new THREE.Vector3().setScalar(radius)).expandByPoint(eye);
-  const hits = [];
+// Points spread over the surfaces of some meshes, skipping what a cut removed.
+function surfacePoints(ms, count) {
+  const points = [], total = ms.reduce((n, m) => n + m.geometry.attributes.position.count, 0);
+  let next = total / count / 2, passed = 0;
+  for (const m of ms) {
+    const { position } = m.geometry.attributes, planes = m.material.clippingPlanes;
+    for (; next < passed + position.count; next += total / count) {
+      const p = new THREE.Vector3().fromBufferAttribute(position, Math.floor(next - passed)).applyMatrix4(m.matrixWorld);
+      if (!planes?.some(plane => plane.distanceToPoint(p) < 0)) points.push(p);
+    }
+    passed += position.count;
+  }
+  return points;
+}
+// Pickable meshes in front of the group on the way from the eye to these points.
+function occluders(eye, points, group, candidates, limit = Infinity) {
+  const found = new Set(), hits = [];
+  // The rays all lie in the box covering their endpoints and eye.
+  const region = new THREE.Box3().setFromPoints(points).expandByPoint(eye);
   const nearby = candidates.filter(m => {
     const bounds = atlasBounds.get(m);
     return !bounds || region.intersectsBox(bounds);
   });
-  for (const [a, b] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1]]) {
-    const pt = center.clone().addScaledVector(right, a * radius * 0.5).addScaledVector(up, b * radius * 0.5);
-    raycaster.set(eye, pt.clone().sub(eye).normalize());
-    raycaster.far = eye.distanceTo(pt);
+  for (const p of points) {
+    raycaster.set(eye, p.clone().sub(eye).normalize());
+    raycaster.far = eye.distanceTo(p) - 5e-4;
     // Find the facing surface first. Stop a ray there and abandon a losing
     // direction before indexing or intersecting every mesh behind the blocker.
     hits.length = 0;
@@ -276,29 +290,43 @@ function occluders(eye, center, radius, group, candidates, limit) {
   raycaster.far = Infinity;
   return found;
 }
-// Frame the selection tightly from the least-occluded nearby direction, ghosting whatever still blocks it.
+// Frame the selection tightly from the least-occluded nearby direction, fading everything that still covers it.
+// A structure with branches is framed by its own mesh, so a nerve fills the view and not the whole limb.
 export function focusOn(sel) {
   if (sel.topic) return frameTopic(sel);
   const group = new Set(meshesOf(sel));
   state.ghosts.clear();
   refresh();
-  if (![...group].some(m => m.visible)) return;
+  const seen = [...group].filter(m => m.visible), own = seen.filter(m => m.userData.id === sel.id);
+  if (!seen.length) return;
+  const framed = own.length && !sel.partner ? own : seen;
   const box = new THREE.Box3();
-  group.forEach(m => box.expandByObject(m));
+  framed.forEach(m => box.expandByObject(m));
   const sphere = box.getBoundingSphere(new THREE.Sphere()), dist = fitDistance(sphere.radius);
+  const points = surfacePoints(framed, 48);
   const current = camera.position.clone().sub(controls.target).normalize();
-  const candidates = pickables.filter(m => !group.has(m));
+  // A thin nerve is lost among full-colour tissue, so everything but the nerves fades around one.
+  const nerve = framed.every(m => m.userData.layer === 5 && m.userData.tissue !== 'brain');
+  const others = pickables.filter(m => !group.has(m)), faded = nerve ? others.filter(m => m.userData.layer !== 5) : [];
+  // A few points, and for a nerve only muscle and bone, are enough to choose the side.
+  const few = points.filter((_, i) => i % (nerve ? 10 : 6) === 4);
+  const scored = nerve ? others.filter(m => m.userData.tissue === 'muscle' || m.userData.layer === 6) : others;
+  // In a pair only its own muscle can cover the nerve, so count how much of the nerve that hides.
+  const cord = sel.partner ? seen.filter(m => m.userData.layer === 5) : [], along = surfacePoints(cord, cord.length && 12);
+  const flesh = seen.filter(m => !cord.includes(m));
   let best = null;
-  for (const d of [current, ...DIRS]) {
+  // A part opened inside a ready-made view is seen from where the reader already stands.
+  for (const d of sel.within && state.isolated ? [current] : [current, ...DIRS]) {
     const penalty = (1 - d.dot(current)) * 0.4;
     if (best && best.score <= penalty) continue;
     const eye = sphere.center.clone().addScaledVector(d, dist);
-    const occ = occluders(eye, sphere.center, sphere.radius, group, candidates, (best?.score ?? Infinity) - penalty);
-    const score = occ.size + penalty;
-    if (!best || score < best.score) best = { eye, occ, score };
+    const score = penalty + (cord.length ? along.filter(p => occluders(eye, [p], cord, flesh, 1).size).length
+      : occluders(eye, few, framed, scored, (best?.score ?? Infinity) - penalty).size);
+    if (!best || score < best.score) best = { eye, score };
     if (score<1e-5) break;
   }
-  state.ghosts = best.occ;
+  state.ghosts = occluders(best.eye, points, framed, nerve ? others.filter(m => m.userData.layer === 5) : others);
+  for (const m of faded) state.ghosts.add(m);
   refresh();
   flyTo(best.eye, sphere.center);
 }
@@ -317,8 +345,12 @@ export function refitBody() {
   fitBody();
   if (before.distanceTo(HOME.eye) > 1e-5) flyTo(HOME.eye, HOME.target, 300, true);
 }
+// The ready-made view on screen, also while one of its parts is selected.
+export const openView = () => !brain && state.isolated ? (state.sel?.topic ? state.sel : state.sel?.within) : null;
 export function resetCamera() {
   if (brain) return frameBrain();
+  const open = openView();
+  if (open) return showTopic(open.topic, open.side ?? 'both');
   fitBody();
   state.ghosts.clear();
   refresh();
@@ -343,15 +375,15 @@ export function pivotTo(point) {
 /* ── Selection & picking ── */
 export const pointer = { ndc: new THREE.Vector2(), dirty: false, in: false };
 // Nearest visible surface under a canvas position: { object, point }.
-export function hitAt(x, y) {
-  return cast(new THREE.Vector2(2*x/innerWidth-1, 1-2*y/innerHeight));
+export function hitAt(x, y, among) {
+  return cast(new THREE.Vector2(2*x/innerWidth-1, 1-2*y/innerHeight), among);
 }
 export const pick = () => cast(pointer.ndc)?.object ?? null;
-function cast(ndc) {
+function cast(ndc, among = pickables) {
   camera.updateMatrixWorld();
   raycaster.setFromCamera(ndc, camera);
   const hits = [];
-  for (const m of pickables) addHits(m,hits);
+  for (const m of among) addHits(m,hits);
   if (brain?.view === 'networks') return brain.networkHit(hits);
   let best;
   for (const hit of hits) if ((!best || hit.distance < best.distance) && !clippedAway(hit)) best = hit;
@@ -370,7 +402,7 @@ export function setHover(m) {
   state.hoverGroup.forEach(paint);
   hooks.hover?.(m);
 }
-// What can cover a nerve. Ligaments, bursae and discs stay solid.
+// What can cover a nerve in a ready-made view. Ligaments, bursae and discs stay solid.
 const covers = ({ userData:{ layer, tissue, id } }) => layer === 2 && (/muscle|tendon|fascia|aponeurosis/.test(tissue) || id?.includes('retinaculum'));
 // A nerve shows through its muscles. The rest of a ready-made view stays as a faint setting.
 function staging(sel, group) {
@@ -380,14 +412,15 @@ function staging(sel, group) {
     for (const m of collect(context, within.side)) stage.set(m, .14);
     for (const m of collect(show, within.side)) stage.set(m, PICK_MIN);
   }
-  const sheer = (sel?.partner || sel?.topic) && group.some(m => m.userData.layer === 5);
-  for (const m of group) stage.set(m, sheer && covers(m) ? .48 : 1);
+  const nerves = group.some(m => m.userData.layer === 5);
+  const sheer = m => nerves && (sel.topic ? covers(m) : sel.partner && m.userData.tissue === 'muscle'); // a pair keeps its tendon solid
+  for (const m of group) stage.set(m, sheer(m) ? .48 : 1);
   return stage;
 }
 // Several structures together keep their own colours, without a highlight or an outline.
 const composed = () => state.sel?.partner || (state.sel?.topic && state.isolated);
-// sel: { id, side } or a mesh, or null to clear. Isolation lasts while selections overlap, or when asked to stay.
-export function select(sel, fly = true, isolated = false) {
+// sel: { id, side } or a mesh, or null to clear. Unless the caller decides, isolation lasts while selections overlap.
+export function select(sel, fly = true, isolated = null) {
   if (brain && sel?.isMesh) {
     const network = sel.userData.network || brain.members.get(sel);
     if (network) return setNetwork(network);
@@ -404,8 +437,9 @@ export function select(sel, fly = true, isolated = false) {
   state.sel = sel;
   state.group = new Set(meshesOf(sel));
   state.stage = staging(sel, [...state.group]);
-  if (sel?.within || isolated) state.isolated = true;
-  else if (!sel || ![...state.group].some(m => prev.has(m))) state.isolated = false;
+  state.side = sel?.side ?? state.side;
+  if (![...state.group].some(m => state.revealed.has(m))) state.revealed.clear();
+  state.isolated = isolated ?? (!!sel?.within || (state.isolated && !!sel && [...state.group].some(m => prev.has(m))));
   prev.forEach(paint);
   state.group.forEach(paint);
   outline.selectedObjects = brain ? [] : [...state.group];
@@ -422,13 +456,23 @@ export function compareWith(partner){
   const parts=meshesOf(next);
   if(!parts.some(m=>m.userData.layer===2)||!parts.some(m=>m.userData.layer===5))return;
   reveal(parts);
-  state.isolated=true;
-  select(next);
+  select(next,true,true);
+}
+// The same thing on the other side. Isolation, the pair and the open view carry across.
+export function switchSide(side) {
+  const { id, partner, within } = state.sel;
+  side = side === 'both' ? null : side;
+  const next = { id, side, partner, within: within && (topics.get(within.topic).side === 'both' ? within : { ...within, side }) };
+  const ms = meshesOf(next);
+  if (!ms.length) return;
+  if (!within) reveal(ms);
+  select(next, true, state.isolated);
 }
 export function showTopic(id, side) {
   const topic = topics.get(id);
   if (!topic || brain) return false;
-  if (topic.side === 'both' || !['L', 'R', 'both'].includes(side)) side = topic.side;
+  if (topic.side === 'both') side = 'both';
+  else if (!['L', 'R', 'both'].includes(side)) side = state.side ?? topic.side;
   const sel = { topic: id, side: side === 'both' ? null : side };
   const ms = meshesOf(sel);
   if (!ms.length) return false;
@@ -459,6 +503,7 @@ export function toggleIsolate() {
   if(state.sel?.partner){goTo(state.sel.id,state.sel.side||'both');return;}
   if (!state.sel) return;
   state.isolated = !state.isolated;
+  if (!state.isolated) for (const m of state.group) if (state.excluded.has(m.userData.tissue)) state.revealed.add(m);
   hooks.buttons();
   focusOn(state.sel);
 }
@@ -477,18 +522,19 @@ export const dropHiddenSelection = () => { if (state.sel && ![...state.group].so
 
 // Make a selection's meshes visible: layer on and opaque enough to pick, not soloed out, peeled away or hidden.
 function reveal(ms) {
+  state.revealed = new Set(ms.filter(m => state.excluded.has(m.userData.tissue)));
   for (const m of ms) {
     const n = m.userData.layer, L = LAYERS[n];
     if (state.solo && state.solo !== n) state.solo = null;
     L.on = true;
     if (L.opacity < PICK_MIN) L.opacity = 1;
     if (m.userData.depth && m.userData.depth <= L.peel) L.peel = m.userData.depth - 1;
-    state.excluded.delete(m.userData.tissue);
     state.hidden.delete(m);
   }
   hooks.layers();
 }
-// Select a structure (or group) by id. Picks the side nearest the camera when it exists on both. false if absent.
+// Select a structure (or group) by id. When it exists on both sides, picks the last side used, or else the nearest.
+// false if absent.
 export function goTo(id, side = null) {
   if (brain) return goToBrain(id,side);
   const d = DATA[id];
@@ -502,8 +548,8 @@ export function goTo(id, side = null) {
   let ms = meshesOf({ id, side });
   if (!ms.length) return false;
   if (!both && !side && ms.every(m => m.userData.side)) {
-    const near = ms.filter(m => m.userData.side).reduce((a, b) => (centerOf(a).distanceTo(camera.position) <= centerOf(b).distanceTo(camera.position) ? a : b));
-    side = near.userData.side;
+    const near = ms.reduce((a, b) => (centerOf(a).distanceTo(camera.position) <= centerOf(b).distanceTo(camera.position) ? a : b));
+    side = ms.some(m => m.userData.side === state.side) ? state.side : near.userData.side;
     ms = meshesOf({ id, side });
   }
   if(side&&!ms.some(m=>m.userData.side===side))side=null;
@@ -579,12 +625,12 @@ export async function setMode(mode, brainView = 'anatomy', network = 'all') {
   if (request !== modeRequest) { instance.leave(); return false; }
   finishTween();
   setHover(null);
-  const {sel,group,stage,isolated,ghosts,hidden} = state;
+  const {sel,group,stage,isolated,ghosts,hidden,revealed,side} = state;
   bodyState = {
-    state:{sel,group,stage,isolated,ghosts,hidden}, clip:clip.on, home:atHome(),
+    state:{sel,group,stage,isolated,ghosts,hidden,revealed,side}, clip:clip.on, home:atHome(),
     eye:camera.position.clone(), target:controls.target.clone(), rotation:camera.quaternion.clone(),
   };
-  Object.assign(state,{sel:null,group:new Set(),isolated:false,ghosts:new Set(),hidden:new Set()});
+  Object.assign(state,{sel:null,group:new Set(),isolated:false,ghosts:new Set(),hidden:new Set(),revealed:new Set()});
   clip.on = clipFrame.visible = false;
   hooks.clip?.();
   outline.selectedObjects = [];

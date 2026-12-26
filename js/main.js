@@ -1,4 +1,4 @@
-// Boot: knowledge base → atlas (with progress) → UI → URL parameters → self-test.
+// Boot: knowledge base → atlas (with progress) → UI → URL parameters. The self-test runs only for ?report=1.
 // URL parameters (handy for sharing a view, and used by the automated screenshot checks):
 //   ?study=combined|muscles|deep|nerves|tendons|organs|skeletal|circulation|atlas    ?rig=legacy   old procedural rig
 //   ?focus=<id>[&side=L|R][&isolate=1]   select & frame a structure or group
@@ -15,8 +15,6 @@
 //   #view=<view id>[&side=L|R|both]       the light page behind a patient link. A browser keeps this part to itself.
 import * as THREE from 'three';
 import { DATA, loadData, topics } from './data.js';
-import { buildRig } from './rig/index.js';
-import { bodySDF } from './rig/body.js';
 import { loadAtlas } from './atlas.js';
 import * as app from './app.js';
 import { setModel, parseName, resolveByKnowledge, resolveMeshName, loadGltf } from './adapter.js';
@@ -39,6 +37,7 @@ async function loadRig(legacy = q.get('rig') === 'legacy') {
     loading.classList.add('done');
     return rigReport;
   }
+  const { buildRig } = await import('./rig/index.js');
   const { root, report } = await buildRig((f, part) => { bar.style.width = `${Math.round(f * 100)}%`; text.textContent = part ? `Building ${part.replace('-', ' › ')}…` : 'Ready'; }, q.get('parts')?.split(','));
   setModel(root, 'procedural body', parseName);
   onModel();
@@ -82,8 +81,9 @@ async function loadModel(url, name) {
 const loadFile = file => { const url = URL.createObjectURL(file); loadModel(url, file.name).finally(() => URL.revokeObjectURL(url)); };
 
 // Vertices of inner structures that poke out through the skin (> 1.5 mm), per mesh. Procedural body only.
-function outsideSkin() {
+async function outsideSkin() {
   if (app.model.name !== 'procedural body') return null;
+  const { bodySDF } = await import('./rig/body.js');
   const f = bodySDF(), out = [], v = new THREE.Vector3();
   for (const m of app.meshes) {
     if (m.userData.layer === 1 || !m.userData.part) continue;
@@ -202,13 +202,13 @@ if (topic) {
   loading.innerHTML = `<p>This link is not complete. Ask the person who sent it for a new one.</p><p><a href="${location.pathname}">Open the full atlas (20 MB)</a></p>`;
 } else {
   if (!q.get('model') || !await loadModel(q.get('model'))) await loadRig().catch(fail);
-  test = selfTest();
+  if (q.get('report') === '1') test = selfTest(); // before the parameters change what is shown
   await applyParams();
 }
 window.anatomy = { ...app, get brain(){return app.brain;}, get pickables(){return app.pickables;}, DATA, topics, link, setModel, loadModel, loadRig, parseName, resolveByKnowledge, resolveMeshName, selfTest, outsideSkin };
 
-if (test && q.get('report') === '1') {
-  setTimeout(() => {
+if (test) {
+  setTimeout(async () => {
     app.finishTween();
     const leaves = Object.values(DATA).filter(d => !d.children.length);
     const missing = {};
@@ -218,7 +218,7 @@ if (test && q.get('report') === '1') {
       triangles: app.meshes.reduce((s, m) => s + (m.geometry.index ? m.geometry.index.count : m.geometry.attributes.position.count) / 3, 0),
       parts: rigReport?.parts, selfTestFails: test.fails, missingMeshes: missing,
       meshesWithoutData: app.meshes.filter(m => !m.userData.id).map(m => m.name),
-      outsideSkin: outsideSkin(), errors,
+      outsideSkin: await outsideSkin(), errors,
     };
     const pre = document.createElement('pre');
     pre.id = 'report';

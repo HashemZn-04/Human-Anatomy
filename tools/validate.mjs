@@ -63,7 +63,7 @@ for (const [key,p] of Object.entries(profiles)) {
 for (const [id,d] of Object.entries(additions)) {
   const file = 'guidance/catalog.json';
   if (!byId.get(id)?.catalog) E(file,id,'no matching generated catalogue entry');
-  for (const key of Object.keys(d)) if (!['summary',...arrays].includes(key)) E(file,id,'unknown field '+key);
+  for (const key of Object.keys(d)) if (!['summary','aliases',...arrays].includes(key)) E(file,id,'unknown field '+key);
   checkGuidance(file,id,d);
 }
 for (const [map, known] of [['regions', key => all.includes(key+'.json')], ['records', key => byId.has(key) && !byId.get(key).catalog]])
@@ -82,7 +82,10 @@ for (const v of views) {
   if (views.filter(o => o.id === v.id).length > 1 || !/^[a-z_]+$/.test(v.id)) bad('id must be unique, in lowercase snake_case');
   for (const k of ['name','plain','limits']) if (!nonempty(v[k])) bad('missing '+k);
   for (const k of ['terms','show','context','sources']) if (!strArr(v[k]) || !v[k].length) bad('invalid '+k);
-  for (const id of [...v.show, ...v.context]) if (!byId.has(id)) bad('unknown structure '+id);
+  for (const id of [...v.show, ...v.context]) {
+    if (!byId.has(id)) bad('unknown structure '+id);
+    else if (!(additions[id]?.summary ?? byId.get(id).d.summary)) bad('no plain summary for '+id);
+  }
   for (const id of v.angles.flatMap(a => a.frame ?? [])) if (![...v.show, ...v.context].includes(id)) bad('an angle frames '+id+', which the view does not hold');
   for (const ref of v.sources) if (!Object.hasOwn(sources,ref)) bad('unknown reference '+ref);
   if (!['L','R','both'].includes(v.side)) bad('invalid side');

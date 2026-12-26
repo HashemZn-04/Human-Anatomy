@@ -65,9 +65,14 @@ export default async function verify(ev,shot,send,delay,layers) {
  await shot('tendons');
  await go('anatomy.goTo("calcaneal_tendon","L");anatomy.toggleIsolate()');
  await shot('heel');
- await test("anatomy.meshes.filter(m=>m.visible).every(m=>m.userData.id==='calcaneal_tendon'&&m.userData.side==='L')");
+ // Faint bones may stay around an isolated structure, and nothing else. Without the skeletal layer it stands alone.
+ const alone = "anatomy.meshes.filter(m=>m.visible&&!anatomy.pickables.includes(m)).every(m=>m.userData.layer===6&&m.material.opacity<=.1)";
+ await test("anatomy.pickables.length===1&&anatomy.pickables.every(m=>m.userData.id==='calcaneal_tendon'&&m.userData.side==='L')&&anatomy.meshes.filter(m=>m.visible).length>100");
+ await test(alone);
  await go("document.querySelector('#d-body [data-side=both]').click()");
- await test("anatomy.state.group.size===2");
+ await test("anatomy.state.group.size===2&&anatomy.state.isolated&&anatomy.pickables.length===2");
+ await go("document.querySelector('#d-body [data-side=R]').click();anatomy.LAYERS[6].on=false;anatomy.refresh()");
+ await test("anatomy.state.sel.side==='R'&&anatomy.state.isolated&&anatomy.meshes.filter(m=>m.visible).length===1");
  await study('deep');
  await shot('deep');
  await go("anatomy.goTo('brain')");
@@ -98,8 +103,25 @@ export default async function verify(ev,shot,send,delay,layers) {
  await shot('biceps');
  await go("document.querySelector('[data-pair=musculocutaneous_nerve]').click()");
  await test("anatomy.state.sel.partner==='musculocutaneous_nerve'&&anatomy.state.isolated");
- await test("anatomy.meshes.filter(m=>m.visible).every(m=>m.userData.side==='R')");
+ await test("anatomy.pickables.every(m=>m.userData.side==='R')");
+ await test(alone);
+ await test("anatomy.pickables.every(m=>m.material.opacity===(m.userData.tissue==='muscle'?.48:1))&&anatomy.pickables.some(m=>/tendon/.test(m.userData.tissue))");
  await test("anatomy.meshes.some(m=>m.visible&&m.userData.id==='musculocutaneous_nerve')");
+ await dom(()=>{ // the camera goes where the muscle leaves most of its nerve in the clear
+   anatomy.finishTween();
+   anatomy.camera.updateMatrixWorld();
+   const nerve=anatomy.pickables.filter(m=>m.userData.layer===5);
+   let seen=0,all=0;
+   for(const m of nerve){
+     const {position}=m.geometry.attributes;
+     for(let i=0;i<position.count;i+=Math.ceil(position.count/40)){
+       const p=m.position.clone().fromBufferAttribute(position,i).applyMatrix4(m.matrixWorld).project(anatomy.camera);
+       all++;
+       seen+=anatomy.hitAt((p.x+1)/2*innerWidth,(1-p.y)/2*innerHeight)?.object.userData.layer!==2;
+     }
+   }
+   return all>20&&seen/all>.5;
+ });
  await shot('pair');
  await dom(()=>{
    const active=document.querySelector('[data-pair=musculocutaneous_nerve][aria-pressed=true]');
@@ -109,7 +131,9 @@ export default async function verify(ev,shot,send,delay,layers) {
    return !isolated&&!sel.partner&&sel.id==='biceps_brachii'&&sel.side==='R';
  });
  await go("anatomy.goTo('musculocutaneous_nerve','L');document.querySelector('[data-pair=biceps_brachii]').click()");
- await test("anatomy.state.sel.partner==='biceps_brachii'&&anatomy.state.isolated&&anatomy.meshes.filter(m=>m.visible).every(m=>m.userData.side==='L')");
+ await test("anatomy.state.sel.partner==='biceps_brachii'&&anatomy.state.isolated&&anatomy.pickables.every(m=>m.userData.side==='L')");
+ await go("document.querySelector('#d-body [data-side=R]').click()"); // the pair changes side as one
+ await test("anatomy.state.sel.partner==='biceps_brachii'&&anatomy.state.sel.side==='R'&&anatomy.state.isolated&&anatomy.pickables.every(m=>m.userData.side==='R')");
  await go("anatomy.toggleIsolate()");
  await test("!anatomy.state.isolated&&!anatomy.state.sel.partner");
  await go("document.getElementById('schematics').click()");
@@ -133,6 +157,14 @@ export default async function verify(ev,shot,send,delay,layers) {
      find('diaphragm nerve R','phrenic_nerve','R')&&
      document.querySelector('#d-warning .caution')?.textContent.includes('Schematic reconstruction');
  });
+ // A hidden tissue type stays hidden. Only the selected bursa shows, until the selection moves on.
+ await go("anatomy.goTo('biceps_brachii','R');anatomy.goTo('gluteus_medius')");
+ await test("anatomy.state.sel.side==='R'"); // the last side used
+ await go("anatomy.state.excluded.add('bursa');anatomy.goTo('subacromial_bursa','L')");
+ await test("anatomy.state.excluded.has('bursa')&&anatomy.meshes.filter(m=>m.visible&&m.userData.tissue==='bursa').every(m=>anatomy.state.group.has(m))&&[...anatomy.state.group].every(m=>m.visible)");
+ await go("anatomy.goTo('biceps_brachii','L')");
+ await test("!anatomy.meshes.some(m=>m.visible&&m.userData.tissue==='bursa')");
+ await go("anatomy.state.excluded.delete('bursa');anatomy.refresh()");
  await go("anatomy.goTo('saphenous_nerve','L')");
  await test("!document.querySelector('[data-pair]')");
  await go("anatomy.goTo('spinal_ganglion_t8','R')");

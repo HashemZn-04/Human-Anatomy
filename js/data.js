@@ -1,12 +1,20 @@
 // Knowledge base: data/<part>.json files, one per body region, merged into DATA keyed by id.
 // Each entry gets .part (its file) and .children (ids of entries naming it as parent).
-import { PARTS } from './rig/index.js';
 import profiles from '../data/guidance/profiles.json' with { type: 'json' };
 import additions from '../data/guidance/catalog.json' with { type: 'json' };
 import references from '../data/guidance/references.json' with { type: 'json' };
 import anatomy from '../data/guidance/anatomy.json' with { type: 'json' };
 import views from '../data/views.json' with { type: 'json' };
 
+// One file, and one inspector section, per body region.
+export const PARTS = [
+  'skin',
+  'skeleton-skull', 'skeleton-axial', 'skeleton-upper-limb', 'skeleton-lower-limb',
+  'muscles-head', 'muscles-neck', 'muscles-trunk', 'muscles-back', 'muscles-upper-limb', 'muscles-hand', 'muscles-hip-thigh', 'muscles-leg-foot',
+  'organs-thorax', 'organs-abdomen', 'organs-pelvis', 'organs-head-neck',
+  'vessels-head-thorax', 'vessels-abdomen-pelvis', 'vessels-limbs',
+  'nervous-brain', 'nervous-cranial-autonomic', 'nervous-spinal-upper', 'nervous-spinal-lower',
+];
 export const DATA = {};
 // Ready-made views of common problems: several structures, a faint setting and plain text.
 export const topics = new Map(views.map(v => [v.id, v]));

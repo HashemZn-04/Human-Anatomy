@@ -45,6 +45,9 @@
     "summary": "Deep to the larger pectoral muscle, this muscle runs from the upper ribs to the coracoid process and helps position the shoulder blade.",
     "training": [
       "Practise small shoulder-blade reaches against a wall with straight elbows."
+    ],
+    "aliases": [
+      "pec minor"
     ]
   },
   "transversus_abdominis": {
@@ -66,13 +69,19 @@
     "summary": "This band stabilises the small joint between the outer collarbone and the top of the shoulder blade."
   },
   "anterior_talofibular_ligament": {
-    "summary": "The ATFL connects the outer ankle bone to the talus and helps resist inward rolling when the foot points down."
+    "summary": "The ATFL connects the outer ankle bone to the talus and helps resist inward rolling when the foot points down.",
+    "aliases": [
+      "ATFL"
+    ]
   },
   "articular_capsule_of_elbow_joint": {
     "summary": "The elbow capsule encloses the articulations of the humerus, radius and ulna. It permits bending and straightening while helping guide the joint."
   },
   "calcaneofibular_ligament": {
-    "summary": "This band joins the outer ankle bone to the heel and resists excessive inward tilting of the foot."
+    "summary": "This band joins the outer ankle bone to the heel and resists excessive inward tilting of the foot.",
+    "aliases": [
+      "CFL"
+    ]
   },
   "flexor_retinaculum_of_wrist": {
     "summary": "This thick band forms the roof of the carpal tunnel above the median nerve and finger flexor tendons.",
@@ -90,7 +99,15 @@
     ]
   },
   "articular_capsule_of_glenohumeral_joint": {
-    "summary": "The capsule wraps around the shoulder socket and upper humerus. Its folds permit large movements while its reinforced bands limit excess translation."
+    "summary": "The capsule wraps around the shoulder socket and upper humerus. Its folds permit large movements while its reinforced bands limit excess translation. In frozen shoulder, this capsule becomes thick and tight.",
+    "aliases": [
+      "frozen shoulder",
+      "shoulder capsule"
+    ],
+    "references": [
+      "frozenShoulder",
+      "frozenShoulderAaos"
+    ]
   },
   "glenoid_labrum": {
     "summary": "A rim of fibrocartilage deepens the shoulder socket and provides attachment for the joint capsule and long head of the biceps."
@@ -415,5 +432,119 @@
   },
   "common_plantar_digital_branches_of_lateral_plantar_nerve": {
     "summary": "This branch carries sensation from the neighbouring sides of the fourth and fifth toes."
+  },
+  "subtendinous_calcaneal_bursa": {
+    "summary": "This small fluid-filled sac sits between the Achilles tendon and the heel bone. It lets the tendon slide smoothly as the ankle moves."
+  },
+  "posterior_talofibular_ligament": {
+    "summary": "This strong band joins the outer ankle bone to the back of the talus. It helps hold the ankle together.",
+    "aliases": [
+      "PTFL"
+    ]
+  },
+  "medial_dorsal_cutaneous_nerve_of_foot": {
+    "summary": "This branch of the superficial fibular nerve carries feeling from the inner part of the top of the foot and some of the toes."
+  },
+  "intermediate_dorsal_cutaneous_nerve_of_foot": {
+    "summary": "This branch of the superficial fibular nerve carries feeling from the outer part of the top of the foot and some of the toes."
+  },
+  "recurrent_branch_of_median_nerve": {
+    "summary": "This small branch of the median nerve drives muscles at the base of the thumb. Its course varies between people."
+  },
+  "infrapatellar_fat_pad": {
+    "summary": "This soft pad of fat lies behind the patellar ligament, below the kneecap. It cushions the front of the knee."
+  },
+  "quadratus_lumborum": {
+    "summary": "This deep muscle at each side of the lower back runs from the pelvis to the lowest rib. It bends the trunk sideways and steadies the lower spine.",
+    "aliases": [
+      "QL"
+    ]
+  },
+  "thoracolumbar_fascia": {
+    "summary": "This broad sheet of strong tissue covers the deep back muscles. It links muscles of the back, hips and arms."
+  },
+  "intervertebral_disc_c5_c6": {
+    "summary": "This disc cushions the fifth and sixth neck bones. The C6 nerve root leaves the spine beside it."
+  },
+  "intervertebral_disc_c6_c7": {
+    "summary": "This disc cushions the sixth and seventh neck bones. The C7 nerve root leaves the spine beside it."
+  },
+  "extensor_carpi_radialis_brevis": {
+    "summary": "This forearm muscle bends the wrist back and keeps it steady when you grip. Its tendon is the one most often involved in tennis elbow.",
+    "aliases": [
+      "ECRB"
+    ]
+  },
+  "deep_branch_of_radial_nerve": {
+    "summary": "This branch of the radial nerve passes through the supinator muscle below the elbow. It drives muscles that straighten the fingers and thumb and bend the wrist back."
+  },
+  "extensor_digitorum": {
+    "summary": "This muscle at the back of the forearm straightens the fingers and helps bend the wrist back.",
+    "aliases": [
+      "EDC"
+    ]
+  },
+  "radial_collateral_ligament": {
+    "summary": "This band on the outer side of the elbow helps stop the joint opening sideways."
+  },
+  "superior_gluteal_nerve": {
+    "summary": "This nerve leaves the pelvis above the piriformis. It drives the gluteus medius, the gluteus minimus and the tensor fasciae latae."
+  },
+  "trochanteric_bursa_of_gluteus_maximus_muscle": {
+    "summary": "This fluid-filled sac lies between the gluteus maximus and the bony point on the outside of the hip. It lets the muscle glide over the bone."
+  },
+  "trochanteric_bursa_of_gluteus_medius_muscle": {
+    "summary": "This small fluid-filled sac lies between the gluteus medius tendon and the bony point on the outside of the hip."
+  },
+  "trochanteric_bursa_of_gluteus_minimus_muscle": {
+    "summary": "This small fluid-filled sac lies between the gluteus minimus tendon and the front of the bony point on the outside of the hip."
+  },
+  "flexor_digitorum_brevis": {
+    "summary": "This muscle in the sole lies just above the plantar fascia. It bends the four smaller toes."
+  },
+  "abductor_hallucis": {
+    "summary": "This muscle runs along the inner edge of the foot. It moves the big toe away from the others and supports the arch."
+  },
+  "medial_plantar_nerve": {
+    "summary": "This branch of the tibial nerve carries feeling from the inner part of the sole and the first three and a half toes. It also drives a few small foot muscles."
+  },
+  "lateral_plantar_nerve": {
+    "summary": "This branch of the tibial nerve carries feeling from the outer part of the sole and the last one and a half toes. It drives most of the small muscles of the foot."
+  },
+  "suprascapular_nerve": {
+    "summary": "This nerve passes through a notch at the top of the shoulder blade. It drives the supraspinatus and infraspinatus and carries feeling from the shoulder joint."
+  },
+  "superior_subscapular_nerve": {
+    "summary": "This short nerve runs from the brachial plexus to the upper part of the subscapularis, which turns the arm inwards."
+  },
+  "inferior_subscapular_nerve": {
+    "summary": "This nerve runs from the brachial plexus to the lower part of the subscapularis and to the teres major. Both turn the arm inwards."
+  },
+  "subacromial_bursa": {
+    "summary": "This fluid-filled sac lies between the rotator cuff and the bone above it. It lets the tendons glide when you lift the arm."
+  },
+  "intervertebral_disc_l4_l5": {
+    "summary": "This disc cushions the fourth and fifth bones of the lower back. If it bulges, it can press on the L5 nerve root."
+  },
+  "intervertebral_disc_l5_s1": {
+    "summary": "This disc cushions the lowest bone of the lower back and the sacrum. If it bulges, it can press on the S1 nerve root."
+  },
+  "anterior_root_of_spinal_nerve_c6": {
+    "summary": "The front root of the sixth neck nerve carries signals from the spinal cord to muscles."
+  },
+  "posterior_root_of_spinal_nerve_c6": {
+    "summary": "The back root of the sixth neck nerve carries feeling from skin, muscles and joints to the spinal cord."
+  },
+  "spinal_ganglion_c6": {
+    "summary": "This small swelling on the back root of the sixth neck nerve holds the cell bodies of the nerve fibres that carry feeling."
+  },
+  "anterior_root_of_spinal_nerve_c7": {
+    "summary": "The front root of the seventh neck nerve carries signals from the spinal cord to muscles."
+  },
+  "posterior_root_of_spinal_nerve_c7": {
+    "summary": "The back root of the seventh neck nerve carries feeling from skin, muscles and joints to the spinal cord."
+  },
+  "spinal_ganglion_c7": {
+    "summary": "This small swelling on the back root of the seventh neck nerve holds the cell bodies of the nerve fibres that carry feeling."
   }
 }

@@ -83,6 +83,7 @@
    "Blood supply": "Superficial palmar branch of radial artery",
    "Action": "Palmar abduction of the thumb at the CMC and MCP joints; assists opposition and IP extension"
   },
+  "summary": "This muscle at the base of the thumb lifts the thumb away from the palm. The median nerve supplies it.",
   "function": "The most superficial thenar muscle, forming the lateral bulge of the thenar eminence. It lifts the thumb forwards at right angles to the palm (palmar abduction), opening the hand to grasp large objects, and contributes to opposition and to thumb IP extension through its slip to the dorsal expansion. Because it is almost always purely median-innervated, it is the muscle examined to grade median nerve compression and the standard recording site for median motor nerve conduction studies.",
   "related": [
    "thenar_muscles",
@@ -145,6 +146,7 @@
    "Blood supply": "Superficial palmar branch of radial artery",
    "Action": "Opposition: flexes, abducts and medially rotates the first metacarpal at the trapeziometacarpal joint"
   },
+  "summary": "This muscle at the base of the thumb turns the thumb towards the fingers, as when you pinch.",
   "function": "Lies deep to abductor pollicis brevis and is the only thenar muscle that inserts on the metacarpal shaft rather than the phalanx. By rotating the first metacarpal at the saddle joint it turns the thumb pulp to face the finger pulps, the essential movement of precision pinch. It also acts as a dynamic stabiliser of the trapeziometacarpal joint, which is why thenar strengthening is part of conservative treatment of early thumb-base osteoarthritis.",
   "related": [
    "thenar_muscles",
@@ -176,6 +178,7 @@
    "Blood supply": "Deep palmar arch, princeps pollicis and first palmar metacarpal arteries",
    "Action": "Adducts the thumb; main power for key pinch and for holding objects against the index"
   },
+  "summary": "This fan-shaped muscle deep in the palm pulls the thumb towards the hand, as when you hold a key.",
   "function": "A fan-shaped, two-headed muscle in the deep palm whose oblique and transverse heads are separated by the deep palmar arch as the radial artery enters the palm. It pulls the thumb towards the palm and is the main force generator for key pinch and for gripping between thumb and index. Its aponeurosis spreads over the ulnar collateral ligament of the thumb MCP joint, which is how a torn ligament can flip superficial to it and become trapped (Stener lesion).",
   "related": [
    "deep_branch_of_ulnar_nerve",
@@ -505,6 +508,7 @@
    "Blood supply": "Palmar metacarpal arteries from the deep palmar arch",
    "Action": "Adduct index, ring and little fingers towards the axis of the middle finger (PAD); flex MCP and extend IP joints"
   },
+  "summary": "Three small muscles between the hand bones draw the fingers together.",
   "function": "Three small unipennate muscles, each arising from a single metacarpal and inserting on the same finger on the side facing the middle finger. They draw the fingers together (mnemonic PAD: Palmar ADduct) and, with the dorsal interossei and lumbricals, produce MCP flexion with IP extension. They pass dorsal to the deep transverse metacarpal ligament. Some authors count a slip to the ulnar side of the thumb (often the deep head of flexor pollicis brevis) as a first palmar interosseous, giving four.",
   "related": [
    "deep_branch_of_ulnar_nerve",
@@ -621,6 +625,7 @@
    "Blood supply": "Dorsal and palmar metacarpal arteries",
    "Action": "Abduct the fingers away from the axis of the middle finger (DAB); flex MCP and extend IP joints"
   },
+  "summary": "Four small muscles between the hand bones spread the fingers apart.",
   "function": "Four bipennate muscles filling the spaces between the metacarpals, each arising from the two bones it lies between. They spread the fingers away from the middle finger axis (mnemonic DAB: Dorsal ABduct); the middle finger receives two, so it can move either way, while the thumb and little finger have their own abductors. With the palmar interossei and lumbricals they flex the MCP joints while extending the IP joints and give the fingers lateral stability in grip and keyboard work.",
   "related": [
    "deep_branch_of_ulnar_nerve",

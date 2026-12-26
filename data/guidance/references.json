@@ -790,5 +790,13 @@
   "spRadial": {
     "label": "StatPearls · Radial nerve",
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK534840/"
+  },
+  "frozenShoulder": {
+    "label": "NHS · Frozen shoulder",
+    "url": "https://www.nhs.uk/conditions/frozen-shoulder/"
+  },
+  "frozenShoulderAaos": {
+    "label": "AAOS · Frozen shoulder",
+    "url": "https://www.orthoinfo.org/bodypart/shoulder/frozen-shoulder/"
   }
 }

@@ -1,11 +1,10 @@
 // DOM: control panel (layers, peel, sex, browser, cross-section, views, model), inspector drawer, search, input.
 import { connections, linkNote } from './connections.js';
-import { DATA, ancestors, descendants, resolveGuidance, topics, topicSources } from './data.js';
-import { PARTS } from './rig/index.js';
+import { DATA, PARTS, ancestors, descendants, resolveGuidance, topics, topicSources } from './data.js';
 import {
   brain, setMode, setBrainView, setNetwork, refitBrain, refitBody, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
   compareWith, indexMeshes, refresh, select, focusOn, toggleIsolate, hideSelected, unhideAll, resetCamera, view, goTo, setSex, updateClip, dropHiddenSelection, hitAt, pivotTo, schedule, invalidate, camera, setHover,
-  showTopic, showPart, frameTopic, picture,
+  showTopic, showPart, frameTopic, switchSide, openView, picture,
 } from './app.js';
 
 const $ = id => document.getElementById(id);
@@ -144,6 +143,7 @@ function initStudy(){
   $('tissue-menu').addEventListener('change',e=>{
     const t=e.target.dataset.tissue;
     if(t){
+      for(const m of state.revealed)if(m.userData.tissue===t)state.revealed.delete(m);
       if(e.target.checked)state.excluded.delete(t);
       else state.excluded.add(t);
       if(e.target.checked){
@@ -212,7 +212,10 @@ function buildLayerUI() {
   $('layers').addEventListener('input', e => {
     const n = +e.target.closest('[data-layer]').dataset.layer, k = e.target.dataset.k, L = LAYERS[n];
     if (k === 'on') L.on = e.target.checked;
-    if (k === 'opacity') L.opacity = e.target.value / 100;
+    if (k === 'opacity') {
+      L.opacity = e.target.value / 100;
+      for (const m of state.ghosts) if (m.userData.layer === n) state.ghosts.delete(m); // the slider has the last word
+    }
     if (k === 'peel') L.peel = +e.target.value;
     syncLayerUI();
     refresh();
@@ -292,7 +295,7 @@ function syncCounts() {
   $('estimate').textContent = estimates.size + ' estimated reconstructions';
 }
 export function syncButtons() {
-  $('btn-isolate').disabled = $('d-isolate').disabled = !state.sel;
+  $('btn-focus').disabled = $('btn-isolate').disabled = $('d-isolate').disabled = !state.sel;
   const label = state.isolated ? 'Show all' : 'Isolate';
   setText($('btn-isolate'), label);
   setText($('d-isolate').querySelector('span'), label);
@@ -320,7 +323,7 @@ const hasBoth = parts => ['L','R'].every(side => parts.some(m => m.userData.side
 
 function motorSupply(d, sel, types) {
   if (!types.some(t => t === 'nerve' || t === 'muscle')) return '';
-  const title = d.layer === 2 ? 'Motor supply' : 'Innervated muscles', up = [d.id, ...ancestors(d.id)];
+  const title = d.layer === 2 ? 'Motor supply <small>the nerves that drive it</small>' : 'Innervated muscles <small>the muscles it drives</small>', up = [d.id, ...ancestors(d.id)];
   const linked = id => (connections.get(id) || []).filter(k => presentIdSet().has(k));
   // A part of a muscle uses its muscle's nerves. A group, muscle or nerve, collects its members' links.
   const within = id => [...new Set([id, ...descendants(id)].flatMap(linked))];
@@ -354,7 +357,10 @@ const sourceLinks = sources => sources.map(({label, title, url}) =>
 function references(sources) {
   return sources?.length ? disclosure('References', sourceLinks(sources).join(''), 'references') : '';
 }
+// Sections stay as the reader left them from one structure to the next. Warning signs always start open.
+const sections = new Map();
 function disclosure(title, body, key, open = false) {
+  if (key !== 'redFlags') open = sections.get(key) ?? open;
   return body ? `<details class="reading" data-topic="${key}"${open ? ' open' : ''}>
     <summary>${title}</summary><div>${body}</div></details>` : '';
 }
@@ -627,10 +633,10 @@ function openDrawer(sel) {
     d?.region ? esc(d.region) : '',
     ...path.map(id => `<button data-go="${id}" data-side="${sel.side ?? ''}">${esc(DATA[id].name)}</button>`),
   ].filter(Boolean).join(' <span>›</span> ');
-  $('d-badges').innerHTML = dot(layer) + `<span title="${esc(LAYERS[layer].name + ' · ' + tissue)}">${esc(shortType)}${side && (!pair || sel.partner) ? ' · ' + side : ''}</span>
+  $('d-badges').innerHTML = dot(layer) + `<span title="${esc(LAYERS[layer].name + ' · ' + tissue)}">${esc(shortType)}${side && !pair ? ' · ' + side : ''}</span>
     <span class="${estimates.length ? 'estimated' : ''}">${esc(source)}</span>`;
-  $('d-side').innerHTML = pair && !sel.partner ? '<div class="seg laterality">' +
-    Object.entries(sideNames).map(([k, name]) => `<button data-go="${d.id}" data-side="${k}" aria-pressed="${(sel.side || 'both') === k}">${name}</button>`).join('') + '</div>' : '';
+  $('d-side').innerHTML = pair ? '<div class="seg laterality" role="group" aria-label="Side">' +
+    Object.entries(sideNames).map(([k, name]) => `<button data-turn data-side="${k}" aria-pressed="${(sel.side || 'both') === k}">${name}</button>`).join('') + '</div>' : '';
   $('d-warning').innerHTML = schematic ? `<p class="caution">Schematic reconstruction.
     Position, thickness and course are estimates and have not been clinically verified.</p>` : '';
   $('notes').innerHTML = anatomyNotes(d, sel, types, {
@@ -651,9 +657,15 @@ function closeDrawer() {
   markTree(null);
 }
 function onGo(e) {
+  const side = e.target.closest('#d-side [data-side]')?.dataset.side;
+  go(e);
+  if (side) $('d-side').querySelector(`[data-side=${side}]`)?.focus(); // the buttons were rebuilt
+}
+function go(e) {
   const partner = e.target.closest('[data-pair]')?.dataset.pair;
   if (partner) { compareWith(partner); return; }
-  const { problem, side:shown, part, angle } = e.target.closest('[data-problem],[data-part],[data-angle]')?.dataset ?? {};
+  const { problem, side:shown, part, angle, turn } = e.target.closest('[data-problem],[data-part],[data-angle],[data-turn]')?.dataset ?? {};
+  if (turn != null) { switchSide(shown); return; }
   if (problem) { showTopic(problem, shown); return; }
   if (part) { showPart(part); return; }
   if (angle) {
@@ -665,9 +677,7 @@ function onGo(e) {
   if (!b) return;
   e.preventDefault();
   if (brain) { goTo(b.dataset.go,b.dataset.side); return; }
-  const side = state.sel?.side;
-  const preferred = side && drawer.contains(b) && meshesOf({id:b.dataset.go,side}).length ? side : null;
-  if (!goTo(b.dataset.go, b.dataset.side || preferred)) toast((DATA[b.dataset.go]?.name ?? b.dataset.go) + ' is not in the loaded model');
+  if (!goTo(b.dataset.go, b.dataset.side)) toast((DATA[b.dataset.go]?.name ?? b.dataset.go) + ' is not in the loaded model');
 }
 
 /* ── Structure browser: layer › region file › parent/child tree ── */
@@ -699,7 +709,7 @@ function markTree(sel) {
 
 // Normalize names once per model change. Prefer an exact anatomical name
 // (including literal Left/Right) before treating a word as a side qualifier.
-const normalize = s => s.trim().toLowerCase().replace(/[_\s]+/g, ' ');
+const normalize = s => s.trim().toLowerCase().replace(/['’]/g, '').replace(/[_\s]+/g, ' ');
 let searchIndex = [], matches = [], active = -1;
 function indexSearch() {
   if (brain) {
@@ -710,7 +720,7 @@ function indexSearch() {
     }));
     return;
   }
-  // Lay words find a ready-made view. Structure names still win for an exact match.
+  // Lay words find a ready-made view. Structure names win for an exact match, except over a view's first word.
   const views = [...topics.values()].filter(t => meshesOf({ topic:t.id }).length).map(t => ({
     d:{ id:t.id, name:t.name, layer:meshesOf({ topic:t.id }).some(m => m.userData.layer === 5) ? 5 : 2 }, topic:true,
     keys:[t.name, ...t.terms].map(normalize), sides:new Set(t.side === 'both' ? [null] : ['L','R']),
@@ -720,7 +730,8 @@ function indexSearch() {
     const keys = [d.name, d.id, d.latin, ...(d.aliases || [])].filter(Boolean).map(normalize);
     const sides = new Set(parts.map(m => m.userData.side));
     return { d, keys, sides, schematic: parts.some(m => m.userData.id === d.id && m.userData.source === 'schematic') };
-  }));
+  // The attachment surfaces of a muscle come after the muscle itself.
+  }).sort((a, b) => a.d.id.endsWith('_tendon_surface') - b.d.id.endsWith('_tendon_surface')));
 }
 function lookup(query) {
   let q = normalize(query), side;
@@ -732,17 +743,16 @@ function lookup(query) {
     side = { left:'L', right:'R', l:'L', r:'R', both:'both' }[word];
     q = term;
   }
-  const ranks = [[], [], [], []];
+  const ranks = [[], [], [], [], []];
   for (const item of searchIndex) {
     const { keys, sides } = item;
     if (side && side !== 'both' && !sides.has(side) && !sides.has(null) && !sides.has(undefined)) continue;
     const rank = keys[0] === q || keys[1] === q ? 0 : keys.includes(q) ? 1 :
-      keys.some(k => k.startsWith(q)) ? 2 : keys.some(k => k.includes(q)) ? 3 : -1;
+      keys[0].startsWith(q) ? 2 : keys.some(k => k.startsWith(q)) ? 3 : keys.some(k => k.includes(q)) ? 4 : -1;
     if (rank >= 0 && ranks[rank].length < 40) ranks[rank].push({ ...item, side });
   }
   return ranks.flat().slice(0, 40);
 }
-export const findEntry = q => lookup(q)[0]?.d ?? null;
 function closeSearch() {
   results.hidden = true;
   search.setAttribute('aria-expanded', 'false');
@@ -920,8 +930,12 @@ function initTools() {
   };
   hooks.camera();
   $('gizmo').onclick = e => {
-    const v = e.target.closest('[data-axis-view]')?.dataset.axisView;
-    if (v) view(v);
+    let b = e.target.closest('[data-axis-view]');
+    if (b && e.detail) { // the touch areas overlap, so take the nearest letter, and the front one of two in line
+      const away = c => { const r = c.getBoundingClientRect(); return Math.hypot(r.x + r.width/2 - e.clientX, r.y + r.height/2 - e.clientY) - c.style.zIndex / 100; };
+      b = [...$('gizmo').querySelectorAll('button')].reduce((a, c) => away(c) < away(a) ? c : a);
+    }
+    if (b) view(b.dataset.axisView);
   };
   const syncOrbit = () => { for (const b of $('orbit-mode').children) setPressed(b, b.dataset.orbit === controls.mode); };
   controls.addEventListener('mode', syncOrbit);
@@ -944,12 +958,12 @@ function initTools() {
     const v = e.target.closest('[data-view]')?.dataset.view;
     if (v) { view(v); closeTools(); $('view-toggle').focus(); }
   };
-  $('btn-reset').onclick = () => { if (brain?.view !== 'networks') select(null); resetCamera(); };
+  $('btn-reset').onclick = () => { if (brain?.view !== 'networks' && !openView()) select(null); resetCamera(); };
   $('btn-isolate').onclick = $('d-isolate').onclick = toggleIsolate;
   $('d-hide').onclick = hideSelected;
   $('btn-unhide').onclick = () => { unhideAll(); $('btn-reset').focus(); };
   $('solo-indicator').onclick = () => { state.solo = null; syncLayerUI(); refresh(); dropHiddenSelection(); $('btn-reset').focus(); };
-  $('d-focus').onclick = () => state.sel && focusOn(state.sel);
+  $('btn-focus').onclick = $('d-focus').onclick = () => state.sel && focusOn(state.sel);
   $('d-close').onclick = () => clearSelection();
 }
 
@@ -958,7 +972,7 @@ export function onModel() {
   const atlas = model.name === 'Z-Anatomy';
   $('btn-rig').disabled = atlas;
   $('mode-switch').hidden = !atlas || !meshes.some(m => m.userData.tissue === 'brain');
-  $('study').hidden = $('problem-menu').hidden = $('tissue-menu').hidden = $('origin').hidden = !atlas;
+  $('study').hidden = $('problem-menu').hidden = $('common-problems').hidden = $('tissue-menu').hidden = $('origin').hidden = !atlas;
   $('specimen').textContent = atlas ? 'Adult male reference' : model.name;
   syncCounts();
   syncLayerUI();
@@ -1000,7 +1014,8 @@ export function initUI({ loadFile, loadRig, link }) {
   initClip();
   initTools();
   $('structure-menu').ontoggle = buildTree;
-  $('problems').innerHTML = [...topics.values()].map(t => `<button type="button" data-problem="${t.id}">${esc(t.name)}</button>`).join('');
+  $('notes').addEventListener('toggle', e => sections.set(e.target.dataset.topic, e.target.open), true);
+  $('problems').innerHTML = $('common').innerHTML = [...topics.values()].map(t => `<button type="button" data-problem="${t.id}">${esc(t.name)}</button>`).join('');
   $('share').onclick = e => {
     const { id } = e.target;
     if (id === 'share') return;
@@ -1010,7 +1025,8 @@ export function initUI({ loadFile, loadRig, link }) {
     if (id === 'share-picture') savePicture();
     if (id === 'share-link') copyLink(link());
   };
-  for (const id of ['featured','problems','d-body','d-path','tree']) $(id).addEventListener('click', onGo);
+  $('problem-menu').ontoggle = e => { if (e.target.open) setTimeout(() => e.target.scrollIntoView({ block:'start' }), 300); }; // after the phone sheet has settled
+  for (const id of ['featured','problems','common','d-body','d-path','tree']) $(id).addEventListener('click', onGo);
   $('sex').onclick = e => { if (e.target.dataset.sex) setSex(e.target.dataset.sex); };
   $('model-file').addEventListener('change', e => { if (e.target.files[0]) loadFile(e.target.files[0]); e.target.value = ''; });
   $('btn-rig').addEventListener('click', loadRig);
@@ -1043,10 +1059,13 @@ export function initUI({ loadFile, loadRig, link }) {
     if (last && e.timeStamp - last.t < 400 && Math.hypot(e.clientX - last.x, e.clientY - last.y) < 8) return pivotTo(last.point);
     const hit = hitAt(e.clientX, e.clientY);
     if (light()) { if (hit) toast(labelOf(selectionOf(hit.object)), 2500); return; }
+    const faded = hit ? null : hitAt(e.clientX, e.clientY, [...state.ghosts]), open = openView();
     if (hit && !e.altKey) {
       tapped = { t: e.timeStamp, x: e.clientX, y: e.clientY, point: hit.point };
       select(hit.object);
-    } else clearSelection();
+    } else if (faded && !e.altKey) select(faded.object);
+    else if (!open) clearSelection();
+    else if (open !== state.sel) select(open, false, true); // a stray click steps back to the view and never closes it
   });
   canvas.addEventListener('pointercancel', () => { downAt = null; });
   canvas.addEventListener('pointerleave', () => { pointer.in = pointer.dirty = false; setHover(null); });
@@ -1068,4 +1087,3 @@ export function initUI({ loadFile, loadRig, link }) {
     else if (!brain && LAYERS[k]) { LAYERS[k].on = !LAYERS[k].on; syncLayerUI(); refresh(); dropHiddenSelection(); }
   });
 }
-export { PICK_MIN };

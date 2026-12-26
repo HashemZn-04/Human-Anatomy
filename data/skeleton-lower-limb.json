@@ -295,6 +295,7 @@
    "Ossification": "Three primary centres (ilium about 8th fetal week, ischium about 4th month, pubis about 5th month); the Y-shaped triradiate cartilage in the acetabulum fuses at about 15-17 years",
    "Attachments": "Gluteal muscles, hip flexors, adductors, hamstrings, abdominal wall, pelvic floor, inguinal, sacrotuberous and sacrospinous ligaments"
   },
+  "summary": "Each hip bone forms one side of the pelvis and holds the socket of the hip joint.",
   "function": "Each hip bone (os coxae) forms one half of the pelvic girdle and is created by the fusion of the ilium, ischium and pubis, whose bodies meet in the cup-shaped acetabulum. The acetabulum receives the femoral head; its horseshoe-shaped lunate surface carries the load and is deepened by the acetabular labrum, while the non-articular fossa holds a fat pad and the ligament of the head of the femur. Broad areas of the bone anchor the gluteal, adductor, hamstring and abdominal muscles, and the obturator foramen, closed by the obturator membrane, transmits the obturator nerve and vessels through the obturator canal.",
   "related": [
    "pelvis",
@@ -573,6 +574,7 @@
    "Ossification": "Calcaneus and talus in fetal life, cuboid around birth, lateral, medial and intermediate cuneiforms at about 1, 2 and 3 years, navicular last at about 2-5 years",
    "Attachments": "Calcaneal tendon, plantar fascia, tibialis anterior and posterior, fibularis longus, short plantar muscles, deltoid, lateral collateral, spring, bifurcate and long plantar ligaments"
   },
+  "summary": "Seven bones form the heel, ankle and arch of the foot. They pass body weight to the front of the foot.",
   "function": "The seven tarsal bones form the hindfoot and midfoot. The talus and calcaneus receive body weight from the tibia and pass it to the heel and, through the transverse tarsal (Chopart) joint, to the navicular and cuboid; the three cuneiforms and the cuboid then articulate with the metatarsals at the tarsometatarsal (Lisfranc) joint. The subtalar and transverse tarsal joints together produce inversion and eversion, letting the foot unlock to adapt to uneven ground and absorb shock early in stance, then lock into a rigid lever for push-off.",
   "related": [
    "foot_bones",
@@ -832,6 +834,7 @@
    "Ossification": "Shaft centres at about 9-10 fetal weeks; one epiphysis each (in the base of the 1st, in the heads of the 2nd-5th), appearing about 3-4 years and fusing about 15-18 years",
    "Attachments": "Dorsal and plantar interossei, tibialis anterior and fibularis longus (1st), fibularis brevis and tertius (5th), oblique head of adductor hallucis (bases 2-4), flexor digiti minimi brevis (5th)"
   },
+  "summary": "Five long bones join the middle of the foot to the toes. They carry weight and help the foot push off.",
   "function": "The five metatarsals link the tarsus to the toes and form the forefoot. Their bases interlock at the tarsometatarsal joints and, with the cuboid and cuneiforms, form the transverse arch. Their heads, together with the hallux sesamoids, make up the weight-bearing ball of the foot, which carries most of the load in late stance and push-off. The first metatarsal is short and thick and carries roughly a third of forefoot load, while the second is the longest and most rigidly fixed, making it the most common site of metatarsal stress fracture.",
   "related": [
    "foot_bones",
@@ -1116,6 +1119,7 @@
    "Ossification": "Primary centres from about 9 fetal weeks (distal first) to late fetal life (middle phalanges); one epiphysis in each base, appearing about 2-8 years and fusing about 14-18 years",
    "Attachments": "Flexor and extensor hallucis longus and brevis, flexor and extensor digitorum longus and brevis, interossei and lumbricals (via extensor expansions), abductor and adductor hallucis, abductor and flexor digiti minimi"
   },
+  "summary": "Fourteen small bones form the toes: two in the big toe and three in each of the others.",
   "function": "The fourteen phalanges form the skeleton of the toes: the hallux has proximal and distal phalanges and each lesser toe has proximal, middle and distal phalanges. They let the toes grip the ground, widen the base of support and spread load across the forefoot, and they lengthen the foot's lever at push-off, when the toes extend at the metatarsophalangeal joints and tension the plantar fascia (windlass mechanism). Compared with the fingers, the lesser-toe middle and distal phalanges are short and stubby, and the middle and distal phalanges of the little toe are often fused.",
   "related": [
    "foot_bones",

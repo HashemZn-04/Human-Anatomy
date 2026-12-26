@@ -1,4 +1,4 @@
-// Runs on every load; results go to the console (and to ?report=1). Fails loudly if data, rig, name resolution or
+// Runs for ?report=1 and in the browser checks. Results go to the console and the report. Fails loudly if data, rig, name resolution or
 // pick filtering drift apart. Missing meshes are reported, not failed: the procedural body may cover a subset.
 import { connections } from './connections.js';
 import * as THREE from 'three';

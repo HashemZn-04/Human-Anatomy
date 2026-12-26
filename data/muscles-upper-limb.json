@@ -221,10 +221,7 @@
   "aliases": [
    "forearm flexors",
    "wrist flexors",
-   "golfer's elbow muscles",
-   "fds",
-   "fcr",
-   "pronator teres"
+   "golfer's elbow muscles"
   ],
   "facts": {
    "Origin": "Common flexor tendon on the medial epicondyle; extra heads from ulna (coronoid, olecranon) and radius (oblique line)",
@@ -260,8 +257,6 @@
    "forearm extensors",
    "wrist extensors",
    "tennis elbow muscles",
-   "ecrb",
-   "edc",
    "ecu"
   ],
   "facts": {
@@ -1178,6 +1173,7 @@
    "Blood supply": "Posterior ulnar recurrent and ulnar arteries",
    "Action": "Wrist flexion and ulnar deviation; stabilises the pisiform"
   },
+  "summary": "This muscle runs along the little finger side of the forearm. It bends the wrist and tilts it towards the little finger. The ulnar nerve supplies it.",
   "function": "The most medial superficial flexor and the strongest wrist flexor; the pisiform develops as a sesamoid bone within its tendon. Its two heads are joined by a fibrous arch (Osborne ligament or humeroulnar arcade) under which the ulnar nerve enters the forearm, then runs beneath the muscle with the ulnar artery to the wrist, where the tendon is the landmark for both. It flexes and ulnarly deviates the wrist, combines with extensor carpi ulnaris for pure ulnar deviation, and fixes the pisiform as an anchor for abductor digiti minimi. It is the only superficial flexor supplied by the ulnar nerve and, lying directly over the ulnar collateral ligament, the most important dynamic valgus stabiliser of the elbow.",
   "related": [
    "ulnar_nerve",
@@ -1352,6 +1348,7 @@
    "Blood supply": "Anterior interosseous artery; radial artery",
    "Action": "Flexes the interphalangeal joint of the thumb; assists MCP and carpometacarpal flexion"
   },
+  "summary": "This deep forearm muscle bends the tip of the thumb. Its tendon passes through the carpal tunnel.",
   "function": "Lies lateral to FDP on the anterior radius; in humans it is a fully separate muscle, whereas in most apes it is reduced or blended with the deep finger flexor, and it gives the powerful thumb-tip flexion needed for precision pinch. Its tendon is the most radial structure in the carpal tunnel, enclosed in its own synovial sheath (the radial bursa), then runs between the sesamoid bones and the heads of flexor pollicis brevis to the distal phalanx. It provides the tip-to-tip pinch used for writing, needlework and picking up small objects. An accessory head (Gantzer muscle), present in many people, can compress the anterior interosseous nerve.",
   "related": [
    "anterior_interosseous_nerve",

@@ -3,15 +3,7 @@
 import * as THREE from 'three';
 import { material } from './looks.js';
 import { mirror } from './geo.js';
-
-export const PARTS = [
-  'skin',
-  'skeleton-skull', 'skeleton-axial', 'skeleton-upper-limb', 'skeleton-lower-limb',
-  'muscles-head', 'muscles-neck', 'muscles-trunk', 'muscles-back', 'muscles-upper-limb', 'muscles-hand', 'muscles-hip-thigh', 'muscles-leg-foot',
-  'organs-thorax', 'organs-abdomen', 'organs-pelvis', 'organs-head-neck',
-  'vessels-head-thorax', 'vessels-abdomen-pelvis', 'vessels-limbs',
-  'nervous-brain', 'nervous-cranial-autonomic', 'nervous-spinal-upper', 'nervous-spinal-lower',
-];
+import { PARTS } from '../data.js';
 
 // onProgress(fraction, partName). Returns { root, report: { parts: {name: {ms, meshes, error?}} } }.
 export async function buildRig(onProgress = () => {}, only = null) {

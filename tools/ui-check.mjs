@@ -195,7 +195,14 @@ export default async function ui(ev, shot, send, delay) {
   await ok("$('#panel').offsetTop>innerHeight*.35",'The sheet stays tall after searching');
 
   // The body fills the screen again after the sheet closes, also mid-flight and after a visit to the brain.
-  const framed = async what => { await ev('anatomy.finishTween()'); assert.ok(await ev("(()=>{const h=y=>anatomy.HOME.target.clone().set(0,y,0).project(anatomy.camera).y;return (h(1.72)-h(0))/2*innerHeight})()")>380,'The body stays small after '+what); };
+  const framed = async what => { // a busy computer may notice the closed sheet late
+    for (let i = 0; i < 20; i++) {
+      await ev('anatomy.finishTween()');
+      if (await ev("(()=>{const h=y=>anatomy.HOME.target.clone().set(0,y,0).project(anatomy.camera).y;return (h(1.72)-h(0))/2*innerHeight})()")>380) return;
+      await delay(100);
+    }
+    assert.fail('The body stays small after '+what);
+  };
   await ev('anatomy.finishTween()');
   await delay(150); // Let a frame apply the zoom limits to the resting camera.
   await ev("$('#panel-details').open=false");
@@ -216,6 +223,52 @@ export default async function ui(ev, shot, send, delay) {
   await ev("$('#view-toggle').click()");
   await targets('#views');
   await ev("$('#view-toggle').click()");
+
+  // With a structure selected: side and actions share one row that stays put, orientation stays above the sheet,
+  // and closing the sheet leaves Focus and Isolate within reach.
+  await ev("anatomy.goTo('supraspinatus','R');anatomy.finishTween()");
+  await delay(400);
+  await ok(() => {
+    const r = s => $(s).getBoundingClientRect(), side = r('#d-side'), act = r('.actions'), g = r('#gizmo'), sheet = r('#drawer');
+    return Math.abs(side.top-act.top)<2 && side.right<=act.left && $('#d-path').offsetHeight<=40 && $('#gizmo').checkVisibility() && g.bottom<=sheet.top && g.top>48;
+  }, 'The phone inspector layout');
+  await ok("$('#selection').scrollTop=400,$('.controls').getBoundingClientRect().top<=$('#selection').getBoundingClientRect().top+1",'The actions scroll away');
+  await targets('#d-body .controls');
+  await shot('mobile-inspector');
+  // The touch areas of the orientation letters overlap. The nearest letter must win from any angle.
+  await ok(() => {
+    const names = ['front','back','left','right','top','bottom'], wrong = [];
+    for (const eye of [[.6,.2,.8],[-.5,.3,.8],[.8,-.3,-.5],[-.9,.1,-.4]]) for (const name of names) {
+      anatomy.controls.setMode('turntable');
+      anatomy.flyTo(anatomy.controls.target.clone().set(...eye).normalize().add(anatomy.controls.target), anatomy.controls.target.clone(), 0);
+      anatomy.finishTween(); anatomy.controls.update();
+      const b = $(`#gizmo [data-axis-view=${name}]`), r = b.getBoundingClientRect(), x = r.x+r.width/2, y = r.y+r.height/2;
+      const crowded = [...document.querySelectorAll('#gizmo button')].some(c => { const q = c.getBoundingClientRect(); return c !== b && Math.hypot(q.x-r.x,q.y-r.y) < 3; });
+      if (crowded) continue;
+      document.elementFromPoint(x,y).dispatchEvent(new MouseEvent('click',{bubbles:true,clientX:x,clientY:y,detail:1}));
+      anatomy.finishTween();
+      const d = anatomy.camera.position.clone().sub(anatomy.controls.target).normalize(), i = names.indexOf(name), want = [d.z,-d.z,d.x,-d.x,d.y,-d.y][i];
+      if (want < .99) wrong.push(name+' '+want.toFixed(2));
+    }
+    return wrong.length ? console.error(wrong.join()) : true;
+  }, 'A tap on an orientation letter turned to another side');
+  await ev("$('#collapse-drawer').click()");
+  await delay(400);
+  await reach(['#btn-focus','#btn-isolate','#open-drawer'],'under a closed phone sheet');
+  await ok("$('#btn-isolate').click(),anatomy.state.isolated && $('#btn-isolate').textContent==='Show all'",'Isolate from the bar');
+  await ev("anatomy.select(null)");
+  await ok("!$('#btn-focus').checkVisibility()",'Focus shows without a selection');
+
+  // Two taps to a common problem, and the list in the rail comes into sight when it opens.
+  await ev("$('#mobile-inspect').click()");
+  await delay(400);
+  await reach(['#common [data-problem=outer_elbow_pain]'],'on the empty phone inspector');
+  await ev("$('#common [data-problem=outer_elbow_pain]').click();anatomy.finishTween()");
+  await ok("anatomy.state.sel.topic==='outer_elbow_pain'",'A common problem from the empty inspector');
+  await ev("anatomy.select(null);$('#mobile-search').click();$('#search').blur();$('#problem-menu > summary').click()");
+  await delay(900);
+  await ok(() => { const r = $('#problems button').getBoundingClientRect(); return r.top > $('#panel').getBoundingClientRect().top && r.bottom < innerHeight && r.height >= 40; }, 'The opened list is out of sight');
+  await ev("$('#problem-menu').open=false");
   await send('Emulation.setTouchEmulationEnabled',{enabled:false});
   await send('Emulation.clearDeviceMetricsOverride');
   await delay(200);

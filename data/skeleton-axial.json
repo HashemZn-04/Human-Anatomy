@@ -654,6 +654,7 @@
    "Clinical levels": "L4-L5 and L5-S1 account for about 90-95% of lumbar disc herniations",
    "Innervation": "Outer third of the annulus by sinuvertebral nerves and grey rami communicantes"
   },
+  "summary": "Five discs cushion the bones of the lower back. Each has a tough outer ring and a softer centre, and lets the spine bend a little.",
   "function": "The five lumbar discs are the thickest and bear the highest compressive loads in the column, with the nucleus pulposus converting axial load into annular hoop stress. They are taller in front, especially at L4-L5 and L5-S1, which creates the lumbar lordosis. Lumbar discs are most prone to degeneration and herniation, typically through a posterolateral annular fissure where the posterior longitudinal ligament is thinnest, compressing the traversing nerve root (L5 at L4-L5, S1 at L5-S1), and because of this are the principal structural source of sciatica.",
   "related": [
    "intervertebral_discs",
@@ -1182,6 +1183,7 @@
    "Attachments": "Psoas major, quadratus lumborum, iliolumbar ligament (in some people), erector spinae, multifidus, intertransversarii",
    "Surface/level landmark": "Level of the supracristal plane through the highest points of the iliac crests (Tuffier line) and of the aortic bifurcation; used to locate L3-L4 and L4-L5 for lumbar puncture"
   },
+  "summary": "The fourth bone of the lower back carries much of the weight of the body above it.",
   "function": "L4 is the usual level for the aortic bifurcation, with the confluence of the inferior vena cava just below, and for the supracristal plane through the highest points of the iliac crests (Tuffier line), which clinicians use to find the L3-L4 and L4-L5 interspaces for lumbar puncture and spinal anaesthesia. The L4-L5 disc is one of the two most frequently herniated lumbar discs.",
   "related": [
    "vertebra_l3",
@@ -1215,6 +1217,7 @@
    "Attachments": "Iliolumbar ligaments (transverse processes to the ilium), psoas major, quadratus lumborum, multifidus, erector spinae, lumbosacral ligaments",
    "Surface/level landmark": "Near the pelvic brim and the common iliac vessels; the sacral promontory lies just below its anterior inferior edge"
   },
+  "summary": "The lowest bone of the lower back sits on the sacrum. It passes the weight of the body above to the pelvis.",
   "function": "L5 is the largest mobile vertebra, with a wedge-shaped body that is taller in front and forms the lumbosacral angle at the sacral promontory. Its thick pyramidal transverse processes are tied to the ilium by the iliolumbar ligaments, which resist forward slip and rotation. Because it carries the weight of the trunk onto the sacrum at an oblique angle, L5 is the commonest site of isthmic spondylolisthesis and the L5-S1 disc is the other most frequently herniated lumbar disc.",
   "related": [
    "vertebra_l4",
@@ -1250,6 +1253,7 @@
    "Attachments": "Piriformis, gluteus maximus, iliacus (ala), erector spinae and multifidus, thoracolumbar fascia, sacrotuberous, sacrospinous, sacroiliac and iliolumbar ligaments, coccygeus",
    "Sex differences": "Broader, shorter and less curved in females, giving a wider pelvic inlet and outlet"
   },
+  "summary": "This triangular bone at the base of the spine is made of five fused vertebrae. It links the spine to the pelvis.",
   "function": "The sacrum is the triangular keystone that links the spine to the pelvis. Its wide base articulates with L5 at the lumbosacral angle, and its large auricular surfaces form the sacroiliac joints with the ilia, which transmit trunk weight to the lower limbs and are locked by strong ligaments. The four pairs of anterior sacral foramina transmit the ventral rami of S1-S4 to the sacral and coccygeal plexuses, the sacral canal contains the cauda equina and filum terminale to about S2 (dural sac ending), and the hiatus is the entry for caudal epidural injection. Its female form is broader, shorter and less curved, favouring childbirth.",
   "related": [
    "vertebra_l5",
