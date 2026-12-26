@@ -13383,7 +13383,7 @@
  {
   "id": "subcostal_nerve",
   "name": "Subcostal nerve",
-  "part": "nervous-spinal-lower",
+  "part": "nervous-spinal-upper",
   "layer": 5,
   "schematic": true,
   "aliases": [

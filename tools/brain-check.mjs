@@ -1,18 +1,12 @@
 import assert from 'node:assert/strict';
 
-export default async function checkBrain(ev,shot,send,delay,fromURL) {
+export default async function checkBrain(ev,shot,send,delay,layers) {
   const test = async fn => assert.ok(await ev('('+fn.toString()+')()'),fn.toString());
   const click = async selector => ev(`document.querySelector('${selector}').click();anatomy.finishTween()`);
-  if (fromURL) await test(()=>anatomy.brain?.view==='anatomy');
-  else {
-    await test(()=>{
-      const resources=performance.getEntriesByType('resource');
-      return !anatomy.brain && !resources.some(r=>r.name.includes('brain-research.json')) &&
-        resources.filter(r=>r.name.endsWith('.glb.gz')).length===6;
-    });
-    await click('[data-mode=brain]');
-    for (let i=0;i<50 && !await ev('!!anatomy.brain');i++) await delay(100);
-  }
+  assert.equal(layers(),6,'Each layer should be downloaded once');
+  await test(()=>!anatomy.brain && !performance.getEntriesByType('resource').some(r=>r.name.includes('brain-research.json')));
+  await click('[data-mode=brain]');
+  for (let i=0;i<50 && !await ev('!!anatomy.brain');i++) await delay(100);
   await ev('anatomy.finishTween()');
   await test(()=>{
     const a=anatomy, visible=a.meshes.filter(m=>m.visible);

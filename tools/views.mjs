@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-export default async function verify(ev,shot,send,delay) {
+export default async function verify(ev,shot,send,delay,layers) {
  const go=async expression=>{await ev(expression+';anatomy.finishTween()');await delay(450);};
  const visible=()=>ev('anatomy.meshes.filter(m=>m.visible).length');
  const study=async name=>go('document.querySelector("[data-study='+name+']").click()');
@@ -179,7 +179,7 @@ export default async function verify(ev,shot,send,delay) {
  for(let i=0;i<100&&!await ev("!!document.getElementById('report')");i++)await delay(200);
  await dom(()=>{
    const report=JSON.parse(document.getElementById('report').textContent);
-   return report.meshes===3708&&report.triangles===3974689&&!report.errors.length&&!report.selfTestFails.length
+   return report.meshes===3710&&report.triangles===4567825&&!report.errors.length&&!report.selfTestFails.length
      &&anatomy.state.sel.side==='L'&&anatomy.state.isolated&&!!document.querySelector('#d-warning .caution');
  });
  console.log('Shared selection and JSON report passed');
@@ -197,8 +197,7 @@ export default async function verify(ev,shot,send,delay) {
  await test("anatomy.meshes.length>0&&anatomy.LAYERS[1].opacity===.45&&!document.getElementById('btn-rig').disabled");
  await dom(async ()=>{
    const transfer=new DataTransfer();
-   const res=await fetch('models/skin.glb.gz');
-   const bytes=await new Response(res.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+   const bytes=await (await fetch('sample.glb')).arrayBuffer();
    transfer.items.add(new File([bytes],'sample.glb',{type:'model/gltf-binary'}));
    dispatchEvent(new DragEvent('dragenter',{dataTransfer:transfer}));
    const shown=!document.getElementById('drop').hidden;
@@ -211,21 +210,23 @@ export default async function verify(ev,shot,send,delay) {
  await waitFor("anatomy.model.name==='Z-Anatomy'");
  await test("anatomy.meshes.length>0&&anatomy.meshes.every(m=>m.userData.part==='skeleton-upper-limb')");
  console.log('Legacy rig, GLB drop and atlas restore passed');
+ layers();
  await send('Page.navigate',{url:new URL('../index.html?model=sample.glb&op=1:75',link).href});
  await waitFor("window.anatomy?.model.name==='sample.glb'");
  await test("anatomy.meshes.length===1&&anatomy.meshes[0].material.opacity===.75");
- await test("!performance.getEntriesByType('resource').some(r=>r.name.endsWith('.glb.gz'))");
+ assert.equal(layers(),0,'An external model should not download the atlas');
  await send('Page.navigate',{url:new URL('../index.html?model=models/coverage.json&parts=skin&layers=1',link).href});
  await waitFor("window.anatomy?.model.name==='Z-Anatomy'&&anatomy.meshes.length===1&&anatomy.meshes[0].visible");
  console.log('Direct external URL and invalid file fallback passed');
+ layers();
  await send('Page.navigate',{url:new URL('../index.html?mode=brain&brainView=networks&network=cen&env=forest&parts=nervous-brain',link).href});
  await waitFor("window.anatomy?.brain?.network==='cen'");
  await dom(async ()=>{
    const a=window.anatomy;
    await a.environments.ready;
    return a.brain.view==='networks' && a.environments.current==='forest' &&
-     a.brain.arcs.children.length>0 && a.renderer.getContext().getError()===0 &&
-     performance.getEntriesByType('resource').filter(r=>r.name.endsWith('.glb.gz')).length===1;
+     a.brain.arcs.children.length>0 && a.renderer.getContext().getError()===0;
  });
+ assert.equal(layers(),1,'A partial atlas should download only its own layer');
  console.log('Shared network, environment and partial atlas URL passed');
 }

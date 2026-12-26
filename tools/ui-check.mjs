@@ -17,7 +17,9 @@ export default async function ui(ev, shot, send, delay) {
     };
   })()`);
   const click = async selector => {
-    const at = await ev(`spot(${JSON.stringify(selector)})`);
+    // The toolbar slides when a panel opens or closes, so wait until the target stands still.
+    let at, last;
+    do { last = String(at); at = await ev(`new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r(spot(${JSON.stringify(selector)})))))`); } while (String(at) !== last);
     assert.ok(at, 'Cannot reach '+selector);
     await moveTo(at[0],at[1]);
     await press('click',at[0],at[1]);

@@ -1,6 +1,7 @@
 // Offline checks for the data consumed by js/brain.js, called by validate.mjs.
 import { readFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
+import { decodeLayer } from '../js/atlas-format.js';
 
 const text = value => typeof value === 'string' && value.trim().length > 0;
 const record = value => value && typeof value === 'object' && !Array.isArray(value);
@@ -9,21 +10,13 @@ const vector = value => Array.isArray(value) && value.length === 3 && value.ever
 function brainMeshes(byId, error) {
   // The regional JSON also contains spinal cord records. Only surfaces tagged
   // as brain in the shipped layer are pickable in Brain Explorer.
-  const bytes = gunzipSync(readFileSync(new URL('../models/nerves.glb.gz', import.meta.url)));
-  if (bytes.toString('ascii',0,4) !== 'glTF' || bytes.readUInt32LE(4) !== 2 ||
-      bytes.readUInt32LE(8) !== bytes.length || bytes.toString('ascii',16,20) !== 'JSON') {
-    throw Error('Invalid GLB header in models/nerves.glb.gz');
-  }
-  const gltf = JSON.parse(bytes.toString('utf8', 20, 20 + bytes.readUInt32LE(12)));
-  const nodes = gltf.nodes.filter(n => n.extras?.tissue === 'brain');
+  const nodes = decodeLayer(gunzipSync(readFileSync(new URL('../models/nerves.glb.gz', import.meta.url))), e => e.tissue === 'brain');
   const sides = new Map(), min = [Infinity,Infinity,Infinity], max = min.map(v => -v);
-  for (const {mesh, extras:{id,side}} of nodes) {
+  for (const {extras:{id,side}, ...bounds} of nodes) {
     const entry = byId.get(id);
     if (entry?.f !== 'nervous-brain.json' || entry.d.layer !== 5) error(id, 'brain surface has no matching brain entry');
     if (!sides.has(id)) sides.set(id, new Set());
     sides.get(id).add(side);
-    const bounds = gltf.accessors[gltf.meshes[mesh].primitives[0].attributes.POSITION];
-    if (!vector(bounds?.min) || !vector(bounds?.max)) throw Error('Missing GLB bounds for ' + id);
     for (let i=0; i<3; i++) {
       min[i] = Math.min(min[i], bounds.min[i]);
       max[i] = Math.max(max[i], bounds.max[i]);

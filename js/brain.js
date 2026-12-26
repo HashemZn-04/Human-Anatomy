@@ -90,12 +90,7 @@ class BrainScene {
     for (const m of this.parts) {
       if (m.userData.cap) m.userData.cap.visible = false;
       this.originals.set(m, m.material);
-      // Preserve the atlas's baked shading. Cancel its original pigment before
-      // applying a neutral or network-specific colour.
-      const {r,g,b} = m.userData.sectionColor;
-      const mat = new THREE.MeshStandardMaterial({ roughness:.74, vertexColors:m.material.vertexColors });
-      mat.userData.tint = mat.vertexColors ? new THREE.Color(1/r,1/g,1/b) : new THREE.Color();
-      m.material = mat;
+      m.material = new THREE.MeshStandardMaterial({ roughness:.74 });
     }
     this.active = true;
     scene.add(this.landmarks, this.arcs);
@@ -152,7 +147,6 @@ class BrainScene {
       }
       mat.opacity = dim ? (networks ? .04 : .047) : 1;
       mat.color.set(key ? this.data.networks[key].color : selected ? '#4b9bdb' : dim ? '#a6b4c4' : '#aba49f');
-      mat.color.multiply(mat.userData.tint);
       if (key) mat.color.multiplyScalar(.24);
       this.color(m,state);
       if (!dim) hits.push(m);

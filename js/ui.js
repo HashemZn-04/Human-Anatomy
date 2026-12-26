@@ -342,7 +342,7 @@ function motorSupply(d, sel, types) {
   }).join('');
   return section(title,
     `<div class="pair-list">${buttons}</div><p class="note">${from}${sel.partner
-      ? 'The nerve is gold. The muscle is translucent.'
+      ? 'The nerve is yellow. The muscle is translucent.'
       : 'Select a link to isolate the pair. Only selected motor links are shown.'}</p>`);
 }
 const sourceLinks = sources => sources.map(({label, title, url}) =>

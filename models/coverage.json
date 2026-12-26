@@ -1,10 +1,10 @@
 {
   "sourceMeshes": 2993,
   "schematicTargets": 55,
-  "surfaces": 3708,
+  "surfaces": 3710,
   "namedTargets": 2074,
   "selectableWithGroups": 2269,
-  "triangles": 3974689,
+  "triangles": 4567825,
   "tissues": {
     "tendon": {
       "surfaces": 359,
@@ -51,7 +51,7 @@
       "targets": 16
     },
     "nerve": {
-      "surfaces": 314,
+      "surfaces": 316,
       "targets": 151
     },
     "root": {

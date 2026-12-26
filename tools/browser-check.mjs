@@ -1,7 +1,9 @@
 // Launch a fresh local server and headless Chromium. Run from any directory with Node 22+.
 import { spawn, execFileSync } from 'node:child_process';
 import { createServer } from 'node:http';
-import { createReadStream, existsSync, mkdirSync, mkdtempSync, writeFileSync, rmSync } from 'node:fs';
+import { createReadStream, existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync, rmSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
+import { decodeLayer, toGLB } from '../js/atlas-format.js';
 import { tmpdir } from 'node:os';
 import { resolve, join, sep, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -40,12 +42,15 @@ if (bench && process.argv[3] && process.argv[3]!=='--profile') {
 }
 const shots=join(root,'tools','previews');
 mkdirSync(shots,{recursive:true});
+// Layers served since the last call. A page cannot list what its worker downloads.
+let served=0;
+const layers=()=>{const n=served;served=0;return n;};
 const server=createServer((req,res)=>{
   const pathname=new URL(req.url,'http://localhost').pathname;
+  if(pathname.endsWith('.glb.gz'))served++;
   if(pathname==='/sample.glb'){
-    res.writeHead(200,{'Content-Type':'model/gltf-binary','Content-Encoding':'gzip'});
-    createReadStream(join(root,'models','skin.glb.gz')).pipe(res);
-    return;
+    res.writeHead(200,{'Content-Type':'model/gltf-binary'});
+    return res.end(toGLB(decodeLayer(gunzipSync(readFileSync(join(root,'models','skin.glb.gz'))))));
   }
   const path=resolve(root,'.'+pathname);
   if(!path.startsWith(root)||path.endsWith(sep)||!(baseline.has(path)||existsSync(path))){res.writeHead(404).end();return;}
@@ -73,6 +78,9 @@ chrome.stdio[4].on('data',chunk=>{
       console.log(detail);
       if(msg.params.type==='error')errors.push(detail);
     }
+    // The layers load in a worker, which has its own network and console.
+    if(msg.method==='Target.attachedToTarget'&&msg.params.targetInfo.type==='worker')
+      for(const method of ['Network.enable','Runtime.enable','Runtime.runIfWaitingForDebugger'])send(method,{},msg.params.sessionId).catch(()=>{});
     if(msg.method==='Network.loadingFinished')transferred+=msg.params.encodedDataLength;
     if(msg.method==='Network.responseReceived'&&msg.params.response.status>=400)console.log('HTTP',msg.params.response.url);
   }
@@ -98,6 +106,7 @@ try{
   const {targetId}=await send('Target.createTarget',{url:'about:blank'});
   ({sessionId}=await send('Target.attachToTarget',{targetId,flatten:true}));
   await send('Runtime.enable');await send('Page.enable');await send('Network.enable');
+  await send('Target.setAutoAttach',{autoAttach:true,waitForDebuggerOnStart:true,flatten:true});
   if(bench)await send('Page.addScriptToEvaluateOnNewDocument',{source:`
     Object.defineProperty(window, 'anatomy', {
       configurable: true,
@@ -184,7 +193,7 @@ try{
     }
   }else{
     if(query||part==='views')await shot('front');
-    if(part)await (await import('./'+PARTS[part]+'.mjs')).default(evaluate,shot,send,delay);
+    if(part)await (await import('./'+PARTS[part]+'.mjs')).default(evaluate,shot,send,delay,layers);
   }
   if(errors.length)throw Error(errors.join(', '));
 }finally{

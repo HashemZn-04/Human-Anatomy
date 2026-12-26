@@ -1,38 +1,32 @@
-// This small entry point can start streaming the six layers while the browser
-// links Three.js, prepares lighting and indexes the regional knowledge files.
+// This small entry point starts loading the six layers while the browser links
+// Three.js, prepares lighting and indexes the regional knowledge files.
 // Standalone models, the legacy viewer and partial atlases skip the eager work.
 export const files = ['skin','muscles','organs','circulation','nerves','skeleton'];
-// Inspect the first chunk because some static hosts decode .gz automatically.
-// Start inflating while the rest arrives, without buffering a separate Blob.
-async function layerBuffer(response) {
-  if(!response.body)throw Error('Empty atlas layer');
-  const stream=response.body, reader=stream.getReader();
-  const {value:first}=await reader.read();
-  reader.releaseLock();
-  if(!first)throw Error('Empty atlas layer');
-  const body=stream.pipeThrough(new TransformStream({start(c){c.enqueue(first);}}));
-  return new Response(first[0]===31 ? body.pipeThrough(new DecompressionStream('gzip')) : body).arrayBuffer();
+
+// The order travels in the worker's name. A message would wait until this busy thread is idle.
+function load(names, ids) {
+  const worker = new Worker(new URL('./atlas-worker.js', import.meta.url), {type:'module', name:JSON.stringify({names, ids})});
+  const waiting = new Map();
+  worker.onmessage = ({data:{name, meshes, error}}) => {
+    const {resolve, reject} = waiting.get(name);
+    waiting.delete(name);
+    if (error) reject(Error(error)); else resolve(meshes);
+    if (!waiting.size) worker.terminate();
+  };
+  worker.onerror = () => { for (const {reject} of waiting.values()) reject(Error('The layer decoder did not start')); };
+  return new Map(names.map(name => {
+    const layer = new Promise((resolve, reject) => waiting.set(name, {resolve, reject}));
+    layer.catch(() => {}); // An early failure is rethrown through the normal loading screen.
+    return [name, layer];
+  }));
 }
 
-async function download(file) {
-  const res = await fetch('models/'+file+'.glb.gz');
-  if (!res.ok) throw Error(file+' returned '+res.status);
-  return layerBuffer(res);
-}
-
-const pending = new Map();
 const params = new URLSearchParams(location.search);
-if (!params.get('model') && params.get('rig') !== 'legacy' && !params.has('parts') && location.protocol !== 'file:') {
-  for (const file of files) {
-    // Capture early failures and rethrow through the normal loading screen.
-    pending.set(file, download(file).catch(error => ({error})));
-  }
-}
-export async function readLayer(file) {
-  const stream = pending.get(file);
-  pending.delete(file);
-  if (!stream) return download(file);
-  const result = await stream;
-  if (result.error) throw result.error;
-  return result;
+let early = !params.get('model') && params.get('rig') !== 'legacy' && !params.has('parts') && location.protocol !== 'file:' && load(files);
+
+// A promise of decoded meshes for each named layer. `ids` limits a partial atlas to some structures.
+export function readLayers(names, ids) {
+  const started = early;
+  early = null;
+  return started || load(names, ids);
 }

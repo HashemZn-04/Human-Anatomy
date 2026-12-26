@@ -1,13 +1,13 @@
 // The layer files share the same metre-scale space. Never fit layers independently.
 import * as THREE from 'three';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DATA } from './data.js';
-import { setModelRoot } from './app.js';
+import { camera, renderer, scene, setModelRoot } from './app.js';
 
-import { files, readLayer } from './atlas-stream.js';
+import { files, readLayers } from './atlas-stream.js';
+import { FIBER_RANGE } from './atlas-format.js';
 const colors={
-  abdominalSheet:0xe6ccaa, muscle:0xa12e26, tendon:0xf4dfbd, aponeurosis:0xe6ccaa, ligament:0xd3b58b, sheath:0x8dc2c5, fascia:0xc7b3a0,
-  nerve:0xffc23c, root:0xffd76c, autonomic:0xff9438, cord:0xffdfab, brain:0xdfa991,
+  abdominalSheet:0xe6ccaa, muscle:0x7f2322, tendon:0xf4dfbd, aponeurosis:0xe6ccaa, ligament:0xd3b58b, sheath:0x8dc2c5, fascia:0xc7b3a0,
+  nerve:0xe9bd55, root:0xe9bd55, autonomic:0x5f6b45, cord:0xffdfab, brain:0xdfa991,
   skin:0xd9a17f, artery:0xdf3245, vein:0x447bc3, lymph:0x69b599, organ:0xc47668, sense:0xe4d6c3,
   bone:0xeadbc0, tooth:0xfaf6e9, cartilage:0x9bbbc1, larynx:0xafc8ca
 };
@@ -18,144 +18,169 @@ const organColors=[
   [/gland|pancreas|omentum/,0xe8b460],[/iris/,0x48747e],[/pupil/,0x11151c]
 ];
 
-// The transverse coordinates vary slowly along a bundle. Fade detail below a pixel.
-function fibres(shader){
-  shader.vertexShader='attribute vec3 _fiber;\nvarying vec3 vFibre;\n'+shader.vertexShader.replace('#include <begin_vertex>',
-    '#include <begin_vertex>\nvFibre = _fiber;');
-  shader.fragmentShader='varying vec3 vFibre;\n'+shader.fragmentShader.replace('#include <color_fragment>',[
-    '#include <color_fragment>',
-    'float u = dot(vFibre,vec3(2130.,-1490.,2890.));',
-    'float broad = dot(vFibre,vec3(1020.,-340.,920.));',
-    'float strands = sin(u + 0.65*sin(broad*0.9)) * (1.-smoothstep(0.4,3.,fwidth(u)));',
-    'float bundle = sin(broad) * (1.-smoothstep(0.4,3.,fwidth(broad)));',
-    'diffuseColor.rgb *= 1.0 + 0.096*strands + 0.049*bundle;'
-  ].join('\n'));
-}
-// At whole-body scale, give very fine branches a visible silhouette. No offset in close-ups.
-function enhanceNerves(shader){
-  shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>',[
-    '#include <begin_vertex>',
-    'float distanceToEye = length((modelViewMatrix*vec4(position,1.)).xyz);',
-    'transformed += normal * smoothstep(.65,2.6,distanceToEye)*.00066;'
-  ].join('\n'));
-}
+// Nerve classes differ in lightness as well as hue, so they read without colour vision.
+const nerveColors=[
+  [/^anterior_root_of_spinal|^motor_root/,0xc0742f],[/^posterior_root_of_spinal|^spinal_ganglion|^sensory_root/,0xf4dd8e],
+  [/brachial_plexus/,0xd69a2c]
+];
 
-// atlas-pack stores each blend as one normalized byte. Reuse the 256 possible
-// weights instead of applying a power function per vertex.
-const weights=Float64Array.from({length:256},(_,i)=>(i/255)**1.25);
-const meat=new THREE.Color(colors.muscle), collagen=new THREE.Color(colors.tendon);
-function shadeColors({ _shade:shade, _blend:blend }, color, tissue) {
-  const rgb=new Uint8Array(3*shade.count);
-  const start=blend && tissue!=='muscle' ? meat : color;
-  const end=tissue==='muscle' ? collagen : color;
-  const dr=end.r-start.r, dg=end.g-start.g, db=end.b-start.b;
-  const bytes=blend?.normalized && blend.array instanceof Uint8Array ? blend.array : null;
-  for(let i=0,j=0;i<shade.count;i++){
-    const light=shade.array[i];
-    const weight=bytes ? weights[bytes[i]] : blend ? blend.getX(i)**1.25 : 0;
-    rgb[j++]=Math.round(light*(start.r+dr*weight));
-    rgb[j++]=Math.round(light*(start.g+dg*weight));
-    rgb[j++]=Math.round(light*(start.b+db*weight));
-  }
-  return new THREE.BufferAttribute(rgb,3,true);
+// Tissue lighting: light wraps past the edge of a soft tissue, and "sheen" is a highlight
+// drawn out along the strands. Everything else is the standard three.js material.
+const lambert='reflectedLight.directDiffuse += irradiance * BRDF_Lambert( material.diffuseColor );';
+const {lights_physical_pars_fragment:standard}=THREE.ShaderChunk;
+if(!standard.includes(lambert))throw Error('This three.js release lights materials differently. Update js/atlas.js');
+const lighting='vec3 along = vec3(0.);\nfloat silk = 1.;\n'+standard.replace(lambert,`
+  vec3 soft = saturate((dot(geometryNormal, directLight.direction) + gloss.rgb)/(1. + gloss.rgb));
+  reflectedLight.directDiffuse += soft * directLight.color * BRDF_Lambert(material.diffuseColor);
+  vec3 halfway = normalize(directLight.direction + geometryViewDir);
+  float nh = dot(geometryNormal, halfway), th = dot(along, halfway);
+  reflectedLight.directSpecular += irradiance * gloss.a * silk * exp(-(th*th*2.8 + max(0., 1. - nh*nh - th*th)*18.)/(nh*nh + .001));`);
+
+// Three programs serve every tissue. Fewer programs mean less waiting at start-up and on the first
+// section cut. Attributes that a mesh does not carry read as zero.
+const programs={
+  // Bones, vessels, organs and everything else without a grain.
+  plain:{},
+  // Strands run along a muscle and on into its tendon. Their coordinates vary slowly along a bundle.
+  // grain.xyz is the main direction of a collagen piece. grain.w is 0 for a muscle, which ends as
+  // tendon, 1 for a tendon, which starts as muscle, and 2 for a piece that is collagen throughout.
+  strands:{
+    vertex:'attribute vec2 _fiber;\nattribute float _shade, _blend;\nuniform vec4 grain;\nvarying vec4 vStrand;\nvarying vec3 vAlong;',
+    place:`vStrand = vec4(_fiber*${FIBER_RANGE}., _shade > 0. ? _shade : 1., _blend);\nvAlong = normalMatrix*grain.xyz;`,
+    fragment:`varying vec4 vStrand;\nvarying vec3 vAlong;\nuniform vec4 grain;
+      const vec3 meat = vec3(${new THREE.Color(colors.muscle).toArray()}), pearl = vec3(${new THREE.Color(colors.tendon).toArray()});`,
+    color:`
+      float u = vStrand.x, broad = vStrand.y;
+      float fine = sin(u + .65*sin(broad*.9)) * (1. - smoothstep(.4, 3., fwidth(u)));
+      float bundle = sin(broad) * (1. - smoothstep(.4, 3., fwidth(broad)));
+      float tendon = grain.w > 1. ? 1. : saturate(vStrand.w + vStrand.w*(1. - vStrand.w)*(.25*fine + .1*bundle));
+      vec3 flesh = grain.w > 0. ? meat : diffuseColor.rgb, collagen = grain.w > 0. ? diffuseColor.rgb : pearl;
+      diffuseColor.rgb = mix(flesh, collagen, pow(tendon, 1.25)) * vStrand.z * (1. + .096*fine + .049*bundle);`,
+    normal:'silk = smoothstep(.6, 1., tendon);\nalong = normalize(vAlong - dot(vAlong, normal)*normal + vec3(1e-6));',
+  },
+  // Fascicles follow the angle around the stored axis. Whole numbers of strands leave no seam.
+  // Far away, very fine branches widen to about a pixel, by 0.66 mm at most and never close up.
+  nerve:{
+    vertex:'attribute vec3 _axis;\nattribute float _shade;\nuniform float viewport;\nvarying vec3 vAxis, vRound, vAlong;\nvarying float vShade;',
+    place:`
+      float pixel = 2.*length((modelViewMatrix*vec4(position, 1.)).xyz)/(projectionMatrix[1][1]*viewport);
+      transformed += normal*clamp(pixel - .0004, 0., .00066);
+      vAxis = _axis; vRound = normal; vAlong = normalMatrix*_axis; vShade = _shade > 0. ? _shade : 1.;`,
+    fragment:'varying vec3 vAxis, vRound, vAlong;\nvarying float vShade;',
+    color:`
+      vec3 axis = normalize(vAxis), side = normalize(cross(axis, vec3(.31, .17, .94)));
+      vec2 ring = normalize(vec2(dot(vRound, side), dot(vRound, cross(axis, side))));
+      float turn = atan(ring.y, ring.x), blur = length(fwidth(ring));
+      float coarse = 1. - smoothstep(.4, 2.4, 7.*blur), thin = 1. - smoothstep(.4, 2.4, 19.*blur);
+      diffuseColor.rgb *= vShade * (1. + .17*coarse*sin(7.*turn) + .1*thin*sin(19.*turn + 1.));`,
+    normal:`
+      along = normalize(vAlong - dot(vAlong, normal)*normal);
+      normal = normalize(normal - cross(along, normal)*(.16*coarse*cos(7.*turn) + .1*thin*cos(19.*turn + 1.)));`,
+    glow:'totalEmissiveRadiance += .22*diffuseColor.rgb*pow(1. - abs(dot(normal, normalize(vViewPosition))), 3.);',
+  },
+};
+const built={};
+function shaderOf(kind){
+  const p=programs[kind], add=(source,chunk,code)=>code?source.replace(`#include <${chunk}>`,`#include <${chunk}>\n${code}`):source;
+  return shader=>{
+    built[kind]??={
+      vertexShader:(p.vertex??'')+'\n'+add(shader.vertexShader,'begin_vertex',p.place),
+      fragmentShader:(p.fragment??'')+'\n'+add(add(add(shader.fragmentShader,'color_fragment',p.color),'normal_fragment_maps',p.normal),
+        'emissivemap_fragment',p.glow).replace('#include <lights_physical_pars_fragment>',
+          (kind==='plain'?'uniform vec4 gloss;':`const vec4 gloss = vec4(${finishes[kind].slice(1)});`)+'\n'+lighting),
+    };
+    Object.assign(shader,built[kind]);
+  };
+}
+const hooks=Object.fromEntries(Object.keys(programs).map(kind=>[kind,shaderOf(kind)]));
+const kinds={
+  nerve:'nerve', root:'nerve', autonomic:'nerve',
+  muscle:'strands', abdominalSheet:'strands', tendon:'strands', ligament:'strands', aponeurosis:'strands'
+};
+// Roughness, then how far light wraps in red, green and blue, then the strength of the sheen.
+const finishes={
+  nerve:[.6,.14,.1,.05,.16], strands:[.8,.2,.07,.06,.3], plain:[.69,0,0,0,0], organ:[.45,.32,.2,.17,0]
+};
+const viewport={value:1}, measure=()=>{viewport.value=renderer.domElement.height;};
+addEventListener('resize',measure); // after the listener in app.js, which sizes the canvas
+measure();
+
+function materialOf(tissue,color,grain=[0,0,0],blend=true){
+  const kind=kinds[tissue]??'plain', role=tissue==='muscle'?0:blend?1:2;
+  const [roughness,...gloss]=finishes[['organ','brain','cord'].includes(tissue)?'organ':kind];
+  const mat=new THREE.MeshStandardMaterial({color,roughness:role===2&&kind==='strands'?.62:roughness,side:tissue==='skin'?THREE.FrontSide:THREE.DoubleSide});
+  mat.forceSinglePass=true;
+  const uniforms={nerve:{viewport},plain:{gloss:{value:new THREE.Vector4(...gloss)}},strands:{grain:{value:new THREE.Vector4(...grain,role)}}}[kind];
+  mat.onBeforeCompile=shader=>{Object.assign(shader.uniforms,uniforms);hooks[kind](shader);};
+  mat.customProgramCacheKey=()=>kind;
+  return mat;
+}
+// Ask for the programs before they are needed, so the graphics driver compiles them in the background:
+// first those on screen, then those for see-through tissue and for the outline around a selection.
+const samples=new THREE.Group(), offscreen=new THREE.WebGLRenderTarget(1,1);
+function warm(){
+  const compile=()=>renderer.compile(samples,camera,scene);
+  for(const t of ['bone','muscle','nerve','skin'])samples.add(new THREE.Mesh(new THREE.BufferGeometry(),materialOf(t,0)));
+  compile();
+  return ()=>{
+    const saved=renderer.getRenderTarget();
+    renderer.setRenderTarget(offscreen);
+    compile();
+    renderer.setRenderTarget(saved);
+    for(const m of samples.children)Object.assign(m.material,{transparent:true,needsUpdate:true});
+    compile();
+  };
 }
 
 function finish(m){
   const u=m.userData, d=DATA[u.id], g=m.geometry, {tissue,id}=u;
   if(!d||!colors[tissue])throw Error('Unknown atlas structure '+id);
-  let color=colors[tissue];
-  if(d.layer===3)color=organColors.find(([re])=>re.test(id))?.[1]||color;
-  const mat=new THREE.MeshStandardMaterial({color,roughness:tissue==='muscle'?.57:.69,side:THREE.DoubleSide});
-  mat.forceSinglePass=true;
-  if(tissue==='skin')mat.side=THREE.FrontSide;
-  if(tissue==='nerve'||tissue==='root'||tissue==='autonomic')mat.onBeforeCompile=enhanceNerves;
+  const named=(d.layer===3?organColors:tissue==='autonomic'?[]:d.layer===5?nerveColors:[]).find(([re])=>re.test(id));
+  const mat=materialOf(tissue,named?.[1]??colors[tissue],u.grain,!!g.attributes._blend);
   if(tissue==='muscle' || tissue==='brain'){
     let seed=0;
     for(const c of id)seed=(seed*31+c.charCodeAt(0))%61;
     mat.color.offsetHSL((seed-30)/4300,0,(seed-30)/1900);
   }
-  u.sectionColor=mat.color.clone();
-  if(g.attributes._shade){
-    g.setAttribute('color',shadeColors(g.attributes,mat.color,tissue));
-    mat.color.set(0xffffff);
-    g.deleteAttribute('_shade');
-    g.deleteAttribute('_blend');
-    mat.vertexColors=true;
-  }
-  if(g.attributes._fiber)mat.onBeforeCompile=fibres;
-  if(['root','nerve','autonomic'].includes(tissue))mat.emissive.copy(mat.color).multiplyScalar(.19);
+  if(kinds[tissue]==='nerve')mat.emissive.copy(mat.color).multiplyScalar(.04);
   m.material=mat;
   const b=g.boundingBox;
-  Object.assign(u,{part:d.part,depth:d.depth,layer:d.layer,sex:d.sex,head:b.min.y>1.47,baseEmissive:mat.emissive.clone()});
-  m.renderOrder=10-d.layer;
+  Object.assign(u,{part:d.part,depth:d.depth,layer:d.layer,sex:d.sex,head:b.min.y>1.47,sectionColor:mat.color.clone(),baseEmissive:mat.emissive.clone()});
 }
 
-// Fast path for tools/atlas-pack.mjs only. Each mesh has one untransformed
-// triangle primitive and each attribute occupies a distinct, tightly packed
-// buffer view. Retain views into the layer instead of copying its binary chunk
-// and then copying each view again. Other layouts go through GLTFLoader.
-const types={5121:Uint8Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array};
-const attributes=new Set(['POSITION','NORMAL','_FIBER','_BLEND','_SHADE']);
-function unpackLayer(buffer,only) {
-  if(buffer.byteLength<28)return null;
-  const header=new DataView(buffer), word=offset=>header.getUint32(offset,true);
-  if(word(0)!==0x46546c67 || word(4)!==2 || word(8)!==buffer.byteLength || word(16)!==0x4e4f534a)return null;
-  const base=28+word(12);
-  if(base>buffer.byteLength || word(base-4)!==0x004e4942 || word(base-8)!==buffer.byteLength-base)return null;
-  const doc=JSON.parse(new TextDecoder().decode(new Uint8Array(buffer,20,word(12))));
-  if(doc.asset?.generator!=='Human Anatomy Explorer' || doc.extensionsUsed || doc.scene!==0 ||
-     doc.scenes?.length!==1 || doc.scenes[0].nodes?.length!==doc.nodes?.length || doc.buffers?.length!==1 ||
-     doc.buffers[0].uri || doc.buffers[0].byteLength!==buffer.byteLength-base)return null;
-  const attrs=[];
-  for(const a of doc.accessors ?? []){
-    const view=doc.bufferViews?.[a.bufferView], Type=types[a.componentType];
-    const size=a.type==='VEC3'?3:a.type==='SCALAR'?1:0;
-    const offset=base+(view?.byteOffset??0);
-    if(!Type || !size || a.sparse || a.byteOffset || !view || view.buffer!==0 || view.byteStride ||
-       offset<base || offset%Type.BYTES_PER_ELEMENT || offset+view.byteLength>buffer.byteLength ||
-       view.byteLength!==a.count*size*Type.BYTES_PER_ELEMENT)return null;
-    const array=new Type(buffer,offset,a.count*size);
-    attrs.push(new THREE.BufferAttribute(array,size,!!a.normalized));
-  }
-  const scene=new THREE.Group(), names=new Map();
-  for(const [i,node] of doc.nodes.entries()){
-    const mesh=doc.meshes?.[node.mesh], prim=mesh?.primitives[0];
-    if(doc.scenes[0].nodes[i]!==i || node.mesh!==i || !node.name || !node.extras || Object.keys(node).length!==3 ||
-       mesh?.primitives.length!==1 || !prim.attributes || prim.indices==null || Object.keys(prim).length!==2)return null;
-    const {min,max,normalized}=doc.accessors?.[prim.attributes.POSITION]??{};
-    if(!min || !max || normalized || !attrs[prim.indices] || !attrs[prim.attributes.NORMAL])return null;
-    const name=THREE.PropertyBinding.sanitizeNodeName(node.name), count=names.get(name)??0;
-    names.set(name,count+1);
-    if(only && !only.includes(DATA[node.extras.id]?.part))continue;
-    const geometry=new THREE.BufferGeometry().setIndex(attrs[prim.indices]);
-    for(const [key,index] of Object.entries(prim.attributes)){
-      if(!attributes.has(key) || !attrs[index])return null;
-      geometry.setAttribute(key.toLowerCase(),attrs[index]);
+const layout={position:[3],normal:[4,true],fiber:[2,true],axis:[4,true],blend:[1,true],shade:[1,true]};
+function buildLayer(decoded){
+  const layer=new THREE.Group();
+  for(const m of decoded){
+    const geometry=new THREE.BufferGeometry().setIndex(new THREE.BufferAttribute(m.index,1));
+    for(const [key,[size,normalized]] of Object.entries(layout)){
+      if(m[key])geometry.setAttribute(key in {position:1,normal:1}?key:'_'+key,new THREE.BufferAttribute(m[key],size,!!normalized));
     }
-    geometry.boundingBox=new THREE.Box3(new THREE.Vector3().fromArray(min),new THREE.Vector3().fromArray(max));
+    geometry.boundingBox=new THREE.Box3(new THREE.Vector3().fromArray(m.min),new THREE.Vector3().fromArray(m.max));
     geometry.boundingSphere=geometry.boundingBox.getBoundingSphere(new THREE.Sphere());
-    const m=new THREE.Mesh(geometry,null); // finish() assigns the tissue material
-    m.name=count ? name+'_'+count : name;
-    m.userData={name:node.name,...node.extras};
-    scene.add(m);
+    const mesh=new THREE.Mesh(geometry,null); // finish() assigns the tissue material
+    mesh.name=m.name;
+    mesh.matrixAutoUpdate=false; // nothing in the atlas moves
+    mesh.userData={name:m.name,...m.extras};
+    layer.add(mesh);
   }
-  return scene;
+  return layer;
 }
 
 export async function loadAtlas(progress, only){
   const root=new THREE.Group(), parts={}, meshes=[];
-  const requested=only && new Set(Object.values(DATA).filter(d=>only.includes(d.part)).map(d=>d.layer));
+  const wanted=only && Object.values(DATA).filter(d=>only.includes(d.part));
+  const requested=wanted && new Set(wanted.map(d=>d.layer));
   const layers=files.filter((_,index)=>!requested || requested.has(index+1));
+  const warmRest=samples.children.length?()=>{}:warm();
+  const loading=readLayers(layers,wanted?.map(d=>d.id));
   let done=0;
   await Promise.all(layers.map(async file=>{
-    const buffer=await readLayer(file);
-    const scene=unpackLayer(buffer,only) ?? (await new GLTFLoader().parseAsync(buffer,'')).scene;
-    root.add(scene);
-    for(const m of scene.children){
-      const d=DATA[m.userData.id];
-      if(only&&!only.includes(d?.part)){m.visible=false; continue;}
+    const layer=buildLayer(await loading.get(file));
+    root.add(layer);
+    for(const m of layer.children){
       finish(m);
-      const part=parts[d.part]??={meshes:0,triangles:0};
+      const part=parts[DATA[m.userData.id].part]??={meshes:0,triangles:0};
       part.meshes++;
       part.triangles+=m.geometry.index.count/3;
       meshes.push(m);
@@ -168,5 +193,6 @@ export async function loadAtlas(progress, only){
   progress(done/(layers.length+1),'Indexing structures');
   await new Promise(r=>requestAnimationFrame(r));
   setModelRoot(root,'Z-Anatomy',()=>meshes);
+  setTimeout(warmRest,1500);
   return {parts};
 }

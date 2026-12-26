@@ -8,13 +8,13 @@ An interactive 3D atlas of an adult male body. Six aligned layers cover skin, th
 
 On Windows, double-click **start.cmd**. Leave the console open while using the atlas. It starts a local server, opens your browser and automatically chooses another port if 8000 is busy. Close the console or press Ctrl+C to stop. The launcher needs Python 3. On other systems run `python3 tools/serve.py`. Use `--no-browser` to just print the local address.
 
-Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file directly blocks module loading. All six default layers and their JS dependencies are local. The compressed models occupy about 62 MiB and take extra memory to decode. An internet connection is only needed for external links, remote model imports or a first rebuild from source.
+Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file directly blocks module loading. All six default layers and their JS dependencies are local. The compressed models occupy about 16 MiB and take extra memory to decode. An internet connection is only needed for external links, remote model imports or a first rebuild from source.
 
 ## Explore
 
 1. Start in the combined view. Drag to rotate, right-drag to pan and scroll to zoom. On touchscreens, pinch to zoom and use two fingers to pan. Click a structure to inspect it. Choose **Layers** to return to the controls or **Inspector** to reopen the selection.
-2. Choose **Muscles** and search for **right biceps brachii**. Select **Musculocutaneous Nerve** under **Motor supply** to isolate the pair. The nerve is gold and the muscle is translucent. Click the same name to return. Links also work from a nerve to a muscle.
-3. Choose **Nerves** and search for **left brachial plexus** or **T8 dorsal root ganglion**. The skeleton is faint so you can see the nerve positions. Use the side buttons to compare paired structures.
+2. Choose **Muscles** and search for **right biceps brachii**. Select **Musculocutaneous Nerve** under **Motor supply** to isolate the pair. The nerve is yellow and the muscle is translucent. Click the same name to return. Links also work from a nerve to a muscle.
+3. Choose **Nerves** and search for **left brachial plexus** or **T8 dorsal root ganglion**. The skeleton is faint so you can see the nerve positions. Motor roots are orange, sensory roots and ganglia are cream, the brachial plexus is amber and other nerves are yellow. Dark bands across a nerve mark an estimated path. Use the side buttons to compare paired structures.
 4. Try **Tendons** and search for **left Achilles tendon** or **pes anserinus**. Use **Deep muscle** to uncover deeper structures, or set **Peel away** yourself as described in step 6.
 5. Open **Tissue types** for individual tissue families including ligaments, fascia, aponeuroses, tendon sheaths, spinal roots and autonomic structures. Clear **Include schematic additions** to exclude the extra reconstructions from both the model and search.
 6. Click a layer's name to show or hide it. Point at a layer for **Solo**, or press [**Adjust**](tools/previews/controls.png) to open opacity, solo and peel for every layer. The browser remembers that choice. With **Adjust** closed, a layer shows a value only when you have changed it. A tick marks 35% on each opacity slider. Below that mark, clicks pass through the layer.
@@ -32,7 +32,7 @@ Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file d
 
 ## Inspector guidance
 
-The [inspector](tools/previews/biceps.png) gives an explanation, training where applicable, prevention, first steps for symptoms, warning signs and references. In the default atlas, 714 selectable IDs or groups have a direct explanation, 577 use parent context and 978 use regional or tissue guidance. Each advice section can draw from a more specific source. For example, a tendon surface can inherit its muscle's training guidance while keeping tendon-specific precautions. The source links need a connection. Reading the notes works offline.
+The [inspector](tools/previews/biceps.png) gives an explanation, training where applicable, prevention, first steps for symptoms, warning signs and references. In the default atlas, 721 selectable IDs or groups have a direct explanation, 573 use parent context and 975 use regional or tissue guidance. Each advice section can draw from a more specific source. For example, a tendon surface can inherit its muscle's training guidance while keeping tendon-specific precautions. The source links need a connection. Reading the notes works offline.
 
 These are educational examples. A clinician can assess symptoms and advise on safe loading and recovery.
 
@@ -46,17 +46,17 @@ Use **Full body** to return to the previous body camera, layer settings, hidden 
 
 ## Coverage
 
-The current release has **2,074 named selections** with their own geometry, **195 additional groups** and **3,708 mesh parts**. A name may describe a head of a muscle, a set of branches, an entire structure or a surface. Left and right usually share one name.
+The current release has **2,074 named selections** with their own geometry, **195 additional groups** and **3,710 mesh parts**. A name may describe a head of a muscle, a set of branches, an entire structure or a surface. Left and right usually share one name.
 
 | Tissue | Named selections | Mesh parts |
 | --- | ---: | ---: |
 | Muscle | 309 | 634 |
 | Tendons and tendinous portions | 173 | 359 |
 | Ligaments and joint structures | 213 | 415 |
-| Cranial and peripheral nerves | 151 | 314 |
+| Cranial and peripheral nerves | 151 | 316 |
 | Spinal roots and ganglia, including the grouped cauda equina | 64 | 127 |
 
-There are 184 selected muscle–nerve relationships. Some muscles have several nerve supplies. A pairing shows the structures in their atlas positions. The exact twig reaching a muscle may be absent. Tendinous portions often use marked surface regions of the muscles and may combine several attachments.
+There are 256 selected muscle–nerve relationships. Some muscles have several nerve supplies. A pairing shows the structures in their atlas positions. The exact twig reaching a muscle may be absent. Tendinous portions often use marked surface regions of the muscles and may combine several attachments.
 
 This is an incomplete anatomical reference. It includes **55 schematic additions** with warnings in the viewer. Some spinal levels and muscle subdivisions are inferred from the source geometry. Fine innervation, small tendon slips, deep fascia and anatomical variants remain incomplete. The project knowledge base has 96 individual entries without separate geometry, including the female urethra, several wrist and throat ligaments, fine organ subdivisions and developmental structures. This list describes the project's existing entries and cannot measure the completeness of human anatomy.
 
@@ -83,23 +83,26 @@ Use **External model** or drop a self-contained GLB onto the page to inspect ano
 
 ## Performance checks
 
-Run `node tools/browser-check.mjs --bench` to measure a fresh Chrome profile without changing the screenshots. Compare with the previous release using `node tools/browser-check.mjs --bench 3cf3d8e`. The test serves the earlier viewer code alongside the same local data, vendor files and geometry. Both versions' code is served from memory in a comparison. Compare uncommitted work fairly by passing the hash from `git stash create`. Use `--bench --profile` for a sampled CPU profile. Profiling adds overhead.
+Run `node tools/browser-check.mjs --bench` to measure a fresh Chrome profile without changing the screenshots. Compare with an earlier release using `node tools/browser-check.mjs --bench 98d0129`. The test serves that release whole, with its own code, data and models. Run it with nothing else open and alternate the two versions. Use `--bench --profile` for a sampled CPU profile. Profiling adds overhead.
 
 Three alternating runs per version on this Windows machine gave the following medians in headless Chrome. Timing varies with processor load, browser and GPU.
 
 | Measurement | Previous release | Current release |
 | --- | ---: | ---: |
-| Navigation to viewer API ready | 1,309 ms | 1,127 ms |
-| Navigation to second animation callback after readiness | 2,251 ms | 2,140 ms |
+| Downloaded on opening | 69.2 MB | 20.4 MB |
+| Navigation to viewer API ready | 993 ms | 980 ms |
+| Navigation to first complete drawing | 1,858 ms | 1,555 ms |
+| Memory for JavaScript objects and geometry | 165.5 MB | 146.5 MB |
+| Drawing the whole body once | 18.3 ms | 17.8 ms |
+| First whole-body cut, to the finished frame | 630 ms | 629 ms |
+| First fade of the muscle layer, to the finished frame | 349 ms | 138 ms |
 | Redraws during 12 pointer moves over empty canvas | 0 | 0 |
-| 200 right biceps mesh lookups | 0.3 ms | 0.2 ms |
-| First right biceps selection | 81.3 ms | 47.8 ms |
-| Right biceps selection, mean of five calls | 39.34 ms | 16.56 ms |
-| Whole-body cut update, mean of 20 calls | 1.07 ms | 1.19 ms |
+| First right biceps selection | 73 ms | 79 ms |
+| Right biceps selection, mean of five calls | 21.6 ms | 23.1 ms |
 
-The second callback estimates initial drawing. Display latency is outside the measurement. Selection and cut timings cover synchronous work and exclude the animation and subsequent GPU rendering. The first selection depends in part on how much indexing the browser can do in idle time.
+The first selection takes slightly longer because the smoother nerves have more triangles to index. Selection timings cover synchronous work and exclude the animation and subsequent GPU rendering. The first selection depends in part on how much indexing the browser can do in idle time.
 
-The bundled loader starts streaming gzip layers while Three.js and the anatomy records load. It reads typed arrays directly from each layer and reuses the 256 possible shading weights. These views retain the layer buffer until the model is released. Other GLB layouts use the general loader. The viewer caches group membership and section bounds, tests spatial bounds before triangles, and builds picking indexes during idle time or when needed. Focus rays stop at the selected surface and stop testing directions that already have too many obstructions. The selection outline runs when camera movement settles. Search uses indexed names, and the structure tree is built on first opening.
+One worker streams, unpacks and decodes the six layers while the page starts the 3D view. Three shader programs serve every tissue, and they compile while the layers load. The viewer draws opaque tissue from the outside in, which skips hidden pixels. It caches group membership and section bounds, tests spatial bounds before triangles, and builds picking indexes during idle time or when needed. Focus rays stop at the selected surface and stop testing directions that already have too many obstructions. The selection outline runs when camera movement settles. Search uses indexed names, and the structure tree is built on first opening.
 
 These changes keep the viewer offline with no build step. A Rust/WebAssembly port would still need browser code for WebGL, UI rendering and file access. The measurements supported eliminating redundant work in those paths first. No Rust toolchain is required to run the viewer.
 
@@ -108,6 +111,6 @@ These changes keep the viewer offline with no build step. A Rust/WebAssembly por
 - `index.html` and `css/app.css` define the viewer. The import map uses `vendor/`.
 - `js/orbit.js` implements the level turntable, optional free orbit and cursor-centred zoom. `js/environments.js` handles lighting and the shared sky shader. `js/landscape.js` generates local panoramas on demand.
 - `js/brain.js` and `data/brain-research.json` load on entry to brain mode. They define anatomy profiles, sources, landmark positions, network memberships and illustrative connections.
-- `js/atlas-stream.js` and `js/atlas.js` load and shade the six compressed GLBs. `js/app.js` controls the scene, picking, isolation, camera and clipping. `js/ui.js` handles the study views, controls and inspector.
+- `js/atlas-stream.js` starts `js/atlas-worker.js`, which loads the six layers and decodes them with `js/atlas-format.js`. `js/atlas.js` shades them. `node tools/atlas-export.mjs <folder>` writes them as ordinary GLB files. `js/app.js` controls the scene, picking, isolation, camera and clipping. `js/ui.js` handles the study views, controls and inspector.
 - `js/data.js` combines 24 regional JSON files from `data/` with the generated `models/catalog.json`. A record has an ID, name, layer, part and optional parent. The regional records include notes, aliases, optional facts and related IDs. The files in `data/guidance/` add targeted notes for generated IDs, tissue and regional profiles and the reference directory. `js/connections.js` contains motor relationships.
 - `tools/build-atlas.mjs` rebuilds the assets from pinned exports. No build step is required to view the shipped atlas. See [the handoff](HANDOFF.md) for build and verification instructions.

@@ -155,6 +155,8 @@ export function refresh() {
     }
     mat.opacity = o;
     mat.depthWrite = !transparent;
+    // Opaque tissue draws from the outside in, so hidden pixels are skipped. See-through tissue needs the reverse.
+    m.renderOrder = transparent ? 10 - ud.layer : ud.layer;
     m.visible = o > 0.005;
     if (clipped && !transparent && m.visible) capOf(m).visible = true;
     else if (ud.cap) ud.cap.visible = false;
@@ -223,7 +225,7 @@ const boxHit = new THREE.Vector3();
 export const clippedAway = h => !!h.object.material.clippingPlanes?.some(plane => plane.distanceToPoint(h.point) < 0);
 // A broader leaf makes the first build cheaper while keeping most triangles
 // out of subsequent ray tests. Keep the shared GLB index buffers unchanged.
-const treeOptions = { indirect:true, maxLeafTris:24 };
+const treeOptions = { indirect:true, maxLeafTris:48 };
 function addHits(m,hits) {
   const box = atlasBounds.get(m);
   if (box && !box.containsPoint(raycaster.ray.origin) &&
@@ -710,7 +712,8 @@ function drawFrame(now, dt) {
   const glow = state.sel?.partner ? 0 : 0.14;
   if (!brain) for (const m of state.group) {
     if(!state.sel?.partner)m.material.emissive.copy(SELECT_COLOR).multiplyScalar(glow);
-    else m.material.emissive.copy(m.userData.baseEmissive);
+    // A pair shows its nerve through the muscle, so there the nerve gives off a little light.
+    else m.material.emissive.copy(m.material.color).multiplyScalar(m.userData.layer === 5 ? .35 : 0);
   }
   if (outlined && !motion) composer.render();
   else renderer.render(scene,camera);

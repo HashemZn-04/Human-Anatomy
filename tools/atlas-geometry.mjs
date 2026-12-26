@@ -1,13 +1,17 @@
 import * as THREE from '../vendor/three.module.js';
-// Find disconnected islands, welding UV seams at matching positions.
-export function components(geo) {
-  const {position:p} = geo.attributes, ix=geo.index.array, rep=new Map(), root=[];
-  function find(i) { while(i!==root[i]) i=root[i]=root[root[i]]; return i; }
-  for(let i=0;i<p.count;i++) {
+// The first vertex at each position stands for every other vertex there.
+function weld(p) {
+  const rep=new Map();
+  return Array.from({length:p.count},(_,i)=>{
     const key = p.getX(i)+','+p.getY(i)+','+p.getZ(i);
     if (!rep.has(key)) rep.set(key,i);
-    root.push(rep.get(key));
-  }
+    return rep.get(key);
+  });
+}
+// Find disconnected islands, welding UV seams at matching positions.
+export function components(geo) {
+  const ix=geo.index.array, root=weld(geo.attributes.position);
+  function find(i) { while(i!==root[i]) i=root[i]=root[root[i]]; return i; }
   for(let i=0;i<ix.length;i+=3) {
     const a=find(ix[i]);
     root[find(ix[i+1])]=a;
@@ -53,15 +57,10 @@ function transfer(g, ref) {
 
 // Average the tissue mask across welded UV seams without changing any face selections.
 function blendJunction(g){
-  const {position:p,uv}=g.attributes, ix=g.index.array, welded=new Map(), ids=[];
-  for(let i=0;i<p.count;i++){
-    const key=p.getX(i)+','+p.getY(i)+','+p.getZ(i);
-    if(!welded.has(key))welded.set(key,welded.size);
-    ids.push(welded.get(key));
-  }
+  const {position:p,uv}=g.attributes, ix=g.index.array, ids=weld(p);
   let values=Float32Array.from(ids,(_,i)=>uv.getX(i));
   for(let step=0;step<3;step++){
-    const weights=new Float32Array(welded.size), sum=new Float32Array(welded.size);
+    const weights=new Float32Array(p.count), sum=new Float32Array(p.count);
     for(let i=0;i<ix.length;i+=3){
       const avg=(values[ix[i]]+values[ix[i+1]]+values[ix[i+2]])/3;
       for(let j=i;j<i+3;j++){
@@ -105,6 +104,80 @@ function refine(g) {
   Object.keys(g.attributes).forEach((key,i)=>next.setAttribute(key,new THREE.Float32BufferAttribute(out[i],attr[i].itemSize)));
   next.normalizeNormals();
   return next;
+}
+
+// The direction a nerve runs in is the one all nearby normals are perpendicular to: the smallest
+// eigenvector of the summed n nT. Spread that sum over three rings of neighbours, then point
+// neighbouring axes the same way so they can be blended across a triangle.
+function nerveAxis(p,n,ix,ids){
+  let sum=new Float64Array(6*p.count);
+  for(let i=0;i<p.count;i++)if(ids[i]===i){
+    const x=n.getX(i),y=n.getY(i),z=n.getZ(i);
+    sum.set([x*x,y*y,z*z,x*y,x*z,y*z],6*i);
+  }
+  const near=new Map();
+  for(let i=0;i<ix.length;i+=3)for(let j=0;j<3;j++){
+    const a=ids[ix[i+j]],b=ids[ix[i+(j+1)%3]];
+    if(a===b)continue;
+    for(const [u,v] of [[a,b],[b,a]]){ if(!near.has(u))near.set(u,new Set()); near.get(u).add(v); }
+  }
+  for(let ring=0;ring<3;ring++){
+    const next=sum.slice();
+    for(const [i,list] of near)for(const j of list)for(let k=0;k<6;k++)next[6*i+k]+=sum[6*j+k];
+    sum=next;
+  }
+  const axis=new Float32Array(3*p.count), done=new Set(), v=new THREE.Vector3(), m=new THREE.Matrix3();
+  for(const start of near.keys()){
+    if(done.has(start))continue;
+    done.add(start);
+    const queue=[[start,null]];
+    for(const [i,from] of queue){
+      const [a,b,c,d,e,f]=sum.subarray(6*i,6*i+6), t=a+b+c;
+      m.set((t-a)/t,-d/t,-e/t, -d/t,(t-b)/t,-f/t, -e/t,-f/t,(t-c)/t); // largest here is smallest there
+      if(from===null)v.set(.31,-.87,.38); else v.fromArray(axis,3*from);
+      for(let k=0;k<40;k++)v.applyMatrix3(m).normalize();
+      if(from!==null&&v.x*axis[3*from]+v.y*axis[3*from+1]+v.z*axis[3*from+2]<0)v.negate();
+      v.toArray(axis,3*i);
+      for(const j of near.get(i))if(!done.has(j)){done.add(j);queue.push([j,i]);}
+    }
+  }
+  return axis;
+}
+function meanEdge({attributes:{position:p},index:{array:ix}}){
+  const a=new THREE.Vector3(),b=new THREE.Vector3();
+  let sum=0;
+  for(let i=0;i<ix.length;i++)sum+=a.fromBufferAttribute(p,ix[i]).distanceTo(b.fromBufferAttribute(p,ix[i%3===2?i-2:i+1]));
+  return sum/ix.length;
+}
+// Give a nerve its axis and round off the long facets of the source tubes. Schematic tubes are fine already.
+export function nerveSurface(geo,smooth){
+  const {position:p,normal:n}=geo.attributes, ix=geo.index.array, ids=weld(p);
+  // Seam vertices with different normals would be pushed apart by refine(), so average them first.
+  const normal=new Float32Array(3*p.count);
+  for(let i=0;i<p.count;i++)for(let c=0;c<3;c++)normal[3*ids[i]+c]+=n.getComponent(i,c);
+  for(let i=0;i<p.count;i++)for(let c=0;c<3;c++)normal[3*i+c]=normal[3*ids[i]+c];
+  let g=new THREE.BufferGeometry().setIndex(geo.index).setAttribute('position',p).setAttribute('normal',new THREE.BufferAttribute(normal,3));
+  g.normalizeNormals();
+  const axis=nerveAxis(p,g.attributes.normal,ix,ids);
+  for(let i=0;i<p.count;i++)for(let c=0;c<3;c++)axis[3*i+c]=axis[3*ids[i]+c];
+  g.setAttribute('axis',new THREE.BufferAttribute(axis,3));
+  if(geo.attributes.shade)g.setAttribute('shade',geo.attributes.shade); // the bands of an estimated nerve
+  const islands=components(g).length;
+  // Up to three passes, and none on a mesh above 2,500 triangles, adds under 600,000 in total.
+  // ponytail: refine() splits every edge. Split only the long ones if the budget gets tight.
+  for(let pass=0;smooth&&pass<3&&meanEdge(g)>.003&&g.index.count/3<=2500;pass++)g=refine(g);
+  // A tear leaves more islands. Two crossing branches may come to share a point, which leaves fewer.
+  if(components(g).length>islands)throw Error('Refining tore a seam');
+  g.computeBoundingBox();
+  return g;
+}
+
+// Collagen runs along the length of a tendon or ligament: the main direction of its points.
+export function grainOf(p){
+  const mid=[0,1,2].map(c=>{let s=0;for(let i=0;i<p.count;i++)s+=p.getComponent(i,c);return s/p.count;}), m=new THREE.Matrix3().multiplyScalar(0), v=new THREE.Vector3(.31,-.87,.38);
+  for(let i=0;i<p.count;i++)for(let r=0;r<3;r++)for(let c=0;c<3;c++)m.elements[3*c+r]+=(p.getComponent(i,r)-mid[r])*(p.getComponent(i,c)-mid[c]);
+  for(let k=0;k<40;k++)v.applyMatrix3(m).normalize();
+  return v.toArray().map(x=>+x.toFixed(3));
 }
 
 export function prepare(e) {

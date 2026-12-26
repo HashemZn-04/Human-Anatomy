@@ -47,7 +47,7 @@ const motor={
   lateral_plantar_nerve:'abductor_digiti_minimi_foot quadratus_plantae second_lumbrical_foot third_lumbrical_foot fourth_lumbrical_foot adductor_hallucis flexor_digiti_minimi_brevis_foot dorsal_interossei_foot plantar_interossei_foot opponens_digiti_minimi_muscle_of_foot',
   superficial_fibular_nerve:'fibularis_longus fibularis_brevis',
   deep_fibular_nerve:'tibialis_anterior extensor_hallucis_longus extensor_digitorum_longus fibularis_tertius extensor_digitorum_brevis extensor_hallucis_brevis',
-  pudendal_nerve:'external_anal_sphincter',
+  pudendal_nerve:'external_anal_sphincter levator_ani',
   intercostal_nerves:'internal_intercostal_muscles innermost_intercostal_muscles transversus_thoracis'
 };
 for(let i=1;i<=11;i++){
@@ -63,6 +63,10 @@ const notes={
   'hypoglossal_nerve thyrohyoid':'C1 fibres that travel with this nerve',
   'sciatic_nerve adductor_magnus':'Hamstring part, through the tibial division',
   'radial_nerve brachialis':'A small lateral part',
+  'ulnar_nerve flexor_digitorum_profundus':'Inner part, to the ring and little fingers',
+  'anterior_interosseous_nerve flexor_digitorum_profundus':'Outer part, to the index and middle fingers',
+  'sciatic_nerve biceps_femoris':'Long head through the tibial division, short head through the common fibular division',
+  'pudendal_nerve levator_ani':'Shared with direct branches of S3 and S4. They have no mesh here',
   'dorsal_scapular_nerve levator_scapulae':'Direct branches of C3 and C4 also supply it. They have no mesh here',
 };
 export const linkNote=(a,b)=>a==='vagus_nerve'||b==='vagus_nerve' ? 'Through the pharyngeal plexus' : notes[a+' '+b]??notes[b+' '+a];

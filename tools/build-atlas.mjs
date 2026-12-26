@@ -1,7 +1,8 @@
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { sources } from './atlas-source.mjs';
-import { prepare } from './atlas-geometry.mjs';
+import { prepare, nerveSurface, grainOf } from './atlas-geometry.mjs';
 import { pack } from './atlas-pack.mjs';
+import { gridOf } from '../js/atlas-format.js';
 import { identify,tissueOf,layerOf,groups,parentOf } from './atlas-labels.mjs';
 import { supplements } from './atlas-supplements.mjs';
 
@@ -78,7 +79,9 @@ for(const src of [...entries,...supplements(entries)]){
     const side=id.endsWith('_lobe_of_left_lung')?'L':id.endsWith('_lobe_of_right_lung')?'R':id==='cricopharyngeus'?null:e.baseName==='Lateral temporomandibular ligament'?(e.side==='L'?'R':'L'):e.side;
     const source=e.source||(['coverings','skin'].includes(e.layer)?'lab':'live');
     if(extra.has(id)&&side)extra.get(id).sided=true;
+    if(['nerve','root','autonomic'].includes(tissue))e.geo=nerveSurface(e.geo,source!=='schematic');
     const item={id,side,tissue,layer,source,originalName:e.originalName,geo:e.geo};
+    if(['tendon','ligament','aponeurosis','abdominalSheet'].includes(tissue))item.grain=grainOf(e.geo.attributes.position);
     parts.push(item);
     if(!mapped.has(id))mapped.set(id,new Set());
     mapped.get(id).add(e.baseName);
@@ -108,7 +111,9 @@ const report={
 console.log(JSON.stringify(report));
 console.log('Merged names:',[...mapped].filter(([,s])=>s.size>1).map(([k,s])=>[k,...s]));
 if(!process.argv.includes('--check')){
-  for(let n=1;n<=6;n++)pack(layers[n],parts.filter(e=>e.layer===n));
+  const grid=gridOf(parts.map(e=>e.geo.boundingBox));
+  const size=[1,2,3,4,5,6].reduce((sum,n)=>sum+pack(layers[n],parts.filter(e=>e.layer===n),grid),0);
+  console.log('Total',(size/1e6).toFixed(2)+' MB');
   writeFileSync('models/catalog.json',JSON.stringify([...extra.values()],null,1)+'\n');
   writeFileSync('models/coverage.json',JSON.stringify(report,null,2)+'\n');
 }
