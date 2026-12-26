@@ -4,7 +4,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DATA } from './data.js';
 import { setModelRoot } from './app.js';
 
-const files=['skin','muscles','organs','circulation','nerves','skeleton'];
+import { files, readLayer } from './atlas-stream.js';
 const colors={
   abdominalSheet:0xe6ccaa, muscle:0xa12e26, tendon:0xf4dfbd, aponeurosis:0xe6ccaa, ligament:0xd3b58b, sheath:0x8dc2c5, fascia:0xc7b3a0,
   nerve:0xffc23c, root:0xffd76c, autonomic:0xff9438, cord:0xffdfab, brain:0xdfa991,
@@ -90,18 +90,6 @@ function finish(m){
   m.renderOrder=10-d.layer;
 }
 
-// Inspect the first chunk because some static hosts decode .gz automatically.
-// Start inflating while the rest arrives, without buffering a separate Blob.
-async function layerBuffer(response) {
-  if(!response.body)throw Error('Empty atlas layer');
-  const stream=response.body, reader=stream.getReader();
-  const {value:first}=await reader.read();
-  reader.releaseLock();
-  if(!first)throw Error('Empty atlas layer');
-  const body=stream.pipeThrough(new TransformStream({start(c){c.enqueue(first);}}));
-  return new Response(first[0]===31 ? body.pipeThrough(new DecompressionStream('gzip')) : body).arrayBuffer();
-}
-
 // Fast path for tools/atlas-pack.mjs only. Each mesh has one untransformed
 // triangle primitive and each attribute occupies a distinct, tightly packed
 // buffer view. Retain views into the layer instead of copying its binary chunk
@@ -160,9 +148,7 @@ export async function loadAtlas(progress, only){
   const layers=files.filter((_,index)=>!requested || requested.has(index+1));
   let done=0;
   await Promise.all(layers.map(async file=>{
-    const res=await fetch('models/'+file+'.glb.gz');
-    if(!res.ok)throw Error(file+' returned '+res.status);
-    const buffer=await layerBuffer(res);
+    const buffer=await readLayer(file);
     const scene=unpackLayer(buffer,only) ?? (await new GLTFLoader().parseAsync(buffer,'')).scene;
     root.add(scene);
     for(const m of scene.children){

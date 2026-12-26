@@ -13,10 +13,10 @@ const brainOnly=process.argv[2]==='--brain';
 const query=bench||studio?'':brainOnly?'mode=brain':process.argv[2]||'';
 // Compare an earlier viewer against the same local vendor files and atlas data.
 const baseline = new Map();
-if (bench && process.argv[3]) {
+if (bench && process.argv[3] && process.argv[3]!=='--profile') {
   const ref = process.argv[3];
   if (!/^[0-9a-f]{7,40}$/i.test(ref)) throw Error('Use a commit hash for the comparison');
-  for (const file of ['index.html','css/app.css','js/adapter.js','js/app.js','js/atlas.js','js/data.js','js/main.js','js/ui.js']) {
+  for (const file of ['index.html','css/app.css','js/adapter.js','js/app.js','js/atlas.js','js/data.js','js/main.js','js/selftest.js','js/ui.js']) {
     baseline.set(join(root,file), execFileSync('git',['show',ref+':'+file],{cwd:root,windowsHide:true}));
   }
 }
@@ -103,6 +103,12 @@ try{
   if(bench){
     while(!await evaluate('!!window.drawnMs'))await delay(100);
     await delay(800);
+    const profile = process.argv.includes('--profile');
+    if (profile) {
+      await send('Profiler.enable');
+      await send('Profiler.setSamplingInterval',{interval:150});
+      await send('Profiler.start');
+    }
     console.log('Benchmark',await evaluate(`(async () => {
       const a = window.anatomy, nextFrame = () => new Promise(requestAnimationFrame);
       const measure = (n, fn) => {
@@ -125,6 +131,15 @@ try{
       });
       return {readyMs, drawnMs, backgroundFrames, lookup200Ms, indexed, times, selectMs, clipMs};
     })()`));
+    if (profile) {
+      const {profile:{nodes}}=await send('Profiler.stop');
+      const counts={};
+      for(const {callFrame:f,hitCount} of nodes) {
+        const key=(f.functionName || '(anonymous)')+' '+f.url.split('/').pop()+':'+(f.lineNumber+1);
+        counts[key]=(counts[key]||0)+hitCount;
+      }
+      console.table(Object.fromEntries(Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,16)));
+    }
   }else{
     if (!brainOnly) await shot('front');
     if (studio || !process.argv[2]) await (await import('./studio-check.mjs')).default(evaluate,shot,send,delay);

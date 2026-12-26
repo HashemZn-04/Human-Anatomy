@@ -211,21 +211,25 @@ const boxHit = new THREE.Vector3();
 
 // Ray hits (raycaster already aimed) as meshes, nearest first; ignores geometry the clip plane removed; a cap counts as its mesh.
 export const clippedAway = h => !!h.object.material.clippingPlanes?.some(plane => plane.distanceToPoint(h.point) < 0);
+// A broader leaf makes the first build cheaper while keeping most triangles
+// out of subsequent ray tests. Keep the shared GLB index buffers unchanged.
+const treeOptions = { indirect:true, maxLeafTris:24 };
+function addHits(m,hits) {
+  const box = atlasBounds.get(m);
+  if (box && !box.containsPoint(raycaster.ray.origin) &&
+      (!raycaster.ray.intersectBox(box, boxHit) || boxHit.distanceToSquared(raycaster.ray.origin) > raycaster.far ** 2)) return;
+  const g = m.geometry;
+  if (box && g.index?.count > 480 && !g.boundsTree) g.computeBoundsTree(treeOptions);
+  // Clipping can discard the nearest face, including on a partly highlighted gyrus.
+  raycaster.firstHitOnly = !m.material.clippingPlanes;
+  m.raycast(raycaster,hits);
+  if (clip.on && m.userData.cap?.visible) m.userData.cap.raycast(raycaster,hits);
+}
 function castHits(candidates) {
-  // Only the nearest hit per mesh matters unless a cut could remove that face.
-  raycaster.firstHitOnly = !clip.on && state.sel?.id !== 'wernicke';
-  const possible = [];
-  for (const m of candidates) {
-    const box = atlasBounds.get(m);
-    if (box && !box.containsPoint(raycaster.ray.origin) &&
-        (!raycaster.ray.intersectBox(box, boxHit) || boxHit.distanceToSquared(raycaster.ray.origin) > raycaster.far ** 2)) continue;
-    const g = m.geometry;
-    if (box && g.index?.count > 3000 && !g.boundsTree) g.computeBoundsTree({ indirect: true });
-    possible.push(m);
-    if (clip.on && m.userData.cap?.visible) possible.push(m.userData.cap);
-  }
-  return raycaster.intersectObjects(possible, false)
-    .filter(h => !clippedAway(h)).map(h => h.object.userData.capOf ?? h.object);
+  const hits = [];
+  for (const m of candidates) addHits(m,hits);
+  return hits.filter(h => !clippedAway(h)).sort((a,b) => a.distance-b.distance)
+    .map(h => h.object.userData.capOf ?? h.object);
 }
 // Pickable meshes hit before the target along 5 rays from eye.
 function occluders(eye, center, radius, group, candidates, limit) {
@@ -236,6 +240,7 @@ function occluders(eye, center, radius, group, candidates, limit) {
   const up = new THREE.Vector3().crossVectors(right, view).normalize();
   // The five rays all lie in the box covering their endpoints and eye.
   const region = new THREE.Box3().setFromCenterAndSize(center, new THREE.Vector3().setScalar(radius)).expandByPoint(eye);
+  const hits = [];
   const nearby = candidates.filter(m => {
     const bounds = atlasBounds.get(m);
     return !bounds || region.intersectsBox(bounds);
@@ -244,7 +249,18 @@ function occluders(eye, center, radius, group, candidates, limit) {
     const pt = center.clone().addScaledVector(right, a * radius * 0.5).addScaledVector(up, b * radius * 0.5);
     raycaster.set(eye, pt.clone().sub(eye).normalize());
     raycaster.far = eye.distanceTo(pt);
-    for (const o of castHits(nearby)) { if (group.has(o)) break; found.add(o); }
+    // Find the facing surface first. Stop a ray there and abandon a losing
+    // direction before indexing or intersecting every mesh behind the blocker.
+    hits.length = 0;
+    for (const m of group) addHits(m,hits);
+    for (const h of hits) if (!clippedAway(h)) raycaster.far = Math.min(raycaster.far,h.distance);
+    for (const m of nearby) {
+      if (found.has(m)) continue;
+      hits.length = 0;
+      addHits(m,hits);
+      if (hits.some(h => h.distance < raycaster.far && !clippedAway(h))) found.add(m);
+      if (found.size >= limit) break;
+    }
     if (found.size >= limit) break; // Further hits can only make this direction worse.
   }
   raycaster.far = Infinity;
@@ -260,7 +276,7 @@ export function focusOn(sel) {
   group.forEach(m => box.expandByObject(m));
   const sphere = box.getBoundingSphere(new THREE.Sphere()), dist = fitDistance(sphere.radius);
   const current = camera.position.clone().sub(controls.target).normalize();
-  const candidates = [...group, ...pickables.filter(m => !group.has(m))];
+  const candidates = pickables.filter(m => !group.has(m));
   let best = null;
   for (const d of [current, ...DIRS]) {
     const penalty = (1 - d.dot(current)) * 0.4;
@@ -561,7 +577,7 @@ function warmPicking(root, pending) {
     const start = performance.now();
     while (pending.length && deadline.timeRemaining() > 2 && performance.now() - start < 7) {
       const g = pending.pop();
-      if (!g.boundsTree) g.computeBoundsTree({ indirect: true });
+      if (!g.boundsTree) g.computeBoundsTree(treeOptions);
     }
     if (pending.length) requestIdleCallback(warm);
   }
