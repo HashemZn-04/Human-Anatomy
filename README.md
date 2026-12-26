@@ -2,7 +2,7 @@
 
 An interactive 3D atlas of an adult male body. Six aligned layers cover skin, the muscular system and connective tissues, organs, circulation, the nervous system and the skeleton. The atlas is for learning. It has not been clinically validated.
 
-[Brain Explorer](tools/previews/brain.png) · [Neural networks](tools/previews/connectome.png) · [Full body](tools/previews/front.png) · [Chest and shoulder](tools/previews/chest.png) · [Nerves](tools/previews/nerves.png) · [Tendons](tools/previews/tendons.png) · [Muscle and nerve together](tools/previews/pair.png)
+[Brain](tools/previews/brain.png) · [Brain networks](tools/previews/connectome.png) · [Full body](tools/previews/front.png) · [Chest and shoulder](tools/previews/chest.png) · [Nerves](tools/previews/nerves.png) · [Tendons](tools/previews/tendons.png) · [Muscle and nerve together](tools/previews/pair.png)
 
 ## Open the viewer
 
@@ -15,18 +15,19 @@ Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file d
 1. Start in the combined view. Drag to rotate, right-drag to pan and scroll to zoom. On touchscreens, pinch to zoom and use two fingers to pan. Click a structure to inspect it. Choose **Layers** to return to the controls or **Inspector** to reopen the selection.
 2. Choose **Muscles** and search for **right biceps brachii**. Select **Musculocutaneous Nerve** under **Motor supply** to isolate the pair. The nerve is gold and the muscle is translucent. Click the same name to return. Links also work from a nerve to a muscle.
 3. Choose **Nerves** and search for **left brachial plexus** or **T8 dorsal root ganglion**. The skeleton is faint so you can see the nerve positions. Use the side buttons to compare paired structures.
-4. Try **Tendons** and search for **left Achilles tendon** or **pes anserinus**. Use **Deep muscle** or the muscular layer’s **Peel** slider to uncover deeper structures.
-5. Open **Fine controls** for individual tissue families including ligaments, fascia, aponeuroses, tendon sheaths, spinal roots and autonomic structures. Clear **Include schematic additions** to exclude the extra reconstructions from both the model and search.
-6. Switch on skin and lower its opacity to see the underlying layers. A tick marks 35% on each slider. Below that mark, clicks pass through the layer. The **Cross-section** controls cut the head or whole body along one axis at a time.
-7. Use **Views** to look straight down from the top or up from below. The default **Turntable** rotation keeps the horizon level and stops gently at each pole. Choose **Free orbit** in the same menu to tumble without limits. Double-click a surface to orbit around that point. The wheel zooms towards the surface under the pointer and pinching zooms towards the midpoint of your fingers. The labelled axes in the bottom-right corner show your orientation. Click one to look from that side. Use **Reset** to restore the standard orientation.
-8. Choose **Holographic**, [Forest](tools/previews/forest.png) or [Alaska](tools/previews/alaska.png) from the environment control. The browser remembers your selection when storage is available. A link with `?env=` overrides it for that page.
+4. Try **Tendons** and search for **left Achilles tendon** or **pes anserinus**. Use **Deep muscle** to uncover deeper structures, or set **Peel away** yourself as described in step 6.
+5. Open **Tissue types** for individual tissue families including ligaments, fascia, aponeuroses, tendon sheaths, spinal roots and autonomic structures. Clear **Include schematic additions** to exclude the extra reconstructions from both the model and search.
+6. Click a layer's name to show or hide it. Point at a layer for **Solo**, or press [**Adjust**](tools/previews/controls.png) to open opacity, solo and peel for every layer. The browser remembers that choice. With **Adjust** closed, a layer shows a value only when you have changed it. A tick marks 35% on each opacity slider. Below that mark, clicks pass through the layer.
+7. Open **Cross-section** and pick **Sagittal**, **Axial** or **Coronal** to cut the head or whole body. While something alters the view, the bottom bar says so in blue: **Show hidden** brings structures back, **Cut: Sagittal** leads to the slider and the × beside it ends the cut. With the panel closed, a solo layer appears there too.
+8. Use **Views** to look straight down from the top or up from below. The default **Turntable** rotation keeps the horizon level and stops gently at each pole. Choose **Free orbit** in the same menu to tumble without limits. Double-click a surface to orbit around that point. The wheel zooms towards the surface under the pointer and pinching zooms towards the midpoint of your fingers. The labelled axes in the bottom-right corner show your orientation. Click one to look from that side. Use **Reset view** to restore the standard orientation.
+9. Choose **Holographic**, [Forest](tools/previews/forest.png) or [Alaska](tools/previews/alaska.png) from **Scene**. The browser remembers your selection when storage is available. A link with `?env=` overrides it for that page.
 
 | Control | Action |
 | --- | --- |
 | / | Search names, aliases and IDs. Use L, R or Both to choose a side |
 | F / I | Focus / isolate selection |
 | H / U | Hide selection / show hidden structures |
-| 1–6 | Toggle anatomical layers |
+| 1–6 | Show or hide layers, top to bottom |
 | R / Esc | Reset camera / clear selection |
 
 ## Inspector guidance
@@ -35,13 +36,13 @@ The [inspector](tools/previews/biceps.png) gives an explanation, training where 
 
 These are educational examples. A clinician can assess symptoms and advise on safe loading and recovery.
 
-## Brain Explorer
+## Brain
 
-Choose **Brain Explorer** above Study views. On a phone, open the layers control first. **Grey matter & structures** shows 260 surfaces for 142 targets. Pick a surface or look up a region such as [Broca’s area](tools/previews/broca.png). Functional areas use approximate anatomical landmarks. The amygdala and hippocampus use atlas meshes. The nucleus accumbens and substantia nigra use two pairs of schematic markers, controlled by **Include schematic additions** in the body atlas. They are separate from the 55 body atlas additions.
+Choose **Brain** at the top of the panel. On a phone, open the layers control first. **Regions** shows 260 surfaces for 142 targets. Pick a surface or look up a region such as [Broca’s area](tools/previews/broca.png). Functional areas use approximate anatomical landmarks. The amygdala and hippocampus use atlas meshes. The nucleus accumbens and substantia nigra use two pairs of schematic markers, controlled by **Include schematic additions** under **Tissue types** in the body atlas. They are separate from the 55 body atlas additions.
 
-**Neural networks** shows eight functional systems. Choose an individual system, the overview or the [triple-network interaction](tools/previews/triple.png). Hover over a node for its hub name. Select a curve to inspect its network. Each curve illustrates an association between regional centres. The lines encode no measured pathways, signal direction, strength or timing. Network definitions and boundaries vary across studies. Research notes and references accompany the anatomy and networks.
+**Networks** shows eight functional systems. Choose an individual system, the overview or the [triple-network interaction](tools/previews/triple.png). Hover over a node for its hub name. Select a curve to inspect its network. Each curve illustrates an association between regional centres. The lines encode no measured pathways, signal direction, strength or timing. Network definitions and boundaries vary across studies. Research notes and references accompany the anatomy and networks.
 
-Use **Full Body Atlas** to return to the previous body camera, layer settings, hidden structures, selection and cut.
+Use **Full body** to return to the previous body camera, layer settings, hidden structures, selection and cut.
 
 ## Coverage
 
@@ -106,7 +107,7 @@ These changes keep the viewer offline with no build step. A Rust/WebAssembly por
 
 - `index.html` and `css/app.css` define the viewer. The import map uses `vendor/`.
 - `js/orbit.js` implements the level turntable, optional free orbit and cursor-centred zoom. `js/environments.js` handles lighting and the shared sky shader. `js/landscape.js` generates local panoramas on demand.
-- `js/brain.js` and `data/brain-research.json` load on entry to Brain Explorer. They define anatomy profiles, sources, landmark positions, network memberships and illustrative connections.
+- `js/brain.js` and `data/brain-research.json` load on entry to brain mode. They define anatomy profiles, sources, landmark positions, network memberships and illustrative connections.
 - `js/atlas-stream.js` and `js/atlas.js` load and shade the six compressed GLBs. `js/app.js` controls the scene, picking, isolation, camera and clipping. `js/ui.js` handles the study views, controls and inspector.
 - `js/data.js` combines 24 regional JSON files from `data/` with the generated `models/catalog.json`. A record has an ID, name, layer, part and optional parent. The regional records include notes, aliases, optional facts and related IDs. The files in `data/guidance/` add targeted notes for generated IDs, tissue and regional profiles and the reference directory. `js/connections.js` contains motor relationships.
 - `tools/build-atlas.mjs` rebuilds the assets from pinned exports. No build step is required to view the shipped atlas. See [the handoff](HANDOFF.md) for build and verification instructions.
