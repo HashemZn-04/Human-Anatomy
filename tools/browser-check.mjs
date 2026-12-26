@@ -7,16 +7,35 @@ import { resolve, join, sep, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { setTimeout as delay } from 'node:timers/promises';
 const root=fileURLToPath(new URL('..',import.meta.url));
+// Each part needs only a fresh page, so a full run starts them side by side. Two at a time keeps
+// frame timing honest on a laptop GPU. --bench always runs alone.
+const PARTS={studio:'studio-check',camera:'camera-check',guidance:'guidance-check',brain:'brain-check',views:'views'};
+if(!process.argv[2]){
+  const queue=['views','camera','brain','studio','guidance'], failed=[];
+  const lane=async()=>{
+    for(let name;(name=queue.shift());){
+      const start=Date.now(), child=spawn(process.execPath,[fileURLToPath(import.meta.url),'--'+name],{windowsHide:true});
+      let log='';
+      for(const out of [child.stdout,child.stderr])out.on('data',b=>{log+=b;});
+      const code=await new Promise(r=>child.on('close',r));
+      if(code)failed.push(name);
+      console.log(`\n== ${name}: ${code?'FAILED':'passed'} in ${Math.round((Date.now()-start)/1000)} s\n${log.trim()}`);
+    }
+  };
+  await Promise.all([lane(),lane()]);
+  if(failed.length)console.error('\nFailed: '+failed.join(', '));
+  process.exit(failed.length?1:0);
+}
 const bench=process.argv[2]==='--bench';
-const studio=process.argv[2]==='--studio';
-const brainOnly=process.argv[2]==='--brain';
-const query=bench||studio?'':brainOnly?'mode=brain':process.argv[2]||'';
+const part=PARTS[process.argv[2].slice(2)]&&process.argv[2].slice(2);
+const query=bench||part?'':process.argv[2];
 // Compare an earlier viewer against the same local vendor files and atlas data.
 const baseline = new Map();
 if (bench && process.argv[3] && process.argv[3]!=='--profile') {
   const ref = process.argv[3];
   if (!/^[0-9a-f]{7,40}$/i.test(ref)) throw Error('Use a commit hash for the comparison');
-  for (const file of ['index.html','css/app.css','js/adapter.js','js/app.js','js/atlas.js','js/data.js','js/main.js','js/selftest.js','js/ui.js']) {
+  // The viewer folders as they were, so old and new modules never mix. Assets stay shared.
+  for (const file of execFileSync('git',['ls-tree','-r','--name-only',ref,'index.html','css','js'],{cwd:root,windowsHide:true}).toString().trim().split('\n')) {
     baseline.set(join(root,file), execFileSync('git',['show',ref+':'+file],{cwd:root,windowsHide:true}));
   }
 }
@@ -72,7 +91,7 @@ const evaluate=async expression=>{
 async function shot(name){
   await delay(650);
   const pic=await send('Page.captureScreenshot',{format:'png'});
-  writeFileSync(join(shots,query&&!brainOnly?'custom.png':name+'.png'),Buffer.from(pic.data,'base64'));
+  writeFileSync(join(shots,query?'custom.png':name+'.png'),Buffer.from(pic.data,'base64'));
 }
 const timer=setTimeout(()=>chrome.kill(),180000);
 try{
@@ -141,11 +160,8 @@ try{
       console.table(Object.fromEntries(Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,16)));
     }
   }else{
-    if (!brainOnly) await shot('front');
-    if (studio || !process.argv[2]) await (await import('./studio-check.mjs')).default(evaluate,shot,send,delay);
-    if (!process.argv[2]) await (await import('./guidance-check.mjs')).default(evaluate);
-    if (brainOnly || !process.argv[2]) await (await import('./brain-check.mjs')).default(evaluate,shot,send,delay,brainOnly);
-    if(!process.argv[2])await (await import('./views.mjs')).default(evaluate,shot,send,delay);
+    if(query||part==='views')await shot('front');
+    if(part)await (await import('./'+PARTS[part]+'.mjs')).default(evaluate,shot,send,delay);
   }
   if(errors.length)throw Error(errors.join(', '));
 }finally{

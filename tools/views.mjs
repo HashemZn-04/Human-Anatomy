@@ -47,7 +47,7 @@ export default async function verify(ev,shot,send,delay) {
    return set(34)&&set(35)&&set(original);
  });
  await study('muscles');
- await go('anatomy.camera.position.set(.18,1.33,1.02); anatomy.controls.target.set(0,1.31,0)');
+ await go('anatomy.camera.position.set(.18,1.33,1.02); anatomy.controls.target.set(0,1.31,0);anatomy.invalidate()');
  await shot('chest');
  await test("anatomy.pickables.every(m=>[2,6].includes(m.userData.layer))");
  await go("anatomy.pointer.ndc.set(.31,.02);anatomy.select(anatomy.pick(),false)");
