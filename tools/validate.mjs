@@ -35,6 +35,36 @@ if (args.includes('--ids')) { // print every id: file, id, name (for choosing re
 const children = new Map();
 for (const { d } of byId.values()) if (d.parent) (children.get(d.parent) ?? children.set(d.parent, []).get(d.parent)).push(d.id);
 
+const guidance = name => JSON.parse(readFileSync(join(ROOT,'guidance',name+'.json'),'utf8'));
+const sources = guidance('references'), profiles = guidance('profiles'), additions = guidance('catalog');
+const arrays = ['training', 'maintenance', 'resolution', 'redFlags', 'references'];
+const nonempty = s => typeof s === 'string' && s.trim().length > 0;
+function checkGuidance(f,id,d,required = false) {
+  if ((required || d.summary !== undefined) && !nonempty(d.summary)) E(f,id,'invalid summary');
+  for (const k of arrays) {
+    if (d[k] === undefined && (!required || k === 'training')) continue;
+    if (!strArr(d[k]) || (k !== 'training' && !d[k].length)) E(f,id,'invalid '+k);
+  }
+  if (links && Array.isArray(d.references)) for (const ref of d.references) {
+    if (!Object.hasOwn(sources,ref)) E(f,id,'unknown reference '+ref);
+  }
+}
+for (const [key,s] of Object.entries(sources)) {
+  if (!nonempty(s.label) || !URL.canParse(s.url) || new URL(s.url).protocol !== 'https:')
+    E('guidance/references.json',key,'invalid source label or URL');
+}
+for (const [key,p] of Object.entries(profiles)) {
+  if (!nonempty(p.label)) E('guidance/profiles.json',key,'missing label');
+  checkGuidance('guidance/profiles.json',key,p,true);
+}
+for (const [id,d] of Object.entries(additions)) {
+  const file = 'guidance/catalog.json';
+  if (!byId.get(id)?.catalog) E(file,id,'no matching generated catalogue entry');
+  for (const key of Object.keys(d)) if (!['summary',...arrays].includes(key)) E(file,id,'unknown field '+key);
+  checkGuidance(file,id,d);
+}
+console.log('Body guidance', {profiles:Object.keys(profiles).length, additions:Object.keys(additions).length, sources:Object.keys(sources).length});
+
 for (const [id, { f, d, catalog }] of byId) {
   if (files.length && !files.includes(f)) continue;
   if (!/^[a-z][a-z0-9_]*[a-z0-9]$/.test(id ?? '')) E(f, id, 'id must be lowercase snake_case');
@@ -65,9 +95,7 @@ for (const [id, { f, d, catalog }] of byId) {
   if (!(inherits && d.activation === undefined) && !strArr(d.activation)) E(f, id, 'activation must be a non-empty string array (may be omitted only when the entry has a parent)');
   if (!(inherits && d.pathology === undefined)) for (const k of ['injuries', 'warningSigns', 'prevention']) if (!strArr(d.pathology?.[k])) E(f, id, `pathology.${k} must be a non-empty string array (pathology may be omitted only when the entry has a parent)`);
   if (d.related !== undefined && !Array.isArray(d.related)) E(f, id, 'related must be an array');
-  const arrays = ['training', 'maintenance', 'resolution', 'redFlags', 'references'];
-  if (d.summary !== undefined && (typeof d.summary !== 'string' || !d.summary.trim())) E(f, id, 'invalid summary');
-  for (const k of arrays) if (d[k] !== undefined && !strArr(d[k])) E(f, id, 'invalid '+k);
+  checkGuidance(f,id,d);
   const extra = Object.keys(d).filter(k => !['id', 'name', 'latin', 'layer', 'system', 'region', 'parent', 'sided', 'sex', 'depth', 'aliases', 'facts', 'function', 'activation', 'pathology', 'related', 'summary', ...arrays].includes(k));
   if (extra.length) E(f, id, `unknown keys: ${extra.join(', ')}`);
   if (links) {

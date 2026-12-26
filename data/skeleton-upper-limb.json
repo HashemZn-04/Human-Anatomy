@@ -113,6 +113,7 @@
  },
  {
   "id": "clavicle",
+  "summary": "The collarbone links the sternum and shoulder blade. It holds the shoulder away from the chest and transfers force towards the trunk.",
   "name": "Clavicle",
   "latin": "Clavicula",
   "layer": 6,
@@ -173,6 +174,14 @@
  },
  {
   "id": "scapula",
+  "summary": "The shoulder blade glides over the ribs and carries the shoulder socket, providing a moving base for the arm.",
+  "training": [
+   "Practise light band rows and wall press-ups with controlled shoulder-blade movement."
+  ],
+  "references": [
+   "cuff",
+   "exercise"
+  ],
   "name": "Scapula",
   "latin": "Scapula",
   "layer": 6,
@@ -233,6 +242,14 @@
  },
  {
   "id": "humerus",
+  "summary": "The upper arm bone forms the ball of the shoulder joint and meets the radius and ulna at the elbow.",
+  "training": [
+   "Build upper limb loading through wall press-ups and light rows. Increase resistance gradually."
+  ],
+  "references": [
+   "exercise",
+   "cuff"
+  ],
   "name": "Humerus",
   "latin": "Humerus",
   "layer": 6,
@@ -293,6 +310,7 @@
  },
  {
   "id": "radius",
+  "summary": "The thumb-side forearm bone rotates around the ulna to turn the palm and transmits much of the load from the wrist.",
   "name": "Radius",
   "latin": "Radius",
   "layer": 6,
@@ -354,6 +372,7 @@
  },
  {
   "id": "ulna",
+  "summary": "The little-finger-side forearm bone forms the main hinge of the elbow and provides a stable axis for forearm rotation.",
   "name": "Ulna",
   "latin": "Ulna",
   "layer": 6,
@@ -700,6 +719,13 @@
  },
  {
   "id": "scaphoid",
+  "summary": "This small bone lies on the thumb side of the wrist and helps transmit load between the two rows of wrist bones.",
+  "maintenance": [
+   "Build loaded wrist extension gradually. Use suitable wrist protection for activities with a high risk of falls."
+  ],
+  "resolution": [
+   "Get pain at the base of the thumb after a fall assessed promptly. Support the wrist and avoid weight-bearing until reviewed."
+  ],
   "name": "Scaphoid",
   "latin": "Os scaphoideum",
   "layer": 6,

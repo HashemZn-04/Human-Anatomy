@@ -1,6 +1,19 @@
 [
  {
   "id": "brachial_plexus",
+  "summary": "This nerve network runs from the lower neck through the shoulder to the arm. Its trunks, divisions and cords redistribute fibres for arm movement and sensation.",
+  "maintenance": [
+   "Avoid equipment that pulls the shoulder down or compresses the side of the neck."
+  ],
+  "resolution": [
+   "Stop contact activity after a burning sensation down the arm. Have weakness or persisting numbness assessed before returning."
+  ],
+  "redFlags": [
+   "Call emergency services for suspected neck injury or sudden loss of movement after a collision."
+  ],
+  "references": [
+   "plexus"
+  ],
   "name": "Brachial Plexus",
   "latin": "Plexus brachialis",
   "layer": 5,
@@ -52,6 +65,16 @@
  },
  {
   "id": "median_nerve",
+  "summary": "The median nerve runs along the forearm and through the carpal tunnel. It controls several forearm and thumb muscles and supplies sensation on the thumb side of the palm and fingers.",
+  "maintenance": [
+   "Limit prolonged wrist bending and forceful gripping. Vary hand position during repetitive work."
+  ],
+  "resolution": [
+   "For diagnosed carpal tunnel syndrome, a night splint holding the wrist straight may help. Get persistent tingling or weak pinch assessed."
+  ],
+  "references": [
+   "wrist"
+  ],
   "name": "Median Nerve",
   "latin": "Nervus medianus",
   "layer": 5,
@@ -103,6 +126,16 @@
  },
  {
   "id": "ulnar_nerve",
+  "summary": "The ulnar nerve passes behind the inner elbow. It powers many small hand muscles and carries feeling from the little finger and part of the ring finger.",
+  "maintenance": [
+   "Avoid leaning on the inner elbow and long periods with it tightly bent."
+  ],
+  "resolution": [
+   "Relieve direct pressure and vary elbow position. Seek assessment if numbness persists or finger spreading becomes weak."
+  ],
+  "references": [
+   "ulnar"
+  ],
   "name": "Ulnar Nerve",
   "latin": "Nervus ulnaris",
   "layer": 5,
@@ -155,6 +188,16 @@
  },
  {
   "id": "radial_nerve",
+  "summary": "The radial nerve winds around the humerus. Its branches supply elbow, wrist and finger extensors and part of the skin on the back of the hand.",
+  "maintenance": [
+   "Avoid prolonged pressure against the back of the upper arm."
+  ],
+  "resolution": [
+   "Remove sustained pressure. Seek prompt assessment for a new inability to lift the wrist or straighten the fingers."
+  ],
+  "references": [
+   "radial"
+  ],
   "name": "Radial Nerve",
   "latin": "Nervus radialis",
   "layer": 5,
@@ -206,6 +249,16 @@
  },
  {
   "id": "axillary_nerve",
+  "summary": "The axillary nerve wraps around the upper humerus near the shoulder. It supplies deltoid and teres minor and feeling over the outer shoulder.",
+  "maintenance": [
+   "Protect the shoulder from impact and avoid traction on an injured arm."
+  ],
+  "resolution": [
+   "After a shoulder injury, new numbness over the outer shoulder or difficulty lifting the arm needs urgent assessment."
+  ],
+  "references": [
+   "shoulder"
+  ],
   "name": "Axillary Nerve",
   "latin": "Nervus axillaris",
   "layer": 5,
@@ -256,6 +309,13 @@
  },
  {
   "id": "musculocutaneous_nerve",
+  "summary": "This nerve travels through the front of the upper arm. It powers elbow flexors and continues as a sensory nerve to the outer forearm.",
+  "maintenance": [
+   "Avoid sustained pressure from tight upper arm straps."
+  ],
+  "resolution": [
+   "Reduce pressure and have persistent outer forearm numbness or new elbow flexion weakness assessed promptly."
+  ],
   "name": "Musculocutaneous Nerve",
   "latin": "Nervus musculocutaneus",
   "layer": 5,
@@ -307,6 +367,22 @@
  },
  {
   "id": "phrenic_nerve",
+  "summary": "Fibres mainly from C3 to C5 descend from the neck to the diaphragm, providing its motor supply and carrying sensory information back.",
+  "training": [
+   "Use comfortable aerobic activity to condition breathing as a whole. There is no isolated strengthening drill for this nerve."
+  ],
+  "maintenance": [
+   "Avoid pressure or manipulation over the neck."
+  ],
+  "resolution": [
+   "New breathlessness, especially when lying flat, needs prompt medical assessment. Avoid self-directed stimulation or breath-holding drills."
+  ],
+  "redFlags": [
+   "Call emergency services for severe breathing difficulty or choking that prevents speaking or breathing."
+  ],
+  "references": [
+   "breath"
+  ],
   "name": "Phrenic Nerve",
   "latin": "Nervus phrenicus",
   "layer": 5,

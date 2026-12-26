@@ -1,6 +1,20 @@
 [
  {
   "id": "gluteus_maximus",
+  "summary": "The largest buttock muscle extends the hip and helps turn the thigh outward. It contributes strongly when rising from a chair or climbing stairs.",
+  "training": [
+   "Practise bridges with bent knees. Lift the hips by pressing through both feet and stop before the lower back arches.",
+   "Progress from chair rises to low step-ups as control improves."
+  ],
+  "maintenance": [
+   "Increase hill work and loaded hip extension gradually. Alternate hard efforts with easier sessions."
+  ],
+  "resolution": [
+   "Reduce painful hills or heavy hip hinges. Keep easy walking if comfortable and seek review if pain keeps returning."
+  ],
+  "references": [
+   "hipWork"
+  ],
   "name": "Gluteus Maximus",
   "latin": "Musculus gluteus maximus",
   "layer": 2,
@@ -61,6 +75,13 @@
  },
  {
   "id": "gluteus_medius",
+  "summary": "The gluteus medius sits on the outer pelvis. It moves the thigh sideways and keeps the pelvis level when standing on one leg.",
+  "training": [
+   "With one hand on a stable chair, take one leg out to the side without leaning or turning the toes outward."
+  ],
+  "maintenance": [
+   "Increase single-leg activity gradually and keep the pelvis steady during step-ups."
+  ],
   "name": "Gluteus Medius",
   "latin": "Musculus gluteus medius",
   "layer": 2,
@@ -121,6 +142,23 @@
  },
  {
   "id": "quadriceps_femoris",
+  "summary": "Four muscles at the front of the thigh converge at the kneecap. They straighten the knee and control bending when descending stairs.",
+  "training": [
+   "Practise slow sit-to-stands or shallow squats while holding a support. Progress with a low step-up."
+  ],
+  "maintenance": [
+   "Build stair, running and jumping volume separately. Keep the knee tracking over the foot."
+  ],
+  "resolution": [
+   "Ease off painful squats and jumping. Arrange an assessment if discomfort persists or limits walking."
+  ],
+  "redFlags": [
+   "A sudden inability to straighten the knee or bear weight needs urgent care."
+  ],
+  "references": [
+   "legWork",
+   "knee"
+  ],
   "name": "Quadriceps Femoris",
   "latin": "Musculus quadriceps femoris",
   "layer": 2,
@@ -179,6 +217,19 @@
  },
  {
   "id": "hamstrings",
+  "summary": "The posterior thigh muscles bend the knee. Most also extend the hip and help slow the leg during running.",
+  "training": [
+   "Practise gentle standing knee curls while holding a chair. Add controlled hip bridges for hip extension."
+  ],
+  "maintenance": [
+   "Build sprint exposure gradually after a break. Avoid forcing stretches into pain."
+  ],
+  "resolution": [
+   "Reduce painful running and acceleration. Resume easy movement first, then build walking speed before running."
+  ],
+  "references": [
+   "legWork"
+  ],
   "name": "Hamstrings",
   "latin": "Musculi ischiocrurales (musculus biceps femoris, musculus semitendinosus, musculus semimembranosus)",
   "layer": 2,
@@ -235,6 +286,10 @@
  },
  {
   "id": "hip_adductors",
+  "summary": "This group on the inner thigh brings the leg towards the midline and stabilises the hip in walking and sport.",
+  "training": [
+   "Lie on your side with the upper leg supported in front. Lift the lower leg a short distance and lower slowly."
+  ],
   "name": "Hip Adductors",
   "latin": "Musculi adductores femoris",
   "layer": 2,
@@ -294,6 +349,10 @@
  },
  {
   "id": "iliopsoas",
+  "summary": "The iliacus and psoas major cross the front of the hip. Their combined pull lifts the thigh towards the trunk.",
+  "training": [
+   "Sit upright and slowly raise one knee without leaning back. Lower under control and alternate legs."
+  ],
   "name": "Iliopsoas",
   "latin": "Musculus iliopsoas",
   "layer": 2,
@@ -352,6 +411,24 @@
  },
  {
   "id": "anterior_cruciate_ligament",
+  "summary": "The ACL crosses the middle of the knee. It restrains forward movement of the shin relative to the thigh and contributes to rotational stability.",
+  "training": [
+   "Condition the muscles around a healthy knee with controlled squats, hamstring curls and supported single-leg balance.",
+   "Learn soft, controlled landings before adding changes of direction."
+  ],
+  "maintenance": [
+   "Warm up and build cutting speed progressively. Avoid pivoting on a planted foot when control is poor."
+  ],
+  "resolution": [
+   "Stop pivoting sport after a twist. Protect the knee and arrange assessment before returning to changes of direction."
+  ],
+  "redFlags": [
+   "A pop with rapid swelling, a locked or unstable knee, or inability to bear weight needs urgent evaluation."
+  ],
+  "references": [
+   "legWork",
+   "knee"
+  ],
   "name": "Anterior Cruciate Ligament",
   "latin": "Ligamentum cruciatum anterius",
   "layer": 2,
@@ -409,6 +486,24 @@
  },
  {
   "id": "patellar_ligament",
+  "summary": "Also called the patellar tendon, this band links the kneecap to the tibia and transmits quadriceps force during knee extension.",
+  "training": [
+   "For a healthy knee, practise slow sit-to-stands, then progress to step-ups before jumping."
+  ],
+  "maintenance": [
+   "Avoid sudden increases in repeated jumping or downhill running."
+  ],
+  "resolution": [
+   "Reduce painful jumping and heavy knee loading. Ask a physiotherapist about progressive strength work for persistent symptoms."
+  ],
+  "redFlags": [
+   "A sudden inability to straighten the knee after injury needs urgent assessment."
+  ],
+  "references": [
+   "legWork",
+   "tendon",
+   "knee"
+  ],
   "name": "Patellar Ligament",
   "latin": "Ligamentum patellae",
   "layer": 2,
@@ -524,6 +619,10 @@
  },
  {
   "id": "gluteus_minimus",
+  "summary": "Deep to gluteus medius, this muscle assists hip abduction and steadies the pelvis during walking.",
+  "training": [
+   "Practise small, controlled side leg lifts while holding a stable support."
+  ],
   "name": "Gluteus Minimus",
   "latin": "Musculus gluteus minimus",
   "layer": 2,
@@ -692,6 +791,10 @@
  },
  {
   "id": "piriformis",
+  "summary": "This deep buttock muscle extends from the sacrum to the upper femur. It helps rotate and stabilise the hip.",
+  "training": [
+   "With knees bent and feet together in side-lying, lift the top knee a little without rolling the pelvis back."
+  ],
   "name": "Piriformis",
   "latin": "Musculus piriformis",
   "layer": 2,
@@ -1083,6 +1186,10 @@
  },
  {
   "id": "iliacus",
+  "summary": "The iliacus lines the inner surface of the pelvis and joins psoas major to flex the hip.",
+  "training": [
+   "Practise seated marching with a slow return."
+  ],
   "name": "Iliacus",
   "latin": "Musculus iliacus",
   "layer": 2,
@@ -1138,6 +1245,10 @@
  },
  {
   "id": "psoas_major",
+  "summary": "This long muscle connects the lumbar spine to the upper femur and helps draw the thigh towards the trunk.",
+  "training": [
+   "Practise gentle seated marching with an upright trunk."
+  ],
   "name": "Psoas Major",
   "latin": "Musculus psoas major",
   "layer": 2,
@@ -1295,6 +1406,13 @@
  },
  {
   "id": "rectus_femoris",
+  "summary": "The rectus femoris crosses the hip and knee, lifting the thigh and straightening the lower leg.",
+  "training": [
+   "Practise seated knee extensions with a slow return. Keep the thigh against the seat."
+  ],
+  "references": [
+   "legWork"
+  ],
   "name": "Rectus Femoris",
   "latin": "Musculus rectus femoris",
   "layer": 2,
@@ -1351,6 +1469,7 @@
  },
  {
   "id": "vastus_lateralis",
+  "summary": "The large outer part of the quadriceps straightens the knee and helps guide the kneecap.",
   "name": "Vastus Lateralis",
   "latin": "Musculus vastus lateralis",
   "layer": 2,
@@ -1407,6 +1526,7 @@
  },
  {
   "id": "vastus_medialis",
+  "summary": "On the inner front thigh, vastus medialis straightens the knee and helps guide the kneecap.",
   "name": "Vastus Medialis",
   "latin": "Musculus vastus medialis",
   "layer": 2,
@@ -1462,6 +1582,7 @@
  },
  {
   "id": "vastus_intermedius",
+  "summary": "Deep to rectus femoris, this part of the quadriceps straightens the knee.",
   "name": "Vastus Intermedius",
   "latin": "Musculus vastus intermedius",
   "layer": 2,
@@ -1548,6 +1669,20 @@
  },
  {
   "id": "quadriceps_tendon",
+  "summary": "The shared tendon above the kneecap transmits force from the quadriceps into the knee extensor mechanism.",
+  "training": [
+   "For healthy knees, start with controlled sit-to-stands. Add step-ups before faster or heavier loading."
+  ],
+  "maintenance": [
+   "Build jumping sessions gradually and allow recovery between demanding sessions."
+  ],
+  "redFlags": [
+   "Get urgent help for a sudden pop above the kneecap or inability to straighten the knee after injury."
+  ],
+  "references": [
+   "legWork",
+   "knee"
+  ],
   "name": "Quadriceps Tendon",
   "latin": "Tendo musculi quadricipitis femoris",
   "layer": 2,
@@ -1908,6 +2043,13 @@
  },
  {
   "id": "biceps_femoris",
+  "summary": "The outer hamstring bends the knee and rotates the bent leg outward. Only the long head also extends the hip.",
+  "training": [
+   "Practise a standing knee curl with the thigh still. Lower the foot slowly."
+  ],
+  "references": [
+   "legWork"
+  ],
   "name": "Biceps Femoris",
   "latin": "Musculus biceps femoris",
   "layer": 2,
@@ -2069,6 +2211,7 @@
  },
  {
   "id": "semitendinosus",
+  "summary": "This inner hamstring runs from the sitting bone to the inner tibia. It bends the knee and extends the hip.",
   "name": "Semitendinosus",
   "latin": "Musculus semitendinosus",
   "layer": 2,
@@ -2125,6 +2268,7 @@
  },
  {
   "id": "semimembranosus",
+  "summary": "This deep inner hamstring connects the sitting bone to the back of the tibia, extending the hip and bending the knee.",
   "name": "Semimembranosus",
   "latin": "Musculus semimembranosus",
   "layer": 2,
@@ -2180,6 +2324,13 @@
  },
  {
   "id": "proximal_hamstring_tendon",
+  "summary": "The upper hamstring attachment transfers force to the sitting bone during hip extension and knee flexion.",
+  "training": [
+   "For healthy tissue, practise slow bridges and introduce hip hinges with light resistance."
+  ],
+  "maintenance": [
+   "Build sprinting gradually. Alternate sitting and standing if prolonged pressure is uncomfortable."
+  ],
   "name": "Proximal Hamstring Tendon",
   "latin": "Tendines proximales musculorum ischiocruralium",
   "layer": 2,
@@ -2232,6 +2383,13 @@
  },
  {
   "id": "pes_anserinus",
+  "summary": "The sartorius, gracilis and semitendinosus tendons converge on the inner upper tibia. They contribute to knee flexion and stability.",
+  "training": [
+   "Practise controlled standing knee curls and low step-ups on a stable support."
+  ],
+  "references": [
+   "legWork"
+  ],
   "name": "Pes Anserinus",
   "latin": "Pes anserinus",
   "layer": 2,
@@ -2799,6 +2957,10 @@
  },
  {
   "id": "posterior_cruciate_ligament",
+  "summary": "The PCL runs deep inside the knee and restrains backward displacement of the tibia relative to the femur.",
+  "training": [
+   "Condition the surrounding muscles with controlled chair rises and low step-ups when the knee is healthy."
+  ],
   "name": "Posterior Cruciate Ligament",
   "latin": "Ligamentum cruciatum posterius",
   "layer": 2,
@@ -2852,6 +3014,7 @@
  },
  {
   "id": "medial_collateral_ligament",
+  "summary": "The MCL links the inner femur and tibia. It resists forces that open the inner knee.",
   "name": "Medial Collateral Ligament",
   "latin": "Ligamentum collaterale tibiale",
   "layer": 2,
@@ -3007,6 +3170,7 @@
  },
  {
   "id": "lateral_collateral_ligament",
+  "summary": "This strong band joins the outer femur to the fibular head and resists forces that open the outer knee.",
   "name": "Lateral Collateral Ligament",
   "latin": "Ligamentum collaterale fibulare",
   "layer": 2,

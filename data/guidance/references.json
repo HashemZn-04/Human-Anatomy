@@ -346,5 +346,37 @@
   "retention": {
     "label": "NIDDK · Urinary retention",
     "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes"
+  },
+  "adrenal": {
+    "label": "NHS · Adrenal insufficiency",
+    "url": "https://www.nhs.uk/conditions/addisons-disease/"
+  },
+  "glands": {
+    "label": "OpenStax · Adrenal glands",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+  },
+  "thymus": {
+    "label": "National Cancer Institute · Thymus",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/thymus"
+  },
+  "senses": {
+    "label": "OpenStax · Sensory perception",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+  },
+  "spinal": {
+    "label": "OpenStax · Motor pathways",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses"
+  },
+  "cns": {
+    "label": "NCBI Bookshelf · Central nervous system",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK542179/"
+  },
+  "digestive": {
+    "label": "OpenStax · Small and large intestines",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+  },
+  "bile": {
+    "label": "OpenStax · Liver, pancreas and gallbladder",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
   }
 }

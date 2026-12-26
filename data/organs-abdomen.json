@@ -1,6 +1,20 @@
 [
  {
   "id": "liver",
+  "summary": "Under the right diaphragm, the liver processes nutrients and medicines, makes bile and produces important blood proteins.",
+  "maintenance": [
+   "Limit alcohol and stay active. Ask a pharmacist about interactions before combining medicines or supplements."
+  ],
+  "resolution": [
+   "Seek urgent advice for yellow skin or eyes. Have unexplained persistent upper abdominal discomfort assessed."
+  ],
+  "redFlags": [
+   "Get emergency care for sudden or severe abdominal pain, vomiting blood, black tarry stools or collapse."
+  ],
+  "references": [
+   "liver",
+   "jaundice"
+  ],
   "name": "Liver",
   "latin": "Hepar",
   "layer": 3,
@@ -52,6 +66,7 @@
  },
  {
   "id": "stomach",
+  "summary": "The stomach sits beneath the left diaphragm. It stores meals, mixes them with acid and enzymes, and releases contents into the small intestine.",
   "name": "Stomach",
   "latin": "Gaster",
   "layer": 3,
@@ -103,6 +118,18 @@
  },
  {
   "id": "kidneys",
+  "summary": "The paired kidneys lie behind the abdominal lining on either side of the spine. They filter blood and regulate fluid, electrolytes and acid balance.",
+  "maintenance": [
+   "Manage blood pressure and diabetes with professional support. Follow personal advice on fluid intake."
+  ],
+  "resolution": [
+   "Blood in urine warrants urgent assessment even once. Seek urgent advice for severe flank pain, fever or chills."
+  ],
+  "references": [
+   "kidney",
+   "stone",
+   "urine"
+  ],
   "name": "Kidneys",
   "latin": "Renes",
   "layer": 3,
@@ -154,6 +181,7 @@
  },
  {
   "id": "intestines",
+  "summary": "The small intestine absorbs most nutrients. The large intestine reclaims fluid and compacts waste before elimination.",
   "name": "Intestines",
   "latin": "Intestinum tenue et intestinum crassum",
   "layer": 3,
@@ -206,6 +234,19 @@
  },
  {
   "id": "pancreas",
+  "summary": "Behind the stomach, the pancreas releases digestive enzymes into the small intestine and hormones such as insulin into the blood.",
+  "maintenance": [
+   "Limit alcohol and avoid smoking. Follow any existing diabetes care plan."
+  ],
+  "resolution": [
+   "Sudden, persistent upper abdominal pain needs urgent assessment. Avoid trying to manage it with exercise."
+  ],
+  "redFlags": [
+   "Get emergency care for sudden or severe abdominal pain, vomiting blood, black tarry stools or collapse."
+  ],
+  "references": [
+   "pancreas"
+  ],
   "name": "Pancreas",
   "latin": "Pancreas",
   "layer": 3,
@@ -257,6 +298,19 @@
  },
  {
   "id": "spleen",
+  "summary": "The spleen sits beneath the left lower ribs. It filters blood, recycles ageing red cells and contributes to immune defence.",
+  "maintenance": [
+   "If a clinician has diagnosed an enlarged spleen, avoid contact sport until cleared."
+  ],
+  "resolution": [
+   "Pain behind the left ribs after an impact needs emergency assessment, even if the injury occurred some time ago."
+  ],
+  "redFlags": [
+   "Call emergency services for abdominal pain with dizziness or a racing pulse after trauma."
+  ],
+  "references": [
+   "spleen"
+  ],
   "name": "Spleen",
   "latin": "Splen (Lien)",
   "layer": 3,
@@ -308,6 +362,7 @@
  },
  {
   "id": "gallbladder",
+  "summary": "The gallbladder lies beneath the liver. It stores and concentrates bile, then releases it into the small intestine to help digest fat.",
   "name": "Gallbladder",
   "latin": "Vesica biliaris (Vesica fellea)",
   "layer": 3,

@@ -115,6 +115,16 @@
  },
  {
   "id": "trapezius",
+  "summary": "This broad neck and upper back muscle moves and steadies the shoulder blade. Upper, middle and lower fibres contribute differently to lifting, drawing back and upward rotation.",
+  "training": [
+   "Try light band rows. Draw the elbows back without lifting the shoulders towards the ears."
+  ],
+  "maintenance": [
+   "Alternate overhead tasks with supported arm work. Take movement breaks during desk work."
+  ],
+  "references": [
+   "cuff"
+  ],
   "name": "Trapezius",
   "latin": "Musculus trapezius",
   "layer": 2,
@@ -175,6 +185,13 @@
  },
  {
   "id": "latissimus_dorsi",
+  "summary": "The latissimus spans the lower back and reaches the upper arm. It draws the arm down, back and towards the body.",
+  "training": [
+   "With a securely anchored light band, draw the elbows towards the ribs. Return slowly without arching the lower back."
+  ],
+  "references": [
+   "cuff"
+  ],
   "name": "Latissimus Dorsi",
   "latin": "Musculus latissimus dorsi",
   "layer": 2,
@@ -235,6 +252,13 @@
  },
  {
   "id": "rhomboids",
+  "summary": "Rhomboid major and minor run from the upper spine to the inner border of the shoulder blade and draw it towards the spine.",
+  "training": [
+   "Use a gentle resistance-band row and allow the shoulder blades to glide apart again on the return."
+  ],
+  "references": [
+   "cuff"
+  ],
   "name": "Rhomboid Muscles",
   "latin": "Musculi rhomboidei",
   "layer": 2,
@@ -695,6 +719,10 @@
  },
  {
   "id": "erector_spinae",
+  "summary": "These long paired muscle columns beside the spine extend the trunk and resist forward bending.",
+  "training": [
+   "Practise a hip hinge with the hands sliding down the thighs. Return to standing with the trunk steady."
+  ],
   "name": "Erector Spinae",
   "latin": "Musculus erector spinae",
   "layer": 2,
@@ -1471,6 +1499,10 @@
  },
  {
   "id": "multifidus",
+  "summary": "Short deep muscle bundles cross several vertebral segments and contribute to controlled spinal movement.",
+  "training": [
+   "From hands and knees, slide one foot back without letting the pelvis turn. Progress to a small leg lift."
+  ],
   "name": "Multifidus",
   "latin": "Musculus multifidus",
   "layer": 2,

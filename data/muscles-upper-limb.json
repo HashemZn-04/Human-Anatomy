@@ -1,6 +1,10 @@
 [
  {
   "id": "deltoid",
+  "summary": "The deltoid covers the shoulder. Its middle fibres raise the arm out to the side, while its front and back fibres help move it forward and backward.",
+  "training": [
+   "Raise the arm slightly forward of directly sideways. Start without weight, then add light resistance in a comfortable range."
+  ],
   "name": "Deltoid",
   "latin": "Musculus deltoideus",
   "layer": 2,
@@ -62,6 +66,24 @@
  },
  {
   "id": "biceps_brachii",
+  "summary": "Two heads run from the shoulder blade to the radius. The biceps bends the elbow and turns the forearm palm-up, especially against resistance.",
+  "training": [
+   "Start with a light palm-up curl. Keep the upper arm close to your side and lower slowly.",
+   "Add a little resistance only once you can complete the movement without swinging."
+  ],
+  "maintenance": [
+   "Increase pulling and curling volume gradually. Give sore elbows time away from heavy gripping."
+  ],
+  "resolution": [
+   "For mild soreness, reduce curls and heavy pulls. Maintain comfortable elbow movement. Seek assessment if strength or motion stays limited."
+  ],
+  "redFlags": [
+   "A sudden pop with bruising, a change in muscle contour or difficulty turning the palm up needs urgent assessment."
+  ],
+  "references": [
+   "cuff",
+   "tendon"
+  ],
   "name": "Biceps Brachii",
   "latin": "Musculus biceps brachii",
   "layer": 2,
@@ -122,6 +144,10 @@
  },
  {
   "id": "brachialis",
+  "summary": "Deep to the biceps, this muscle pulls on the ulna to bend the elbow regardless of forearm position.",
+  "training": [
+   "Use a light curl with the elbow tucked in. Practise with the thumb pointing upward as well as the palm facing up."
+  ],
   "name": "Brachialis",
   "latin": "Musculus brachialis",
   "layer": 2,
@@ -178,6 +204,16 @@
  },
  {
   "id": "triceps_brachii",
+  "summary": "Three heads on the back of the arm converge on the elbow. They straighten the joint, and the long head also crosses the shoulder.",
+  "training": [
+   "Begin with wall press-ups. Bend both elbows slowly and press the wall away without locking the elbows forcefully."
+  ],
+  "maintenance": [
+   "Increase pressing load gradually. Alternate hard pressing with recovery days."
+  ],
+  "references": [
+   "exercise"
+  ],
   "name": "Triceps Brachii",
   "latin": "Musculus triceps brachii",
   "layer": 2,
@@ -236,6 +272,10 @@
  },
  {
   "id": "brachioradialis",
+  "summary": "This muscle runs along the thumb side of the forearm and bends the elbow most effectively near the thumb-up position.",
+  "training": [
+   "Try light hammer curls with the palms facing one another. Keep the wrists straight."
+  ],
   "name": "Brachioradialis",
   "latin": "Musculus brachioradialis",
   "layer": 2,
@@ -294,6 +334,10 @@
  },
  {
   "id": "forearm_flexors",
+  "summary": "Flexors on the palm side of the forearm bend the wrist or fingers and contribute to grip.",
+  "training": [
+   "Rest the forearm palm up with the hand just beyond a table edge. Curl the wrist gently and lower slowly."
+  ],
   "name": "Superficial Forearm Flexors",
   "latin": "Musculi flexores superficiales antebrachii",
   "layer": 2,
@@ -354,6 +398,10 @@
  },
  {
   "id": "forearm_extensors",
+  "summary": "The posterior forearm muscles straighten the wrist or fingers and stabilise the wrist during grip.",
+  "training": [
+   "Support the forearm palm down. Raise the back of the hand, then lower slowly before adding a small weight."
+  ],
   "name": "Forearm Extensors",
   "latin": "Musculi extensores antebrachii",
   "layer": 2,
@@ -414,6 +462,23 @@
  },
  {
   "id": "distal_biceps_tendon",
+  "summary": "The distal biceps tendon anchors the biceps to the radius near the elbow. It transmits force during elbow bending and palm-up rotation.",
+  "training": [
+   "For a healthy tendon, begin with controlled, light palm-up curls. Keep the wrist steady as you lower."
+  ],
+  "maintenance": [
+   "Avoid catching a falling load with a bent elbow. Increase lifting demands in small steps."
+  ],
+  "resolution": [
+   "Stop provocative pulling. Seek assessment before resuming resistance if there is weakness or reduced rotation."
+  ],
+  "redFlags": [
+   "A pop at the elbow followed by bruising, a contour change or sudden weakness turning the palm up needs urgent evaluation."
+  ],
+  "references": [
+   "cuff",
+   "tendon"
+  ],
   "name": "Distal Biceps Tendon",
   "latin": "Tendo distalis musculi bicipitis brachii",
   "layer": 2,
@@ -471,6 +536,19 @@
  },
  {
   "id": "ulnar_collateral_ligament",
+  "summary": "At the inner elbow this ligament resists forces that would open the joint during activities such as throwing.",
+  "training": [
+   "Support the elbow indirectly with light forearm work and controlled shoulder rotations."
+  ],
+  "maintenance": [
+   "Increase throwing intensity and frequency separately, with recovery between sessions."
+  ],
+  "resolution": [
+   "Pause painful throwing. Seek a sports medicine assessment if the elbow feels unstable, grip weakens or pain recurs."
+  ],
+  "references": [
+   "cuff"
+  ],
   "name": "Ulnar Collateral Ligament of the Elbow",
   "latin": "Ligamentum collaterale ulnare (articulatio cubiti)",
   "layer": 2,
@@ -528,6 +606,10 @@
  },
  {
   "id": "supraspinatus",
+  "summary": "This cuff muscle lies above the spine of the shoulder blade. Its tendon crosses the top of the shoulder and assists arm elevation.",
+  "training": [
+   "Practise a small, comfortable arm raise slightly forward of your side with the thumb pointing up. Start without weight."
+  ],
   "name": "Supraspinatus",
   "latin": "Musculus supraspinatus",
   "layer": 2,
@@ -588,6 +670,10 @@
  },
  {
   "id": "infraspinatus",
+  "summary": "Below the ridge of the shoulder blade, this rotator cuff muscle turns the upper arm outward.",
+  "training": [
+   "With the elbow bent against your side, rotate the forearm outward against a light band. Keep the shoulder relaxed."
+  ],
   "name": "Infraspinatus",
   "latin": "Musculus infraspinatus",
   "layer": 2,
@@ -757,6 +843,23 @@
  },
  {
   "id": "rotator_cuff",
+  "summary": "Four muscles wrap around the shoulder joint. Their tendons help centre the upper arm in the socket as the arm moves.",
+  "training": [
+   "Use a very light band for outward and inward rotation. Keep the bent elbow near your waist and avoid turning the trunk."
+  ],
+  "maintenance": [
+   "Build overhead work gradually and rest between demanding throwing sessions."
+  ],
+  "resolution": [
+   "Reduce painful overhead tasks and continue gentle, comfortable shoulder motion. Arrange review if lifting remains difficult."
+  ],
+  "redFlags": [
+   "Seek urgent care after a fall if you cannot lift the arm or the shoulder has changed shape."
+  ],
+  "references": [
+   "cuff",
+   "shoulder"
+  ],
   "name": "Rotator Cuff",
   "latin": "Musculi rotatores humeri",
   "layer": 2,
@@ -815,6 +918,10 @@
  },
  {
   "id": "teres_minor",
+  "summary": "A small muscle at the outer border of the shoulder blade, teres minor rotates the arm outward and steadies the socket.",
+  "training": [
+   "Practise outward rotation with a light band, keeping your elbow near your side."
+  ],
   "name": "Teres Minor",
   "latin": "Musculus teres minor",
   "layer": 2,
@@ -870,6 +977,10 @@
  },
  {
   "id": "subscapularis",
+  "summary": "On the rib-facing surface of the shoulder blade, subscapularis rotates the upper arm inward and steadies the shoulder.",
+  "training": [
+   "Pull a light band inward towards the abdomen with the elbow bent and close to your side."
+  ],
   "name": "Subscapularis",
   "latin": "Musculus subscapularis",
   "layer": 2,
@@ -925,6 +1036,10 @@
  },
  {
   "id": "teres_major",
+  "summary": "From the lower shoulder blade, this muscle draws the upper arm back and towards the trunk.",
+  "training": [
+   "Practise a light band row with the elbow near the ribs."
+  ],
   "name": "Teres Major",
   "latin": "Musculus teres major",
   "layer": 2,
@@ -1033,6 +1148,10 @@
  },
  {
   "id": "coracobrachialis",
+  "summary": "This slender upper arm muscle links the coracoid process to the humerus and assists forward and inward arm movement.",
+  "training": [
+   "Practise gentle forward arm raises through a comfortable range."
+  ],
   "name": "Coracobrachialis",
   "latin": "Musculus coracobrachialis",
   "layer": 2,
@@ -1085,6 +1204,7 @@
  },
  {
   "id": "biceps_brachii_long_head",
+  "summary": "The long head begins above the shoulder socket and travels through the front of the shoulder. It joins the short head to bend the elbow and turn the palm up.",
   "name": "Biceps Brachii, Long Head",
   "latin": "Caput longum musculi bicipitis brachii",
   "layer": 2,
@@ -1142,6 +1262,7 @@
  },
  {
   "id": "biceps_brachii_short_head",
+  "summary": "The short head starts at the coracoid process of the shoulder blade. It joins the long head to flex the elbow and turn the palm up.",
   "name": "Biceps Brachii, Short Head",
   "latin": "Caput breve musculi bicipitis brachii",
   "layer": 2,
@@ -1456,6 +1577,13 @@
  },
  {
   "id": "triceps_tendon",
+  "summary": "This tendon secures the triceps to the tip of the elbow and transmits force when you straighten your arm.",
+  "training": [
+   "Use wall press-ups before attempting heavier pressing or floor press-ups."
+  ],
+  "references": [
+   "exercise"
+  ],
   "name": "Triceps Tendon",
   "latin": "Tendo musculi tricipitis brachii",
   "layer": 2,
@@ -1611,6 +1739,10 @@
  },
  {
   "id": "pronator_teres",
+  "summary": "This superficial forearm muscle turns the palm down and assists elbow flexion.",
+  "training": [
+   "Support the bent elbow and slowly rotate the forearm from thumb-up to palm-down."
+  ],
   "name": "Pronator Teres",
   "latin": "Musculus pronator teres",
   "layer": 2,
@@ -1830,6 +1962,10 @@
  },
  {
   "id": "flexor_digitorum_superficialis",
+  "summary": "Tendons from this muscle pass through the carpal tunnel to bend the middle joints of fingers two to five.",
+  "training": [
+   "Practise a gentle partial fist around a soft sponge, followed by full relaxation."
+  ],
   "name": "Flexor Digitorum Superficialis",
   "latin": "Musculus flexor digitorum superficialis",
   "layer": 2,
@@ -1885,6 +2021,13 @@
  },
  {
   "id": "common_flexor_tendon",
+  "summary": "The common flexor tendon anchors several wrist and finger flexors to the inside of the elbow.",
+  "training": [
+   "Practise light resisted wrist curls with the palm up and the forearm supported."
+  ],
+  "maintenance": [
+   "Alternate gripping with breaks and increase throwing and pulling gradually."
+  ],
   "name": "Common Flexor Tendon",
   "latin": "Tendo communis musculorum flexorum",
   "layer": 2,
@@ -1994,6 +2137,10 @@
  },
  {
   "id": "flexor_digitorum_profundus",
+  "summary": "Long tendons from the deep forearm reach the last bones of fingers two to five. They bend the fingertips during grip.",
+  "training": [
+   "Gently curl the fingers around a soft sponge. Release completely between efforts."
+  ],
   "name": "Flexor Digitorum Profundus",
   "latin": "Musculus flexor digitorum profundus",
   "layer": 2,

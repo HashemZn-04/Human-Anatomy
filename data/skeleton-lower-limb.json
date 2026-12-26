@@ -59,6 +59,13 @@
  },
  {
   "id": "pelvis",
+  "summary": "The pelvis forms a ring between the lower spine and hip joints. It transfers trunk weight to the legs and supports the pelvic organs.",
+  "training": [
+   "Combine walking with supported sit-to-stands and low step-ups to load the hips progressively."
+  ],
+  "references": [
+   "exercise"
+  ],
   "name": "Pelvis",
   "latin": "Pelvis; Cingulum pelvicum (pelvic girdle)",
   "layer": 6,
@@ -119,6 +126,23 @@
  },
  {
   "id": "femur",
+  "summary": "The thigh bone extends from the hip socket to the knee. It bears weight and provides leverage for the muscles that move both joints.",
+  "training": [
+   "For healthy bone, combine weight-bearing walks with controlled sit-to-stands or low step-ups."
+  ],
+  "maintenance": [
+   "Increase impact gradually. Seek individual exercise advice if bone density is low or falls are a concern."
+  ],
+  "resolution": [
+   "Stop loading after a painful injury. Seek urgent assessment for persistent localised bone pain."
+  ],
+  "redFlags": [
+   "Get emergency help for severe hip or thigh pain after a fall, inability to stand or a visibly deformed leg."
+  ],
+  "references": [
+   "hip",
+   "exercise"
+  ],
   "name": "Femur",
   "latin": "Femur (Os femoris)",
   "layer": 6,
@@ -178,6 +202,13 @@
  },
  {
   "id": "tibia",
+  "summary": "The shin bone carries most of the load from the knee to the ankle and forms the inner ankle prominence.",
+  "training": [
+   "Combine regular walking with controlled calf raises. Add running distance gradually."
+  ],
+  "maintenance": [
+   "Avoid sudden increases in running or jumping. Rest from impact if pain becomes localised to the bone."
+  ],
   "name": "Tibia",
   "latin": "Tibia",
   "layer": 6,
@@ -237,6 +268,7 @@
  },
  {
   "id": "fibula",
+  "summary": "The slender outer lower-leg bone anchors several muscles and helps stabilise the outer ankle.",
   "name": "Fibula",
   "latin": "Fibula",
   "layer": 6,
@@ -356,6 +388,13 @@
  },
  {
   "id": "patella",
+  "summary": "The kneecap sits in the knee extensor mechanism and increases the leverage of the quadriceps.",
+  "training": [
+   "Use controlled knee extensions and shallow squats to strengthen the muscles acting on the kneecap."
+  ],
+  "references": [
+   "legWork"
+  ],
   "name": "Patella",
   "latin": "Patella",
   "layer": 6,
@@ -758,6 +797,13 @@
  },
  {
   "id": "medial_meniscus",
+  "summary": "This crescent of fibrocartilage spreads load across the inner knee and contributes to joint stability.",
+  "maintenance": [
+   "Progress changes of direction slowly and avoid forcing painful deep knee flexion."
+  ],
+  "references": [
+   "meniscus"
+  ],
   "name": "Medial Meniscus",
   "latin": "Meniscus medialis",
   "layer": 6,
@@ -815,6 +861,10 @@
  },
  {
   "id": "lateral_meniscus",
+  "summary": "This mobile ring of fibrocartilage distributes load across the outer knee as it bends and rotates.",
+  "references": [
+   "meniscus"
+  ],
   "name": "Lateral Meniscus",
   "latin": "Meniscus lateralis",
   "layer": 6,
@@ -927,6 +977,7 @@
  },
  {
   "id": "talus",
+  "summary": "The talus receives weight from the shin and transfers it to the heel and forefoot while allowing ankle motion.",
   "name": "Talus",
   "latin": "Talus",
   "layer": 6,
@@ -982,6 +1033,7 @@
  },
  {
   "id": "calcaneus",
+  "summary": "The heel bone receives body weight at heel contact and acts as a lever for the Achilles tendon during push-off.",
   "name": "Calcaneus",
   "latin": "Calcaneus",
   "layer": 6,

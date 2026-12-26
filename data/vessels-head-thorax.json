@@ -1,6 +1,20 @@
 [
  {
   "id": "aorta",
+  "summary": "The aorta leaves the left ventricle and arches through the chest before descending through the abdomen to distribute blood to systemic arteries.",
+  "maintenance": [
+   "Avoid tobacco. Monitor blood pressure as advised. Ask about suitable exercise if you have a diagnosed aortic condition."
+  ],
+  "resolution": [
+   "Get recurring chest, abdominal or back discomfort assessed by a clinician."
+  ],
+  "redFlags": [
+   "Call emergency services for sudden severe chest, back or abdominal pain or collapse."
+  ],
+  "references": [
+   "aorta",
+   "chest"
+  ],
   "name": "Aorta",
   "latin": "Aorta",
   "layer": 4,

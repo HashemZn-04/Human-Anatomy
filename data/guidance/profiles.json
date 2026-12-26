@@ -244,7 +244,8 @@
     "references": [
       "brain",
       "cognitive",
-      "stroke"
+      "stroke",
+      "cns"
     ]
   },
   "organ": {
@@ -735,7 +736,8 @@
     ],
     "references": [
       "back",
-      "sciatica"
+      "sciatica",
+      "spinal"
     ]
   },
   "autonomic": {
@@ -827,7 +829,8 @@
     ],
     "references": [
       "vision",
-      "eye"
+      "eye",
+      "senses"
     ]
   },
   "hearing": {
@@ -844,7 +847,8 @@
       "Get urgent same-day care for sudden hearing loss or hearing that worsens over days."
     ],
     "references": [
-      "hearing"
+      "hearing",
+      "senses"
     ]
   },
   "swallow": {
@@ -993,7 +997,8 @@
     ],
     "references": [
       "gut",
-      "bowel"
+      "bowel",
+      "digestive"
     ]
   },
   "stomach": {
@@ -1031,7 +1036,8 @@
     "references": [
       "liver",
       "jaundice",
-      "gut"
+      "gut",
+      "bile"
     ]
   },
   "urinary": {
@@ -1133,6 +1139,82 @@
       "flow",
       "vein",
       "breath"
+    ]
+  },
+  "thymus": {
+    "label": "Thymus",
+    "summary": "The thymus is an immune organ behind the breastbone where T cells mature.",
+    "training": [],
+    "maintenance": [
+      "Avoid tobacco and follow recommended vaccination guidance."
+    ],
+    "resolution": [
+      "Have unexplained chest symptoms or a persistent cough assessed."
+    ],
+    "redFlags": [
+      "Call emergency services for persistent pressure in the chest, pain spreading to the arm or jaw, collapse or severe breathlessness."
+    ],
+    "references": [
+      "thymus",
+      "chest",
+      "lungs"
+    ]
+  },
+  "adrenal": {
+    "label": "Adrenal glands",
+    "summary": "A gland above each kidney releases hormones involved in blood pressure, stress responses and fluid balance.",
+    "training": [],
+    "maintenance": [
+      "Discuss persistent fatigue or dizziness with a clinician. Avoid unprescribed hormone or steroid products."
+    ],
+    "resolution": [
+      "Arrange assessment for unexplained weight loss, weakness or repeated near-fainting."
+    ],
+    "redFlags": [
+      "Call emergency services for collapse or suspected adrenal crisis. If already diagnosed, follow your emergency plan."
+    ],
+    "references": [
+      "adrenal",
+      "glands"
+    ]
+  },
+  "penile": {
+    "label": "Erectile tissue",
+    "summary": "Specialised vascular tissue changes volume as blood enters and drains.",
+    "training": [],
+    "maintenance": [
+      "Barrier protection can reduce the risk of sexually transmitted infections."
+    ],
+    "resolution": [
+      "Get persistent soreness, discharge or new sores assessed at a sexual health clinic."
+    ],
+    "redFlags": [
+      "A painful erection that will not subside needs emergency assessment."
+    ],
+    "references": [
+      "sexual",
+      "priapism"
+    ]
+  },
+  "calf": {
+    "label": "Calf muscles",
+    "summary": "The calf muscles contribute to ankle control and push-off during walking.",
+    "training": [
+      "With a stable support, lift both heels slowly and return to the floor. Build repetitions at a comfortable pace."
+    ],
+    "maintenance": [
+      "Increase hills, speed and jumping in stages."
+    ],
+    "resolution": [
+      "Reduce painful running and jumping while keeping comfortable movement. Have unexplained calf pain assessed."
+    ],
+    "redFlags": [
+      "Get urgent help for a newly swollen and painful calf on one side. Call emergency services if breathlessness or chest pain accompanies it."
+    ],
+    "references": [
+      "footWork",
+      "vein",
+      "sprain"
     ]
   }
 }

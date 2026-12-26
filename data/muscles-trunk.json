@@ -1,6 +1,25 @@
 [
  {
   "id": "pectoralis_major",
+  "summary": "This fan-shaped chest muscle draws the upper arm across the body and rotates it inward. It contributes to pushing and bringing the arms together.",
+  "training": [
+   "Practise wall press-ups, then incline press-ups on a stable surface. Lower under control and breathe out as you push."
+  ],
+  "maintenance": [
+   "Build pressing volume gradually and avoid forcing the arm far behind the chest."
+  ],
+  "resolution": [
+   "Reduce painful pressing and seek advice for persistent symptoms. New chest discomfort needs medical attention."
+  ],
+  "redFlags": [
+   "Call emergency services for persistent pressure in the chest, pain spreading to the arm or jaw, collapse or severe breathlessness.",
+   "A snap, sudden weakness or bruising during lifting needs urgent assessment."
+  ],
+  "references": [
+   "exercise",
+   "chest",
+   "tendon"
+  ],
   "name": "Pectoralis Major",
   "latin": "Musculus pectoralis major",
   "layer": 2,
@@ -52,6 +71,10 @@
  },
  {
   "id": "rectus_abdominis",
+  "summary": "The paired muscles at the front of the abdomen flex the trunk and help control pelvic position.",
+  "training": [
+   "Try a small curl-up with bent knees. Lift the shoulder blades slightly without pulling on the neck."
+  ],
   "name": "Rectus Abdominis",
   "latin": "Musculus rectus abdominis",
   "layer": 2,
@@ -103,6 +126,10 @@
  },
  {
   "id": "serratus_anterior",
+  "summary": "Along the side of the rib cage, this muscle holds the shoulder blade against the chest and helps rotate it upward when reaching.",
+  "training": [
+   "Try a wall press-up, then gently push the wall away a little further so the shoulder blades slide forward."
+  ],
   "name": "Serratus Anterior",
   "latin": "Musculus serratus anterior",
   "layer": 2,
@@ -155,6 +182,10 @@
  },
  {
   "id": "external_oblique",
+  "summary": "The outer abdominal layer rotates the trunk towards the opposite side and helps resist twisting.",
+  "training": [
+   "Try a short side bridge with knees bent and the elbow below the shoulder. Breathe normally."
+  ],
   "name": "External Oblique",
   "latin": "Musculus obliquus externus abdominis",
   "layer": 2,
@@ -208,6 +239,23 @@
  },
  {
   "id": "diaphragm",
+  "summary": "This dome-shaped muscle separates chest and abdomen. As it contracts, it descends and expands the chest for inhalation.",
+  "training": [
+   "During comfortable walking, allow the lower ribs to expand on the in-breath. Avoid breath holds and stop if light-headed."
+  ],
+  "maintenance": [
+   "Avoid smoking and build aerobic activity progressively."
+  ],
+  "resolution": [
+   "Seek prompt medical advice for new breathlessness. Do not try to correct unexplained breathing difficulty with exercise."
+  ],
+  "redFlags": [
+   "Call emergency services for severe breathing difficulty or choking that prevents speaking or breathing."
+  ],
+  "references": [
+   "lungs",
+   "breath"
+  ],
   "name": "Diaphragm",
   "latin": "Diaphragma",
   "layer": 2,

@@ -1,6 +1,22 @@
 [
  {
   "id": "gastrocnemius",
+  "summary": "The two heads of this superficial calf muscle cross the knee and ankle. They help lift the heel during push-off and assist knee bending.",
+  "training": [
+   "Hold a counter and lift both heels slowly with knees comfortably straight. Lower to level ground under control."
+  ],
+  "maintenance": [
+   "Increase hill running, sprinting and jumping separately. Allow recovery between harder efforts."
+  ],
+  "resolution": [
+   "For mild exertional soreness, reduce fast running and resume comfortable walking first. Get unexplained calf pain assessed."
+  ],
+  "redFlags": [
+   "Seek urgent assessment for a newly painful, swollen calf on one side. Chest pain or breathlessness with these symptoms is an emergency."
+  ],
+  "references": [
+   "vein"
+  ],
   "name": "Gastrocnemius",
   "latin": "Musculus gastrocnemius",
   "layer": 2,
@@ -61,6 +77,19 @@
  },
  {
   "id": "soleus",
+  "summary": "Deep to gastrocnemius, soleus controls forward movement of the shin over the foot and contributes to push-off even with the knee bent.",
+  "training": [
+   "Sit with the feet flat and knees bent. Lift the heels together and lower slowly."
+  ],
+  "maintenance": [
+   "Increase walking distance and hill work in stages."
+  ],
+  "redFlags": [
+   "One-sided calf swelling and pain need urgent assessment. Call emergency services for accompanying chest pain or breathlessness."
+  ],
+  "references": [
+   "vein"
+  ],
   "name": "Soleus",
   "latin": "Musculus soleus",
   "layer": 2,
@@ -122,6 +151,23 @@
  },
  {
   "id": "calcaneal_tendon",
+  "summary": "The Achilles tendon joins the calf muscles to the heel bone. It transmits push-off force and stores elastic energy during walking and running.",
+  "training": [
+   "With healthy tissue, use a support for slow two-leg heel raises on level ground. Progress to one leg only when comfortable and controlled."
+  ],
+  "maintenance": [
+   "Build hill work, speed and jumping gradually. Avoid increasing all three at once."
+  ],
+  "resolution": [
+   "For gradual soreness, reduce painful loading and arrange a graded calf-strengthening plan. Do not force a painful stretch."
+  ],
+  "redFlags": [
+   "A sudden snap, severe heel pain or loss of push-off needs urgent assessment. Stop loading the foot until assessed."
+  ],
+  "references": [
+   "achilles",
+   "footWork"
+  ],
   "name": "Achilles Tendon",
   "latin": "Tendo calcaneus",
   "layer": 2,
@@ -180,6 +226,10 @@
  },
  {
   "id": "tibialis_anterior",
+  "summary": "Along the front of the shin, tibialis anterior lifts the forefoot for swing and controls lowering after heel contact.",
+  "training": [
+   "Keep the heels on the ground and lift the fronts of the feet slowly while seated."
+  ],
   "name": "Tibialis Anterior",
   "latin": "Musculus tibialis anterior",
   "layer": 2,
@@ -241,6 +291,24 @@
  },
  {
   "id": "plantar_fascia",
+  "summary": "This thick band beneath the foot links the heel to the forefoot and helps support the arch as the toes bend during push-off.",
+  "training": [
+   "Practise comfortable, supported heel raises to condition the calf and foot."
+  ],
+  "maintenance": [
+   "Choose supportive footwear and introduce longer periods of standing or running gradually."
+  ],
+  "resolution": [
+   "Reduce painful standing and running. Try gentle calf and sole stretches if comfortable. Seek care if pain persists or limits daily activity."
+  ],
+  "redFlags": [
+   "Seek urgent care if an injury causes severe pain, a snap or inability to walk."
+  ],
+  "references": [
+   "plantar",
+   "ankle",
+   "footWork"
+  ],
   "name": "Plantar Fascia",
   "latin": "Aponeurosis plantaris",
   "layer": 2,
@@ -635,6 +703,10 @@
  },
  {
   "id": "fibularis_longus",
+  "summary": "This outer calf muscle turns the sole outward and helps stabilise the first metatarsal during push-off.",
+  "training": [
+   "Practise gentle outward foot movement against a light band with the lower leg still."
+  ],
   "name": "Fibularis Longus",
   "latin": "Musculus fibularis longus",
   "layer": 2,
@@ -692,6 +764,10 @@
  },
  {
   "id": "fibularis_brevis",
+  "summary": "This outer leg muscle turns the sole outward and helps resist sudden inward rolling of the ankle.",
+  "training": [
+   "Move the foot outward against light resistance, then return slowly."
+  ],
   "name": "Fibularis Brevis",
   "latin": "Musculus fibularis brevis",
   "layer": 2,
@@ -1032,6 +1108,10 @@
  },
  {
   "id": "tibialis_posterior",
+  "summary": "Deep in the calf, this muscle turns the foot inward and supports the inner arch during stance.",
+  "training": [
+   "Try supported heel raises on level ground, keeping pressure through the forefoot."
+  ],
   "name": "Tibialis Posterior",
   "latin": "Musculus tibialis posterior",
   "layer": 2,

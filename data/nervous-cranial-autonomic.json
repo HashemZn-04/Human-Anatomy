@@ -1,6 +1,22 @@
 [
  {
   "id": "vagus_nerve",
+  "summary": "The vagus links the brainstem with the throat, chest and abdomen. Its branches help coordinate voice, swallowing and involuntary heart and digestive activity.",
+  "maintenance": [
+   "Protect the voice and avoid pressing or massaging the side of the neck to alter the pulse."
+  ],
+  "resolution": [
+   "Seek medical review for fainting or persistent hoarseness. New difficulty swallowing needs urgent attention."
+  ],
+  "redFlags": [
+   "Call emergency services for severe breathing difficulty or choking that prevents speaking or breathing.",
+   "Call emergency services after a faint if recovery is incomplete or chest pain occurs."
+  ],
+  "references": [
+   "swallow",
+   "voice",
+   "breath"
+  ],
   "name": "Vagus Nerve",
   "latin": "Nervus vagus",
   "layer": 5,

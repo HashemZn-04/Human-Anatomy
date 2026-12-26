@@ -59,6 +59,7 @@
  },
  {
   "id": "urinary_bladder",
+  "summary": "The bladder is a muscular reservoir in the pelvis. It stores urine from the kidneys and contracts during urination.",
   "name": "Urinary Bladder",
   "latin": "Vesica urinaria",
   "layer": 3,
@@ -463,6 +464,7 @@
  },
  {
   "id": "urethra",
+  "summary": "The urethra carries urine from the bladder to the outside of the body.",
   "name": "Urethra",
   "latin": "Urethra",
   "layer": 3,

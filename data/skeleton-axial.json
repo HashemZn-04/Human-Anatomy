@@ -1,6 +1,19 @@
 [
  {
   "id": "vertebral_column",
+  "summary": "The vertebral column supports the head and trunk and encloses the spinal canal. Joints and discs between adjacent levels allow controlled movement.",
+  "training": [
+   "Begin with walking and supported trunk movements. Build up to reaching one arm or leg at a time on hands and knees."
+  ],
+  "maintenance": [
+   "Change position during long periods of sitting and build lifting loads gradually."
+  ],
+  "resolution": [
+   "For mild back pain without injury, maintain comfortable activity. Seek medical assessment if pain persists or worsens."
+  ],
+  "redFlags": [
+   "Call emergency services for new numbness around the genitals or anus, loss of bladder or bowel control, difficulty passing urine or weakness in both legs."
+  ],
   "name": "Vertebral Column",
   "latin": "Columna vertebralis",
   "layer": 6,
@@ -61,6 +74,7 @@
  },
  {
   "id": "rib_cage",
+  "summary": "The ribs, sternum and thoracic vertebrae form a protective cage around the heart and lungs. The ribs move during breathing.",
   "name": "Rib Cage",
   "latin": "Cavea thoracis",
   "layer": 6,
@@ -120,6 +134,14 @@
  },
  {
   "id": "cervical_vertebrae",
+  "summary": "Seven vertebrae support the head and protect the spinal cord as it passes through the neck.",
+  "training": [
+   "Practise slow, comfortable head turns while sitting upright. Do not push past a comfortable range."
+  ],
+  "references": [
+   "mobility",
+   "neck"
+  ],
   "name": "Cervical Vertebrae",
   "latin": "Vertebrae cervicales",
   "layer": 6,
@@ -525,6 +547,7 @@
  },
  {
   "id": "intervertebral_discs",
+  "summary": "Between adjacent vertebral bodies, a tough fibrous ring surrounds a hydrated centre. Each disc distributes load while permitting a little movement.",
   "name": "Intervertebral Discs",
   "latin": "Disci intervertebrales",
   "layer": 6,
@@ -647,6 +670,7 @@
   "system": "Skeletal System - Axial",
   "sided": false,
   "id": "thoracic_vertebrae",
+  "summary": "These twelve vertebrae connect with the ribs to form the back of the rib cage and allow trunk rotation.",
   "name": "Thoracic Vertebrae",
   "latin": "Vertebrae thoracicae",
   "region": "Thoracic Spine",
@@ -705,6 +729,7 @@
   "system": "Skeletal System - Axial",
   "sided": false,
   "id": "lumbar_vertebrae",
+  "summary": "Five large vertebrae between the rib cage and sacrum bear trunk weight and allow much of the bending and straightening of the lower back.",
   "name": "Lumbar Vertebrae",
   "latin": "Vertebrae lumbales",
   "region": "Lumbar Spine",

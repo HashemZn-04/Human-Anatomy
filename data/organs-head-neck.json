@@ -1,6 +1,7 @@
 [
  {
   "id": "thyroid_gland",
+  "summary": "The thyroid lies at the front of the lower neck. Its hormones help regulate energy use, temperature and growth.",
   "name": "Thyroid Gland",
   "latin": "Glandula thyroidea",
   "layer": 3,

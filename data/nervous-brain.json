@@ -1,6 +1,16 @@
 [
  {
   "id": "spinal_cord",
+  "summary": "The spinal cord sits inside the vertebral canal. It carries sensory and motor signals between brain and body and integrates many reflexes.",
+  "maintenance": [
+   "Use appropriate restraints and protective equipment during travel and sport."
+  ],
+  "resolution": [
+   "After significant neck or back trauma with sensory or movement changes, keep still and call emergency services."
+  ],
+  "redFlags": [
+   "Call emergency services for new numbness around the genitals or anus, loss of bladder or bowel control, difficulty passing urine or weakness in both legs."
+  ],
   "name": "Spinal Cord",
   "latin": "Medulla spinalis",
   "layer": 5,

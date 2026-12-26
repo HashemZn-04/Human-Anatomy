@@ -1,6 +1,7 @@
 [
  {
   "id": "skin",
+  "summary": "The skin is the outer barrier of the body. It limits water loss, senses touch and temperature, and helps regulate body heat.",
   "name": "Skin",
   "latin": "Cutis",
   "layer": 1,

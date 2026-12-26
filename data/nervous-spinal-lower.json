@@ -1,6 +1,19 @@
 [
  {
   "id": "sciatic_nerve",
+  "summary": "The sciatic nerve travels from the sacral plexus through the buttock and back of the thigh. Its branches supply much of the leg and foot.",
+  "maintenance": [
+   "Vary sitting positions and take regular movement breaks. Avoid forceful stretches that reproduce shooting pain."
+  ],
+  "resolution": [
+   "For mild radiating pain, keep moving within tolerance and avoid prolonged bed rest. Seek review for worsening symptoms or limited daily activity."
+  ],
+  "redFlags": [
+   "Call emergency services for new numbness around the genitals or anus, loss of bladder or bowel control, difficulty passing urine or weakness in both legs."
+  ],
+  "references": [
+   "sciatica"
+  ],
   "name": "Sciatic Nerve",
   "latin": "Nervus ischiadicus",
   "layer": 5,
@@ -53,6 +66,13 @@
  },
  {
   "id": "femoral_nerve",
+  "summary": "Passing beneath the inguinal ligament into the thigh, the femoral nerve powers knee extension and carries sensation from the front thigh and inner lower leg.",
+  "maintenance": [
+   "Avoid prolonged pressure at the groin. Use support if the knee feels unreliable."
+  ],
+  "resolution": [
+   "Seek prompt assessment for new knee buckling or difficulty straightening the knee. Avoid unsupported stairs if the knee gives way."
+  ],
   "name": "Femoral Nerve",
   "latin": "Nervus femoralis",
   "layer": 5,
@@ -105,6 +125,13 @@
  },
  {
   "id": "common_fibular_nerve",
+  "summary": "This division of the sciatic nerve winds around the fibular neck. Its branches help lift and turn the foot outward.",
+  "maintenance": [
+   "Avoid prolonged leg crossing, kneeling or tight pressure at the outer knee."
+  ],
+  "resolution": [
+   "Arrange prompt assessment for a foot that catches the ground or becomes hard to lift. Clear trip hazards."
+  ],
   "name": "Common Fibular Nerve",
   "latin": "Nervus fibularis communis (nervus peroneus communis)",
   "layer": 5,

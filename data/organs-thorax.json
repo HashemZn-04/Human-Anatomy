@@ -1,6 +1,24 @@
 [
  {
   "id": "heart",
+  "summary": "The heart is a muscular pump between the lungs. Its right side sends blood to the lungs and its left side supplies the rest of the body.",
+  "training": [
+   "If well, start with short walks and build towards regular moderate activity at a pace that allows conversation. Follow any prescribed cardiac rehabilitation plan."
+  ],
+  "maintenance": [
+   "Avoid tobacco. Keep blood pressure, cholesterol and diabetes checks up to date."
+  ],
+  "resolution": [
+   "Stop exertion for new chest discomfort or unusual breathlessness. Seek medical advice promptly even if it settles."
+  ],
+  "redFlags": [
+   "Call emergency services for persistent pressure in the chest, pain spreading to the arm or jaw, collapse or severe breathlessness."
+  ],
+  "references": [
+   "infarct",
+   "heart",
+   "activity"
+  ],
   "name": "Heart",
   "latin": "Cor",
   "layer": 3,
@@ -62,6 +80,23 @@
  },
  {
   "id": "lungs",
+  "summary": "The lungs fill much of the chest. Air passes through branching airways to small air sacs, where oxygen enters blood and carbon dioxide leaves it.",
+  "training": [
+   "Build endurance with walking or cycling at an easy conversational pace. Extend the duration gradually."
+  ],
+  "maintenance": [
+   "Avoid smoke and inhaled dust. Use suitable protection around occupational fumes."
+  ],
+  "resolution": [
+   "Pause exercise and seek urgent advice for new or unexpectedly worse breathlessness."
+  ],
+  "redFlags": [
+   "Call emergency services for severe breathing difficulty or choking that prevents speaking or breathing."
+  ],
+  "references": [
+   "lungs",
+   "breath"
+  ],
   "name": "Lungs",
   "latin": "Pulmones",
   "layer": 3,
@@ -123,6 +158,7 @@
  },
  {
   "id": "esophagus",
+  "summary": "The oesophagus is a muscular tube behind the windpipe. Coordinated contractions move swallowed food to the stomach.",
   "name": "Esophagus (Oesophagus)",
   "latin": "Oesophagus",
   "layer": 3,
@@ -185,6 +221,7 @@
  },
  {
   "id": "trachea",
+  "summary": "Supported by cartilage rings, the trachea conducts air from the larynx to the two main bronchi.",
   "name": "Trachea",
   "latin": "Trachea",
   "layer": 3,

@@ -1,1 +1,398 @@
-{}
+{
+  "tracheobronchial_tree": {
+    "summary": "Branching airways carry air from the windpipe towards progressively smaller regions of the lungs."
+  },
+  "intercostal_nerves": {
+    "summary": "The anterior branches of thoracic spinal nerves T1 through T11 run between ribs. They contribute to breathing movements and chest wall sensation."
+  },
+  "eye": {
+    "summary": "The eye directs light to the retina, where receptors convert light into signals that travel towards the brain."
+  },
+  "pharynx": {
+    "summary": "The muscular passage behind the nose and mouth directs air towards the larynx and swallowed material towards the oesophagus."
+  },
+  "thymus": {
+    "summary": "Behind the breastbone, this immune organ supports the maturation of T cells, particularly in childhood."
+  },
+  "brain": {
+    "summary": "The brain coordinates sensation, movement, thought and automatic body functions through networks of connected regions."
+  },
+  "cervical_plexus": {
+    "summary": "The cervical plexus combines fibres from the upper cervical spinal nerves. Branches supply skin around the neck and ear and contribute to diaphragm control."
+  },
+  "lumbosacral_plexus": {
+    "summary": "Lumbar and sacral nerve networks redistribute spinal nerve fibres to the pelvis and lower limb."
+  },
+  "lumbar_plexus": {
+    "summary": "The lumbar plexus forms within and around psoas major. Its branches supply the lower abdominal wall and much of the front and inner thigh."
+  },
+  "sacral_plexus": {
+    "summary": "This network lies against the back of the pelvis. It gives rise to the sciatic nerve and branches to the buttock, pelvis and perineum."
+  },
+  "anconeus": {
+    "summary": "A small triangular muscle at the back of the elbow, anconeus assists the triceps in straightening and stabilising the joint.",
+    "training": [
+      "Use shallow wall press-ups, keeping the elbows under control."
+    ]
+  },
+  "internal_oblique": {
+    "summary": "The middle layer of the lateral abdominal wall helps rotate the trunk towards the same side and stabilise the abdomen.",
+    "training": [
+      "Try a short supported side bridge on bent knees. Keep the hips stacked."
+    ]
+  },
+  "pectoralis_minor": {
+    "summary": "Deep to the larger pectoral muscle, this muscle runs from the upper ribs to the coracoid process and helps position the shoulder blade.",
+    "training": [
+      "Practise small shoulder-blade reaches against a wall with straight elbows."
+    ]
+  },
+  "transversus_abdominis": {
+    "summary": "The deepest flat abdominal muscle wraps around the trunk and contributes to abdominal pressure control.",
+    "training": [
+      "Breathe normally while gently bracing the abdomen and sliding one heel away from a bent-knee position."
+    ]
+  },
+  "supinator": {
+    "summary": "This deep forearm muscle wraps around the upper radius and turns the palm up.",
+    "training": [
+      "With the elbow supported, slowly rotate from palm-down towards palm-up without moving the shoulder."
+    ]
+  },
+  "a2_pulley_of_fingers_of_hand": {
+    "summary": "This fibrous band keeps the flexor tendons close to the proximal finger bone. It limits bowstringing as the finger bends under load."
+  },
+  "acromioclavicular_ligament": {
+    "summary": "This band stabilises the small joint between the outer collarbone and the top of the shoulder blade."
+  },
+  "anterior_talofibular_ligament": {
+    "summary": "The ATFL connects the outer ankle bone to the talus and helps resist inward rolling when the foot points down."
+  },
+  "articular_capsule_of_elbow_joint": {
+    "summary": "The elbow capsule encloses the articulations of the humerus, radius and ulna. It permits bending and straightening while helping guide the joint."
+  },
+  "calcaneofibular_ligament": {
+    "summary": "This band joins the outer ankle bone to the heel and resists excessive inward tilting of the foot."
+  },
+  "flexor_retinaculum_of_wrist": {
+    "summary": "This thick band forms the roof of the carpal tunnel above the median nerve and finger flexor tendons.",
+    "training": [
+      "Keep the wrist near neutral during gentle gripping. Vary hand positions frequently."
+    ],
+    "maintenance": [
+      "Avoid sustained wrist bending and pressure on the heel of the hand."
+    ],
+    "resolution": [
+      "Report recurrent finger numbness or deteriorating grip to a clinician. A neutral night splint may help diagnosed carpal tunnel syndrome."
+    ],
+    "references": [
+      "wrist"
+    ]
+  },
+  "articular_capsule_of_glenohumeral_joint": {
+    "summary": "The capsule wraps around the shoulder socket and upper humerus. Its folds permit large movements while its reinforced bands limit excess translation."
+  },
+  "glenoid_labrum": {
+    "summary": "A rim of fibrocartilage deepens the shoulder socket and provides attachment for the joint capsule and long head of the biceps."
+  },
+  "accessory_nerve": {
+    "summary": "The spinal accessory nerve activates sternocleidomastoid and trapezius for head turning and shoulder control."
+  },
+  "cauda_equina": {
+    "summary": "Below the end of the spinal cord, lumbar, sacral and coccygeal nerve roots descend in the spinal canal towards their exit points."
+  },
+  "ciliary_body": {
+    "summary": "The ciliary body surrounds the lens. It produces aqueous fluid and contains the muscle that adjusts lens focus."
+  },
+  "cornea": {
+    "summary": "The clear front of the eye protects its surface and provides much of its light-bending power."
+  },
+  "deep_fibular_nerve": {
+    "summary": "This nerve passes through the front of the lower leg, supplying muscles that lift the foot and sensation between the first two toes."
+  },
+  "facial_nerve": {
+    "summary": "This cranial nerve drives facial expression. Other fibres contribute to taste, saliva and tear production.",
+    "resolution": [
+      "Seek immediate assessment for sudden facial weakness. Note when the change started."
+    ],
+    "redFlags": [
+      "Call emergency services for sudden arm weakness, facial droop or trouble speaking, even if it improves."
+    ]
+  },
+  "glossopharyngeal_nerve": {
+    "summary": "This cranial nerve carries taste and sensation from the back of the tongue and contributes to swallowing."
+  },
+  "saphenous_nerve": {
+    "summary": "This sensory branch of the femoral nerve follows the inner knee and lower leg to the medial foot."
+  },
+  "sclera": {
+    "summary": "The tough outer coat maintains the shape of the eye and anchors the muscles that turn it."
+  },
+  "superficial_fibular_nerve": {
+    "summary": "This nerve supplies muscles that turn the foot outward and carries feeling from much of the top of the foot."
+  },
+  "tibial_nerve": {
+    "summary": "This division of the sciatic nerve passes behind the knee to the calf and sole. It contributes to push-off, toe flexion and sensation under the foot."
+  },
+  "abducens_nerve": {
+    "summary": "The abducens nerve supplies the lateral rectus muscle, turning the eye away from the nose."
+  },
+  "ampulla_of_lacrimal_canaliculus": {
+    "summary": "This widened segment near the opening of a tear duct is part of the drainage route from the eye."
+  },
+  "anterior_chamber_of_eyeball": {
+    "summary": "The space between the cornea and iris contains aqueous fluid that nourishes the front of the eye."
+  },
+  "anterior_segment_of_eyeball": {
+    "summary": "The front portion of the eye includes structures that admit, regulate and focus incoming light."
+  },
+  "auditory_tube": {
+    "summary": "The auditory tube links the middle ear and upper throat. Opening it during swallowing helps balance air pressure."
+  },
+  "cochlea": {
+    "summary": "A spiral chamber in the inner ear converts vibration into nerve signals through specialised sensory hair cells."
+  },
+  "hypoglossal_nerve": {
+    "summary": "This motor nerve supplies most tongue muscles, supporting speech and movement of food during swallowing."
+  },
+  "iris": {
+    "summary": "This coloured ring of muscle changes pupil diameter to regulate how much light enters the eye."
+  },
+  "lacrimal_canaliculus": {
+    "summary": "A small channel in the eyelid carries tears from a drainage opening towards the lacrimal sac."
+  },
+  "lacrimal_gland": {
+    "summary": "Located in the upper outer orbit, this gland supplies the watery component of the tear film."
+  },
+  "lacrimal_sac": {
+    "summary": "The tear drainage sac at the inner corner of the orbit receives tears before they pass into the nasal duct."
+  },
+  "lens": {
+    "summary": "Behind the iris, the transparent lens changes shape to help focus objects at different distances on the retina."
+  },
+  "long_thoracic_nerve": {
+    "summary": "The long thoracic nerve descends on the chest wall and activates serratus anterior, helping hold the shoulder blade against the ribs."
+  },
+  "nasolacrimal_duct": {
+    "summary": "This duct conducts tears from the lacrimal sac towards the nasal cavity."
+  },
+  "obturator_nerve": {
+    "summary": "The obturator nerve leaves the pelvis through the obturator canal and supplies most of the thigh adductors."
+  },
+  "oculomotor_nerve": {
+    "summary": "This cranial nerve controls most eye movements, lifts the upper eyelid and helps constrict the pupil."
+  },
+  "olfactory_nerve": {
+    "summary": "Small bundles from the roof of the nose cross the skull base to the olfactory bulb, carrying smell information."
+  },
+  "optic_nerve": {
+    "summary": "The optic nerve carries signals from the retina towards the optic chiasm and visual pathways of the brain."
+  },
+  "posterior_segment_of_eyeball": {
+    "summary": "The space behind the lens contains the clear vitreous gel through which light passes to the retina."
+  },
+  "pudendal_nerve": {
+    "summary": "The pudendal nerve carries sensation from the perineum and supplies muscles involved in continence.",
+    "maintenance": [
+      "Take breaks from prolonged pressure on the perineum, especially during cycling."
+    ],
+    "resolution": [
+      "Seek clinical assessment for ongoing perineal pain or changes in sensation."
+    ],
+    "redFlags": [
+      "Call emergency services for new numbness around the genitals or anus, loss of bladder or bowel control, difficulty passing urine or weakness in both legs."
+    ]
+  },
+  "retina": {
+    "summary": "The light-sensitive layer at the back of the eye contains photoreceptors. Local circuits begin processing images before signals reach the brain."
+  },
+  "trigeminal_nerve": {
+    "summary": "Three main divisions carry facial sensation to the brainstem. The mandibular division also supplies muscles of chewing."
+  },
+  "trochlear_nerve": {
+    "summary": "The trochlear nerve supplies the superior oblique muscle, which helps direct the eye downward when looking towards the nose."
+  },
+  "tympanic_membrane": {
+    "summary": "The eardrum vibrates in response to sound and passes that motion to the small bones of the middle ear."
+  },
+  "vestibule": {
+    "summary": "The vestibule contains inner ear organs that detect linear acceleration and head tilt relative to gravity."
+  },
+  "vestibulocochlear_nerve": {
+    "summary": "The cochlear division carries sound information and the vestibular division signals head motion and position to the brainstem."
+  },
+  "vitreous_body": {
+    "summary": "A transparent gel fills much of the space between the lens and retina, helping maintain the shape of the eye."
+  },
+  "zonular_fibres": {
+    "summary": "These fine fibres suspend the lens from the ciliary body. Changes in tension alter the shape of the lens during focusing."
+  },
+  "palatine_tonsil": {
+    "summary": "The palatine tonsil sits beside the entrance to the throat and helps sample material entering through the mouth."
+  },
+  "pharyngeal_tonsil_adenoid": {
+    "summary": "This patch of lymphoid tissue lies high behind the nose and contributes to immune surveillance."
+  },
+  "accessory_parotid_gland": {
+    "summary": "This separate cluster of salivary tissue can lie along the parotid duct and contributes to saliva production."
+  },
+  "anal_canal": {
+    "summary": "The final passage of the digestive tract is surrounded by sphincters that help control stool passage."
+  },
+  "corpus_cavernosum_of_penis": {
+    "summary": "One of two columns of erectile tissue, it fills with blood to provide firmness during erection."
+  },
+  "corpus_spongiosum_of_penis": {
+    "summary": "This column of erectile tissue surrounds the penile urethra and expands at the tip to form the glans."
+  },
+  "ductus_deferens": {
+    "summary": "A muscular duct carries sperm from the epididymis towards the ejaculatory duct."
+  },
+  "epididymis": {
+    "summary": "This coiled tube against the testis is where sperm mature and are stored before transport."
+  },
+  "gingiva": {
+    "summary": "The gums form a protective seal around the teeth and cover the underlying tooth sockets."
+  },
+  "glans_penis": {
+    "summary": "The expanded end of the corpus spongiosum is highly sensitive and contains the external opening of the urethra."
+  },
+  "greater_omentum": {
+    "summary": "This apron of fatty tissue hangs from the stomach over the intestines and participates in immune defence."
+  },
+  "mucosa_of_nasal_cavity": {
+    "summary": "The lining inside the nose humidifies inhaled air and traps particles in mucus."
+  },
+  "oropharynx": {
+    "summary": "The throat behind the mouth provides a shared passage for air and swallowed food."
+  },
+  "parotid_duct": {
+    "summary": "This duct crosses the chewing muscle to bring saliva from the parotid gland into the cheek."
+  },
+  "parotid_gland": {
+    "summary": "This salivary gland beside the ear releases watery saliva into the cheek to assist digestion."
+  },
+  "sigmoid_colon": {
+    "summary": "This curved final section of the colon moves stool from the descending colon into the rectum."
+  },
+  "testis": {
+    "summary": "Within the scrotum, each testis produces sperm and releases testosterone."
+  },
+  "accessory_pancreatic_duct": {
+    "summary": "This variable channel provides an additional route for pancreatic secretions into the duodenum."
+  },
+  "ascending_colon": {
+    "summary": "The first long segment of colon travels up the right side of the abdomen. Water absorption helps consolidate the contents."
+  },
+  "bile_duct": {
+    "summary": "This duct delivers bile towards the duodenum, where bile helps disperse dietary fat."
+  },
+  "caecum": {
+    "summary": "This pouch at the start of the large intestine receives contents from the ileum."
+  },
+  "common_hepatic_duct": {
+    "summary": "The common hepatic duct collects bile from the right and left hepatic ducts."
+  },
+  "cystic_duct": {
+    "summary": "The cystic duct lets bile travel into and out of the gallbladder."
+  },
+  "descending_colon": {
+    "summary": "This portion of the colon travels down the left side, carrying increasingly solid contents towards the sigmoid colon."
+  },
+  "duodenum": {
+    "summary": "The first part of the small intestine receives stomach contents, bile and pancreatic secretions for digestion."
+  },
+  "ejaculatory_duct": {
+    "summary": "This short duct conveys fluid from the seminal gland and ductus deferens through the prostate to the urethra."
+  },
+  "ileum": {
+    "summary": "The final part of the small intestine absorbs bile salts and vitamin B12 before contents pass to the large intestine."
+  },
+  "intermediate_bronchus": {
+    "summary": "The intermediate bronchus carries air beyond the right upper lobe branch towards the middle and lower lobes."
+  },
+  "jejunum": {
+    "summary": "The middle part of the small intestine absorbs much of the carbohydrate, protein and fat delivered by a meal."
+  },
+  "laryngopharynx": {
+    "summary": "The lower throat lies behind the larynx and guides swallowed material towards the oesophagus."
+  },
+  "left_main_bronchus": {
+    "summary": "This main airway runs from the tracheal split to the left lung and divides into two lobar branches."
+  },
+  "lesser_omentum": {
+    "summary": "A fold of abdominal lining joins the liver to the stomach and first part of the small intestine."
+  },
+  "meso_appendix": {
+    "summary": "A small fold of abdominal lining carries the vessels of the appendix."
+  },
+  "mesocolon": {
+    "summary": "This fold of abdominal membrane supports the colon and carries vessels, lymphatics and nerves to it."
+  },
+  "mucosa_of_stomach": {
+    "summary": "The stomach lining secretes acid, enzymes and protective mucus to support digestion while protecting the wall."
+  },
+  "nasopharynx": {
+    "summary": "This upper part of the throat behind the nose conducts air and contains openings to the middle ears."
+  },
+  "pancreatic_duct": {
+    "summary": "The main pancreatic duct carries enzyme-rich secretions to the duodenum."
+  },
+  "pineal_gland": {
+    "summary": "This small gland near the middle of the brain releases melatonin and participates in sleep timing."
+  },
+  "pleura": {
+    "summary": "A thin membrane covers each lung and lines the chest wall. A film of fluid lets these surfaces slide during breathing."
+  },
+  "prostate": {
+    "summary": "The prostate lies below the bladder around the first part of the male urethra. It adds fluid to semen.",
+    "maintenance": [
+      "Have persistent changes in urine flow or night-time frequency checked."
+    ],
+    "resolution": [
+      "Discuss a weak stream, hesitation or incomplete emptying with a clinician. Seek urgent advice for blood in urine."
+    ],
+    "references": [
+      "prostate"
+    ]
+  },
+  "rectum": {
+    "summary": "The rectum lies in the pelvis and temporarily stores stool. Stretching its wall contributes to the urge to empty the bowel."
+  },
+  "renal_pelvis": {
+    "summary": "This funnel-shaped collecting space receives urine from the kidney and leads into the ureter."
+  },
+  "right_main_bronchus": {
+    "summary": "This main airway carries air from the tracheal split to the right lung and supplies its three lobes."
+  },
+  "seminal_gland": {
+    "summary": "The seminal gland lies behind the bladder and produces nutrient-rich fluid that contributes to semen."
+  },
+  "soft_palate": {
+    "summary": "The mobile back part of the roof of the mouth lifts to close off the nasal passage during swallowing."
+  },
+  "sublingual_gland": {
+    "summary": "This salivary gland in the floor of the mouth produces fluid that helps lubricate the tongue and food."
+  },
+  "submandibular_duct": {
+    "summary": "This channel takes saliva from below the jaw to an opening under the tongue."
+  },
+  "submandibular_gland": {
+    "summary": "This gland beneath the jaw contributes saliva that lubricates food and helps digestion."
+  },
+  "tongue": {
+    "summary": "This mobile muscular organ shapes food for swallowing, helps form speech sounds and carries taste receptors."
+  },
+  "transverse_colon": {
+    "summary": "The transverse colon crosses the upper abdomen, moving intestinal contents and absorbing water."
+  },
+  "ureter": {
+    "summary": "A muscular tube carries urine from each renal pelvis to the bladder by coordinated contractions."
+  },
+  "uvula_of_palate": {
+    "summary": "This small projection hangs from the soft palate and moves with it during speech and swallowing."
+  },
+  "vermiform_appendix": {
+    "summary": "A narrow pouch attached to the caecum contains lymphoid tissue that contributes to intestinal immunity."
+  }
+}

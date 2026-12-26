@@ -1,6 +1,7 @@
 [
  {
   "id": "skull",
+  "summary": "The skull surrounds the brain and supports the face, providing protective cavities for the eyes and other sensory structures.",
   "name": "Skull",
   "latin": "Cranium",
   "layer": 6,
@@ -1040,6 +1041,7 @@
  },
  {
   "id": "mandible",
+  "summary": "The lower jaw moves at the two temporomandibular joints during speech, biting and chewing.",
   "name": "Mandible",
   "latin": "Mandibula",
   "layer": 6,
