@@ -29,14 +29,13 @@ if(!process.argv[2]){
 const bench=process.argv[2]==='--bench';
 const part=PARTS[process.argv[2].slice(2)]&&process.argv[2].slice(2);
 const query=bench||part?'':process.argv[2];
-// Compare an earlier viewer against the same local vendor files and atlas data.
+// Compare an earlier release as it was: its own code, data, models and vendor files.
 const baseline = new Map();
 if (bench && process.argv[3] && process.argv[3]!=='--profile') {
   const ref = process.argv[3];
   if (!/^[0-9a-f]{7,40}$/i.test(ref)) throw Error('Use a commit hash for the comparison');
-  // The viewer folders as they were, so old and new modules never mix. Assets stay shared.
-  for (const file of execFileSync('git',['ls-tree','-r','--name-only',ref,'index.html','css','js'],{cwd:root,windowsHide:true}).toString().trim().split('\n')) {
-    baseline.set(join(root,file), execFileSync('git',['show',ref+':'+file],{cwd:root,windowsHide:true}));
+  for (const file of execFileSync('git',['ls-tree','-r','--name-only',ref,'index.html','css','js','data','models','vendor'],{cwd:root,windowsHide:true}).toString().trim().split('\n')) {
+    baseline.set(join(root,file), execFileSync('git',['show',ref+':'+file],{cwd:root,windowsHide:true,maxBuffer:2**28}));
   }
 }
 const shots=join(root,'tools','previews');
@@ -49,7 +48,7 @@ const server=createServer((req,res)=>{
     return;
   }
   const path=resolve(root,'.'+pathname);
-  if(!path.startsWith(root)||!existsSync(path)||path.endsWith(sep)){res.writeHead(404).end();return;}
+  if(!path.startsWith(root)||path.endsWith(sep)||!(baseline.has(path)||existsSync(path))){res.writeHead(404).end();return;}
   res.setHeader('Content-Type',({'.js':'text/javascript','.html':'text/html','.json':'application/json','.css':'text/css','.wasm':'application/wasm'})[extname(path)]||'application/octet-stream');
   if (baseline.has(path)) return res.end(baseline.get(path));
   createReadStream(path).pipe(res);
@@ -58,7 +57,7 @@ await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const dir=mkdtempSync(join(tmpdir(),'anatomy-check-'));
 const exe=process.env.CHROME||'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const chrome=spawn(exe,['--headless=new','--no-first-run','--no-default-browser-check','--disable-background-networking','--disable-extensions','--disable-sync','--remote-debugging-pipe','--user-data-dir='+dir,'--window-size=1280,900','about:blank'],{stdio:['ignore','ignore','pipe','pipe','pipe'],windowsHide:true});
-let serial=0, pending=new Map(),buf='',sessionId;
+let serial=0, pending=new Map(),buf='',sessionId,transferred=0;
 const errors=[];
 chrome.stderr.on('data',b=>{if(/FATAL|denied|error/i.test(String(b)))console.log(String(b).slice(0,300))});
 chrome.on('exit',code=>{for(const [,p] of pending)p.reject(Error('Chrome exited with '+code));});
@@ -74,6 +73,7 @@ chrome.stdio[4].on('data',chunk=>{
       console.log(detail);
       if(msg.params.type==='error')errors.push(detail);
     }
+    if(msg.method==='Network.loadingFinished')transferred+=msg.params.encodedDataLength;
     if(msg.method==='Network.responseReceived'&&msg.params.response.status>=400)console.log('HTTP',msg.params.response.url);
   }
 });
@@ -117,11 +117,17 @@ try{
     await delay(250);
   }
   console.log('boot ms',Date.now()-start,await evaluate('anatomy.meshes.length'));
+  if(bench){ // What a visitor's page holds, before the checks below add to it.
+    while(!await evaluate('!!window.drawnMs'))await delay(100);
+    await delay(800);
+    await send('HeapProfiler.collectGarbage');
+    const {usedSize,backingStorageSize}=await send('Runtime.getHeapUsage');
+    const mb=n=>+(n/1e6).toFixed(1);
+    console.log('Page',{transferredMB:mb(transferred),jsHeapMB:mb(usedSize),arrayBufferMB:mb(backingStorageSize??NaN)});
+  }
   const fails=await evaluate('anatomy.selfTest().fails');
   if(fails.length)throw Error(fails.join(', '));
   if(bench){
-    while(!await evaluate('!!window.drawnMs'))await delay(100);
-    await delay(800);
     const profile = process.argv.includes('--profile');
     if (profile) {
       await send('Profiler.enable');
@@ -135,6 +141,23 @@ try{
         for(let i=0; i<n; i++) fn(i);
         return +((performance.now()-start)/n).toFixed(2);
       };
+      // Reading a pixel back waits for the GPU, so a timing includes shader compilation and drawing.
+      const gl = a.renderer.getContext(), pixel = new Uint8Array(4);
+      const drawn = () => gl.readPixels(0,0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,pixel);
+      const untilDrawn = async change => {
+        const count = a.frame.count, start = performance.now();
+        change();
+        while (a.frame.count===count) await nextFrame();
+        drawn();
+        return Math.round(performance.now()-start);
+      };
+      const draw = () => { a.renderer.render(a.scene,a.camera); drawn(); };
+      draw();
+      const frameMs = measure(30, draw);
+      const cut = on => () => { Object.assign(a.clip,{on,scope:'body',pos:.5}); a.updateClip(); };
+      const fade = opacity => () => { a.LAYERS[2].opacity=opacity; a.refresh(); };
+      const toFrameMs = {cutOn:await untilDrawn(cut(true)), cutOff:await untilDrawn(cut(false)),
+        fadeBelow100:await untilDrawn(fade(.6)), fadeTo100:await untilDrawn(fade(1))};
       const before = a.frame.count;
       for (let i=0; i<12; i++) {
         a.canvas.dispatchEvent(new PointerEvent('pointermove', {clientX:innerWidth-64-i,clientY:100}));
@@ -148,7 +171,7 @@ try{
       const clipMs = measure(20, i => {
         Object.assign(a.clip,{on:true,scope:'body',pos:.4+i/100}); a.updateClip();
       });
-      return {readyMs, drawnMs, backgroundFrames, lookup200Ms, indexed, times, selectMs, clipMs};
+      return {readyMs, drawnMs, frameMs, toFrameMs, backgroundFrames, lookup200Ms, indexed, times, selectMs, clipMs};
     })()`));
     if (profile) {
       const {profile:{nodes}}=await send('Profiler.stop');
