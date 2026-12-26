@@ -142,6 +142,7 @@ async function applyParams() {
     app.finishTween();
     app.camera.position.set(ex, ey, ez);
     app.controls.target.set(tx, ty, tz);
+    app.invalidate();
   }, q.has('focus') || q.has('view') ? 2200 : 0);
 }
 

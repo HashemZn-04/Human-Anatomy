@@ -508,3 +508,28 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 @media (max-width: 1023px) {
   .brain-mode #panel-details > summary h1::after { content: 'Brain controls'; }
 }
+
+/* Orientation gizmo. Bottom right of the exposed canvas, clear of either rail. */
+#views { width: 212px; }
+#views h3:not(:first-child) { margin-top: 12px; }
+#views #orbit-mode button { justify-content: center; padding: 0 4px; }
+#views #orbit-mode button[aria-pressed=true] { border-color: var(--accent); background: var(--active); }
+#gizmo {
+  position: fixed; right: calc(var(--right, 0px) + 16px); bottom: max(16px,env(safe-area-inset-bottom));
+  width: 72px; height: 72px; z-index: 2; pointer-events: none; transition: right var(--motion);
+}
+#gizmo svg { position: absolute; inset: 0; width: 72px; height: 72px; }
+#gizmo line { stroke: var(--secondary); stroke-width: 1; opacity: .7; }
+#gizmo button {
+  position: absolute; left: 26px; top: 26px; width: 20px; height: 20px; min-width: 0; min-height: 0; padding: 0;
+  border-radius: 50%; font: 600 10.5px var(--font-mono); background: var(--panel); border-color: #3b4555;
+  color: var(--text); pointer-events: auto; transition: none;
+}
+#gizmo button:is([data-axis-view=front],[data-axis-view=left],[data-axis-view=top]) { border-color: var(--accent); background: var(--active); }
+#gizmo button:hover { background: var(--accent); color: #fff; }
+@media (max-width: 1023px) {
+  #gizmo { bottom: calc(max(10px,env(safe-area-inset-bottom)) + 58px); }
+  .viewer:has(aside:not([inert])) #gizmo { display: none; }
+}
+/* Painting the gizmo under the loading screen contends with shader compilation, costing 150 ms. */
+.viewer:has(#loading:not(.done)) #gizmo { display: none; }

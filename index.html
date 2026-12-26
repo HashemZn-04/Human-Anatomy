@@ -185,6 +185,11 @@
       <button data-look="left" data-view="left">Left</button><button data-look="right" data-view="right">Right</button>
       <button data-look="top" data-view="top">Top <span>Zenith</span></button>
       <button data-look="bottom" data-view="bottom">Bottom <span>Nadir</span></button>
+      <h3>Rotation</h3>
+      <div id="orbit-mode" class="seg" role="group" aria-label="Rotation mode">
+        <button data-orbit="turntable" title="Comfort mode. The horizon always stays level">Turntable</button>
+        <button data-orbit="free" title="Tumble freely, including upside down">Free orbit</button>
+      </div>
     </div>
   </div>
   <button id="btn-reset" data-look="reset" title="Reset camera (R)"><svg><use href="#reset-icon"/></svg>Reset <kbd>R</kbd></button>
@@ -194,7 +199,7 @@
     <button id="help-toggle" aria-label="Keyboard shortcuts and navigation" aria-controls="shortcuts" aria-expanded="false">?</button>
     <div id="shortcuts" class="popover" hidden>
       <h3>Navigation</h3>
-      <p>Drag to orbit, right-drag to pan and scroll to zoom. On touchscreens, use two fingers to pan or pinch to zoom.</p>
+      <p>Drag to orbit, right-drag or Shift-drag to pan and scroll to zoom towards the pointer. Double-click a surface to orbit around that point. On touchscreens, use two fingers to pan or pinch to zoom.</p>
       <h3>Keyboard shortcuts</h3>
       <dl>
         <dt><kbd>/</kbd></dt><dd>Search structures</dd>
@@ -210,6 +215,15 @@
     </div>
   </div>
 </nav>
+<div id="gizmo" role="group" aria-label="Anatomical orientation">
+  <svg viewBox="-36 -36 72 72" aria-hidden="true"><line data-line="front"/><line data-line="left"/><line data-line="top"/></svg>
+  <button data-axis-view="front" aria-label="Anterior view" title="Anterior">A</button>
+  <button data-axis-view="back" aria-label="Posterior view" title="Posterior">P</button>
+  <button data-axis-view="left" aria-label="Left view" title="Left">L</button>
+  <button data-axis-view="right" aria-label="Right view" title="Right">R</button>
+  <button data-axis-view="top" aria-label="Superior view" title="Superior">S</button>
+  <button data-axis-view="bottom" aria-label="Inferior view" title="Inferior">I</button>
+</div>
 <div id="toast" hidden role="status"></div>
 <div id="drop" hidden>Drop self-contained .glb model to inspect</div>
 <div id="loading" role="status" aria-live="polite">

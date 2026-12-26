@@ -240,6 +240,6 @@ class BrainScene {
     if (!best) return null;
     const d = best.object.userData;
     if (d.labels) d.label = this.system(d.network).short + ' · ' + d.labels[Math.floor(best.faceIndex/d.facesPerHub)];
-    return best.object;
+    return best;
   }
 }

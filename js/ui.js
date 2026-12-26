@@ -4,7 +4,7 @@ import { DATA, ancestors, resolveGuidance } from './data.js';
 import { PARTS } from './rig/index.js';
 import {
   brain, setMode, setBrainView, setNetwork, refitBrain, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
-  compareWith, indexMeshes, refresh, select, focusOn, toggleIsolate, hideSelected, unhideAll, resetCamera, view, goTo, setSex, updateClip, dropHiddenSelection, pick, setHover,
+  compareWith, indexMeshes, refresh, select, focusOn, toggleIsolate, hideSelected, unhideAll, resetCamera, view, goTo, setSex, updateClip, dropHiddenSelection, hitAt, pivotTo, schedule, invalidate, camera, setHover,
 } from './app.js';
 
 const $ = id => document.getElementById(id);
@@ -39,6 +39,8 @@ function measure() {
   viewport = { left, right, top, bottom, w, h };
   if (brain) refitBrain();
   document.body.style.setProperty('--center', (left + right) / 2 + 'px');
+  document.body.style.setProperty('--right', w - right + 'px');
+  invalidate();
 }
 hud.rect = () => {
   if (!viewport || viewport.w !== innerWidth || viewport.h !== innerHeight) measure();
@@ -709,6 +711,22 @@ function initClip() {
   syncClipUI();
 }
 
+/* Orientation gizmo: six anatomical axes projected through the live camera rotation. */
+const AXIS_VIEWS = { front:[0,0,1], back:[0,0,-1], left:[1,0,0], right:[-1,0,0], top:[0,1,0], bottom:[0,-1,0] };
+function turnGizmo() {
+  const m = camera.matrixWorld.elements; // Columns are the camera's right, up and backward axes.
+  for (const b of $('gizmo').querySelectorAll('button')) {
+    const [x,y,z] = AXIS_VIEWS[b.dataset.axisView];
+    const px = 26*(x*m[0]+y*m[1]+z*m[2]), py = -26*(x*m[4]+y*m[5]+z*m[6]), depth = x*m[8]+y*m[9]+z*m[10];
+    b.style.transform = `translate(${px.toFixed(2)}px,${py.toFixed(2)}px)`;
+    b.style.zIndex = Math.round(depth*10) + 10;
+    b.style.opacity = (.7 + .3*depth).toFixed(2);
+    const line = $('gizmo').querySelector(`[data-line=${b.dataset.axisView}]`);
+    line?.setAttribute('x2', px.toFixed(2));
+    line?.setAttribute('y2', py.toFixed(2));
+  }
+}
+
 let openTool;
 function closeTools() {
   if (!openTool) return;
@@ -736,16 +754,26 @@ function initTools() {
     closeTools();
     $('env-toggle').focus();
   };
-  hooks.camera = degrees => {
-    if (!$('views').hidden) setText($('elevation'), Math.round(degrees) + '°');
+  hooks.camera = () => {
+    turnGizmo();
+    if (!$('views').hidden) setText($('elevation'), Math.round(90 - controls.getPolarAngle() * 180 / Math.PI) + '°');
   };
+  hooks.camera();
+  $('gizmo').onclick = e => {
+    const v = e.target.closest('[data-axis-view]')?.dataset.axisView;
+    if (v) view(v);
+  };
+  const syncOrbit = () => { for (const b of $('orbit-mode').children) setPressed(b, b.dataset.orbit === controls.mode); };
+  controls.addEventListener('mode', syncOrbit);
+  $('orbit-mode').onclick = e => controls.setMode(e.target.closest('[data-orbit]')?.dataset.orbit);
+  syncOrbit();
   for (const button of [$('help-toggle'), $('view-toggle'), $('env-toggle')]) button.onclick = () => {
     const reopen = openTool !== button;
     closeTools();
     if (reopen) {
       openTool = button;
       $(button.getAttribute('aria-controls')).hidden = false;
-      hooks.camera(90 - controls.getPolarAngle() * 180 / Math.PI);
+      hooks.camera();
       button.setAttribute('aria-expanded', true);
     }
   };
@@ -821,12 +849,15 @@ export function initUI({ loadFile, loadRig }) {
   addEventListener('drop', e => { e.preventDefault(); $('drop').hidden = true; if (e.dataTransfer.files[0]) loadFile(e.dataTransfer.files[0]); });
 
   // pointer: a click is a primary press released within 6 px by the same pointer; a second finger cancels it
-  let downAt = null;
+  // A second press on the same spot moves the orbit pivot to the first press's surface point,
+  // since the first click may already have started a focus flight.
+  let downAt = null, tapped = null;
   const setNdc = e => pointer.ndc.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
   canvas.addEventListener('pointermove', e => {
     if (e.buttons || e.pointerType === 'touch') return;
     setNdc(e);
     pointer.dirty = pointer.in = true;
+    schedule();
     tip.style.transform = `translate(${e.clientX + 14}px, ${e.clientY + 14}px)`;
   });
   canvas.addEventListener('pointerdown', e => { downAt = e.isPrimary && e.button === 0 ? { id: e.pointerId, x: e.clientX, y: e.clientY } : null; });
@@ -835,9 +866,14 @@ export function initUI({ loadFile, loadRig }) {
     downAt = null;
     if (!d || e.pointerId !== d.id || Math.hypot(e.clientX - d.x, e.clientY - d.y) > 6) return;
     setNdc(e);
-    const m = pick();
-    if (m && !e.altKey) select(m);
-    else clearSelection();
+    const last = tapped;
+    tapped = null;
+    if (last && e.timeStamp - last.t < 400 && Math.hypot(e.clientX - last.x, e.clientY - last.y) < 8) return pivotTo(last.point);
+    const hit = hitAt(e.clientX, e.clientY);
+    if (hit && !e.altKey) {
+      tapped = { t: e.timeStamp, x: e.clientX, y: e.clientY, point: hit.point };
+      select(hit.object);
+    } else clearSelection();
   });
   canvas.addEventListener('pointercancel', () => { downAt = null; });
   canvas.addEventListener('pointerleave', () => { pointer.in = pointer.dirty = false; setHover(null); });

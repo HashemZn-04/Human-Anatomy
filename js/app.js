@@ -1,7 +1,7 @@
 // Core: renderer and scene, view state (layers, isolation, ghosts, hidden, clipping), camera tweening and picking.
 // The DOM lives in ui.js; it subscribes through `hooks`.
 import * as THREE from 'three';
-import { FreeOrbit, orientation } from './orbit.js';
+import { OrbitController, angles, level } from './orbit.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { OutlinePass } from 'three/addons/postprocessing/OutlinePass.js';
@@ -39,12 +39,15 @@ renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.localClippingEnabled = true;
 
 export const scene = new THREE.Scene();
-let needsRender = true;
-export function invalidate() { needsRender = true; }
+let needsRender = true, frameRequest = 0, lastFrame = 0;
+// Frames exist only while something moves or changes. An idle viewer has no callback.
+export function schedule() { frameRequest ||= requestAnimationFrame(draw); }
+export function invalidate() { needsRender = true; schedule(); }
+canvas.addEventListener('webglcontextrestored', invalidate);
 export const environments = createEnvironments(renderer, scene, invalidate);
 export const camera = new THREE.PerspectiveCamera(38, 1, 0.01, 20);
 camera.position.copy(HOME.eye);
-export const controls = new FreeOrbit(camera, canvas, HOME.target, reducedMotion);
+export const controls = new OrbitController(camera, canvas, HOME.target, reducedMotion, schedule, hitAt);
 
 const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: 4 }));
 composer.addPass(new RenderPass(scene, camera));
@@ -130,7 +133,7 @@ function capOf(m) {
 }
 
 export function refresh() {
-  needsRender=true;
+  invalidate();
   if (brain) {
     pickables = brain.refresh(state);
     if (state.hovered && !pickables.includes(state.hovered)) setHover(null);
@@ -172,14 +175,20 @@ const centerOf = m => new THREE.Box3().setFromObject(m).getCenter(new THREE.Vect
 /* ── Camera tween & deep-zoom focus ── */
 let tween = null;
 const back = new THREE.Vector3(0,0,1);
+// Turntable flights interpolate longitude and latitude, so the horizon stays level
+// throughout. Free Orbit takes the shortest rotation and may keep its roll.
 export function flyTo(eye, target, ms = 700, square = false, rotation = null) {
   controls.stop();
   controls.update();
-  const q0 = camera.quaternion.clone();
-  const q1 = rotation ?? (square ? orientation(eye, target) : new THREE.Quaternion().setFromUnitVectors(
-    back.clone().applyQuaternion(q0), eye.clone().sub(target).normalize()).multiply(q0));
+  const q0 = camera.quaternion.clone(), offset = eye.clone().sub(target);
+  const a0 = angles(camera.position.clone().sub(controls.target));
+  // Straight up or down has no longitude. Settle on the nearest anatomical side.
+  const a1 = angles(offset, Math.round(a0.theta / (Math.PI/2)) * Math.PI/2);
+  a1.theta = a0.theta + Math.atan2(Math.sin(a1.theta-a0.theta), Math.cos(a1.theta-a0.theta));
+  const q1 = rotation ?? (square ? level(new THREE.Quaternion(), a1.theta, a1.phi) : new THREE.Quaternion().setFromUnitVectors(
+    back.clone().applyQuaternion(q0), offset.normalize()).multiply(q0));
   tween = {
-    t0: controls.target.clone(), t1: target.clone(), q0, q1,
+    t0: controls.target.clone(), t1: target.clone(), q0, q1, a0, a1, level: controls.mode === 'turntable',
     l0: controls.getDistance(), l1: Math.max(controls.minDistance,eye.distanceTo(target)),
     start: performance.now(), ms: Math.max(ms, 1),
   };
@@ -189,10 +198,11 @@ export function flyTo(eye, target, ms = 700, square = false, rotation = null) {
 }
 function stepTween(now) {
   const k = THREE.MathUtils.clamp((now - tween.start) / tween.ms, 0, 1);
-  const e = k < 0.5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
+  const e = 1 - (1 - k) ** 3, {a0, a1} = tween;
   controls.target.lerpVectors(tween.t0, tween.t1, e);
-  camera.quaternion.slerpQuaternions(tween.q0, tween.q1, e);
-  camera.position.copy(controls.target).addScaledVector(back.clone().applyQuaternion(camera.quaternion), tween.l0 * (tween.l1 / tween.l0) ** e);
+  if (tween.level) level(camera.quaternion, THREE.MathUtils.lerp(a0.theta, a1.theta, e), THREE.MathUtils.lerp(a0.phi, a1.phi, e));
+  else camera.quaternion.slerpQuaternions(tween.q0, tween.q1, e);
+  controls.place(tween.l0 * (tween.l1 / tween.l0) ** e);
   if (k === 1) { tween = null; pointer.dirty = pointer.in; }
 }
 controls.addEventListener('start', () => { tween = null; });
@@ -301,27 +311,41 @@ const VIEWS = { front: [0, 0, 1], back: [0, 0, -1], left: [1, 0, 0], right: [-1,
 export function view(name) {
   if (!Object.hasOwn(VIEWS, name)) return;
   const d = VIEWS[name];
-  const t = state.sel || brain ? controls.target.clone() : HOME.target.clone(), dist = camera.position.distanceTo(controls.target);
-  flyTo(t.clone().addScaledVector(new THREE.Vector3(...d).normalize(), dist), t, 600, true);
+  const t = controls.target.clone();
+  flyTo(t.clone().addScaledVector(new THREE.Vector3(...d), controls.getDistance()), t, 300, true);
+}
+// Orbit around an exact surface point, moving in only when the structure is not yet framed.
+export function pivotTo(point) {
+  const box = new THREE.Box3();
+  state.group.forEach(m => box.expandByObject(m));
+  const radius = box.isEmpty() ? Infinity : box.getBoundingSphere(new THREE.Sphere()).radius;
+  const dist = Math.min(controls.getDistance(), fitDistance(radius));
+  flyTo(point.clone().addScaledVector(back.clone().applyQuaternion(camera.quaternion), dist), point, 320);
 }
 
 /* ── Selection & picking ── */
 export const pointer = { ndc: new THREE.Vector2(), dirty: false, in: false };
-export function pick() {
-  raycaster.setFromCamera(pointer.ndc, camera);
+// Nearest visible surface under a canvas position: { object, point }.
+export function hitAt(x, y) {
+  return cast(new THREE.Vector2(2*x/innerWidth-1, 1-2*y/innerHeight));
+}
+export const pick = () => cast(pointer.ndc)?.object ?? null;
+function cast(ndc) {
+  camera.updateMatrixWorld();
+  raycaster.setFromCamera(ndc, camera);
   const hits = [];
   for (const m of pickables) addHits(m,hits);
   if (brain?.view === 'networks') return brain.networkHit(hits);
   let best;
   for (const hit of hits) if ((!best || hit.distance < best.distance) && !clippedAway(hit)) best = hit;
-  return best?.object.userData.capOf ?? best?.object ?? null;
+  return best ? { object: best.object.userData.capOf ?? best.object, point: best.point } : null;
 }
 export function setHover(m) {
   if (m === state.hovered) {
     if (m?.userData.labels) hooks.hover?.(m);
     return;
   }
-  needsRender=true;
+  invalidate();
   const prev = state.hoverGroup;
   state.hovered = m;
   state.hoverGroup = new Set(m ? meshesOf(selectionOf(m)) : []);
@@ -626,7 +650,7 @@ export function setModelRoot(root, name, adopt) {
 /* ── Loop ── */
 
 export function resize() {
-  needsRender=true;
+  invalidate();
   const w = Math.max(innerWidth, 1), h = Math.max(innerHeight, 1);
   const wasHome=camera.position.distanceTo(HOME.eye)<.02 && controls.target.distanceTo(HOME.target)<.02;
   renderer.setSize(w, h, false);
@@ -639,11 +663,22 @@ addEventListener('resize', resize);
 resize();
 const viewShift = new THREE.Vector2();
 export const frame = { count: 0 };
-renderer.setAnimationLoop(now => {
+function draw(now) {
+  frameRequest = 0;
+  const dt = lastFrame ? Math.min((now-lastFrame)/1000, .05) : 1/60;
+  lastFrame = now;
+  const motion = drawFrame(now, dt);
+  if (motion || needsRender || tween || pointer.dirty || controls.pending) schedule();
+  else lastFrame = 0;
+}
+// Returns whether the camera moved, in which case one more frame lets it settle.
+function drawFrame(now, dt) {
   const moving=!!tween;
   if (tween) stepTween(now);
-  const changed=controls.update();
-  camera.near = THREE.MathUtils.clamp(controls.getDistance() * 0.01, 0.00002, 0.05); // deep zoom without near-plane clipping
+  const changed=controls.update(dt);
+  // A 2 mm floor protects depth precision. Closer than 2 cm it must yield or it would cut the specimen.
+  const distance = controls.getDistance();
+  camera.near = Math.min(distance*.1, Math.max(.002, distance*.005));
   const f = hud.rect();
   const x=f.w/2-(f.left+f.right)/2,y=f.h/2-(f.top+f.bottom)/2;
   const shifted=Math.abs(x-viewShift.x)+Math.abs(y-viewShift.y)>.05;
@@ -653,7 +688,7 @@ renderer.setAnimationLoop(now => {
     camera.setViewOffset(f.w, f.h, viewShift.x, viewShift.y, f.w, f.h);
   }
   if (pointer.dirty && !tween) { pointer.dirty = false; setHover(pick()); }
-  if (!needsRender && !motion) return;
+  if (!needsRender && !motion) return false;
   // During camera movement the emissive selection is enough. Draw the full
   // multi-pass outline once the camera comes to rest.
   const outlined = !brain && state.sel && !state.sel.partner;
@@ -665,8 +700,9 @@ renderer.setAnimationLoop(now => {
   }
   if (outlined && !motion) composer.render();
   else renderer.render(scene,camera);
-  if (motion || frame.count === 0) hooks.camera?.(90 - controls.getPolarAngle() * 180 / Math.PI);
+  if (motion || frame.count === 0) hooks.camera?.();
   frame.count++;
-});
+  return motion;
+}
 // Jump straight to the end of any camera move (used by ?report runs and screenshots).
-export const finishTween = () => { if (tween) { tween.start = -1e9; stepTween(performance.now()); } };
+export const finishTween = () => { if (tween) { stepTween(Infinity); invalidate(); } };
