@@ -18,7 +18,7 @@ Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file d
 4. Try **Tendons** and search for **left Achilles tendon** or **pes anserinus**. Use **Deep muscle** or the muscular layer’s **Peel** slider to uncover deeper structures.
 5. Open **Fine controls** for individual tissue families including ligaments, fascia, aponeuroses, tendon sheaths, spinal roots and autonomic structures. Clear **Include schematic additions** to exclude the extra reconstructions from both the model and search.
 6. Switch on skin and lower its opacity to see the underlying layers. A tick marks 35% on each slider. Below that mark, clicks pass through the layer. The **Cross-section** controls cut the head or whole body along one axis at a time.
-7. Use **Views** to look straight down from the top or up from below. Drag through either pole to keep rotating. The wheel and pinch gestures zoom towards the pointer or the midpoint of your fingers. Use **Reset** to restore the standard orientation.
+7. Use **Views** to look straight down from the top or up from below. The default **Turntable** rotation keeps the horizon level and stops gently at each pole. Choose **Free orbit** in the same menu to tumble without limits. Double-click a surface to orbit around that point. The wheel zooms towards the surface under the pointer and pinching zooms towards the midpoint of your fingers. The labelled axes in the bottom-right corner show your orientation. Click one to look from that side. Use **Reset** to restore the standard orientation.
 8. Choose **Holographic**, [Forest](tools/previews/forest.png) or [Alaska](tools/previews/alaska.png) from the environment control. The browser remembers your selection when storage is available. A link with `?env=` overrides it for that page.
 
 | Control | Action |
@@ -82,7 +82,7 @@ Use **External model** or drop a self-contained GLB onto the page to inspect ano
 
 ## Performance checks
 
-Run `node tools/browser-check.mjs --bench` to measure a fresh Chrome profile without changing the screenshots. Compare with the previous release using `node tools/browser-check.mjs --bench 3cf3d8e`. The test serves the earlier viewer code alongside the same local data, vendor files and geometry. Use `--bench --profile` for a sampled CPU profile. Profiling adds overhead.
+Run `node tools/browser-check.mjs --bench` to measure a fresh Chrome profile without changing the screenshots. Compare with the previous release using `node tools/browser-check.mjs --bench 3cf3d8e`. The test serves the earlier viewer code alongside the same local data, vendor files and geometry. Both versions' code is served from memory in a comparison. Compare uncommitted work fairly by passing the hash from `git stash create`. Use `--bench --profile` for a sampled CPU profile. Profiling adds overhead.
 
 Three alternating runs per version on this Windows machine gave the following medians in headless Chrome. Timing varies with processor load, browser and GPU.
 
@@ -105,7 +105,7 @@ These changes keep the viewer offline with no build step. A Rust/WebAssembly por
 ## Project files
 
 - `index.html` and `css/app.css` define the viewer. The import map uses `vendor/`.
-- `js/orbit.js` implements quaternion orbit and cursor-centred zoom. `js/environments.js` handles lighting and the shared sky shader. `js/landscape.js` generates local panoramas on demand.
+- `js/orbit.js` implements the level turntable, optional free orbit and cursor-centred zoom. `js/environments.js` handles lighting and the shared sky shader. `js/landscape.js` generates local panoramas on demand.
 - `js/brain.js` and `data/brain-research.json` load on entry to Brain Explorer. They define anatomy profiles, sources, landmark positions, network memberships and illustrative connections.
 - `js/atlas-stream.js` and `js/atlas.js` load and shade the six compressed GLBs. `js/app.js` controls the scene, picking, isolation, camera and clipping. `js/ui.js` handles the study views, controls and inspector.
 - `js/data.js` combines 24 regional JSON files from `data/` with the generated `models/catalog.json`. A record has an ID, name, layer, part and optional parent. The regional records include notes, aliases, optional facts and related IDs. The files in `data/guidance/` add targeted notes for generated IDs, tissue and regional profiles and the reference directory. `js/connections.js` contains motor relationships.
