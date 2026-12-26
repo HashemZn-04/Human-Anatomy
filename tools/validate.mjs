@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = fileURLToPath(new URL('../data/', import.meta.url));
 const args = process.argv.slice(2), links = args.includes('--links');
 const files = args.filter(a => !a.startsWith('--')).map(f => basename(f));
-const all = readdirSync(ROOT).filter(f => f.endsWith('.json'));
+const all = readdirSync(ROOT).filter(f => f.endsWith('.json') && f !== 'brain-research.json');
 const LAYER = f => f === 'skin.json' ? 1 : f.startsWith('muscles') ? 2 : f.startsWith('organs') ? 3 : f.startsWith('vessels') ? 4 : f.startsWith('nervous') ? 5 : 6;
 const errs = [], warn = [], byId = new Map();
 const E = (f, id, m) => errs.push(`${f} ${id ?? ''}: ${m}`);
@@ -64,7 +64,10 @@ for (const [id, { f, d, catalog }] of byId) {
   if (!(inherits && d.activation === undefined) && !strArr(d.activation)) E(f, id, 'activation must be a non-empty string array (may be omitted only when the entry has a parent)');
   if (!(inherits && d.pathology === undefined)) for (const k of ['injuries', 'warningSigns', 'prevention']) if (!strArr(d.pathology?.[k])) E(f, id, `pathology.${k} must be a non-empty string array (pathology may be omitted only when the entry has a parent)`);
   if (d.related !== undefined && !Array.isArray(d.related)) E(f, id, 'related must be an array');
-  const extra = Object.keys(d).filter(k => !['id', 'name', 'latin', 'layer', 'system', 'region', 'parent', 'sided', 'sex', 'depth', 'aliases', 'facts', 'function', 'activation', 'pathology', 'related'].includes(k));
+  const arrays = ['training', 'maintenance', 'resolution', 'redFlags', 'references'];
+  if (d.summary !== undefined && (typeof d.summary !== 'string' || !d.summary.trim())) E(f, id, 'invalid summary');
+  for (const k of arrays) if (d[k] !== undefined && !strArr(d[k])) E(f, id, 'invalid '+k);
+  const extra = Object.keys(d).filter(k => !['id', 'name', 'latin', 'layer', 'system', 'region', 'parent', 'sided', 'sex', 'depth', 'aliases', 'facts', 'function', 'activation', 'pathology', 'related', 'summary', ...arrays].includes(k));
   if (extra.length) E(f, id, `unknown keys: ${extra.join(', ')}`);
   if (links) {
     if (d.parent && !byId.has(d.parent)) E(f, id, `parent "${d.parent}" does not exist`);

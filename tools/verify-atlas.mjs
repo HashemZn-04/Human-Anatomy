@@ -13,7 +13,7 @@ registerHooks({resolve(specifier,ctx,next){
 const { MeshBVH }=await import('../vendor/bvh.module.js');
 const files=['skin','muscles','organs','circulation','nerves','skeleton'];
 const read=p=>JSON.parse(readFileSync(p));
-const rows=[...read('models/catalog.json'),...readdirSync('data').filter(f=>f.endsWith('.json')).flatMap(f=>read('data/'+f))];
+const rows=[...read('models/catalog.json'),...readdirSync('data').filter(f=>f.endsWith('.json') && f!=='brain-research.json').flatMap(f=>read('data/'+f))];
 const db=new Map(rows.map(d=>[d.id,d]));
 const counts=read('models/coverage.json');
 const sides=new Map(), all=new Set(),schematics=new Set(), over=[], tissues=new Map();

@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('../data/', import.meta.url));
 const write = process.argv.includes('--write');
-const files = readdirSync(ROOT).filter(f => f.endsWith('.json'));
+const files = readdirSync(ROOT).filter(f => f.endsWith('.json') && f !== 'brain-research.json');
 const data = Object.fromEntries(files.map(f => [f, JSON.parse(readFileSync(join(ROOT, f), 'utf8'))]));
 const catalog = JSON.parse(readFileSync(new URL('../models/catalog.json',import.meta.url)));
 const all = Object.values(data).flat().concat(catalog), ids = new Set(all.map(d => d.id));

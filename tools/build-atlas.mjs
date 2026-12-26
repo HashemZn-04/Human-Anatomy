@@ -6,7 +6,7 @@ import { identify,tissueOf,layerOf,groups,parentOf } from './atlas-labels.mjs';
 import { supplements } from './atlas-supplements.mjs';
 
 const data=new Map();
-for(const file of readdirSync('data').filter(f=>f.endsWith('.json'))){
+for(const file of readdirSync('data').filter(f=>f.endsWith('.json') && f!=='brain-research.json')){
   for(const entry of JSON.parse(readFileSync('data/'+file)))data.set(entry.id,{...entry,part:file.slice(0,-5)});
 }
 const extra=new Map(), mapped=new Map(), parts=[];
