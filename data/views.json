@@ -600,12 +600,14 @@
    "emergency": [
     "arm pain came on suddenly with pressure, heaviness or squeezing across your chest",
     "you injured your arm and heard a snap, or the arm has changed shape",
-    "your arm suddenly feels numb or tingles, or does so after an injury",
+    "you have severe pain in your arm and it is difficult to move",
+    "your arm suddenly tingles or feels numb, or this starts after an injury",
     "numbness or weakness came on suddenly down one side of your body, your face droops or your speech is slurred"
    ],
    "urgent": [
     "you are in a lot of pain",
-    "you think you have torn a tendon"
+    "you think you have torn a tendon",
+    "your arm is swollen and you have a very high temperature, or feel hot, cold or shivery"
    ],
    "routine": [
     "you still have pain after resting the elbow for at least 2 weeks",
@@ -928,12 +930,13 @@
    ],
    "urgent": [
     "you also feel hot, cold, shivery or generally unwell",
-    "the pain is severe and started suddenly, or is quickly getting worse"
+    "the pain is severe and started suddenly, or is quickly getting worse",
+    "it has suddenly become hard to lift the front of your foot, or this is getting worse"
    ],
    "routine": [
     "the pain has not improved after a few weeks",
     "it is getting worse or stops your normal activities",
-    "you find it hard to lift the front of your foot or your toes"
+    "it slowly became hard to lift the front of your foot or your toes"
    ]
   },
   "sources": [
@@ -941,7 +944,8 @@
    "spSciatic",
    "spDiscs",
    "back",
-   "footdrop"
+   "footdrop",
+   "lumbarSerious"
   ],
   "side": "R",
   "reviewed": null
@@ -950,6 +954,7 @@
   "id": "ulnar_nerve_at_the_elbow",
   "name": "Ulnar nerve at the elbow",
   "terms": [
+   "cubital tunnel",
    "funny bone",
    "cubital tunnel syndrome",
    "trapped nerve in the elbow"
@@ -1016,7 +1021,8 @@
     "numbness or weakness came on suddenly down one side of your body, your face droops or your speech is slurred"
    ],
    "urgent": [
-    "your arm is very painful or badly swollen after an injury"
+    "your arm is very painful or badly swollen after an injury",
+    "your arm is swollen and you have a very high temperature, or feel hot, cold or shivery"
    ],
    "routine": [
     "tingling or numbness keeps coming back or does not go away",
@@ -1028,7 +1034,8 @@
    "tingling",
    "spBrachialPlexus",
    "arm",
-   "stroke"
+   "stroke",
+   "armPain"
   ],
   "side": "R",
   "reviewed": null

@@ -311,16 +311,19 @@ export function focusOn(sel) {
   // A few points, and for a nerve only muscle and bone, are enough to choose the side.
   const few = points.filter((_, i) => i % (nerve ? 10 : 6) === 4);
   const scored = nerve ? others.filter(m => m.userData.tissue === 'muscle' || m.userData.layer === 6) : others;
-  // In a pair only its own muscle can cover the nerve, so count how much of the nerve that hides.
+  // In a pair, count how much of the nerve its own muscle hides, and less strictly the faint bones.
+  // Looking through the body from the opposite side is a last resort.
   const cord = sel.partner ? seen.filter(m => m.userData.layer === 5) : [], along = surfacePoints(cord, cord.length && 12);
-  const flesh = seen.filter(m => !cord.includes(m));
+  const flesh = seen.filter(m => !cord.includes(m)), bones = cord.length ? meshes.filter(m => m.visible && m.userData.layer === 6) : [];
+  const hidden = (eye, by) => along.filter(p => occluders(eye, [p], cord, by, 1).size).length;
+  const across = d => sel.side ? Math.max(0, sel.side === 'L' ? -d.x : d.x) : 0;
   let best = null;
   // A part opened inside a ready-made view is seen from where the reader already stands.
   for (const d of sel.within && state.isolated ? [current] : [current, ...DIRS]) {
     const penalty = (1 - d.dot(current)) * 0.4;
     if (best && best.score <= penalty) continue;
     const eye = sphere.center.clone().addScaledVector(d, dist);
-    const score = penalty + (cord.length ? along.filter(p => occluders(eye, [p], cord, flesh, 1).size).length
+    const score = penalty + (cord.length ? hidden(eye, flesh) + .5 * hidden(eye, bones) + 6 * across(d)
       : occluders(eye, few, framed, scored, (best?.score ?? Infinity) - penalty).size);
     if (!best || score < best.score) best = { eye, score };
     if (score<1e-5) break;
@@ -572,6 +575,15 @@ const AXES = { x: new THREE.Vector3(1, 0, 0), y: new THREE.Vector3(0, 1, 0), z: 
 const clipFrame = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(1, 1)), new THREE.LineBasicMaterial({ color: '#4E85C5', transparent: true, opacity: 0.7 }));
 clipFrame.visible = false;
 scene.add(clipFrame);
+// Around an isolated structure the cut starts through its middle, facing the camera, which stays where it is.
+export function aimClip() {
+  if (!clip.on || !state.isolated) return;
+  const shown = new THREE.Box3(), { min, max } = scopeBounds.body, i = 'xyz'.indexOf(clip.axis);
+  state.group.forEach(m => shown.expandByObject(m));
+  clip.scope = 'body';
+  clip.pos = THREE.MathUtils.inverseLerp(min.getComponent(i), max.getComponent(i), shown.getCenter(new THREE.Vector3()).getComponent(i));
+  clip.flip = camera.position.getComponent(i) < controls.target.getComponent(i);
+}
 export function updateClip(viewCut = false) {
   const box = clip.scope === 'body' ? scopeBounds.body : scopeBounds.head;
   if (box.isEmpty()) {
@@ -592,7 +604,7 @@ export function updateClip(viewCut = false) {
   state.ghosts.clear();
   refresh();
   hooks.clip?.();
-  if (viewCut && clip.on) {
+  if (viewCut && clip.on && !state.isolated) {
     const dir = clipPlane.normal.clone().negate();
     flyTo(center.clone().addScaledVector(dir.normalize(), fitDistance(box.getBoundingSphere(new THREE.Sphere()).radius, 1.1)), center, 700, true);
   }

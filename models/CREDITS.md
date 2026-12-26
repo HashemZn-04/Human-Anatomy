@@ -30,7 +30,7 @@ Additional muscles, tendinous structures and nerve paths are schematic reconstru
 
 ## Using the layers in other software
 
-Each layer is a gzip-compressed GLB container that holds its meshes in a compact filtered form, marked `HAE_filtered_layer`. The form is described at the top of [atlas-format.js](../js/atlas-format.js), which also contains the decoder. Nothing is encrypted or locked. Run `node tools/atlas-export.mjs <folder>` to write every layer as an ordinary glTF 2.0 file with its names, tissue labels and source flags. The licence and the credits above apply equally to exported files.
+Each layer is a gzip-compressed GLB container that holds its meshes in a compact filtered form, marked `HAE_filtered_layer`. The form is described at the top of [atlas-format.js](../js/atlas-format.js), which also contains the decoder. Nothing is encrypted or locked. Run `node tools/atlas-export.mjs <folder>` to write every layer as an ordinary glTF 2.0 file with its names, tissue labels and source flags. The small files in `views/` hold selected structures from the same layers, for links that open on a phone. The licence and the credits above apply equally to them and to exported files.
 
 ## Reading and anatomical context
 

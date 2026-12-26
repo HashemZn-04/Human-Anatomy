@@ -798,5 +798,9 @@
   "frozenShoulderAaos": {
     "label": "AAOS · Frozen shoulder",
     "url": "https://www.orthoinfo.org/bodypart/shoulder/frozen-shoulder/"
+  },
+  "lumbarSerious": {
+    "label": "NHS Scotland · Serious lumbar spine conditions",
+    "url": "https://www.rightdecisions.scot.nhs.uk/msk-pathways/spine-pathways/lumbar-spine-pathways/supporting-information-on-relevant-conditions/serious-lumbar-spine-conditions"
   }
 }

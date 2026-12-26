@@ -4,7 +4,7 @@ import { DATA, PARTS, ancestors, descendants, resolveGuidance, topics, topicSour
 import {
   brain, setMode, setBrainView, setNetwork, refitBrain, refitBody, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
   compareWith, indexMeshes, refresh, select, focusOn, toggleIsolate, hideSelected, unhideAll, resetCamera, view, goTo, setSex, updateClip, dropHiddenSelection, hitAt, pivotTo, schedule, invalidate, camera, setHover,
-  showTopic, showPart, frameTopic, switchSide, openView, picture,
+  showTopic, showPart, frameTopic, switchSide, openView, aimClip, picture,
 } from './app.js';
 
 const $ = id => document.getElementById(id);
@@ -781,7 +781,7 @@ function showResults() {
     return `<div role="option" id="match-${i}" data-match="${i}">
       ${dot(d.layer)}<span>${esc(d.name)}</span>${schematic ? '<small class="estimated">Schematic</small>' : topic ? '<small>View</small>' : ''}<small>${tag}</small>
     </div>`;
-  }).join('') || '<div class="no-match">No matching structures</div>';
+  }).join('') || `<div class="no-match">${brain ? 'Nothing in Brain. Switch to Full body to search the rest.' : 'No matching structures'}</div>`;
   results.hidden = false;
   search.setAttribute('aria-expanded', 'true');
   search.removeAttribute('aria-activedescendant');
@@ -849,14 +849,14 @@ function initClip() {
   $('clip-axis').innerHTML = '<div class="seg" role="group" aria-label="Section plane">' +
     each(([axis, name]) => `<label><input type="checkbox" data-axis="${axis}">${name}</label>`) + '</div>' +
     each(([axis, name]) => `<div class="row"><input type="range" data-pos="${axis}" max="1000" value="500" aria-label="${name} position"><output></output></div>`);
-  $('clip-on').onchange = e => { clip.on = e.target.checked; updateClip(clip.on); };
+  $('clip-on').onchange = e => { clip.on = e.target.checked; aimClip(); updateClip(clip.on); };
   for (const b of document.querySelectorAll('[data-scope]')) b.onclick = () => {
     clip.scope = b.dataset.scope;
     updateClip(clip.on);
   };
   $('clip-axis').oninput = e => {
     const { axis, pos } = e.target.dataset;
-    if (axis) Object.assign(clip, { axis, on:e.target.checked, pos:positions[axis] });
+    if (axis) { Object.assign(clip, { axis, on:e.target.checked, pos:positions[axis] }); aimClip(); }
     if (pos) Object.assign(clip, { axis:pos, on:true, pos:e.target.value / 1000 });
     updateClip(!!axis && clip.on);
   };
@@ -1063,9 +1063,11 @@ export function initUI({ loadFile, loadRig, link }) {
     if (hit && !e.altKey) {
       tapped = { t: e.timeStamp, x: e.clientX, y: e.clientY, point: hit.point };
       select(hit.object);
-    } else if (faded && !e.altKey) select(faded.object);
-    else if (!open) clearSelection();
-    else if (open !== state.sel) select(open, false, true); // a stray click steps back to the view and never closes it
+    } else if (state.ghosts.size && Array.from({ length:8 }, (_, i) => hitAt(e.clientX + 20 * Math.cos(i * Math.PI / 4), e.clientY + 20 * Math.sin(i * Math.PI / 4)))
+      .some(h => h && state.group.has(h.object))) return; // a near miss leaves a thin nerve selected
+    else if (faded && !e.altKey) select(faded.object);
+    else if (!state.isolated) clearSelection();
+    else if (open && open !== state.sel) select(open, false, true); // a stray click never ends an isolation, only steps back to an open view
   });
   canvas.addEventListener('pointercancel', () => { downAt = null; });
   canvas.addEventListener('pointerleave', () => { pointer.in = pointer.dirty = false; setHover(null); });
