@@ -802,5 +802,241 @@
   "lumbarSerious": {
     "label": "NHS Scotland · Serious lumbar spine conditions",
     "url": "https://www.rightdecisions.scot.nhs.uk/msk-pathways/spine-pathways/lumbar-spine-pathways/supporting-information-on-relevant-conditions/serious-lumbar-spine-conditions"
+  },
+  "painDefinition": {
+    "label": "Raja et al., revised IASP definition of pain, 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32694387/"
+  },
+  "painNetwork": {
+    "label": "Coghill, the distributed nociceptive system, 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32800534/"
+  },
+  "painBrakes": {
+    "label": "Henderson et al., brain sites involved in endogenous analgesia, 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42969613/"
+  },
+  "painMedulla": {
+    "label": "De Preter and Heinricher, descending pain modulation, 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38749825/"
+  },
+  "painAttention": {
+    "label": "Sprenger et al., attention and spinal cord responses to pain, 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22608507/"
+  },
+  "painExpectation": {
+    "label": "Tinnermann et al., brain and spinal cord in nocebo pain, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28983051/"
+  },
+  "painCognition": {
+    "label": "Wiech, cognitive influences on pain perception, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27811269/"
+  },
+  "painSleepLoss": {
+    "label": "Schrimpf et al., sleep loss and pain perception, meta-analysis, 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26498229/"
+  },
+  "painStress": {
+    "label": "Jennings et al., stress and pain review, 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25010858/"
+  },
+  "painChronic": {
+    "label": "Cohen, Vase and Hooten, chronic pain, Lancet, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34062143/"
+  },
+  "painDescending": {
+    "label": "Almeida and Tavares, descending pain modulation, 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42931138/"
+  },
+  "openstax14_2": {
+    "label": "OpenStax · Central processing",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing"
+  },
+  "headache": {
+    "label": "NHS · Headaches",
+    "url": "https://www.nhs.uk/symptoms/headaches/"
+  },
+  "painHelp": {
+    "label": "NHS · How to get NHS help for your pain",
+    "url": "https://www.nhs.uk/live-well/pain/how-to-get-nhs-help-for-your-pain/"
+  },
+  "spAutonomic": {
+    "label": "StatPearls · Autonomic nervous system (2025)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539845/"
+  },
+  "spStressReaction": {
+    "label": "StatPearls · Stress reaction (2024)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK541120/"
+  },
+  "openstax15_1": {
+    "label": "OpenStax · Divisions of the autonomic nervous system",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system"
+  },
+  "stomachCold": {
+    "label": "Fone and colleagues, Cold stress and stomach emptying (1990)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2323509/"
+  },
+  "stomachMental": {
+    "label": "Hveem and colleagues, Mental stress and stomach movement (1996)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8734341/"
+  },
+  "gutStressReview": {
+    "label": "Leigh and colleagues, Stress and the gut, review (2023)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37756251/"
+  },
+  "nhsStress": {
+    "label": "NHS · Stress",
+    "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/"
+  },
+  "openstax19_4": {
+    "label": "OpenStax · Cardiac physiology",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+  },
+  "openstax15_2": {
+    "label": "OpenStax · Autonomic reflexes and homeostasis",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis"
+  },
+  "spVagalNuclei": {
+    "label": "StatPearls · Vagal nuclei (2023)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545209/"
+  },
+  "heartExercise": {
+    "label": "White and Raven, Nerve control of heart rate in exercise (2014)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24756637/"
+  },
+  "heartNerves": {
+    "label": "Wink and colleagues, Human heart nerve supply, review (2020)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32497872/"
+  },
+  "nhsPalpitations": {
+    "label": "NHS · Heart palpitations",
+    "url": "https://www.nhs.uk/symptoms/heart-palpitations/"
+  },
+  "strengthNeural": {
+    "label": "Skarabot et al., neural adaptation to strength training, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33355714/"
+  },
+  "strengthUnits": {
+    "label": "Del Vecchio et al., motor units after four weeks, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30727028/"
+  },
+  "strengthTms": {
+    "label": "Li and Hu, brain stimulation and strength training, 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42460308/"
+  },
+  "strengthSwelling": {
+    "label": "Damas et al., early muscle size and swelling, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26280652/"
+  },
+  "strengthSizeNo": {
+    "label": "Loenneke et al., size and strength argued apart, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31020548/"
+  },
+  "strengthSizeYes": {
+    "label": "Taber et al., growth as a cause of strength, 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31016546/"
+  },
+  "strengthSizeTrial": {
+    "label": "Buckner et al., size and strength in trained lifters, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33724646/"
+  },
+  "focusEmg": {
+    "label": "Calatayud et al., focusing on a muscle in bench press, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26700744/"
+  },
+  "focusGrowth": {
+    "label": "Schoenfeld et al., attention and muscle growth, 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29533715/"
+  },
+  "focusStrength": {
+    "label": "Grgic et al., attention and strength, 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34822352/"
+  },
+  "focusBias": {
+    "label": "McKay et al., publication bias in focus research, 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39480294/"
+  },
+  "fatigueRecovery": {
+    "label": "Carroll et al., recovery from fatigue, 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27932676/"
+  },
+  "fatigueBrain": {
+    "label": "Taylor et al., fatigue from brain to muscle, 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27003703/"
+  },
+  "bicepsNerve": {
+    "label": "Kumar et al., musculocutaneous nerve case report, 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12049663/"
+  },
+  "nhsTired": {
+    "label": "NHS · Tiredness and fatigue",
+    "url": "https://www.nhs.uk/symptoms/tiredness-and-fatigue/"
+  },
+  "spCorticospinal": {
+    "label": "StatPearls · Corticospinal tract (2026)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK535423/"
+  },
+  "spInternalCapsule": {
+    "label": "StatPearls · Internal capsule (2023)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK542181/"
+  },
+  "motorChapter": {
+    "label": "UTHealth Houston, Neuroscience Online, Motor cortex",
+    "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter03.html"
+  },
+  "motor": {
+    "label": "Gordon and colleagues, Motor cortex mapping, Nature (2023)",
+    "url": "https://www.nature.com/articles/s41586-023-05964-2"
+  },
+  "motorMap": {
+    "label": "Roux and colleagues, Motor homunculus by stimulation (2020)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32857862/"
+  },
+  "handKnob": {
+    "label": "Yousry and colleagues, Hand area landmark on the precentral gyrus (1997)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9055804/"
+  },
+  "cortex": {
+    "label": "StatPearls · Cerebral cortex",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK575742/"
+  },
+  "scmCortex": {
+    "label": "DeToledo and Dow, Inputs to the accessory nerve nucleus (1998)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9756150/"
+  },
+  "trapCortex": {
+    "label": "DeToledo and David, Sternocleidomastoid and trapezius nerve supply (2001)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11725190/"
+  },
+  "uwMuscles": {
+    "label": "University of Washington, Muscle Atlas",
+    "url": "https://rad.uw.edu/muscle-atlas/"
+  },
+  "washuLeg": {
+    "label": "Washington University, Leg nerve and root tables",
+    "url": "https://neuromuscular.wustl.edu/nanatomy/leg.htm"
+  },
+  "washuArm": {
+    "label": "Washington University, Cervical root and arm tables",
+    "url": "https://neuromuscular.wustl.edu/nanatomy/cervanat.htm"
+  },
+  "ttuhscArm": {
+    "label": "Texas Tech University Health Sciences Center, Upper limb muscle table",
+    "url": "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  },
+  "myotomeReview": {
+    "label": "London and colleagues, Lumbosacral myotome map (2022)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35561698/"
+  },
+  "myotomeMap": {
+    "label": "Hashimoto and colleagues, Lower limb myotomes (2024)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37249375/"
+  },
+  "myotomeCharts": {
+    "label": "Sonoo, The myotome update (2023)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36653172/"
+  },
+  "spLevatorScapulae": {
+    "label": "StatPearls · Levator scapulae",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK553120/"
   }
 }

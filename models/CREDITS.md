@@ -24,7 +24,7 @@ Inner ears, ossicles and eardrums from the OpenEar ZETA specimen, Sieber D., Erf
 
 ## Changes in this edition
 
-The viewer places both exports in a common coordinate system. The build adjusts winding and normals, reflects the right ciliary body to replace a misplaced left object, transfers muscle shading, refines selected surfaces and separates attachment regions, heads and individual structures. It assigns sides and tissue labels, infers some levels by position, smooths nerve surfaces and stores positions in steps of less than 0.03 mm. The viewer applies illustrative colours, strands and highlights. Very thin nerves are made up to 0.66 mm more prominent at whole-body viewing distances and keep their stored shape in close-ups. Dark bands across a nerve mark an estimated path. Surface markings and subdivisions are interpretive.
+The viewer places both exports in a common coordinate system. The build adjusts winding and normals, reflects the right ciliary body to replace a misplaced left object, transfers muscle shading, refines selected surfaces and separates attachment regions, heads and individual structures. It assigns sides and tissue labels, corrects three brain labels that did not match the position of their surfaces (now the subcentral gyrus, the internal capsule and the middle frontal sulcus), infers some levels by position, smooths nerve surfaces and stores positions in steps of less than 0.03 mm. The viewer applies illustrative colours, strands and highlights. Very thin nerves are made up to 0.66 mm more prominent at whole-body viewing distances and keep their stored shape in close-ups. Dark bands across a nerve mark an estimated path. Surface markings and subdivisions are interpretive.
 
 Additional muscles, tendinous structures and nerve paths are schematic reconstructions based on atlas landmarks and anatomical descriptions. They are labelled in the inspector and can be switched off. The scheme does not represent measured courses, dimensions or insertion sites. Muscle and nerve comparisons show selected relationships, including partial supplies. They do not imply the presence of every terminal branch.
 
@@ -42,4 +42,4 @@ Each layer is a gzip-compressed GLB container that holds its meshes in a compact
 
 ## Software notices
 
-[Three.js](../vendor/three.LICENSE), [three-mesh-bvh](../vendor/bvh.LICENSE), [Draco](../vendor/draco.LICENSE) and [meshoptimizer](../vendor/meshoptimizer.LICENSE). These local copies retain their own licence notices.
+[Three.js](../vendor/three.LICENSE), [three-mesh-bvh](../vendor/bvh.LICENSE), [Draco](../vendor/draco.LICENSE) and [meshoptimizer](../vendor/meshoptimizer.LICENSE). The interface is set in [IBM Plex Sans](../vendor/ibm-plex-sans.LICENSE), SIL Open Font License 1.1. These local copies retain their own licence notices.

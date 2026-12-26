@@ -108,7 +108,14 @@ export function indexMeshes() {
 // The selection a picked mesh stands for: its structure on its side.
 export const selectionOf = m => (m ? (m.userData.id ? { id: m.userData.id, side: m.userData.side, mesh: m } : { id: null, side: null, mesh: m }) : null);
 // All meshes of a selection; a group selects every descendant (on the same side when a side is given).
-const collect = (ids, side) => [...new Set(ids.flatMap(id => meshesOf({ id, side })))];
+const other = side => ({ L:'R', R:'L' })[side] ?? null;
+// In a ready-made view "~id" is on the opposite side, and "id!" is the structure's own mesh without its branches.
+export const plainId = ref => ref.replace(/^~|!$/g, '');
+const collect = (refs, side) => [...new Set(refs.flatMap(ref => {
+  const id = plainId(ref), ms = meshesOf({ id, side:ref[0] === '~' ? other(side) : side });
+  return ref.endsWith('!') ? ms.filter(m => m.userData.id === id) : ms;
+}))];
+export { collect as viewMeshes };
 export function meshesOf(sel) {
   if (!sel) return [];
   if (sel.topic) return collect(topics.get(sel.topic).show, sel.side);
@@ -137,8 +144,19 @@ function capOf(m) {
   return m.userData.cap;
 }
 
+// The dashed line a route draws between surfaces the atlas holds separately.
+let guide = null, guideKey = '';
+function syncGuide() {
+  const open = openView(), draw = open && state.schematics && topics.get(open.topic).guide, key = draw ? open.topic + open.side : '';
+  if (key === guideKey) return;
+  guideKey = key;
+  if (guide) { scene.remove(guide); guide.geometry.dispose(); guide.material.dispose(); }
+  guide = draw ? draw(open.side) : null;
+  if (guide) scene.add(guide);
+}
 export function refresh() {
   invalidate();
+  syncGuide();
   if (brain) {
     pickables = brain.refresh(state);
     if (state.hovered && !pickables.includes(state.hovered)) setHover(null);
@@ -425,7 +443,8 @@ const composed = () => state.sel?.partner || (state.sel?.topic && state.isolated
 // sel: { id, side } or a mesh, or null to clear. Unless the caller decides, isolation lasts while selections overlap.
 export function select(sel, fly = true, isolated = null) {
   if (brain && sel?.isMesh) {
-    const network = sel.userData.network || brain.members.get(sel);
+    const { network = brain.members.get(sel), pick } = sel.userData;
+    if (pick) return pickHub(...pick);
     if (network) return setNetwork(network);
     return goToBrain(sel.userData.id,sel.userData.side,true);
   }
@@ -465,7 +484,8 @@ export function compareWith(partner){
 export function switchSide(side) {
   const { id, partner, within } = state.sel;
   side = side === 'both' ? null : side;
-  const next = { id, side, partner, within: within && (topics.get(within.topic).side === 'both' ? within : { ...within, side }) };
+  const crossed = within?.side && state.sel.side === other(within.side); // the brain end of a route
+  const next = { id, side, partner, within: within && (topics.get(within.topic).side === 'both' ? within : { ...within, side:crossed ? other(side) : side }) };
   const ms = meshesOf(next);
   if (!ms.length) return;
   if (!within) reveal(ms);
@@ -473,6 +493,8 @@ export function switchSide(side) {
 }
 export function showTopic(id, side) {
   const topic = topics.get(id);
+  // Routes and spinal levels are worked out on demand, so these answer later.
+  if (!topic && /^(route|level):\w+$/.test(id)) return import('./route.js').then(({ derive }) => derive(id) && showTopic(id, side));
   if (!topic || brain) return false;
   if (topic.side === 'both') side = 'both';
   else if (!['L', 'R', 'both'].includes(side)) side = state.side ?? topic.side;
@@ -484,15 +506,22 @@ export function showTopic(id, side) {
   return true;
 }
 // One structure of the open view, with the rest of the view left around it.
-export function showPart(id) {
+export function showPart(ref) {
   const within = state.sel?.topic ? state.sel : state.sel?.within;
   if (!within) return;
-  const sided = meshesOf({ id, side: within.side }).some(m => m.userData.side);
-  select({ id, side: sided ? within.side : null, within });
+  const side = within.side && collect([ref], within.side).find(m => m.userData.side)?.userData.side;
+  select({ id:plainId(ref), side:side || null, within });
 }
-// Angles are written for the left side and mirrored for the right.
-export function frameTopic({ topic, side }, angle = 0) {
-  const { show, angles } = topics.get(topic), { from, frame, wide = 1 } = angles[angle];
+// Angles are written for the left side and mirrored for the right. One step of a view stands out from the rest.
+export function frameTopic(sel, angle = 0, step = null) {
+  const { topic, side } = sel, { show, angles, steps } = topics.get(topic), { from } = angles[angle];
+  const { frame, wide = 1 } = step === null ? angles[angle] : { frame:steps[step].frame ?? steps[step].ids, wide:steps[step].wide ?? 1.4 };
+  state.stage = staging(sel, [...state.group]);
+  if (step !== null) {
+    const lit = new Set(collect(steps[step].ids, side));
+    for (const [m, o] of state.stage) state.stage.set(m, lit.has(m) ? 1 : o < PICK_MIN ? .06 : .16);
+  }
+  hooks.framed?.(angle, step);
   const box = new THREE.Box3();
   for (const m of collect(frame ?? show, side)) box.expandByObject(m);
   const { center, radius } = box.getBoundingSphere(new THREE.Sphere());
@@ -702,6 +731,14 @@ export function setBrainView(view, id = brain?.network) {
   return true;
 }
 export const setNetwork = id => setBrainView('networks',id);
+// Pick out one hub: its regions light up and the panel marks its name.
+export function pickHub(network, index) {
+  if (brain.network !== network) setNetwork(network);
+  const same = brain.hub?.[0] === network && brain.hub[1] === index;
+  brain.hub = same ? null : [network, index];
+  refresh();
+  hooks.hub?.(brain.hub);
+}
 function goToBrain(id,side,picked = false) {
   if (brain.system(id)) return setNetwork(id);
   const profile = brain.profile(id);

@@ -1039,5 +1039,718 @@
   ],
   "side": "R",
   "reviewed": null
+ },
+ {
+  "id": "how_pain_works",
+  "kind": "question",
+  "name": "How does pain work?",
+  "terms": [
+   "what is pain",
+   "where does pain come from",
+   "pain and the brain",
+   "how pain signals travel",
+   "is pain all in the mind",
+   "why pain changes",
+   "why pain can last",
+   "stress and pain",
+   "sleep and pain"
+  ],
+  "plain": "Pain is real, whatever its cause. Your body, spinal cord and brain work together to produce it, so its strength is not an exact measure of damage.",
+  "steps": [
+   {
+    "title": "Signals start in the body",
+    "text": "Nerve endings pick up strong heat, strong pressure or injury and send danger signals towards the spinal cord. A danger signal is information. It is not yet pain.",
+    "detail": "Nociceptors in the sciatic nerve, as an example. Their fibres join lower spinal nerve roots, bundled here as the cauda equina.",
+    "ids": [
+     "sciatic_nerve",
+     "cauda_equina"
+    ],
+    "frame": [
+     "sciatic_nerve"
+    ],
+    "wide": 1.05
+   },
+   {
+    "title": "The spinal cord responds",
+    "text": "The signals reach nerve cells at the back of the spinal cord. Here they can be turned up or turned down before they go any further.",
+    "detail": "First relay in the posterior (dorsal) horn. Fibres from most of the next nerve cells cross to the other side of the cord nearby.",
+    "ids": [
+     "sciatic_nerve",
+     "cauda_equina",
+     "posterior_horn_of_spinal_cord"
+    ],
+    "frame": [
+     "cauda_equina"
+    ],
+    "wide": 1.5
+   },
+   {
+    "title": "Messages travel up",
+    "text": "Messages climb the cord to the brain. Many stop at a relay deep inside it, called the thalamus, which passes them on to several areas.",
+    "detail": "Lateral spinothalamic tract to the thalamus. Other ascending routes reach the brainstem and are not drawn.",
+    "ids": [
+     "posterior_horn_of_spinal_cord",
+     "lateral_spinothalamic_tract",
+     "thalamus"
+    ],
+    "wide": 1.1
+   },
+   {
+    "title": "Many brain areas join in",
+    "text": "Areas linked with touch, body state, attention, feelings and planning work at the same time. No single spot makes pain. Together they shape how it feels.",
+    "detail": "Postcentral gyrus, insula (shown by its circular sulcus), anterior midcingulate region, middle frontal gyrus. People have still reported pain after damage to such areas.",
+    "ids": [
+     "lateral_spinothalamic_tract",
+     "thalamus",
+     "postcentral_gyrus",
+     "insula",
+     "cingulate_gyrus_and_sulcus_middle_anterior_part",
+     "middle_frontal_gyrus"
+    ],
+    "frame": [
+     "thalamus",
+     "postcentral_gyrus",
+     "middle_frontal_gyrus"
+    ],
+    "wide": 1.6
+   },
+   {
+    "title": "The brain answers back",
+    "text": "Pathways also run down from the brain, through the brainstem, to the spinal cord. They can turn the danger signals there up or down.",
+    "detail": "Best-known route: periaqueductal grey of the midbrain, rostral ventromedial medulla, posterior horn. Frontal areas can influence it; the middle frontal gyrus stands in for them.",
+    "ids": [
+     "middle_frontal_gyrus",
+     "midbrain",
+     "medulla_oblongata",
+     "posterior_horn_of_spinal_cord"
+    ],
+    "frame": [
+     "middle_frontal_gyrus",
+     "midbrain",
+     "medulla_oblongata"
+    ],
+    "wide": 1.6
+   },
+   {
+    "title": "Daily life can shift it",
+    "text": "Attention, poor sleep, stress and what you expect can change how strong pain feels. Stress can raise it or lower it. The pain is real either way.",
+    "detail": "Distraction reduced posterior horn responses in one imaging study. In another, expectation effects involved prefrontal cortex, brainstem and cord.",
+    "ids": [
+     "sciatic_nerve",
+     "cauda_equina",
+     "posterior_horn_of_spinal_cord",
+     "lateral_spinothalamic_tract",
+     "medulla_oblongata",
+     "midbrain",
+     "thalamus",
+     "middle_frontal_gyrus"
+    ],
+    "wide": 1.05
+   }
+  ],
+  "more": "Pain that lasts for months is real too. Nerves, cord and brain may all play a part, along with sleep, mood and daily life. This does not mean you imagine it, or that you could think it away. Knowing how pain works does not rule out a cause that needs care.",
+  "settled": "Pain and danger signals are different things, and pathways from the brain can raise or lower the signals in the spinal cord.",
+  "debated": "Researchers do not fully agree on why pain lasts in some people, or how well animal studies and short laboratory tests explain everyday pain.",
+  "show": [
+   "sciatic_nerve",
+   "cauda_equina",
+   "posterior_horn_of_spinal_cord",
+   "lateral_spinothalamic_tract",
+   "thalamus",
+   "postcentral_gyrus",
+   "insula",
+   "cingulate_gyrus_and_sulcus_middle_anterior_part",
+   "middle_frontal_gyrus",
+   "midbrain",
+   "medulla_oblongata"
+  ],
+  "context": [
+   "skull",
+   "vertebral_column",
+   "white_matter_of_spinal_cord",
+   "hip_bone",
+   "femur"
+  ],
+  "angles": [
+   {
+    "name": "Front",
+    "from": [
+     0.5,
+     0.05,
+     1
+    ]
+   },
+   {
+    "name": "Back",
+    "from": [
+     -0.5,
+     0.05,
+     -1
+    ]
+   },
+   {
+    "name": "Side",
+    "from": [
+     1,
+     0.05,
+     0.1
+    ]
+   }
+  ],
+  "limits": "The picture shows healthy anatomy and one example nerve. It cannot show pain, its cause or its strength. The insula and the periaqueductal grey (midbrain) have no shape of their own here, and not every pathway is drawn.",
+  "redFlags": {
+   "emergency": [
+    "you have sudden chest pain or discomfort that does not go away (call 999 straight away)",
+    "chest pain spreads to your arm, neck, jaw, stomach or back, or you also feel sweaty, sick, light-headed or short of breath (call 999 straight away)",
+    "you have a headache that started suddenly and is extremely painful, or a headache with a fit, weakness or numbness, confusion, trouble speaking, loss of vision, a very high temperature or a stiff neck",
+    "stomach pain starts suddenly and is severe",
+    "you have back pain with pain, tingling, weakness or numbness in both legs",
+    "you have back pain and lose feeling around your genitals or bottom, or have changes in feeling, erections or orgasm during sex",
+    "you have back pain and changes in your bladder or bowels, such as difficulty peeing, or peeing or pooing yourself",
+    "you have back pain and chest pain, or back pain that started after a serious accident"
+   ],
+   "urgent": [
+    "you have back pain and feel hot, cold, shivery or generally unwell",
+    "back pain is severe and starts suddenly, or is getting worse quickly",
+    "stomach pain suddenly gets much worse",
+    "you have a headache and vision or eye problems, are being sick, have jaw pain when eating, or have a sore or tender scalp"
+   ],
+   "routine": [
+    "pain has lasted more than 12 weeks and you have not had help with it",
+    "pain stops you doing your day-to-day activities",
+    "you are worried about pain or struggling to cope with it",
+    "back pain has not improved after a few weeks of looking after it at home",
+    "back pain does not improve with rest, is worse at night or when you sneeze, cough or poo, or is between your shoulders",
+    "you have back pain and have lost weight without trying, or your back has a lump, swelling or change of shape",
+    "chest pain comes and goes, or has gone but you are still worried"
+   ]
+  },
+  "sources": [
+   "painDefinition",
+   "painNetwork",
+   "painBrakes",
+   "painMedulla",
+   "painAttention",
+   "painExpectation",
+   "painCognition",
+   "painSleepLoss",
+   "painStress",
+   "painChronic",
+   "painDescending",
+   "senses",
+   "openstax14_2",
+   "back",
+   "chest",
+   "gut",
+   "headache",
+   "painHelp"
+  ],
+  "side": "both",
+  "reviewed": null
+ },
+ {
+  "id": "stress_stomach",
+  "kind": "question",
+  "name": "Why can stress upset my stomach?",
+  "terms": [
+   "nervous stomach",
+   "butterflies in my stomach",
+   "stress and digestion",
+   "brain and gut",
+   "gut and nerves",
+   "worry and digestion",
+   "stress and my stomach"
+  ],
+  "plain": "Your brain and gut signal to each other through nerves and hormones. Under stress, those signals can change how your stomach moves and feels.",
+  "steps": [
+   {
+    "title": "The brain notices pressure",
+    "text": "Several brain areas work together to spot a challenge. The hypothalamus, a small control area at the base of the brain, helps start the body response.",
+    "detail": "Hypothalamus and amygdala, within wider cortical and brainstem networks.",
+    "ids": [
+     "hypothalamus",
+     "amygdala"
+    ],
+    "wide": 2.2
+   },
+   {
+    "title": "Two background systems",
+    "text": "Sympathetic nerves ready the body for action. The vagus nerve belongs to the parasympathetic side, which supports rest and digestion. Both are active all the time.",
+    "detail": "Dorsal motor nucleus of the vagus. Sympathetic supply to the stomach leaves the cord at about T5 to T9.",
+    "ids": [
+     "vagus_nerve",
+     "posterior_nucleus_of_vagus_nerve",
+     "sympathetic_trunk"
+    ],
+    "wide": 1.05
+   },
+   {
+    "title": "Signals reach the stomach",
+    "text": "Under stress, sympathetic signals and hormones such as adrenaline can slow stomach emptying and reduce blood flow to the gut.",
+    "detail": "Greater splanchnic nerve and coeliac plexus (no meshes). Adrenaline comes from the adrenal medulla, inside the suprarenal gland.",
+    "ids": [
+     "stomach",
+     "ganglia_of_sympathetic_trunk",
+     "suprarenal_gland"
+    ],
+    "frame": [
+     "stomach",
+     "suprarenal_gland"
+    ],
+    "wide": 1.7
+   },
+   {
+    "title": "The gut's own nerves",
+    "text": "The wall of the gut holds its own nerve network with over 100 million nerve cells. It can run digestion locally and also takes messages from the brain.",
+    "detail": "Enteric nervous system, with myenteric and submucosal plexuses. No mesh, so the gut wall stands in.",
+    "ids": [
+     "stomach",
+     "duodenum",
+     "jejunum",
+     "ileum",
+     "transverse_colon"
+    ],
+    "wide": 1.15
+   },
+   {
+    "title": "Messages travel back",
+    "text": "The vagus nerve also carries news from the gut up to the brainstem. This may help explain why a tense moment can be felt in the stomach.",
+    "detail": "Vagal sensory fibres end in the nucleus of the solitary tract, in the medulla.",
+    "ids": [
+     "vagus_nerve",
+     "nucleus_of_solitary_tract",
+     "medulla_oblongata"
+    ],
+    "wide": 1.05
+   }
+  ],
+  "more": "Small studies of healthy volunteers saw the stomach empty more slowly, or squeeze less strongly, during short stress such as a hand in iced water or a mental task. The effect passes through several routes at once. Stress is only one of many reasons for an upset stomach.",
+  "settled": "Short stress can change how the stomach moves in healthy people, and nerves and hormones both take part.",
+  "debated": "It is less clear how much each route matters in daily life, how long-lasting stress differs, and what part gut microbes play.",
+  "show": [
+   "hypothalamus",
+   "amygdala",
+   "vagus_nerve",
+   "posterior_nucleus_of_vagus_nerve",
+   "sympathetic_trunk",
+   "stomach",
+   "ganglia_of_sympathetic_trunk",
+   "suprarenal_gland",
+   "duodenum",
+   "jejunum",
+   "ileum",
+   "transverse_colon",
+   "nucleus_of_solitary_tract",
+   "medulla_oblongata"
+  ],
+  "context": [
+   "skull",
+   "vertebral_column",
+   "esophagus",
+   "diaphragm"
+  ],
+  "angles": [
+   {
+    "name": "Front",
+    "from": [
+     0.35,
+     0.05,
+     1
+    ]
+   },
+   {
+    "name": "Side",
+    "from": [
+     1,
+     0.05,
+     0.2
+    ]
+   },
+   {
+    "name": "Back",
+    "from": [
+     0.4,
+     0.05,
+     -1
+    ]
+   }
+  ],
+  "limits": "Vagus branches reach the stomach here. The sympathetic nerves stop beside the spine, about 4 cm short of it. The splanchnic nerves that bridge the gap and the nerves inside the gut wall are not drawn.",
+  "redFlags": {
+   "emergency": [
+    "you have a stomach ache that started suddenly and is severe",
+    "you have a stomach ache and are vomiting blood, or your vomit looks green or like ground coffee",
+    "you have a stomach ache and a lot of blood is coming from your bottom, or your poo is black and sticky",
+    "you have a stomach ache and cannot pee at all, or cannot poo or fart at all",
+    "you have a stomach ache and spots or a rash that does not fade when you press it (harder to see on brown or black skin)",
+    "you have a stomach ache and are struggling to breathe",
+    "you have seriously harmed yourself, or you or someone you know needs immediate help"
+   ],
+   "urgent": [
+    "you have a stomach ache that suddenly gets much worse",
+    "you have a stomach ache and you are pregnant",
+    "you have a stomach ache and blood in your poo, or unusual bleeding or discharge from your vagina",
+    "you have a stomach ache with diarrhoea or vomiting that has not gone away after a few days",
+    "you need help with stress urgently, but it is not an emergency"
+   ],
+   "routine": [
+    "you have stomach pain, bloating or indigestion that does not go away or keeps coming back",
+    "you have a lump in your tummy",
+    "you are worried about your symptoms",
+    "you are struggling to cope with stress"
+   ]
+  },
+  "sources": [
+   "spAutonomic",
+   "spStressReaction",
+   "spStomach",
+   "spVagus",
+   "openstax15_1",
+   "stomachCold",
+   "stomachMental",
+   "gutStressReview",
+   "gut",
+   "nhsStress"
+  ],
+  "side": "both",
+  "reviewed": null
+ },
+ {
+  "id": "strength_first",
+  "kind": "question",
+  "name": "Why do I get stronger before my muscles grow?",
+  "terms": [
+   "stronger but not bigger",
+   "strength before size",
+   "beginner strength gains",
+   "newbie gains",
+   "mind muscle connection",
+   "why lifting feels easier",
+   "tired after lifting",
+   "central fatigue",
+   "neural adaptation"
+  ],
+  "plain": "In the first weeks, much of the gain comes from your nervous system driving the muscle harder. Clear growth of the muscle itself usually takes longer to show.",
+  "steps": [
+   {
+    "title": "Planning the lift",
+    "text": "Before you move, areas near the front of the brain prepare the lift. Early strength gains may partly be a kind of skill learning.",
+    "detail": "Supplementary motor area (medial superior frontal gyrus) and dorsal premotor cortex (superior precentral sulcus).",
+    "ids": [
+     "superior_frontal_gyrus",
+     "precentral_sulcus_superior_part"
+    ]
+   },
+   {
+    "title": "The command leaves",
+    "text": "The motor strip sends the command to lift. Many studies suggest training changes signalling here, but they do not agree on exactly what changes.",
+    "detail": "Primary motor cortex, left precentral gyrus for the right arm. Evidence comes mainly from transcranial magnetic stimulation.",
+    "ids": [
+     "precentral_gyrus"
+    ]
+   },
+   {
+    "title": "Crossing to the cord",
+    "text": "The signal runs down through the brainstem and mostly crosses sides at its lower end. That is why the left brain drives the right arm.",
+    "detail": "Corticospinal tract: cerebral peduncle, medullary pyramid, pyramidal decussation, lateral corticospinal tract.",
+    "ids": [
+     "base_of_peduncle",
+     "pyramid_of_medulla_oblongata",
+     "lateral_corticospinal_tract"
+    ],
+    "frame": [
+     "base_of_peduncle",
+     "pyramid_of_medulla_oblongata"
+    ],
+    "wide": 2.6
+   },
+   {
+    "title": "Motor neurons work harder",
+    "text": "These cord cells drive the muscle. In a four-week study, they joined in sooner and fired faster after training, so existing muscle was driven harder.",
+    "detail": "Anterior horn motor neurons, roots C5 and C6 for biceps. The study tracked motor units in tibialis anterior.",
+    "ids": [
+     "anterior_horn_of_spinal_cord",
+     "anterior_root_of_spinal_nerve_c5",
+     "anterior_root_of_spinal_nerve_c6"
+    ],
+    "frame": [
+     "anterior_root_of_spinal_nerve_c5",
+     "anterior_root_of_spinal_nerve_c6"
+    ],
+    "wide": 2.6
+   },
+   {
+    "title": "The muscle answers",
+    "text": "The nerve reaches the biceps, which bends the elbow. Growth builds over further weeks, and some of the first increase in size can be swelling.",
+    "detail": "Musculocutaneous nerve to biceps brachii, shown on both sides. Early swelling (oedema) was measured in vastus lateralis.",
+    "ids": [
+     "musculocutaneous_nerve",
+     "biceps_brachii"
+    ],
+    "wide": 1.1
+   },
+   {
+    "title": "Tiring and resting",
+    "text": "Hard effort tires the muscle (peripheral fatigue) and weakens the signal to it (central fatigue). Both start to recover within minutes, though some tiredness can last for hours.",
+    "detail": "Reduced contractile function and reduced voluntary activation. Recovery depends on the intensity and length of the effort.",
+    "ids": [
+     "precentral_gyrus",
+     "anterior_horn_of_spinal_cord",
+     "biceps_brachii"
+    ],
+    "wide": 1.05
+   }
+  ],
+  "more": "Does thinking about the muscle help? Results are mixed. It raised muscle activity with lighter weights, and one eight-week study found more growth in the arms but not the thighs. In a pooled analysis, focusing on the result of the lift gave more strength on the day. Across skill studies, a similar advantage almost vanished after allowing for unpublished results.",
+  "settled": "Strength usually rises before clear muscle growth, and changes in how the nervous system drives the muscle explain much of that early gain.",
+  "debated": "It is not settled where in the brain or cord these changes happen, how much later strength depends on muscle size, or whether focusing on a muscle helps in the long run.",
+  "show": [
+   "superior_frontal_gyrus",
+   "precentral_sulcus_superior_part",
+   "precentral_gyrus",
+   "base_of_peduncle",
+   "pyramid_of_medulla_oblongata",
+   "lateral_corticospinal_tract",
+   "anterior_horn_of_spinal_cord",
+   "anterior_root_of_spinal_nerve_c5",
+   "anterior_root_of_spinal_nerve_c6",
+   "musculocutaneous_nerve",
+   "biceps_brachii"
+  ],
+  "context": [
+   "skull",
+   "vertebral_column",
+   "brachial_plexus",
+   "scapula",
+   "humerus",
+   "radius"
+  ],
+  "angles": [
+   {
+    "name": "Front",
+    "from": [
+     0.4,
+     0.1,
+     1
+    ]
+   },
+   {
+    "name": "Side",
+    "from": [
+     1,
+     0.1,
+     0.2
+    ]
+   },
+   {
+    "name": "Back",
+    "from": [
+     0.5,
+     0.1,
+     -1
+    ]
+   }
+  ],
+  "limits": "The picture shows the route, not the signal. It cannot show how hard your nerves are working, how tired you are or how much muscle you have gained. The biceps is only an example.",
+  "redFlags": {
+   "emergency": [
+    "you or someone else has signs of a stroke, such as sudden weakness or numbness in one arm, a drooping face or slurred speech, even if they have stopped (call 999 straight away)",
+    "you heard a crack when you were injured, or an injured part has changed shape or points at an odd angle",
+    "an injured part is numb or tingling, or the skin looks blue or grey or feels cold"
+   ],
+   "urgent": [
+    "an injury is very painful or the pain is getting worse",
+    "there is a lot of swelling or bruising, or it is getting worse",
+    "an injured part feels very stiff, is difficult to move or cannot take your weight"
+   ],
+   "routine": [
+    "you have felt tired for a few weeks and are not sure why",
+    "tiredness affects your daily life",
+    "you feel tired and have other symptoms, such as weight loss or mood changes",
+    "you think you have a sprain or strain and it is getting worse or not feeling better after caring for it yourself"
+   ]
+  },
+  "sources": [
+   "strengthNeural",
+   "strengthUnits",
+   "strengthTms",
+   "strengthSwelling",
+   "strengthSizeNo",
+   "strengthSizeYes",
+   "strengthSizeTrial",
+   "focusEmg",
+   "focusGrowth",
+   "focusStrength",
+   "focusBias",
+   "fatigueRecovery",
+   "fatigueBrain",
+   "spinal",
+   "bicepsNerve",
+   "sprain",
+   "stroke",
+   "nhsTired"
+  ],
+  "side": "both",
+  "reviewed": null
+ },
+ {
+  "id": "racing_heart",
+  "kind": "question",
+  "name": "Why does my heart speed up?",
+  "terms": [
+   "heart rate and exercise",
+   "pulse goes up",
+   "fight or flight",
+   "adrenaline rush",
+   "resting heart rate",
+   "heart and nerves",
+   "heart rate and stress"
+  ],
+  "plain": "Your heart makes its own beat, and nerves speed it up or slow it down. Effort and strong feelings shift the balance towards faster.",
+  "steps": [
+   {
+    "title": "The heart's own rhythm",
+    "text": "A small patch in the right upper chamber starts each beat. Left to itself, it would run at about 100 beats a minute.",
+    "detail": "Sinoatrial node, in the wall of the right atrium. No mesh, so the atrium stands in.",
+    "ids": [
+     "right_atrium"
+    ],
+    "wide": 1.9
+   },
+   {
+    "title": "The vagus slows it",
+    "text": "The vagus nerve belongs to the parasympathetic side, which supports rest and digestion. At rest it holds the heart below its own rhythm.",
+    "detail": "Cardiac vagal fibres start in the nucleus ambiguus and dorsal motor nucleus. They reach the sinoatrial and atrioventricular nodes.",
+    "ids": [
+     "vagus_nerve",
+     "nucleus_ambiguus",
+     "posterior_nucleus_of_vagus_nerve"
+    ],
+    "wide": 1.05
+   },
+   {
+    "title": "The brake eases off",
+    "text": "When you start to move, vagus signals ease within moments and the heart speeds up. This happens before the other side has fully joined in.",
+    "detail": "Reduced vagal output with resetting of the arterial baroreflex, the reflex that steadies blood pressure.",
+    "ids": [
+     "medulla_oblongata",
+     "vagus_nerve",
+     "right_atrium"
+    ],
+    "frame": [
+     "medulla_oblongata",
+     "right_atrium"
+    ],
+    "wide": 1.2
+   },
+   {
+    "title": "Sympathetic nerves add speed",
+    "text": "Sympathetic nerves ready the body for action. As effort grows, they make the heart beat faster and squeeze harder.",
+    "detail": "Usually described from cord levels T1 to T4 or T5, through the cervical and upper thoracic ganglia. The range varies between people.",
+    "ids": [
+     "intermediolateral_nucleus",
+     "sympathetic_trunk",
+     "ganglia_of_sympathetic_trunk",
+     "left_ventricle",
+     "right_ventricle"
+    ],
+    "frame": [
+     "left_ventricle",
+     "right_ventricle"
+    ],
+    "wide": 2.2
+   },
+   {
+    "title": "Hormones join in",
+    "text": "The adrenal glands, above the kidneys, release adrenaline into the blood. Excitement, worry and effort can all set this off.",
+    "detail": "Preganglionic sympathetic fibres reach the adrenal medulla. The hypothalamus helps coordinate the response.",
+    "ids": [
+     "suprarenal_gland",
+     "hypothalamus"
+    ],
+    "frame": [
+     "hypothalamus",
+     "suprarenal_gland"
+    ],
+    "wide": 1.15
+   }
+  ],
+  "more": "A faster pulse during exercise is expected, because working muscles need more blood. It comes back down as the balance shifts back at rest. Resting rates differ between people and with age and fitness. Palpitations, when your heartbeat feels uncomfortable or unusual, are usually harmless. Get help if they keep coming back or come with other symptoms.",
+  "settled": "At rest the vagus nerve holds the heart rate down, and with rising effort the balance shifts towards the sympathetic nerves.",
+  "debated": "The vagus does not seem to switch off fully during exercise, and the exact path of the human heart nerves is still argued about.",
+  "show": [
+   "right_atrium",
+   "vagus_nerve",
+   "nucleus_ambiguus",
+   "posterior_nucleus_of_vagus_nerve",
+   "medulla_oblongata",
+   "intermediolateral_nucleus",
+   "sympathetic_trunk",
+   "ganglia_of_sympathetic_trunk",
+   "left_ventricle",
+   "right_ventricle",
+   "suprarenal_gland",
+   "hypothalamus"
+  ],
+  "context": [
+   "skull",
+   "vertebral_column",
+   "sternum",
+   "diaphragm"
+  ],
+  "angles": [
+   {
+    "name": "Front",
+    "from": [
+     0.35,
+     0.05,
+     1
+    ]
+   },
+   {
+    "name": "Side",
+    "from": [
+     1,
+     0.05,
+     0.2
+    ]
+   },
+   {
+    "name": "Back",
+    "from": [
+     0.4,
+     0.05,
+     -1
+    ]
+   }
+  ],
+  "limits": "The branches from these nerves to the heart, and the pacemaker, are not drawn. The vagus passes behind the heart. The sympathetic nerves stop about 3 cm away. This page explains normal changes, not palpitations.",
+  "redFlags": {
+   "emergency": [
+    "you have heart palpitations now and they do not go away",
+    "you have heart palpitations now with chest pain, shortness of breath, or feeling faint or fainting"
+   ],
+   "urgent": [
+    "you had palpitations with chest pain, shortness of breath or feeling faint, and they have now stopped"
+   ],
+   "routine": [
+    "your palpitations keep coming back or are happening more often",
+    "your palpitations last longer than a few minutes",
+    "you have palpitations and a heart condition, or a history of heart problems in your family"
+   ]
+  },
+  "sources": [
+   "openstax19_4",
+   "openstax15_1",
+   "openstax15_2",
+   "spAutonomic",
+   "spVagus",
+   "spVagalNuclei",
+   "heartExercise",
+   "heartNerves",
+   "nhsPalpitations"
+  ],
+  "side": "both",
+  "reviewed": null
  }
 ]

@@ -181,6 +181,7 @@
  },
  {
   "id": "right_atrium",
+  "summary": "The upper right chamber of the heart. Blood returns here from the body, and the natural pacemaker lies in its wall.",
   "name": "Right Atrium",
   "latin": "Atrium dextrum",
   "layer": 3,
@@ -304,6 +305,7 @@
  },
  {
   "id": "right_ventricle",
+  "summary": "The lower right chamber of the heart. It pumps blood to the lungs.",
   "name": "Right Ventricle",
   "latin": "Ventriculus dexter",
   "layer": 3,
@@ -338,6 +340,7 @@
  },
  {
   "id": "left_ventricle",
+  "summary": "The lower left chamber of the heart. It pumps blood out to the body.",
   "name": "Left Ventricle",
   "latin": "Ventriculus sinister",
   "layer": 3,

@@ -19,7 +19,7 @@ class ViewerServer(ThreadingHTTPServer):
 class Assets(SimpleHTTPRequestHandler):
     extensions_map = {**SimpleHTTPRequestHandler.extensions_map,
                       ".js": "text/javascript", ".json": "application/json",
-                      ".wasm": "application/wasm", ".md": "text/plain; charset=utf-8"}
+                      ".wasm": "application/wasm", ".woff2": "font/woff2", ".md": "text/plain; charset=utf-8"}
 
 
 def main():

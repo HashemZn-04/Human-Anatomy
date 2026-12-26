@@ -1,3 +1,5 @@
+import { DATA, ancestors } from './data.js';
+
 // Selected motor relationships from the anatomy notes and references in models/CREDITS.md. A link need not
 // be the only innervation of a muscle or show the terminal twig entering it.
 const motor={
@@ -78,4 +80,23 @@ for(const [nerve,list] of Object.entries(motor)){
     if(!connections.has(muscle))connections.set(muscle,[]);
     connections.get(muscle).push(nerve);
   }
+}
+
+// Spinal levels named in a muscle's own nerve supply: "Femoral nerve (L2-L4)" gives L2, L3 and L4.
+const ORDER=Object.entries({C:8,T:12,L:5,S:5}).flatMap(([region,n])=>Array.from({length:n},(_,i)=>region+(i+1)));
+export function rootLevels(id){
+  const fact=[id,...ancestors(id)].map(k=>DATA[k]?.facts?.Innervation).find(Boolean)??'', found=new Set();
+  for(const [,region,from,region2,to] of fact.matchAll(/\b([CTLS])(\d{1,2})(?:\s*[-–]\s*([CTLS])?(\d{1,2}))?/g)){
+    const a=ORDER.indexOf(region+from), b=to?ORDER.indexOf((region2||region)+to):a;
+    for(let i=a;a>=0&&i<=b;i++)found.add(ORDER[i]);
+  }
+  return ORDER.filter(l=>found.has(l));
+}
+// The levels that supply the limbs. The trunk's muscles are supplied by many levels in turn, so they have no page.
+export const LEVELS=['C5','C6','C7','C8','T1','L2','L3','L4','L5','S1','S2'];
+// The muscle whose route from the brain can be drawn: a limb muscle with a linked nerve and known levels.
+export function routed(id){
+  if(DATA[id]?.layer!==2)return null;
+  const muscle=[id,...ancestors(id)].find(k=>connections.has(k));
+  return muscle&&!/^(greater_occipital|pudendal)/.test(connections.get(muscle)[0])&&rootLevels(muscle).some(l=>LEVELS.includes(l))?muscle:null;
 }

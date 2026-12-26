@@ -1,0 +1,162 @@
+{
+  "motor": {
+    "plain": "To move, your brain sends a signal down the spinal cord and out along a nerve. This page follows the main route to the {muscle}.",
+    "steps": [
+      {
+        "title": "Brain",
+        "text": "The main signal to move leaves from the movement strip of the brain, on the side opposite the muscle. Other brain areas help plan and time it.",
+        "detail": "Primary motor cortex, mainly the precentral gyrus. Corticospinal fibres also arise from premotor, somatosensory, cingulate and parietal cortex."
+      },
+      {
+        "title": "Crossing point",
+        "text": "The signal runs down through the brainstem, the stalk under the brain. In its lowest part, about nine in ten fibres cross to the other side.",
+        "detail": "Posterior limb of internal capsule, base of peduncle, front of pons, medullary pyramid, pyramidal decussation. About 85 to 90% of corticospinal fibres cross."
+      },
+      {
+        "title": "Spinal cord",
+        "text": "The crossed fibres run down the side of the spinal cord. At the muscle's levels they reach motor nerve cells, mostly through linking cells.",
+        "detail": "Lateral corticospinal tract to interneurons and lower motor neurons in the anterior horn. Some fibres for the hand reach motor neurons directly."
+      },
+      {
+        "title": "Nerve",
+        "text": "Nerve fibres leave the front of the cord as roots. They join, branch and run to the muscle as a named nerve.",
+        "detail": "Here: {nerve}, from {levels}. Anterior roots, spinal nerves, then a plexus for the limbs. Lower lumbar and sacral roots run down together as the cauda equina."
+      },
+      {
+        "title": "Muscle",
+        "text": "The signal reaches the muscle fibres and they create tension. Sensors in the muscle report back to the cord and brain.",
+        "detail": "Neuromuscular junctions pass the signal on. Muscle spindles and tendon organs send feedback through sensory fibres."
+      }
+    ],
+    "starts": {
+      "hand": [
+        37.7,
+        1681,
+        -25.4
+      ],
+      "shoulder": [
+        28,
+        1687.5,
+        -25
+      ],
+      "hip": [
+        19.5,
+        1692.5,
+        -21
+      ],
+      "foot": [
+        4.8,
+        1693,
+        -30
+      ]
+    },
+    "path": [
+      [
+        25,
+        1650,
+        -10
+      ],
+      [
+        23,
+        1628,
+        -6
+      ],
+      [
+        19,
+        1618,
+        -2
+      ],
+      [
+        13,
+        1609,
+        1
+      ],
+      [
+        8,
+        1589,
+        0
+      ],
+      [
+        4,
+        1573,
+        -9
+      ],
+      [
+        3,
+        1564,
+        -13
+      ],
+      [
+        0,
+        1552,
+        -22
+      ],
+      [
+        -5,
+        1540,
+        -30
+      ]
+    ],
+    "notOffered": [
+      "superior_tarsal_muscle",
+      "sternocleidomastoid",
+      "trapezius",
+      "geniohyoid",
+      "thyrohyoid",
+      "sternohyoid",
+      "sternothyroid",
+      "omohyoid",
+      "rectus_capitis_posterior_major",
+      "rectus_capitis_posterior_minor",
+      "obliquus_capitis_superior",
+      "obliquus_capitis_inferior",
+      "semispinalis_capitis",
+      "serratus_posterior_superior",
+      "serratus_posterior_inferior"
+    ],
+    "notes": {
+      "rhomboid_major": "Muscles near the trunk also receive uncrossed and brainstem signals. The line shows only the main crossed route.",
+      "rhomboid_minor": "Muscles near the trunk also receive uncrossed and brainstem signals. The line shows only the main crossed route.",
+      "latissimus_dorsi": "Muscles near the trunk also receive uncrossed and brainstem signals. The line shows only the main crossed route.",
+      "gluteus_maximus": "Muscles near the trunk also receive uncrossed and brainstem signals. The line shows only the main crossed route.",
+      "gluteus_medius": "Muscles near the trunk also receive uncrossed and brainstem signals. The line shows only the main crossed route.",
+      "levator_scapulae": "Branches from C3 and C4 also reach it directly, alongside the dorsal scapular nerve, so the nerve step shows only part of the supply."
+    },
+    "limits": "The dashed line is a guide to the main crossed route, not a real tract. It cannot show why a muscle is weak. A smaller uncrossed route, brainstem pathways and feedback also matter, most of all near the spine, shoulder and hip.",
+    "settled": "Most corticospinal fibres cross in the lowest part of the brainstem and carry skilled movement signals to the opposite limbs, above all to the hands and fingers.",
+    "debated": "Researchers still discuss how neatly the movement strip maps the body, and how much uncrossed control the trunk, shoulder and hip muscles receive.",
+    "sources": [
+      "spCorticospinal",
+      "spInternalCapsule",
+      "motorChapter",
+      "spinal",
+      "motor",
+      "motorMap",
+      "handKnob",
+      "cortex",
+      "scmCortex",
+      "trapCortex",
+      "spLevatorScapulae"
+    ]
+  },
+  "level": {
+    "plain": "Nerve fibres from level {level} of the spinal cord help supply these muscles. Each muscle shows the range of levels it usually draws on.",
+    "overlap": "Most muscles take supply from more than one level, and levels vary between people and textbooks. This list shows which muscles a level commonly reaches. It cannot show the cause of a weak muscle.",
+    "numbering": "Neck roots C1 to C7 leave above the vertebra of the same number. C8 leaves below C7. From T1 down, roots leave below. Lower roots form the cauda equina.",
+    "sources": [
+      "uwMuscles",
+      "washuLeg",
+      "washuArm",
+      "ttuhscArm",
+      "myotomeReview",
+      "myotomeMap",
+      "myotomeCharts",
+      "openstax13_4",
+      "spSpinalCord",
+      "spBrachialPlexus",
+      "spAutonomic",
+      "scmCortex",
+      "trapCortex"
+    ]
+  }
+}

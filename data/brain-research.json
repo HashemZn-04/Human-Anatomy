@@ -1,5 +1,5 @@
 {
-  "disclaimer": "For learning only. These examples illustrate general study and health habits. They cannot target a single brain area or replace clinical advice.",
+  "disclaimer": "For learning only. These examples are study ideas, not tests of your brain. Most people forget things from time to time. See a GP if you keep having problems with your memory. The examples cannot target a single brain area or replace clinical advice.",
   "sections": [
     {
       "name": "Cerebral lobes",
@@ -51,11 +51,12 @@
         "precentral_sulcus_superior_part",
         "precentral_sulcus_inferior_part",
         "paracentral_gyrus_and_sulcus",
-        "paracentral_sulcus",
+        "subcentral_gyrus",
         "superior_frontal_gyrus",
         "middle_frontal_gyrus",
         "superior_frontal_sulcus",
         "inferior_frontal_sulcus",
+        "middle_frontal_sulcus",
         "opercular_part_of_inferior_frontal_gyrus",
         "triangular_part_of_inferior_frontal_gyrus",
         "orbital_part_of_inferior_frontal_gyrus",
@@ -148,6 +149,7 @@
         "globus_pallidus",
         "lentiform_nucleus",
         "cerebral_white_matter",
+        "internal_capsule",
         "anterior_commissure",
         "posterior_commissure",
         "hippocampal_commissure"
@@ -270,7 +272,8 @@
         "motor",
         "language",
         "training"
-      ]
+      ],
+      "plain": "The front part of the brain. It helps you plan, choose and carry out movements, and find words."
     },
     "parietal_lobe": {
       "name": "Parietal lobe",
@@ -294,7 +297,8 @@
         "touch",
         "search",
         "practice"
-      ]
+      ],
+      "plain": "The upper back part of the brain. It combines touch, position and sight so you know where your body and other things are."
     },
     "temporal_lobe": {
       "name": "Temporal lobe",
@@ -323,7 +327,8 @@
         "recognition",
         "spacing",
         "practice"
-      ]
+      ],
+      "plain": "The part beside your ears. It helps you make sense of sounds and words, recognise things and form memories."
     },
     "occipital_lobe": {
       "name": "Occipital lobe",
@@ -349,12 +354,13 @@
         "visFolds",
         "visMaps",
         "practice"
-      ]
+      ],
+      "plain": "The back of the brain. It handles what you see, such as edges, colour and movement."
     },
     "insula": {
       "name": "Insular lobe (insula)",
       "ids": [
-        "insula"
+        "circular_sulcus_of_insula"
       ],
       "anatomy": "Folded cortex deep in the lateral sulcus, covered by parts of the frontal, parietal and temporal lobes.",
       "function": "Insular regions integrate signals about touch, temperature and internal bodily state. Anterior regions also contribute to deciding which signals deserve attention.",
@@ -365,7 +371,9 @@
         "insula",
         "salience",
         "attention"
-      ]
+      ],
+      "plain": "A hidden fold deep in the side of the brain. It helps you notice signals about the state of your body, such as warmth.",
+      "approximate": "The atlas has no surface for the insula itself. The circular sulcus, the groove around it, marks the place."
     },
     "limbic_lobe": {
       "name": "Limbic lobe",
@@ -385,7 +393,8 @@
         "limbic",
         "memory",
         "practice"
-      ]
+      ],
+      "plain": "A ring of cortex on the brain's inner surface. It links memory, places and motivation with the state of your body."
     },
     "broca": {
       "name": "Broca's area",
@@ -396,7 +405,7 @@
       "side": "L",
       "approximate": "Classical left-sided approximation. A person’s language areas and dominant hemisphere can differ.",
       "anatomy": "A classical language landmark in the dominant inferior frontal gyrus. The left opercular and triangular parts are shown here.",
-      "function": "Contributes to combining words and organising speech. Neighbouring frontal circuits also help programme articulation and select among competing actions.",
+      "function": "This landmark holds areas with different jobs. One helps plan the movements of speech. Others belong to a wider language network that finds and combines words.",
       "research": "Current models distinguish a dorsal pathway linking heard speech to articulation and a ventral pathway connecting sounds to meaning. Individual maps place language-responsive patches beside areas for other tasks.",
       "practice": "Describe a picture in one sentence, then change its tense or word order while keeping the meaning. Revisit the exercise later and check it against a model answer.",
       "refs": [
@@ -404,7 +413,8 @@
         "dual",
         "practice",
         "spacing"
-      ]
+      ],
+      "plain": "An area near the front, usually on the left. It helps put words together and plan speech, alongside many other areas."
     },
     "wernicke": {
       "name": "Wernicke's area",
@@ -424,31 +434,35 @@
         "language",
         "practice",
         "spacing"
-      ]
+      ],
+      "plain": "An area towards the back, usually on the left. It helps turn the sounds of speech into meaning, alongside other areas."
     },
     "motor": {
       "name": "Primary motor cortex",
       "ids": [
-        "precentral_gyrus"
+        "precentral_gyrus",
+        "paracentral_gyrus_and_sulcus"
       ],
-      "approximate": "The precentral gyrus is a surface landmark. Its full extent includes tissue outside M1.",
-      "anatomy": "Primary motor cortex (M1) lies on the precentral gyrus and extends into the front bank of the central sulcus.",
+      "approximate": "The precentral gyrus and paracentral lobule are surface landmarks. Both include tissue outside M1, and the back of the lobule belongs to the touch area.",
+      "anatomy": "Primary motor cortex (M1) lies on the precentral gyrus and in the front bank of the central sulcus. It continues over the top onto the front of the paracentral lobule, where the leg and foot are represented. The back of that lobule is also lit here but serves touch.",
       "function": "Descending pathways carry signals for voluntary movement, especially precise control of the opposite hand and fingers.",
       "research": "In 2023, high-resolution mapping identified zones related to broader action planning between foot, hand and mouth representations. Movement maps are more complex than a continuous body diagram.",
       "practice": "Learn a short finger pattern slowly and accurately. Once it is familiar, alternate it with another pattern and test both after a break.",
       "refs": [
         "motor",
         "plasticity",
-        "skills"
-      ]
+        "skills",
+        "motorChapter"
+      ],
+      "plain": "A strip across the top of the brain that sends many of the signals for moving the opposite side of your body."
     },
     "somatosensory": {
       "name": "Primary somatosensory cortex",
       "ids": [
         "postcentral_gyrus"
       ],
-      "approximate": "The highlighted gyrus approximates several adjoining sensory maps.",
-      "anatomy": "Primary somatosensory cortex (S1) covers much of the postcentral gyrus immediately behind the central sulcus.",
+      "approximate": "The highlighted gyrus approximates several adjoining sensory maps. The part on the paracentral lobule is not lit.",
+      "anatomy": "Primary somatosensory cortex (S1) covers much of the postcentral gyrus immediately behind the central sulcus. It continues onto the back of the paracentral lobule, where the leg and foot are represented.",
       "function": "Receives information about touch and body position, mainly from the opposite side. Neighbouring populations encode different features of the same contact.",
       "research": "In a high-field MRI experiment, S1 activity during touch distinguished an open hand from a closed hand. The pattern carried information about posture alongside contact.",
       "practice": "With your eyes closed and seated, identify a few familiar, safe objects by touch. Check each answer and note which textures or shapes were most informative.",
@@ -456,7 +470,8 @@
         "touch",
         "cortex",
         "practice"
-      ]
+      ],
+      "plain": "A strip just behind the movement area. It receives touch and body position signals, mainly from the opposite side of your body."
     },
     "visual": {
       "name": "Primary visual cortex",
@@ -475,7 +490,8 @@
         "visMaps",
         "prediction",
         "practice"
-      ]
+      ],
+      "plain": "The first part of the cortex to receive signals from your eyes. It builds a map of what is in front of you."
     },
     "prefrontal": {
       "name": "Prefrontal cortex",
@@ -493,7 +509,8 @@
         "control",
         "valuation",
         "training"
-      ]
+      ],
+      "plain": "The cortex behind your forehead. It helps you hold a goal in mind, weigh up options and change your plan."
     },
     "amygdala": {
       "name": "Amygdala",
@@ -501,15 +518,17 @@
         "amygdala"
       ],
       "anatomy": "A collection of nuclei deep in each anterior temporal lobe, immediately in front of the hippocampus.",
-      "function": "Learns which cues predict significant outcomes, including threats and rewards. Through links with memory and autonomic circuits, that learning can influence future choices and bodily responses.",
+      "function": "Helps the brain learn which cues matter, including threats and rewards. It works with the hippocampus, frontal areas and circuits that prepare the body to respond. It does not create fear on its own.",
       "research": "Human intracranial recordings in 2026 found changes in rhythmic activity across the amygdala, hippocampus and frontal areas during approach and avoidance. Differences between amygdala nuclei are hidden in this mesh.",
       "practice": "Use a low-stakes choice as an example. Write down a predicted outcome, what actually happened and which cue influenced your judgement. Revisit the prediction another day.",
       "refs": [
         "affect",
         "amygdala",
         "threat",
-        "practice"
-      ]
+        "practice",
+        "threatSystems"
+      ],
+      "plain": "A small cluster of cells deep behind each temple. It helps you learn what matters, both good and bad. It is not a fear centre."
     },
     "hippocampus": {
       "name": "Hippocampus",
@@ -526,7 +545,8 @@
         "spacing",
         "practice",
         "sleep"
-      ]
+      ],
+      "plain": "A curved structure deep behind each temple. It helps you form memories of events and find your way around."
     },
     "thalamus": {
       "name": "Thalamus",
@@ -541,7 +561,8 @@
         "thalamus",
         "reasoning",
         "practice"
-      ]
+      ],
+      "plain": "A pair of relay hubs in the middle of the brain. They pass signals to and from the cortex and help shape them."
     },
     "hypothalamus": {
       "name": "Hypothalamus",
@@ -551,22 +572,22 @@
       "anatomy": "A small region below the thalamus in the floor and lower walls of the third ventricle, connected to the pituitary stalk.",
       "function": "Coordinates temperature, hunger, thirst, daily rhythms and hormonal responses by linking neural signals to autonomic and endocrine systems.",
       "research": "In 2025, high-field imaging of six hypothalamic regions found different patterns of cortical coupling. The lateral region showed particularly widespread connections.",
-      "practice": "Protect a regular sleep routine. To study this pathway, trace how a hypothalamic signal could reach each lobe of the pituitary by a different route.",
+      "practice": "To study this pathway, trace how a hypothalamic signal could reach each lobe of the pituitary by a different route.",
       "refs": [
         "hypothalamus",
         "neuralLobe",
         "health"
-      ]
+      ],
+      "plain": "A small area at the base of the brain. It helps control temperature, hunger, thirst, sleep timing and hormones."
     },
     "basal_ganglia": {
       "name": "Basal ganglia",
       "ids": [
         "caudate_nucleus",
         "putamen",
-        "globus_pallidus",
-        "lentiform_nucleus"
+        "globus_pallidus"
       ],
-      "approximate": "The lentiform nucleus includes the putamen and globus pallidus. These overlapping atlas labels describe the same anatomy at different levels.",
+      "approximate": "The putamen and globus pallidus together are called the lentiform nucleus. The subthalamic nucleus and substantia nigra belong to the same circuits and are not lit here.",
       "anatomy": "The caudate, putamen and pallidum lie deep within the cerebral hemispheres. Related circuitry also includes midbrain and subthalamic nuclei.",
       "function": "Loops with cortex and thalamus help select actions and adapt behaviour from feedback. Different loops support movement, motivation and cognition.",
       "research": "Direct human recordings have detected changes in striatal dopamine after both better and worse outcomes than expected. Timing differed for reward and punishment signals.",
@@ -575,7 +596,8 @@
         "basal",
         "dopamine",
         "skills"
-      ]
+      ],
+      "plain": "Groups of cells deep in the brain. They help you select movements and build habits through practice."
     },
     "nucleus_accumbens": {
       "name": "Nucleus accumbens",
@@ -594,7 +616,8 @@
         "accumbens",
         "dopamine",
         "practice"
-      ]
+      ],
+      "plain": "A small area deep at the front of the brain. It links signs of a possible reward with the drive to act."
     },
     "substantia_nigra": {
       "name": "Substantia nigra",
@@ -607,7 +630,7 @@
       "approximate": "Schematic midbrain landmark between the peduncle base and red nucleus. No separate surface is available. Marker size does not represent the nucleus.",
       "anatomy": "A band of grey matter in each side of the midbrain between the base of the cerebral peduncle and the tegmentum, near the red nucleus.",
       "function": "The compact part sends dopamine to the striatum. The reticular part carries inhibitory output from the basal ganglia to targets involved in movement and gaze.",
-      "research": "High-field microscopy combined with tissue sections distinguishes boundaries that standard imaging can miss. Dopamine recordings in the striatum show outcome signals with different time courses.",
+      "research": "Very high-field MRI of donated brains, compared with stained tissue sections, shows boundaries that standard imaging can miss. Dopamine recordings in the striatum show outcome signals with different time courses.",
       "practice": "Trace a route from the midbrain to the striatum, then name the two parts of the substantia nigra from memory. General physical activity supports health but cannot selectively exercise this nucleus.",
       "refs": [
         "nigra",
@@ -615,7 +638,8 @@
         "dopamine",
         "exercise",
         "practice"
-      ]
+      ],
+      "plain": "A dark band of cells in the upper brainstem. Some of them make dopamine, a chemical messenger used in movement and learning."
     },
     "cingulate_gyrus": {
       "name": "Cingulate gyrus",
@@ -628,7 +652,7 @@
       "approximate": "The available middle and posterior segments show only part of the full cingulate arch.",
       "anatomy": "This medial cortical arch curves above and behind the corpus callosum. Its different sectors connect to different networks.",
       "function": "Anterior and middle regions participate in monitoring demands, internal state and action. Posterior regions contribute to contextual and autobiographical memory.",
-      "research": "Functional imaging reveals gradual transitions in connectivity along the cingulate. Recent stimulation studies also report distinct bodily experiences from nearby sites.",
+      "research": "Functional imaging reveals gradual transitions in connectivity along the cingulate. A 2026 stimulation study, not yet peer reviewed, also reported distinct bodily experiences from sites millimetres apart.",
       "practice": "Compare remembering a past journey with deciding what to do after a delay. List the memory, monitoring and planning demands that each example creates.",
       "refs": [
         "cingulate",
@@ -636,7 +660,8 @@
         "dmn",
         "salience",
         "practice"
-      ]
+      ],
+      "plain": "A fold above the bridge between the two halves of the brain. Its front helps track demands and its back supports memory."
     },
     "fornix": {
       "name": "Fornix",
@@ -651,7 +676,8 @@
         "memory",
         "limbic",
         "practice"
-      ]
+      ],
+      "plain": "An arched bundle of nerve fibres in the middle of the brain. It carries signals that help you recall events."
     },
     "commissures": {
       "name": "Commissures",
@@ -670,7 +696,8 @@
         "eye",
         "tracts",
         "practice"
-      ]
+      ],
+      "plain": "Bundles of nerve fibres that cross the midline and let the two halves of the brain share signals."
     },
     "corpus_callosum": {
       "name": "Corpus callosum",
@@ -685,7 +712,8 @@
         "brain",
         "tracts",
         "skills"
-      ]
+      ],
+      "plain": "The largest bridge between the two halves of the brain. It lets them work together on movement, sensation and thought."
     },
     "pituitary_gland": {
       "name": "Pituitary gland",
@@ -702,7 +730,8 @@
         "neuralLobe",
         "hypothalamus",
         "practice"
-      ]
+      ],
+      "plain": "A small gland under the brain. It releases hormones that help control growth, stress responses and other glands."
     },
     "cerebellum": {
       "name": "Cerebellum",
@@ -737,7 +766,8 @@
         "cbCognition",
         "cbMaps",
         "skills"
-      ]
+      ],
+      "plain": "The folded part at the back, under the rest of the brain. It helps make movement smooth, timed and balanced."
     },
     "brainstem": {
       "name": "Brainstem",
@@ -755,7 +785,8 @@
         "cn",
         "stemMR",
         "practice"
-      ]
+      ],
+      "plain": "The stalk that joins the brain to the spinal cord. It helps control breathing, heartbeat and wakefulness."
     },
     "ventricles": {
       "name": "Ventricular system",
@@ -774,7 +805,8 @@
         "ventricles",
         "fluid",
         "practice"
-      ]
+      ],
+      "plain": "Linked spaces inside the brain filled with clear fluid. The fluid cushions the brain and moves around it."
     },
     "precentral_gyrus": {
       "name": "Precentral gyrus",
@@ -856,21 +888,21 @@
         "cortex"
       ]
     },
-    "paracentral_sulcus": {
-      "name": "Paracentral sulcus",
+    "middle_frontal_sulcus": {
+      "name": "Middle frontal sulcus",
       "ids": [
-        "paracentral_sulcus"
+        "middle_frontal_sulcus"
       ],
-      "anatomy": "A groove usually identified on the medial frontal surface in front of the paracentral lobule.",
-      "function": "An anatomical landmark for medial motor territory. Its course and the way atlases divide nearby folds can vary.",
+      "anatomy": "A groove on the outer front of the frontal lobe, between the superior and inferior frontal sulci. The source atlas gives this surface the name of a groove on the inner side of the brain.",
+      "function": "Helps locate neighbouring parts of the middle frontal gyrus, which belongs to the prefrontal cortex.",
       "research": "Anatomical atlases use the pattern of neighbouring grooves to label the cortex. Functional maps can run across these boundaries or occupy only part of one fold.",
-      "practice": "Predict the position of the leg area relative to the central sulcus and compare with the paracentral gyrus.",
+      "practice": "Find the superior and inferior frontal sulci first. Then look for this groove between them and name the gyrus it lies in.",
       "refs": [
         "folds",
         "cortex",
         "atlases",
         "practice",
-        "motor"
+        "frontal"
       ]
     },
     "superior_frontal_gyrus": {
@@ -1579,11 +1611,12 @@
       "anatomy": "The rearmost tip of the cerebral hemisphere.",
       "function": "Contains visual regions with a large representation of central vision, important for resolving detail near the point of gaze.",
       "research": "Human imaging shows that cortical maps just outside primary visual cortex vary across individuals, especially those on the upper side of the visual region.",
-      "practice": "Keep your gaze on one printed letter and compare its detail with a letter at the edge of the page.",
+      "practice": "Keep your gaze on one printed letter and compare its detail with a letter at the edge of the page. The outer letter looks less clear. That is how normal vision works.",
       "refs": [
         "visMaps",
         "visualPath",
-        "practice"
+        "practice",
+        "senses"
       ]
     },
     "superior_occipital_gyri": {
@@ -1890,7 +1923,8 @@
     "lentiform_nucleus": {
       "name": "Lentiform nucleus",
       "ids": [
-        "lentiform_nucleus"
+        "putamen",
+        "globus_pallidus"
       ],
       "anatomy": "A lens-shaped anatomical grouping of the putamen and globus pallidus lateral to the internal capsule.",
       "function": "The outer putamen receives major cortical input. The inner pallidum helps regulate movement through local and outgoing pathways.",
@@ -2895,6 +2929,38 @@
         "cb",
         "thalamus"
       ]
+    },
+    "subcentral_gyrus": {
+      "name": "Subcentral gyrus",
+      "ids": [
+        "subcentral_gyrus"
+      ],
+      "anatomy": "The fold below the lower end of the central sulcus, where the precentral and postcentral gyri meet. The source atlas names this surface after the insula, which lies deeper.",
+      "function": "Lies next to the parts of the movement and touch strips that serve the face, mouth and throat.",
+      "research": "Detailed scans place movement areas for the mouth towards the lower end of the motor strip. Functional maps can run across the borders of a fold.",
+      "practice": "Find the lower end of the central sulcus. Then trace the fold that joins the ridges in front of it and behind it.",
+      "refs": [
+        "folds",
+        "cortex",
+        "motor",
+        "atlases",
+        "practice"
+      ]
+    },
+    "internal_capsule": {
+      "name": "Internal capsule",
+      "ids": [
+        "internal_capsule"
+      ],
+      "anatomy": "A sheet of white matter deep in each half of the brain. The thalamus and caudate nucleus lie on its inner side, and the putamen and globus pallidus lie on its outer side. The source atlas labels this surface as the lentiform nucleus.",
+      "function": "Carries fibres between the cerebral cortex, thalamus, brainstem and spinal cord. Many movement fibres run through its back part.",
+      "research": "Diffusion tractography infers the path of fibre bundles. Decisions about reconstruction particularly affect estimates where bundles split, cross or meet.",
+      "practice": "Follow the sheet down into the base of the cerebral peduncle. Then name the next structure on the way to the spinal cord.",
+      "refs": [
+        "spInternalCapsule",
+        "tracts",
+        "practice"
+      ]
     }
   },
   "networks": {
@@ -2902,18 +2968,19 @@
       "name": "Default mode network",
       "short": "DMN",
       "color": "#77B4DE",
-      "function": "Recall an event and imagine how it could have ended. Both tasks draw on this network to combine personal memory, context and knowledge of other people.",
+      "function": "Recall a day you enjoyed, then picture a similar day in the future. Both tasks draw on this network to combine personal memory, context and knowledge of other people.",
       "dynamics": "During deliberate planning, parts of the default and frontoparietal networks can work together. Their relationship changes when a task calls for close attention to the environment.",
-      "research": "A 2025 study found a gradient in how the hippocampus and posterior medial cortex represented the scale of spatial novelty. Memory-related regions within this network can carry different information.",
+      "research": "A 2025 study of virtual navigation found that default mode regions, as a group, responded more to familiar places than to new ones. Within the hippocampus, responses changed gradually along its length from familiar to new places.",
       "practice": "Try recalling yesterday’s route without a map, then check it. Return to it after a normal night of sleep. Sleep rhythms are linked to consolidation, the process that stabilises a memory.",
       "refs": [
         "dmn",
         "novelty",
         "executive",
         "sleep",
-        "practice"
+        "practice",
+        "dmnParts"
       ],
-      "approximate": "The frontal folds extend beyond medial prefrontal cortex. The hippocampal formation is a memory-related subsystem in many maps.",
+      "approximate": "The frontal folds extend beyond medial prefrontal cortex. The hippocampal formation is a memory-related subsystem in many maps. A lateral temporal part, around the middle temporal gyrus, is not drawn.",
       "hubs": [
         {
           "name": "Medial prefrontal cortex",
@@ -2970,7 +3037,10 @@
           3,
           4
         ]
-      ]
+      ],
+      "plain": "These areas are busy when you remember, imagine the future, think about other people or let your mind wander.",
+      "settled": "These regions quieten during many tasks that need outside attention, and become active when people remember, imagine the future or think about others.",
+      "debated": "Detailed scans of single people suggest it is several interwoven networks, and there is still no agreement on its overall job."
     },
     "sn": {
       "name": "Salience network",
@@ -2979,20 +3049,24 @@
       "function": "Helps prioritise signals that matter now, from an unexpected sound to a change in heartbeat. It links awareness of the body with decisions about where to direct effort.",
       "dynamics": "One model proposes that anterior insula and dorsal cingulate help change the balance between internal thought and executive control. Many regions participate in that transition.",
       "research": "Repeated scans in a 2024 study found a larger frontostriatal salience network on average in people with depression. This group difference cannot diagnose depression in an individual.",
-      "practice": "Try open monitoring. Notice sounds, sensations and thoughts as they change, without choosing one to follow. Imaging findings vary by method and do not establish a way to resize a network.",
+      "practice": "Try open monitoring. Notice sounds, sensations and thoughts as they change, without choosing one to follow. This is an example of shifting attention. Stop if it feels unpleasant.",
       "refs": [
         "salience",
         "insula",
         "depression",
         "attention",
-        "meditation"
+        "meditation",
+        "snQuestions",
+        "actionMode",
+        "mindfulness",
+        "atlases"
       ],
-      "approximate": "The full insula and anterior midcingulate fold stand in for smaller regions. Subcortical membership varies across studies.",
+      "approximate": "The groove around the insula and the anterior midcingulate fold stand in for smaller regions, because the insula has no surface here. Subcortical membership varies across studies.",
       "hubs": [
         {
           "name": "Anterior insula",
           "ids": [
-            "insula"
+            "circular_sulcus_of_insula"
           ]
         },
         {
@@ -3032,7 +3106,10 @@
           1,
           3
         ]
-      ]
+      ],
+      "plain": "These areas help you notice what matters most right now, whether it comes from the world around you or from inside your body.",
+      "settled": "The anterior insula and anterior cingulate become active together across many different tasks and events that matter to a person.",
+      "debated": "Its core job remains uncertain, and atlases disagree about where it ends and the neighbouring action-mode (cingulo-opercular) network begins."
     },
     "cen": {
       "name": "Central executive / frontoparietal network",
@@ -3041,12 +3118,15 @@
       "function": "Keeps a rule in mind, compares options and adjusts a plan when the rule changes. Following a recipe while scaling ingredients is one example.",
       "dynamics": "Some parts couple more strongly with dorsal attention areas when selecting external information. Others coordinate with default mode regions to use stored knowledge.",
       "research": "A 2024 imaging study found that frontal and parietal control regions worked more as a unit when long-term knowledge guided behaviour. Other demands separated them into subsystems.",
-      "practice": "Practise the actual skill you need. For example, plan a short journey with a budget and revise it after a fare change. A 2025 trial found limited transfer from memory drills to other tasks.",
+      "practice": "Practise the actual skill you need. For example, plan a short journey with a budget and revise it after a fare change. In a 2025 trial, gains on memory drills did not carry over to other tasks.",
       "refs": [
         "executive",
         "control",
         "training",
-        "transfer"
+        "transfer",
+        "cenCore",
+        "cenParts",
+        "taxonomy"
       ],
       "approximate": "The middle frontal gyrus is a broad landmark for DLPFC. Neighbouring frontoparietal and attention regions can fall within the same fold.",
       "hubs": [
@@ -3057,10 +3137,10 @@
           ]
         },
         {
-          "name": "Posterior parietal cortex",
+          "name": "Anterior inferior parietal lobule",
           "ids": [
-            "superior_parietal_lobule",
-            "angular_gyrus"
+            "supramarginal_gyrus",
+            "intermediate_sulcus_of_jensen"
           ]
         },
         {
@@ -3083,7 +3163,10 @@
           1,
           2
         ]
-      ]
+      ],
+      "plain": "These areas help you keep a goal or rule in mind and change your plan when the situation changes.",
+      "settled": "A set of frontal and parietal regions becomes active together across many kinds of demanding task.",
+      "debated": "It is unclear how far it works as one general system or as subsystems that side with attention or with memory networks."
     },
     "dan": {
       "name": "Dorsal attention network",
@@ -3092,12 +3175,14 @@
       "function": "Directs attention towards a chosen location or feature. It helps you scan a crowded shelf for a book even before your eyes move.",
       "dynamics": "Frontal and parietal regions bias visual processing towards likely targets. Ventral attention regions can help redirect the search when something relevant appears elsewhere.",
       "research": "An eye-tracking and imaging study found that left intraparietal activity distinguished targets from equally rare distractions. What the viewer was looking for mattered as well as rarity.",
-      "practice": "For focused attention practice, choose a quiet sound and return to it whenever attention wanders. This rehearses reorienting. Evidence for broad gains outside the task remains limited.",
+      "practice": "For focused attention practice, choose a quiet sound and return to it whenever attention wanders. This rehearses reorienting. Stop if it feels unpleasant. Evidence for broad gains outside the task remains limited.",
       "refs": [
         "orient",
         "search",
         "attention",
-        "meditation"
+        "meditation",
+        "attnSystems",
+        "mindfulness"
       ],
       "approximate": "The eye fields lie near the junction of two frontal sulci. Highlighted folds extend beyond the functional region.",
       "hubs": [
@@ -3134,7 +3219,10 @@
           1,
           2
         ]
-      ]
+      ],
+      "plain": "These areas help you choose where to look and keep your attention on what you are searching for.",
+      "settled": "The frontal eye fields and intraparietal regions on both sides help direct attention to a chosen place or feature.",
+      "debated": "How the dorsal and ventral systems divide the work, and which regions coordinate them, is still being studied."
     },
     "van": {
       "name": "Ventral attention network",
@@ -3148,7 +3236,9 @@
         "orient",
         "search",
         "atlases",
-        "training"
+        "training",
+        "attnSystems",
+        "attnTpj"
       ],
       "approximate": "This bilateral illustration spans whole folds around the TPJ and ventral frontal cortex. Many reorienting tasks show stronger right-sided responses.",
       "hubs": [
@@ -3186,7 +3276,10 @@
           1,
           2
         ]
-      ]
+      ],
+      "plain": "These areas respond when something unexpected but useful turns up, and may help your attention move to it.",
+      "settled": "Temporoparietal and ventral frontal regions respond when something unexpected and relevant appears, more consistently on the right side.",
+      "debated": "It is disputed whether these regions trigger the shift of attention or update expectations after it has happened."
     },
     "smn": {
       "name": "Sensorimotor network",
@@ -3195,13 +3288,14 @@
       "function": "Coordinates movement with feedback from skin, muscles and joints. Picking up a paper cup needs both a reach and a rapid adjustment of grip force.",
       "dynamics": "Motor regions exchange information with the cerebellum as movements are refined. Attention and control networks contribute when an action is new or the rules change.",
       "research": "Detailed mapping in 2023 found zones linked to whole-body action interleaved with hand, foot and mouth regions in motor cortex. Serial MRI during skill learning also shows changes across several pathways.",
-      "practice": "Learn a short tapping pattern at a comfortable pace. Alternate it with a second pattern and test accuracy later. Varied practice has improved retention in some laboratory motor tasks.",
+      "practice": "Learn a short tapping pattern at a comfortable pace. Alternate it with a second pattern and come back to both later. Practising tasks in a mixed order has improved retention in laboratory studies, with little benefit seen in real-world settings.",
       "refs": [
         "motor",
         "touch",
         "plasticity",
         "cbMaps",
-        "skills"
+        "skills",
+        "learnFmri"
       ],
       "approximate": "The medial frontal folds and two cerebellar lobules are broad landmarks. The arcs omit intermediate relays and crossings.",
       "hubs": [
@@ -3220,8 +3314,7 @@
         {
           "name": "Supplementary motor area",
           "ids": [
-            "superior_frontal_gyrus",
-            "paracentral_gyrus_and_sulcus"
+            "superior_frontal_gyrus"
           ]
         },
         {
@@ -3253,7 +3346,10 @@
           1,
           3
         ]
-      ]
+      ],
+      "plain": "These areas work together to move your body and to feel what it touches and where it is.",
+      "settled": "Motor cortex has separate zones for the foot, hand and mouth, and the cerebellum holds matching movement maps.",
+      "debated": "Studies disagree on how much a practised skill changes primary motor cortex itself rather than the planning areas beside it."
     },
     "vn": {
       "name": "Visual network",
@@ -3261,7 +3357,7 @@
       "color": "#79C9D9",
       "function": "Creates organised maps of the visual field and extracts features such as edges and orientation. Other visual areas use that information to recognise objects and guide movement.",
       "dynamics": "Attention can change the priority of incoming features. Predictive processing models propose that feedback about expected input shapes the interpretation of sensory signals.",
-      "research": "A 2026 MRI study found that small folds hidden within a larger sulcus helped predict boundaries between dorsal visual maps. The borders also vary from one person to another.",
+      "research": "A 2026 MRI study, not yet peer reviewed, found that small folds hidden within a larger sulcus helped predict boundaries between dorsal visual maps. The borders also vary from one person to another.",
       "practice": "Compare one anatomical structure from several angles. Hide the label, identify it by shape and then check. Retrieval with feedback helps test what you can recognise beyond a familiar view.",
       "refs": [
         "visualPath",
@@ -3269,7 +3365,8 @@
         "visFolds",
         "prediction",
         "recognition",
-        "practice"
+        "practice",
+        "visPredict"
       ],
       "approximate": "The banks of the calcarine sulcus contain much of primary visual cortex. These four landmarks also include adjacent visual areas.",
       "hubs": [
@@ -3315,7 +3412,10 @@
           2,
           3
         ]
-      ]
+      ],
+      "plain": "These areas at the back of your brain turn signals from your eyes into edges, shapes and an ordered map of the scene.",
+      "settled": "Early visual areas hold organised maps of the visual field, and their exact layout varies from person to person.",
+      "debated": "It is still argued how far vision works by predicting what is there rather than by building it up step by step from features."
     },
     "limbic": {
       "name": "Limbic / affective network",
@@ -3324,13 +3424,16 @@
       "function": "Connects the value of an outcome with memory, bodily state and choices about approach or avoidance. Different components respond to rewards as well as threats.",
       "dynamics": "Prefrontal control regions can coordinate with these areas during a difficult choice. The amygdala also interacts with salience and memory systems.",
       "research": "In a 2026 study of patients with implanted electrodes, low-frequency rhythms across frontal and medial temporal regions changed as people approached or avoided a goal. The finding comes from a particular task and patient group.",
-      "practice": "Choose a comfortable form of aerobic activity you can repeat, such as walking. Research supports general health and some cognitive benefits. Individual responses differ and exercise cannot selectively tune this circuit.",
+      "practice": "Choose a comfortable activity you can repeat, such as walking. It supports general health. Evidence for gains in thinking is mixed, and exercise cannot target this circuit.",
       "refs": [
         "affect",
         "valuation",
         "threat",
         "exercise",
-        "health"
+        "health",
+        "limbicSplit",
+        "exerciseCaution",
+        "atlases"
       ],
       "approximate": "This teaching model combines orbitofrontal and temporal regions with interacting limbic structures. The available anterior midcingulate mesh approximates part of the cingulate contribution.",
       "hubs": [
@@ -3390,7 +3493,112 @@
           4,
           3
         ]
-      ]
+      ],
+      "plain": "These areas link feelings, memories and the state of your body with choices about what to approach or avoid.",
+      "settled": "The orbitofrontal cortex and amygdala contribute to emotion and judging value, while the hippocampus and its pathways support memory for events.",
+      "debated": "Some researchers argue that these areas are not one system, and the name covers different regions in different maps."
+    },
+    "language": {
+      "name": "Language network",
+      "short": "Language",
+      "color": "#96C27A",
+      "function": "Links words and grammar to meaning when you listen, read, speak or write. Telling a friend about your day draws on many of the same frontal and temporal areas as understanding their reply.",
+      "dynamics": "In the dual-stream model, a ventral stream links speech sounds to meaning and uses both sides of the brain. A dorsal stream links sounds to speech movements and depends more on the left side. Other networks join in when a conversation needs reasoning, another person's viewpoint or a longer story.",
+      "research": "A 2026 analysis of scans from 1,199 people found a mostly left-sided frontal and temporal network that responded selectively to language. Its layout differed more between people than within one person. An earlier study found a similar pattern across 45 languages.",
+      "practice": "Read a short passage, then retell it aloud in your own words. Look back at the passage, then try again another day. Recalling and spacing help you remember the passage. They cannot show which network is active in you.",
+      "refs": [
+        "language",
+        "dual",
+        "langStreams",
+        "langConnect",
+        "langWorld",
+        "langHand",
+        "langSides",
+        "practice",
+        "spacing",
+        "langNested"
+      ],
+      "approximate": "The left side is drawn because it leads in most people, including most left-handers, but dominance varies and the right side takes part too. The Broca's area and Wernicke's area profiles are older labels for broad patches that only partly overlap this network. Whole folds are shown, and a language patch in the middle frontal gyrus is left out. The premotor and temporal plane hubs handle speech sounds and movements, and many researchers keep them apart from the core network.",
+      "hubs": [
+        {
+          "name": "Inferior frontal gyrus",
+          "ids": [
+            "opercular_part_of_inferior_frontal_gyrus",
+            "triangular_part_of_inferior_frontal_gyrus",
+            "orbital_part_of_inferior_frontal_gyrus"
+          ],
+          "side": "L"
+        },
+        {
+          "name": "Ventral premotor cortex",
+          "ids": [
+            "precentral_sulcus_inferior_part"
+          ],
+          "side": "L"
+        },
+        {
+          "name": "Temporal plane (near area Spt)",
+          "ids": [
+            "temporal_plane"
+          ],
+          "side": "L"
+        },
+        {
+          "name": "Superior temporal gyrus",
+          "ids": [
+            "superior_temporal_gyrus_lateral_part"
+          ],
+          "side": "L"
+        },
+        {
+          "name": "Middle temporal cortex",
+          "ids": [
+            "middle_temporal_gyrus",
+            "superior_temporal_sulcus"
+          ],
+          "side": "L"
+        },
+        {
+          "name": "Temporal pole",
+          "ids": [
+            "temporal_pole"
+          ],
+          "side": "L"
+        }
+      ],
+      "edges": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "plain": "These areas, mostly on the left in most people, help you find words, build sentences and understand speech, writing or signing.",
+      "settled": "A linked set of frontal and temporal areas, stronger on the left in most people, supports both understanding and producing language.",
+      "debated": "Researchers disagree on whether speech sounds, grammar and meaning are handled by one network or several nested ones, and on why the left side usually leads."
     }
   },
   "overviews": {
@@ -3398,15 +3606,17 @@
       "name": "All networks overview",
       "short": "All",
       "color": "#9EB5D0",
-      "function": "Compare eight commonly studied systems for memory, attention, perception, emotion and movement. A single task can recruit several systems at once.",
+      "function": "Compare nine commonly studied systems for memory, attention, perception, language, emotion and movement. A single task can recruit several systems at once.",
       "dynamics": "Shared anatomical landmarks can contain distinct functional regions. Curves illustrate possible coordination between hubs, without measuring the strength, direction or timing of any connection.",
       "research": "A 2025 comparison of 16 published functional atlases found broad agreement for some systems and substantial overlap among others, especially ventral attention, salience and cingulo-opercular networks.",
-      "practice": "Support the whole system through regular sleep, physical activity that suits you and continued learning. Exercise reviews report average gains on some cognitive tests, with variation across people and tasks.",
+      "practice": "Regular sleep, physical activity that suits you and continued learning are general healthy habits. Reviews disagree about exercise and thinking tests. One found average gains. Another found the gains were close to zero after allowing for unpublished results.",
       "refs": [
         "taxonomy",
         "atlases",
         "exercise",
-        "health"
+        "health",
+        "exerciseCaution",
+        "langConnect"
       ],
       "members": [
         "dmn",
@@ -3416,8 +3626,12 @@
         "van",
         "smn",
         "vn",
-        "limbic"
-      ]
+        "limbic",
+        "language"
+      ],
+      "plain": "Your brain works through groups of areas that overlap and share jobs, and one task can use several groups at once.",
+      "settled": "Different atlases repeatedly find large networks for vision, movement, control and the default mode in similar places.",
+      "debated": "There is no agreed number of networks, and a name such as salience can mark different places in different atlases."
     },
     "triple": {
       "name": "Triple-network interaction",
@@ -3425,20 +3639,148 @@
       "color": "#E1A666",
       "function": "Imagine recalling a conversation when an alarm sounds. The alarm may redirect attention towards a new goal. This model links salience detection with changing demands on memory and control.",
       "dynamics": "The switching hypothesis proposes that the anterior insula and cingulate help shift emphasis between the default mode network (DMN) and central executive network (CEN). Memory and executive regions can also cooperate.",
-      "research": "A preregistered imaging study of stress found both increases and decreases across all three systems. The direction of change varied with the response measured. A simple on/off switch misses this complexity.",
-      "practice": "Compare focused attention on a single sound with open monitoring of whatever you notice. Meditation studies report different group patterns across practices. This comparison cannot reveal which network is active in you.",
+      "research": "A preregistered imaging study of stress found both increases and decreases across all three systems. These changes related in a complex way to hormones, heart rate, mood and task performance. A simple on/off switch misses this complexity.",
+      "practice": "Compare focused attention on a single sound with open monitoring of whatever you notice. Stop if it feels unpleasant. Meditation studies report different group patterns across practices. This comparison cannot reveal which network is active in you.",
       "refs": [
         "salience",
         "triple",
         "executive",
         "meditation",
-        "attention"
+        "attention",
+        "tripleSwitch",
+        "triplePlan",
+        "mindfulness"
       ],
       "members": [
         "sn",
         "dmn",
         "cen"
-      ]
+      ],
+      "links": [
+        [
+          "sn",
+          0,
+          "dmn",
+          1
+        ],
+        [
+          "sn",
+          0,
+          "cen",
+          0
+        ],
+        [
+          "sn",
+          1,
+          "dmn",
+          0
+        ],
+        [
+          "dmn",
+          0,
+          "cen",
+          0
+        ]
+      ],
+      "linkNote": "White curves stand for the proposed switching role of the insula and cingulate, and for times when memory and control regions work together; they are not measured fibres or signals.",
+      "plain": "This view shows one idea about how your brain shifts between noticing something, thinking inwardly and working on a task.",
+      "settled": "When an outside event or task demands attention, control regions tend to become more active and default mode regions less active, with the anterior insula active around the change.",
+      "debated": "Stress studies find rises and falls in all three networks, so a simple switch is too tidy, and how the change is controlled is still being studied."
+    },
+    "attention": {
+      "name": "Attention: chosen and captured",
+      "short": "Attention",
+      "color": "#B2A4DB",
+      "members": [
+        "dan",
+        "van",
+        "vn"
+      ],
+      "function": "Looking for your keys is chosen attention. A doorbell that pulls you away is captured attention. Two frontal and parietal networks work with sensory areas, including the visual areas shown here.",
+      "dynamics": "Dorsal attention regions adjust activity in visual areas to favour what you are looking for. When something unexpected and relevant appears, ventral attention regions become active as well. Neither system controls attention alone.",
+      "research": "In a 2006 experiment, magnetic stimulation over the right frontal eye field changed activity in early visual areas, even without anything to see. In a 2020 study of shifting attention, activity in dorsal and visual areas predicted later activity in ventral areas.",
+      "practice": "Look for one item on a crowded shelf, then notice what pulled your eyes away. Try again with a different target. This illustrates both kinds of attention but cannot measure a network in you.",
+      "refs": [
+        "attnSystems",
+        "orient",
+        "attnFef",
+        "attnTpj",
+        "search"
+      ],
+      "links": [
+        [
+          "dan",
+          0,
+          "vn",
+          0
+        ],
+        [
+          "dan",
+          2,
+          "vn",
+          0
+        ],
+        [
+          "dan",
+          2,
+          "van",
+          0
+        ],
+        [
+          "dan",
+          0,
+          "van",
+          1
+        ]
+      ],
+      "linkNote": "White curves stand for influences between the two attention networks and visual areas reported in imaging and stimulation studies; they are not measured fibres.",
+      "plain": "You can choose what to attend to, or something can catch your attention, and two linked systems work together on both.",
+      "settled": "Neither attention network works alone, and both interact with visual areas as goals and surprises compete.",
+      "debated": "It is unclear which regions coordinate the two systems, and whether the ventral one starts a shift of attention or updates expectations afterwards."
+    },
+    "learning": {
+      "name": "Learning a skill",
+      "short": "Learning",
+      "color": "#D1C079",
+      "members": [
+        "cen",
+        "smn"
+      ],
+      "function": "The first time you type a new password, you think about each key. With practice it takes less thought. Control and movement networks share the work differently as this happens.",
+      "dynamics": "Early on, control regions and movement regions work closely together. With practice, movement regions act more on their own and planning areas often become quieter. Control regions can still contribute to well-practised skills.",
+      "research": "In a 2025 study, magnetic stimulation over prefrontal cortex disrupted new finger sequences more than practised ones. Stimulation over motor cortex had a relatively larger effect as training went on. Prefrontal stimulation still caused errors or delays at every stage.",
+      "practice": "Learn a short finger pattern slowly. Once it feels easy, leave it and try it again another day. Your speed is not a score, and it cannot show which network changed.",
+      "refs": [
+        "learnAutonomy",
+        "learnCausal",
+        "learnAreas",
+        "learnFmri",
+        "skills"
+      ],
+      "links": [
+        [
+          "cen",
+          0,
+          "smn",
+          2
+        ],
+        [
+          "cen",
+          0,
+          "smn",
+          0
+        ],
+        [
+          "cen",
+          2,
+          "smn",
+          0
+        ]
+      ],
+      "linkNote": "White curves stand for control and movement regions sharing the work, most closely early in practice; the basal ganglia also take part but are not drawn, and the curves are not measured fibres.",
+      "plain": "With practice a skill can need less attention, and activity in several linked brain areas changes as you learn.",
+      "settled": "Learning a movement draws on frontal, parietal and movement areas, and activity in planning areas often falls as a sequence becomes familiar.",
+      "debated": "Researchers still argue about how completely control regions step back, and findings on whether motor cortex itself changes conflict."
     }
   },
   "sources": {
@@ -3639,7 +3981,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/37580963/"
     },
     "visFolds": {
-      "title": "Hidden folds of the visual cortex, 2026",
+      "title": "Hidden folds of the visual cortex, 2026 preprint",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42539184/"
     },
     "recognition": {
@@ -3659,7 +4001,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/37337086/"
     },
     "awareness": {
-      "title": "Cingulate and precuneus stimulation, 2026",
+      "title": "Cingulate and precuneus stimulation, 2026 preprint",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42620125/"
     },
     "taxonomy": {
@@ -3737,6 +4079,283 @@
     "skills": {
       "title": "Motor practice and retention, 2024",
       "url": "https://pubmed.ncbi.nlm.nih.gov/38987617/"
+    },
+    "motorChapter": {
+      "title": "UTHealth Houston, Neuroscience Online, Motor cortex",
+      "url": "https://nba.uth.tmc.edu/neuroscience/m/s3/chapter03.html"
+    },
+    "threatSystems": {
+      "title": "LeDoux and Pine, two-system view of fear and anxiety, 2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27609244/"
+    },
+    "senses": {
+      "title": "OpenStax, Sensory perception",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+    },
+    "spInternalCapsule": {
+      "title": "StatPearls, Internal capsule (2023)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK542181/"
+    },
+    "dmnParts": {
+      "title": "Buckner and DiNicola, the default network, 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31492945/"
+    },
+    "snQuestions": {
+      "title": "Seeley, the salience network, 2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31676604/"
+    },
+    "actionMode": {
+      "title": "Dosenbach et al., the action-mode network, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39743556/"
+    },
+    "mindfulness": {
+      "title": "NHS, Mindfulness",
+      "url": "https://www.nhs.uk/mental-health/self-help/tips-and-support/mindfulness/"
+    },
+    "cenCore": {
+      "title": "Assem et al., a domain-general cognitive core, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32244253/"
+    },
+    "cenParts": {
+      "title": "Dixon et al., two control subsystems, 2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29382744/"
+    },
+    "attnSystems": {
+      "title": "Vossel et al., dorsal and ventral attention, 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23835449/"
+    },
+    "attnTpj": {
+      "title": "Geng and Vossel, what the TPJ does, 2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23999082/"
+    },
+    "learnFmri": {
+      "title": "Berlot et al., imaging sequence learning, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32401193/"
+    },
+    "visPredict": {
+      "title": "Walsh et al., evidence for predictive processing, 2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32147856/"
+    },
+    "limbicSplit": {
+      "title": "Rolls, no single limbic system, 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24439664/"
+    },
+    "exerciseCaution": {
+      "title": "Ciria et al., exercise and cognition umbrella review, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36973359/"
+    },
+    "langStreams": {
+      "title": "Hickok and Poeppel, cortical organisation of speech, 2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17431404/"
+    },
+    "langConnect": {
+      "title": "Shain and Fedorenko, language network in 1,199 brains, 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42595752/"
+    },
+    "langWorld": {
+      "title": "Malik-Moraleda et al., 45 languages, 2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35856094/"
+    },
+    "langHand": {
+      "title": "Knecht et al., handedness and language dominance, 2000",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11099452/"
+    },
+    "langSides": {
+      "title": "Mazoyer et al., language lateralisation in 297 adults, 2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24977417/"
+    },
+    "langNested": {
+      "title": "Du et al., nested language networks, 2026 preprint",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42620500/"
+    },
+    "tripleSwitch": {
+      "title": "Sridharan et al., insula and network switching, 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18723676/"
+    },
+    "triplePlan": {
+      "title": "Spreng et al., default and control networks in planning, 2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20600998/"
+    },
+    "attnFef": {
+      "title": "Ruff et al., frontal influence on visual cortex, 2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16890523/"
+    },
+    "learnAutonomy": {
+      "title": "Bassett et al., sensorimotor autonomy with learning, 2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25849989/"
+    },
+    "learnCausal": {
+      "title": "Nguyen et al., prefrontal and motor roles in skill, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40169264/"
+    },
+    "learnAreas": {
+      "title": "Hardwick et al., brain areas in motor learning, 2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23194819/"
     }
-  }
+  },
+  "starts": [
+    {
+      "label": "Movement",
+      "id": "smn",
+      "terms": [
+        "moving my body",
+        "how the brain moves muscles",
+        "hand movement",
+        "walking",
+        "muscle control"
+      ]
+    },
+    {
+      "label": "Touch",
+      "id": "somatosensory",
+      "terms": [
+        "sense of touch",
+        "skin sensation",
+        "texture",
+        "pressure",
+        "where my body is"
+      ]
+    },
+    {
+      "label": "Memory",
+      "id": "dmn",
+      "terms": [
+        "remembering",
+        "recalling events",
+        "the past",
+        "imagining the future",
+        "daydreaming",
+        "mind wandering"
+      ]
+    },
+    {
+      "label": "Emotion",
+      "id": "limbic",
+      "terms": [
+        "feelings",
+        "mood",
+        "fear",
+        "joy",
+        "reward",
+        "motivation"
+      ]
+    },
+    {
+      "label": "Language",
+      "id": "language",
+      "terms": [
+        "speech",
+        "talking",
+        "words",
+        "reading",
+        "understanding people",
+        "sign language"
+      ]
+    },
+    {
+      "label": "Sight",
+      "id": "vn",
+      "terms": [
+        "seeing",
+        "vision",
+        "eyesight",
+        "looking",
+        "shapes"
+      ]
+    },
+    {
+      "label": "Balance",
+      "id": "cerebellum",
+      "terms": [
+        "coordination",
+        "staying upright",
+        "posture",
+        "riding a bike",
+        "timing"
+      ]
+    },
+    {
+      "label": "Focus",
+      "id": "dan",
+      "terms": [
+        "attention",
+        "concentration",
+        "paying attention",
+        "searching for something",
+        "looking for something"
+      ]
+    }
+  ],
+  "bridges": [
+    {
+      "from": "smn",
+      "to": "route:biceps_brachii",
+      "label": "Follow a movement signal from brain to biceps"
+    },
+    {
+      "from": "motor",
+      "to": "route:biceps_brachii",
+      "label": "Follow a movement signal from here to the biceps"
+    },
+    {
+      "from": "precentral_gyrus",
+      "to": "route:biceps_brachii",
+      "label": "Follow a movement signal from here to the biceps"
+    },
+    {
+      "from": "pyramid_of_medulla_oblongata",
+      "to": "route:biceps_brachii",
+      "label": "See where most movement fibres change sides"
+    },
+    {
+      "from": "smn",
+      "to": "strength_first",
+      "label": "Why strength can rise before muscles grow much"
+    },
+    {
+      "from": "learning",
+      "to": "strength_first",
+      "label": "See how practice changes strength too"
+    },
+    {
+      "from": "postcentral_gyrus",
+      "to": "how_pain_works",
+      "label": "See its part in how pain works"
+    },
+    {
+      "from": "insula",
+      "to": "how_pain_works",
+      "label": "One of many areas that join in with pain"
+    },
+    {
+      "from": "cingulate_gyrus_and_sulcus_middle_anterior_part",
+      "to": "how_pain_works",
+      "label": "One of many areas that join in with pain"
+    },
+    {
+      "from": "thalamus",
+      "to": "how_pain_works",
+      "label": "See this relay in how pain works"
+    },
+    {
+      "from": "midbrain",
+      "to": "how_pain_works",
+      "label": "See how the brain can turn danger signals up or down"
+    },
+    {
+      "from": "posterior_nucleus_of_vagus_nerve",
+      "to": "stress_stomach",
+      "label": "See how the brain and stomach are linked"
+    },
+    {
+      "from": "hypothalamus",
+      "to": "stress_stomach",
+      "label": "See how stress can reach the stomach"
+    },
+    {
+      "from": "nucleus_ambiguus",
+      "to": "racing_heart",
+      "label": "See how nerves change the heart's pace"
+    }
+  ]
 }

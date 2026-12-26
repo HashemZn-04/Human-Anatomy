@@ -214,6 +214,7 @@ function feature(d, type, profile) {
   if (profile === 'brain') {
     if (/sulcus/.test(id)) return name + ' marks a fold in the cerebral cortex and helps locate neighbouring cortical regions.';
     if (/gyrus|gyri/.test(id)) return name + ' is a raised fold of cerebral cortex connected to wider brain networks.';
+    if (id === 'internal_capsule') return name + ' carries fibres between the cerebral cortex, thalamus, brainstem and spinal cord.';
     if (/nucleus|nuclei/.test(id)) return name + ' groups nerve cell bodies that process and relay signals within the brain.';
     if (/ventricle|aqueduct/.test(id)) return name + ' is part of the system of spaces through which cerebrospinal fluid circulates.';
     if (/commissure/.test(id)) return name + ' contains fibres crossing the midline to connect the two sides of the brain.';

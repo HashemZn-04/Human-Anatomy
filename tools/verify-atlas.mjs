@@ -9,7 +9,7 @@ const { MeshBVH, Solid }=await import('./atlas-solid.mjs');
 const { decodeLayer }=await import('../js/atlas-format.js');
 const files=['skin','muscles','organs','circulation','nerves','skeleton'];
 const read=p=>JSON.parse(readFileSync(p));
-const rows=[...read('models/catalog.json'),...readdirSync('data').filter(f=>f.endsWith('.json') && !['brain-research.json','views.json'].includes(f)).flatMap(f=>read('data/'+f))];
+const rows=[...read('models/catalog.json'),...readdirSync('data').filter(f=>f.endsWith('.json') && !['brain-research.json','views.json','routes.json'].includes(f)).flatMap(f=>read('data/'+f))];
 const db=new Map(rows.map(d=>[d.id,d]));
 const counts=read('models/coverage.json');
 const sides=new Map(), all=new Set(),schematics=new Set(), drawn=[], solids=[], over=[], tissues=new Map();
@@ -99,7 +99,7 @@ const spoken={
   anterior_division_of_mandibular_nerve:/anterior trunk of the mandibular/, mandibular_nerve:/CN V3/, vagus_nerve:/CN X\b/,
   external_branch_of_superior_laryngeal_nerve:/External branch of the superior laryngeal/, deep_branch_of_radial_nerve:/radial/,
   superior_subscapular_nerve:/Upper .*subscapular/, inferior_subscapular_nerve:/lower subscapular/i,
-  lateral_pectoral_nerve:/lateral .*pectoral nerve/, medial_pectoral_nerve:/medial .*pectoral nerve/,
+  lateral_pectoral_nerve:/lateral .*pectoral nerve/i, medial_pectoral_nerve:/medial .*pectoral nerve/i,
 };
 let written=0;
 const disagree=[];

@@ -11,6 +11,7 @@
 //   ?parts=skin,nervous-brain             build only these parts   ?report=1         write a JSON report into the page
 //   ?cam=ex,ey,ez,tx,ty,tz                exact camera eye and target (applied last)
 //   ?topic=<view id>[&side=L|R|both]      open a ready-made view    ?pair=<id>       isolate the focus with this nerve or muscle
+//   ?topic=route:<muscle>  ?topic=level:c6    the route from the brain to a muscle, or the muscles of a spinal level
 //   ?off=<tissue>,<tissue>                tissue types switched off    ?schematics=0  leave out the reconstructions
 //   #view=<view id>[&side=L|R|both]       the light page behind a patient link. A browser keeps this part to itself.
 import * as THREE from 'three';
@@ -140,7 +141,7 @@ async function applyParams() {
     else if (q.has('pair')) app.compareWith(q.get('pair'));
     else if (q.get('isolate') === '1') app.toggleIsolate();
   }
-  if (q.has('topic') && !app.showTopic(q.get('topic'), q.get('side'))) toast(`"${q.get('topic')}" is not a ready-made view`);
+  if (q.has('topic') && !await app.showTopic(q.get('topic'), q.get('side'))) toast(`"${q.get('topic')}" is not a ready-made view`);
   if (q.has('view')) setTimeout(() => app.view(q.get('view')), q.has('focus') ? 1100 : 0);
   if (q.has('cam')) setTimeout(() => { // exact camera: eye x,y,z, target x,y,z
     const coords = list('cam').map(Number);
@@ -155,7 +156,8 @@ async function applyParams() {
 // The address of what is on screen. applyParams() reads it back.
 function link() {
   const { state, clip, LAYERS, brain, camera, controls } = app, { sel } = state, page = location.origin + location.pathname;
-  if (sel?.topic) return `${page}#view=${sel.topic}&side=${sel.side || 'both'}`;
+  // A route or a spinal level has no light page of its own.
+  if (sel?.topic) return `${page}${topics.get(sel.topic).derived ? '?topic=' : '#view='}${sel.topic}&side=${sel.side || 'both'}`;
   if (app.model.name !== 'Z-Anatomy') return null;
   const p = {}, layers = Object.entries(LAYERS), pick = (test, text) => layers.filter(([, L]) => test(L)).map(text).join();
   if (brain) Object.assign(p, { mode:'brain', brainView:brain.view, network:brain.view === 'networks' && brain.network });

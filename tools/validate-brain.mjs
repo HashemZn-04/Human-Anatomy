@@ -97,11 +97,11 @@ export function validateBrain(data, byId, error) {
     }
   }
 
-  for (const id of ['dmn','sn','cen','dan','van','smn','vn','limbic']) {
+  for (const id of ['dmn','sn','cen','dan','van','smn','vn','limbic','language']) {
     if (!Object.hasOwn(networks,id)) error(id, 'missing network');
   }
   for (const [id, item] of [...Object.entries(networks), ...Object.entries(overviews)]) {
-    narrative(id, item, ['short','dynamics']);
+    narrative(id, item, ['short','plain','dynamics','settled','debated']);
     if (!/^#[a-f0-9]{6}$/i.test(item?.color)) error(id, 'invalid colour');
   }
   const colors = new Set();
@@ -118,6 +118,7 @@ export function validateBrain(data, byId, error) {
     for (const [i, hub] of hubs.entries()) {
       if (!text(hub?.name)) error(id, 'missing name for hub ' + i);
       const members = keys(id + '.hubs.' + i, hub?.ids, key => sides.has(key));
+      if (hub.side !== undefined && (!['L','R'].includes(hub.side) || members.some(key => !sides.get(key)?.has(hub.side)))) error(id, 'hub ' + i + ' has no mesh on its side');
       const signature = [...members].sort().join(',');
       if (groups.has(signature)) error(id, 'duplicate hub at ' + i);
       groups.add(signature);
@@ -143,7 +144,17 @@ export function validateBrain(data, byId, error) {
     if (Object.hasOwn(networks,id)) error(id, 'overview shadows a network');
     const members = keys(id + '.members', overview?.members, key => Object.hasOwn(networks,key));
     const expected = id === 'triple' ? ['sn','dmn','cen'] : id === 'all' ? Object.keys(networks) : null;
+    // White curves join a hub of one member network to a hub of another, and never go unexplained.
+    for (const link of overview?.links ?? []) {
+      const [a,i,b,j] = link;
+      if (a === b || !members.includes(a) || !members.includes(b) || !networks[a]?.hubs[i] || !networks[b]?.hubs[j]) error(id, 'invalid link ' + JSON.stringify(link));
+    }
+    if (overview?.links && !text(overview.linkNote)) error(id, 'white curves need a note');
     if (expected && (members.length !== expected.length || expected.some(k => !members.includes(k)))) error(id, 'wrong overview membership');
   }
+  const known = id => Object.hasOwn(profiles,id) || Object.hasOwn(networks,id) || Object.hasOwn(overviews,id);
+  for (const s of data.starts ?? []) if (!text(s.label) || !known(s.id) || !Array.isArray(s.terms) || !s.terms.every(text)) error('starts', 'invalid start ' + s.label);
+  const views = JSON.parse(readFileSync(new URL('../data/views.json', import.meta.url))), routes = readFileSync(new URL('../js/connections.js', import.meta.url), 'utf8');
+  for (const b of data.bridges ?? []) if (!known(b.from) || !text(b.label) || !(views.some(v => v.id === b.to) || (b.to.startsWith('route:') && new RegExp(`\\b${b.to.slice(6)}\\b`).test(routes)))) error('bridges', 'invalid bridge ' + b.from + ' to ' + b.to);
   return {meshIds:sides.size, profiles:Object.keys(profiles).length, networks:Object.keys(networks).length, sources:Object.keys(sources).length};
 }

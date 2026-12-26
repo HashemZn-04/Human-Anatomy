@@ -19,7 +19,7 @@ export default async function topics(ev, shot, send, delay, layers) {
   // One closed row in the rail holds them all, in alphabetical order.
   await ok(() => {
     const buttons = [...document.querySelectorAll('#problems button')], names = buttons.map(b => b.textContent);
-    return !$('#problem-menu').open && names.length === anatomy.topics.size && names.join() === names.toSorted((a, b) => a.localeCompare(b, 'en')).join();
+    return !$('#problem-menu').open && names.length === [...anatomy.topics.values()].filter(t => !t.kind).length && names.join() === names.toSorted((a, b) => a.localeCompare(b, 'en')).join();
   }, 'The list of common problems');
   await ev("$('#problem-menu').open = true; $('[data-problem=sciatica]').click(); anatomy.finishTween(); 0");
   await shot('topic');

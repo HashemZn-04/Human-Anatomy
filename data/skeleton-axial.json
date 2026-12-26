@@ -532,10 +532,11 @@
   ]
  },
  {
+  "id": "sternum",
+  "summary": "The flat bone in the middle of the chest. It joins the ribs at the front and protects the heart.",
   "layer": 6,
   "system": "Skeletal System - Axial",
   "sided": false,
-  "id": "sternum",
   "name": "Sternum",
   "latin": "Sternum",
   "region": "Anterior Thorax",

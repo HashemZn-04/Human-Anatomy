@@ -58,6 +58,7 @@ class BrainScene {
     this.active = false;
     this.view = 'anatomy';
     this.network = 'all';
+    this.hub = null; // [network, index] of the hub picked out in a network
     this.parts = parts;
     this.byId = Map.groupBy(parts, m => m.userData.id);
     this.landmarks = new THREE.Group();
@@ -147,7 +148,7 @@ class BrainScene {
       }
       mat.opacity = dim ? (networks ? .04 : .047) : 1;
       mat.color.set(key ? this.data.networks[key].color : selected ? '#4b9bdb' : dim ? '#a6b4c4' : '#aba49f');
-      if (key) mat.color.multiplyScalar(.24);
+      if (key) mat.color.multiplyScalar(this.inHub(m) ? .62 : .24);
       this.color(m,state);
       if (!dim) hits.push(m);
     }
@@ -161,7 +162,12 @@ class BrainScene {
     }
     return [...this.arcs.children, ...hits];
   }
+  inHub(m) {
+    const hub = this.hub && this.data.networks[this.hub[0]].hubs[this.hub[1]];
+    return !!hub && hub.ids.includes(m.userData.id) && onSide(m,hub.side);
+  }
   showNetwork(id) {
+    this.hub = null;
     this.members.clear();
     disposeChildren(this.arcs);
     if (!id) { this.view = 'anatomy'; return; }
@@ -170,38 +176,36 @@ class BrainScene {
     const {networks} = this.data, overview = this.system(id).members;
     const roots = {};
     for (const key of overview || [id]) {
-      const n = networks[key], tubes = [], nodes = [], rings = [], labels = [];
-      const hubs = n.hubs.map(h => h.ids.flatMap(i => this.byId.get(i) || []));
+      const n = networks[key], tubes = [], nodes = [], rings = [], labels = [], picks = [];
+      // Language leads on the left in most people, so its hubs name a side.
+      const hubs = n.hubs.map(h => h.ids.flatMap(i => this.byId.get(i) || []).filter(m => onSide(m,h.side)));
       for (const m of hubs.flat()) if (!this.members.has(m)) this.members.set(m,key);
-      roots[key] = [];
+      roots[key] = {};
       for (const side of sides) {
         const points = hubs.map((group,i) => {
           const ms = group.filter(m => onSide(m,side));
-          if (!ms.length) return null;
+          if (!ms.length || (n.hubs[i].side && n.hubs[i].side !== side)) return null;
           const pt = ms.reduce((v,m) => v.add(centroid(m)),vec()).divideScalar(ms.length);
           const radius = overview ? .00155 : .002;
           labels.push(n.hubs[i].name + (ms.some(m => m.userData.side) ? (side === 'L' ? ' (left)' : ' (right)') : ''));
+          picks.push([key,i]);
           nodes.push(new THREE.SphereGeometry(radius, 12, 8).translate(...pt.toArray()));
           rings.push(new THREE.SphereGeometry(radius+.00055, 12, 8).translate(...pt.toArray()));
           return pt;
         });
-        roots[key].push(points[0]);
+        roots[key][side] = points;
         for (const [a,b] of n.edges) {
           if (points[a] && points[b]) tubes.push(this.curve(points[a],points[b],overview ? .00045 : .00075));
         }
       }
       this.batch(tubes, key, n.color, 100, overview ? .88 : 1);
-      this.batch(rings, key, '#151e2b', 102, .95, labels);
-      this.batch(nodes, key, new THREE.Color(n.color).lerp(new THREE.Color(),.24), 103, 1, labels);
+      this.batch(rings, key, '#151e2b', 102, .95, labels, picks);
+      this.batch(nodes, key, new THREE.Color(n.color).lerp(new THREE.Color(),.24), 103, 1, labels, picks);
     }
-    if (id === 'triple') {
-      const links = [];
-      for (const other of ['dmn','cen']) for (const i of [0,1]) {
-        const a = roots.sn[i], b = roots[other][i];
-        if (a && b) links.push(this.curve(a,b,.0006));
-      }
-      this.batch(links, 'triple', '#e6edf5', 101, .85);
-    }
+    // White curves stand for exchange between networks. The panel carries their key.
+    const between = (this.system(id).links || []).flatMap(([a,i,b,j]) => sides.map(side => [roots[a]?.[side][i],roots[b]?.[side][j]]))
+      .filter(([a,b]) => a && b && a.distanceTo(b) > .001).map(([a,b]) => this.curve(a,b,.0006));
+    this.batch(between, id, '#e6edf5', 101, .85);
   }
   curve(a,b,width) {
     const via = a.clone().lerp(b,.5);
@@ -210,14 +214,14 @@ class BrainScene {
     return new THREE.TubeGeometry(new THREE.CatmullRomCurve3([a, via, b]), 24, width, 6, false);
   }
   // Three draw calls per network, regardless of edge count.
-  batch(geometries, network, color, order, opacity, labels) {
+  batch(geometries, network, color, order, opacity, labels, picks) {
     if (!geometries.length) return;
     const geometry = mergeGeometries(geometries);
     const mat = new THREE.MeshBasicMaterial({color,transparent:true,depthTest:false,depthWrite:false,opacity,toneMapped:false});
     const mesh = new THREE.Mesh(geometry,mat);
     mesh.userData = {network, label:this.system(network).name, kind:order >= 102 ? 'hubs' : 'arcs'};
     if (labels) {
-      mesh.userData.labels = labels;
+      Object.assign(mesh.userData, { labels, picks });
       mesh.userData.facesPerHub = geometries[0].index.count/3;
     }
     mesh.renderOrder = order;
@@ -233,7 +237,11 @@ class BrainScene {
     }
     if (!best) return null;
     const d = best.object.userData;
-    if (d.labels) d.label = this.system(d.network).short + ' · ' + d.labels[Math.floor(best.faceIndex/d.facesPerHub)];
+    if (d.labels) {
+      const i = Math.floor(best.faceIndex/d.facesPerHub);
+      d.label = this.system(d.network).short + ' · ' + d.labels[i];
+      d.pick = d.picks[i];
+    }
     return best;
   }
 }

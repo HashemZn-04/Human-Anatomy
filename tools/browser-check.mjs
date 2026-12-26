@@ -11,9 +11,9 @@ import { setTimeout as delay } from 'node:timers/promises';
 const root=fileURLToPath(new URL('..',import.meta.url));
 // Each part needs only a fresh page, so a full run starts them side by side. Two at a time keeps
 // frame timing honest on a laptop GPU. --bench always runs alone.
-const PARTS={studio:'studio-check',ui:'ui-check',camera:'camera-check',guidance:'guidance-check',brain:'brain-check',views:'views',topics:'topics-check'};
+const PARTS={studio:'studio-check',ui:'ui-check',camera:'camera-check',guidance:'guidance-check',brain:'brain-check',views:'views',topics:'topics-check',routes:'routes-check'};
 if(!process.argv[2]){
-  const queue=['views','camera','ui','topics','brain','studio','guidance'], failed=[];
+  const queue=['views','routes','camera','ui','topics','brain','studio','guidance'], failed=[];
   const lane=async()=>{
     for(let name;(name=queue.shift());){
       const start=Date.now(), child=spawn(process.execPath,[fileURLToPath(import.meta.url),'--'+name],{windowsHide:true});
@@ -54,7 +54,7 @@ const server=createServer((req,res)=>{
   }
   const path=resolve(root,'.'+pathname);
   if(!path.startsWith(root)||path.endsWith(sep)||!(baseline.has(path)||existsSync(path))){res.writeHead(404).end();return;}
-  res.setHeader('Content-Type',({'.js':'text/javascript','.html':'text/html','.json':'application/json','.css':'text/css','.wasm':'application/wasm'})[extname(path)]||'application/octet-stream');
+  res.setHeader('Content-Type',({'.js':'text/javascript','.html':'text/html','.json':'application/json','.css':'text/css','.wasm':'application/wasm','.woff2':'font/woff2'})[extname(path)]||'application/octet-stream');
   if (baseline.has(path)) return res.end(baseline.get(path));
   createReadStream(path).pipe(res);
 });

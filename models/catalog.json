@@ -6656,7 +6656,7 @@
   "name": "Circular sulcus of insula",
   "part": "nervous-brain",
   "layer": 5,
-  "parent": "brain",
+  "parent": "insula",
   "sided": true
  },
  {
@@ -6915,6 +6915,14 @@
   "sided": true
  },
  {
+  "id": "subcentral_gyrus",
+  "name": "Subcentral gyrus",
+  "part": "nervous-brain",
+  "layer": 5,
+  "parent": "brain",
+  "sided": true
+ },
+ {
   "id": "intercostal_nerve_1",
   "name": "Intercostal nerve 1",
   "part": "nervous-spinal-upper",
@@ -7168,8 +7176,8 @@
   "sided": true
  },
  {
-  "id": "lentiform_nucleus",
-  "name": "Lentiform nucleus",
+  "id": "internal_capsule",
+  "name": "Internal capsule",
   "part": "nervous-brain",
   "layer": 5,
   "parent": "brain",
@@ -7612,11 +7620,11 @@
   "sided": true
  },
  {
-  "id": "paracentral_sulcus",
-  "name": "Paracentral sulcus",
+  "id": "middle_frontal_sulcus",
+  "name": "Middle frontal sulcus",
   "part": "nervous-brain",
   "layer": 5,
-  "parent": "brain",
+  "parent": "frontal_lobe",
   "sided": true
  },
  {

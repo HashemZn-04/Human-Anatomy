@@ -6,6 +6,7 @@
 <link rel="icon" href="data:,">
 <title>Human Anatomy Explorer</title>
 <meta name="description" content="An educational 3D anatomy atlas. It shows where structures are and how they relate.">
+<link rel="preload" href="vendor/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/app.css">
 <script type="importmap">
 {
@@ -89,6 +90,10 @@
         <summary>Common problems</summary>
         <div id="problems"></div>
       </details>
+      <details id="question-menu" class="fold">
+        <summary>Everyday questions</summary>
+        <div id="questions"></div>
+      </details>
       <details id="tissue-menu" class="fold">
         <summary>Tissue types <span id="filter-status"></span></summary>
         <div id="tissues"></div>
@@ -139,7 +144,7 @@
 <aside id="drawer" class="closed" aria-label="Structure inspector" inert>
   <header class="rail-head">
     <button id="collapse-drawer" title="Collapse inspector" aria-label="Collapse inspector"><svg class="mirror"><use href="#rail-icon"/></svg></button>
-    <strong>Inspector</strong>
+    <strong id="d-title">Inspector</strong>
     <div class="tool">
       <button id="share-toggle" aria-controls="share" aria-expanded="false">Share</button>
       <div id="share" class="popover" hidden>
@@ -155,7 +160,7 @@
     <p>Human Anatomy Explorer is an educational anatomy atlas. It shows where structures are and how they relate. It does not assess symptoms or recommend treatment.</p>
     <p class="mouse-hint">Drag to orbit · Right-drag to pan · Scroll to zoom</p>
     <p class="touch-hint">Drag to orbit · Two fingers to pan · Pinch to zoom</p>
-    <div id="common-problems"><h3>Common problems</h3><div id="common"></div></div>
+    <div id="common-problems"><h3>Everyday questions</h3><div id="everyday"></div><h3>Common problems</h3><div id="common"></div></div>
     <h3>Inspect a structure</h3>
     <div id="featured"></div>
   </div>

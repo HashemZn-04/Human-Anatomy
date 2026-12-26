@@ -216,6 +216,7 @@
  },
  {
   "id": "thalamus",
+  "summary": "A pair of relay hubs in the middle of the brain. They pass signals to and from the cortex and help shape them.",
   "name": "Thalamus",
   "latin": "Thalamus",
   "layer": 5,
@@ -268,6 +269,7 @@
  },
  {
   "id": "amygdala",
+  "summary": "A small cluster of cells deep behind each temple. It helps you learn what matters, both good and bad. It is not a fear centre.",
   "name": "Amygdala",
   "latin": "Corpus amygdaloideum",
   "layer": 5,
@@ -321,6 +323,7 @@
  },
  {
   "id": "hypothalamus",
+  "summary": "A small area at the base of the brain. It helps control temperature, hunger, thirst, sleep timing and hormones.",
   "name": "Hypothalamus",
   "latin": "Hypothalamus",
   "layer": 5,
@@ -507,6 +510,7 @@
  },
  {
   "id": "insula",
+  "summary": "A hidden fold deep in the side of the brain. It helps you notice signals about the state of your body, such as warmth.",
   "name": "Insula (Insular Cortex)",
   "latin": "Insula (Lobus insularis)",
   "layer": 5,
@@ -520,7 +524,7 @@
    "interoception",
    "salience network"
   ],
-  "function": "A cortical lobe hidden deep within the lateral (Sylvian) fissure, covered by the frontal, parietal and temporal opercula. The posterior insula receives interoceptive signals (heartbeat, breathing, gut, temperature, pain) via the thalamus, while the anterior insula integrates them with emotional and cognitive context, contributing to subjective feeling states, disgust, empathy and self-awareness. As a salience network hub with the anterior cingulate, it flags important events and switches attention; it also supports taste, speech-motor planning and autonomic control.",
+  "function": "A cortical lobe hidden deep within the lateral (Sylvian) fissure, covered by the frontal, parietal and temporal opercula. The posterior insula receives interoceptive signals (heartbeat, breathing, gut, temperature, pain) via the thalamus, while the anterior insula integrates them with emotional and cognitive context, contributing to subjective feeling states, disgust, empathy and self-awareness. With the anterior cingulate and other areas it helps flag important events, and it may help attention shift between them. It also takes part in taste and autonomic control. The atlas has no surface for the insula itself, so the circular sulcus around it marks the place.",
   "related": [
    "frontal_lobe",
    "temporal_lobe",

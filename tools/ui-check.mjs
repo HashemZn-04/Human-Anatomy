@@ -39,7 +39,7 @@ export default async function ui(ev, shot, send, delay) {
   // One type family. Numbers used to fall back to a coding font.
   await ok(() => {
     const family = getComputedStyle(document.body).fontFamily;
-    return !/mono|consol|plex/i.test(family) && [...document.body.querySelectorAll('*')].filter(e => getComputedStyle(e).fontFamily !== family).map(e => e.outerHTML.slice(0,90)).join() === '';
+    return !/mono|consol/i.test(family) && document.fonts.check("13px 'IBM Plex Sans'") && [...document.body.querySelectorAll('*')].filter(e => getComputedStyle(e).fontFamily !== family).map(e => e.outerHTML.slice(0,90)).join() === '';
   }, 'Mixed type families');
 
   // At rest: an eye and a name per layer.

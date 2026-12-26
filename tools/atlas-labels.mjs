@@ -29,10 +29,13 @@ const ids={
   lunotriquetral_interosseous_ligament:'lunotriquetral_ligament',scaphotrapeziotrapezoidal_ligament:'scaphotrapeziotrapezoid_ligament',
   oesophagus:'esophagus',kidney:'kidneys',urethra:'male_urethra',vocal_fold:'vocal_folds',vestibular_fold:'vestibular_folds',
   amygdaloid_body:'amygdala', white_matter_of_telencephalon:'cerebral_white_matter', lateral_ventricle:'lateral_ventricles',
-  insula_subcentral_gyrus_and_ant_and_post_sulci:'insula', ilio_inguinal_nerve:'ilioinguinal_nerve',
+  ilio_inguinal_nerve:'ilioinguinal_nerve',
   anterior_interosseous_nerve_of_forearm:'anterior_interosseous_nerve',posterior_interosseous_nerve_of_forearm:'posterior_interosseous_nerve',
 };
 const titles={
+  // Three source names do not match where their surfaces lie. The first sits on the outer surface below the
+  // central sulcus, the second between the thalamus and the putamen, and the third inside the middle frontal gyrus.
+  'Insula (Subcentral gyrus and ant. and post. sulci*)':'Subcentral gyrus','Lentiform nucleus':'Internal capsule','Paracentral sulcus':'Middle frontal sulcus',
   '????????':'Unidentified thoracic vein','?x':'Unidentified nasal artery','Bucinator':'Buccinator',
   'Lat_Fis-ant-Horizont':'Anterior horizontal ramus of lateral sulcus','Lat_Fis-ant-Vertical':'Anterior ascending ramus of lateral sulcus',
   'Lat_Fis-post':'Posterior ramus of lateral sulcus','Sulcus interm_prim-Jensen':'Intermediate sulcus of Jensen',
@@ -196,6 +199,7 @@ export function parentOf(id, tissue){
   if(['artery','vein','lymph'].includes(tissue)&&!/(?:aorta$|aortic_arch|^inferior_vena_cava_)/.test(id))return;
   if(tissue==='cord')return 'spinal_cord';
   if(/head_of_(pronator_teres|flexor_carpi_ulnaris|flexor_digitorum_superficialis|extensor_carpi_ulnaris|flexor_pollicis_brevis|adductor_pollicis|flexor_hallucis_brevis|adductor_hallucis)$/.test(id))return id.split('head_of_')[1];
+  if(id==='circular_sulcus_of_insula')return 'insula'; // the only surface that marks the hidden insula
   const v=parents.find(([re])=>re.test(id))?.[1];
   return typeof v==='function'?v(id):v;
 }

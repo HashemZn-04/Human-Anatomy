@@ -33,7 +33,10 @@
     "summary": "A small triangular muscle at the back of the elbow, anconeus assists the triceps in straightening and stabilising the joint.",
     "training": [
       "Use shallow wall press-ups, keeping the elbows under control."
-    ]
+    ],
+    "facts": {
+      "Innervation": "Radial nerve (C7-C8)"
+    }
   },
   "internal_oblique": {
     "summary": "The middle layer of the lateral abdominal wall helps rotate the trunk towards the same side and stabilise the abdomen.",
@@ -48,7 +51,10 @@
     ],
     "aliases": [
       "pec minor"
-    ]
+    ],
+    "facts": {
+      "Innervation": "Medial pectoral nerve (C8-T1)"
+    }
   },
   "transversus_abdominis": {
     "summary": "The deepest flat abdominal muscle wraps around the trunk and contributes to abdominal pressure control.",
@@ -60,7 +66,10 @@
     "summary": "This deep forearm muscle wraps around the upper radius and turns the palm up.",
     "training": [
       "With the elbow supported, slowly rotate from palm-down towards palm-up without moving the shoulder."
-    ]
+    ],
+    "facts": {
+      "Innervation": "Deep branch of radial nerve (C5-C6)"
+    }
   },
   "a2_pulley_of_fingers_of_hand": {
     "summary": "This fibrous band keeps the flexor tendons close to the proximal finger bone. It limits bowstringing as the finger bends under load."
@@ -473,7 +482,10 @@
     "summary": "This forearm muscle bends the wrist back and keeps it steady when you grip. Its tendon is the one most often involved in tennis elbow.",
     "aliases": [
       "ECRB"
-    ]
+    ],
+    "facts": {
+      "Innervation": "Deep branch of radial nerve (C7-C8, some tables include C6)"
+    }
   },
   "deep_branch_of_radial_nerve": {
     "summary": "This branch of the radial nerve passes through the supinator muscle below the elbow. It drives muscles that straighten the fingers and thumb and bend the wrist back."
@@ -482,7 +494,10 @@
     "summary": "This muscle at the back of the forearm straightens the fingers and helps bend the wrist back.",
     "aliases": [
       "EDC"
-    ]
+    ],
+    "facts": {
+      "Innervation": "Posterior interosseous nerve (C7-C8)"
+    }
   },
   "radial_collateral_ligament": {
     "summary": "This band on the outer side of the elbow helps stop the joint opening sideways."
@@ -500,10 +515,16 @@
     "summary": "This small fluid-filled sac lies between the gluteus minimus tendon and the front of the bony point on the outside of the hip."
   },
   "flexor_digitorum_brevis": {
-    "summary": "This muscle in the sole lies just above the plantar fascia. It bends the four smaller toes."
+    "summary": "This muscle in the sole lies just above the plantar fascia. It bends the four smaller toes.",
+    "aliases": [
+      "FDB"
+    ]
   },
   "abductor_hallucis": {
-    "summary": "This muscle runs along the inner edge of the foot. It moves the big toe away from the others and supports the arch."
+    "summary": "This muscle runs along the inner edge of the foot. It moves the big toe away from the others and supports the arch.",
+    "facts": {
+      "Innervation": "Medial plantar nerve (S1-S2)"
+    }
   },
   "medial_plantar_nerve": {
     "summary": "This branch of the tibial nerve carries feeling from the inner part of the sole and the first three and a half toes. It also drives a few small foot muscles."
@@ -546,5 +567,141 @@
   },
   "spinal_ganglion_c7": {
     "summary": "This small swelling on the back root of the seventh neck nerve holds the cell bodies of the nerve fibres that carry feeling."
+  },
+  "subclavius": {
+    "facts": {
+      "Innervation": "Nerve to subclavius (C5-C6)"
+    }
+  },
+  "extensor_carpi_radialis_longus": {
+    "facts": {
+      "Innervation": "Radial nerve (C6-C7)"
+    },
+    "aliases": [
+      "ECRL"
+    ]
+  },
+  "extensor_carpi_ulnaris": {
+    "facts": {
+      "Innervation": "Posterior interosseous nerve (C7-C8)"
+    }
+  },
+  "extensor_digiti_minimi": {
+    "facts": {
+      "Innervation": "Posterior interosseous nerve (C7-C8)"
+    }
+  },
+  "extensor_indicis": {
+    "facts": {
+      "Innervation": "Posterior interosseous nerve (C7-C8)"
+    }
+  },
+  "abductor_pollicis_longus": {
+    "facts": {
+      "Innervation": "Posterior interosseous nerve (C7-C8)"
+    },
+    "aliases": [
+      "APL"
+    ]
+  },
+  "extensor_pollicis_brevis": {
+    "facts": {
+      "Innervation": "Posterior interosseous nerve (C7-C8)"
+    },
+    "aliases": [
+      "EPB"
+    ]
+  },
+  "extensor_pollicis_longus": {
+    "facts": {
+      "Innervation": "Posterior interosseous nerve (C7-C8)"
+    },
+    "aliases": [
+      "EPL"
+    ]
+  },
+  "dorsal_interossei_foot": {
+    "facts": {
+      "Innervation": "Lateral plantar nerve (S1-S2)"
+    }
+  },
+  "plantar_interossei_foot": {
+    "facts": {
+      "Innervation": "Lateral plantar nerve (S1-S2)"
+    }
+  },
+  "flexor_hallucis_brevis": {
+    "aliases": [
+      "FHB"
+    ]
+  },
+  "posterior_horn_of_spinal_cord": {
+    "summary": "The back part of the grey matter in the spinal cord. Many signals from the skin, muscles and organs are first passed on here."
+  },
+  "lateral_spinothalamic_tract": {
+    "summary": "A bundle of nerve fibres that climbs the side of the spinal cord. It carries danger and temperature signals towards the brain."
+  },
+  "postcentral_gyrus": {
+    "summary": "A ridge of the brain just behind the central groove. It receives touch and body position signals, mainly from the opposite side of the body."
+  },
+  "cingulate_gyrus_and_sulcus_middle_anterior_part": {
+    "summary": "Part of a long fold on the inner surface of the brain. It helps you notice demands and adjust what you are doing."
+  },
+  "middle_frontal_gyrus": {
+    "summary": "A fold on the outer front of the brain. Areas here help you keep a goal in mind and change your plan."
+  },
+  "midbrain": {
+    "summary": "The short top part of the brainstem. It helps control eye movements and alertness, and movement signals pass through it."
+  },
+  "medulla_oblongata": {
+    "summary": "The lowest part of the brainstem, just above the spinal cord. It helps control breathing, heartbeat and blood pressure."
+  },
+  "white_matter_of_spinal_cord": {
+    "summary": "The outer part of the spinal cord. It holds bundles of nerve fibres that carry signals up to the brain and down from it."
+  },
+  "posterior_nucleus_of_vagus_nerve": {
+    "summary": "A group of nerve cells in the lower brainstem. Many of the vagus nerve signals to the stomach and gut start here."
+  },
+  "sympathetic_trunk": {
+    "summary": "A chain of nerves that runs down each side of the spine. It carries signals that ready the body for action."
+  },
+  "ganglia_of_sympathetic_trunk": {
+    "summary": "Small clusters of nerve cells along the chain beside the spine. They pass on signals that ready the body for action."
+  },
+  "suprarenal_gland": {
+    "summary": "A small gland on top of each kidney. It releases hormones such as adrenaline and cortisol."
+  },
+  "nucleus_of_solitary_tract": {
+    "summary": "A group of nerve cells in the lower brainstem. It receives taste and signals from the heart, lungs and gut."
+  },
+  "superior_frontal_gyrus": {
+    "summary": "A long fold along the top of the front of the brain. Its back part helps prepare movement."
+  },
+  "precentral_sulcus_superior_part": {
+    "summary": "The upper part of the groove in front of the movement strip. Areas around it help plan movement and direct the eyes."
+  },
+  "precentral_gyrus": {
+    "summary": "A ridge of the brain just in front of the central groove. It sends many of the signals for moving the opposite side of the body."
+  },
+  "base_of_peduncle": {
+    "summary": "The front part of the midbrain, at the top of the brainstem. Movement fibres pass through it on their way down."
+  },
+  "pyramid_of_medulla_oblongata": {
+    "summary": "A ridge on the front of the lowest part of the brainstem. Most movement fibres change sides at its lower end."
+  },
+  "lateral_corticospinal_tract": {
+    "summary": "A bundle of nerve fibres that runs down the side of the spinal cord. It carries movement signals from the opposite side of the brain."
+  },
+  "anterior_horn_of_spinal_cord": {
+    "summary": "The front part of the grey matter in the spinal cord. It holds the nerve cells that drive the muscles."
+  },
+  "anterior_root_of_spinal_nerve_c5": {
+    "summary": "The front root of the C5 spinal nerve in the neck. It carries movement signals from the cord towards the shoulder and upper arm."
+  },
+  "nucleus_ambiguus": {
+    "summary": "A group of nerve cells in the lower brainstem. It helps control swallowing and the voice, and sends signals that slow the heart."
+  },
+  "intermediolateral_nucleus": {
+    "summary": "A column of nerve cells in the spinal cord, from the chest to the top of the lower back. The model draws it longer. Sympathetic signals leave the cord from here."
   }
 }

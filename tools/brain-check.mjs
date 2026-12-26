@@ -41,7 +41,7 @@ export default async function checkBrain(ev,shot,send,delay,layers) {
   await click('[data-brain-view=networks]');
   await test(()=>anatomy.brain.view==='networks' && anatomy.brain.network==='all');
   const times = {};
-  for (const id of ['dmn','sn','cen','dan','van','smn','vn','limbic','triple','all']) {
+  for (const id of ['dmn','sn','cen','dan','van','smn','vn','limbic','language','triple','attention','learning','all']) {
     times[id]=await ev(`(() => {
       const start=performance.now();
       document.querySelector('#network-list [data-network=${id}]').click();

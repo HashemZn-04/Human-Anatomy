@@ -42,7 +42,10 @@
    "latissimus_dorsi"
   ],
   "sided": true,
-  "depth": 1
+  "depth": 1,
+  "facts": {
+   "Innervation": "Lateral and medial pectoral nerves (C5-T1). Upper part C5-C6, lower part C7-T1"
+  }
  },
  {
   "id": "rectus_abdominis",
@@ -101,7 +104,10 @@
    "pectoralis_major"
   ],
   "sided": true,
-  "depth": 1
+  "depth": 1,
+  "facts": {
+   "Innervation": "Long thoracic nerve (C5-C7)"
+  }
  },
  {
   "id": "external_oblique",
