@@ -8,7 +8,7 @@ import { OutlinePass } from 'three/addons/postprocessing/OutlinePass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { createEnvironments } from './environments.js';
 import { computeBoundsTree, disposeBoundsTree, acceleratedRaycast } from 'three-mesh-bvh';
-import { DATA, ancestors, descendants } from './data.js';
+import { DATA, ancestors, descendants, topics } from './data.js';
 
 THREE.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree; // fast raycasts over ~2000 meshes
 THREE.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
@@ -63,7 +63,9 @@ export const meshes = [];
 export const state = {
   schematics:true, excluded: new Set(['fascia','sheath','abdominalSheet']), solo: null, sex: 'M', isolated: false,
   hovered: null, hoverGroup: new Set(),
-  sel: null, group: new Set(), // sel = { id, side, mesh? }; group = its meshes
+  // sel = { id, side, mesh?, partner?, within? } or { topic, side }; group = its meshes.
+  // stage = how solid each mesh is while the selection is isolated.
+  sel: null, group: new Set(), stage: new Map(),
   ghosts: new Set(), hidden: new Set(),
 };
 export const clip = { on: false, axis: 'x', pos: 0.5, flip: false, scope: 'head' };
@@ -105,8 +107,10 @@ export function indexMeshes() {
 // The selection a picked mesh stands for: its structure on its side.
 export const selectionOf = m => (m ? (m.userData.id ? { id: m.userData.id, side: m.userData.side, mesh: m } : { id: null, side: null, mesh: m }) : null);
 // All meshes of a selection; a group selects every descendant (on the same side when a side is given).
+const collect = (ids, side) => [...new Set(ids.flatMap(id => meshesOf({ id, side })))];
 export function meshesOf(sel) {
   if (!sel) return [];
+  if (sel.topic) return collect(topics.get(sel.topic).show, sel.side);
   if (!sel.id) return [sel.mesh];
   if (brain) return brain.resolve(sel.id,sel.side);
   if (sel.partner) {
@@ -143,8 +147,8 @@ export function refresh() {
   for (const m of meshes) {
     const ud = m.userData, L = LAYERS[ud.layer], on = state.solo ? state.solo === ud.layer : L.on;
     const shown = on && !state.excluded.has(ud.tissue) && !(ud.depth && ud.depth <= L.peel) && !state.hidden.has(m);
-    let o = !present(m) ? 0 : state.isolated ? (state.group.has(m) ? 1 : 0) : shown ? L.opacity : 0;
-    if (state.sel?.partner && state.isolated && ud.layer===2) o*=.48;
+    let o = !present(m) ? 0 : state.isolated ? state.stage.get(m) ?? 0 : shown ? L.opacity : 0;
+    if (state.isolated && state.sel?.topic && state.hidden.has(m)) o = 0;
     if (!state.isolated && state.ghosts.has(m)) o = Math.min(o, GHOST);
     const mat = m.material, transparent = o < 0.999, clipped = clip.on && inScope(m);
     if (mat.transparent !== transparent) { mat.transparent = transparent; mat.needsUpdate = true; }
@@ -274,6 +278,7 @@ function occluders(eye, center, radius, group, candidates, limit) {
 }
 // Frame the selection tightly from the least-occluded nearby direction, ghosting whatever still blocks it.
 export function focusOn(sel) {
+  if (sel.topic) return frameTopic(sel);
   const group = new Set(meshesOf(sel));
   state.ghosts.clear();
   refresh();
@@ -365,21 +370,45 @@ export function setHover(m) {
   state.hoverGroup.forEach(paint);
   hooks.hover?.(m);
 }
-// sel: { id, side } or a mesh, or null to clear.
-export function select(sel, fly = true) {
+// What can cover a nerve. Ligaments, bursae and discs stay solid.
+const covers = ({ userData:{ layer, tissue, id } }) => layer === 2 && (/muscle|tendon|fascia|aponeurosis/.test(tissue) || id?.includes('retinaculum'));
+// A nerve shows through its muscles. The rest of a ready-made view stays as a faint setting.
+function staging(sel, group) {
+  const stage = new Map(), within = sel?.topic ? sel : sel?.within;
+  if (within) {
+    const { show, context } = topics.get(within.topic);
+    for (const m of collect(context, within.side)) stage.set(m, .14);
+    for (const m of collect(show, within.side)) stage.set(m, PICK_MIN);
+  }
+  const sheer = (sel?.partner || sel?.topic) && group.some(m => m.userData.layer === 5);
+  for (const m of group) stage.set(m, sheer && covers(m) ? .48 : 1);
+  return stage;
+}
+// Several structures together keep their own colours, without a highlight or an outline.
+const composed = () => state.sel?.partner || (state.sel?.topic && state.isolated);
+// sel: { id, side } or a mesh, or null to clear. Isolation lasts while selections overlap, or when asked to stay.
+export function select(sel, fly = true, isolated = false) {
   if (brain && sel?.isMesh) {
     const network = sel.userData.network || brain.members.get(sel);
     if (network) return setNetwork(network);
     return goToBrain(sel.userData.id,sel.userData.side,true);
   }
-  if (sel?.isMesh) sel = selectionOf(sel);
+  const from = state.sel?.topic ? state.sel : state.sel?.within;
+  if (sel?.isMesh) {
+    // Picking one part of a ready-made view keeps the view around it.
+    const kept = state.isolated && from && state.stage.has(sel);
+    sel = selectionOf(sel);
+    if (kept) sel.within = from;
+  }
   const prev = state.group;
   state.sel = sel;
   state.group = new Set(meshesOf(sel));
-  if (!sel || ![...state.group].some(m => prev.has(m))) state.isolated = false;
+  state.stage = staging(sel, [...state.group]);
+  if (sel?.within || isolated) state.isolated = true;
+  else if (!sel || ![...state.group].some(m => prev.has(m))) state.isolated = false;
   prev.forEach(paint);
   state.group.forEach(paint);
-  outline.selectedObjects = brain || sel?.partner ? [] : [...state.group];
+  outline.selectedObjects = brain ? [] : [...state.group];
   hooks.buttons();
   hooks.select(sel);
   if (!sel) { state.ghosts.clear(); refresh(); return; }
@@ -396,6 +425,36 @@ export function compareWith(partner){
   state.isolated=true;
   select(next);
 }
+export function showTopic(id, side) {
+  const topic = topics.get(id);
+  if (!topic || brain) return false;
+  if (topic.side === 'both' || !['L', 'R', 'both'].includes(side)) side = topic.side;
+  const sel = { topic: id, side: side === 'both' ? null : side };
+  const ms = meshesOf(sel);
+  if (!ms.length) return false;
+  ms.forEach(m => state.hidden.delete(m));
+  select(sel, true, true);
+  return true;
+}
+// One structure of the open view, with the rest of the view left around it.
+export function showPart(id) {
+  const within = state.sel?.topic ? state.sel : state.sel?.within;
+  if (!within) return;
+  const sided = meshesOf({ id, side: within.side }).some(m => m.userData.side);
+  select({ id, side: sided ? within.side : null, within });
+}
+// Angles are written for the left side and mirrored for the right.
+export function frameTopic({ topic, side }, angle = 0) {
+  const { show, angles } = topics.get(topic), { from, frame, wide = 1 } = angles[angle];
+  const box = new THREE.Box3();
+  for (const m of collect(frame ?? show, side)) box.expandByObject(m);
+  const { center, radius } = box.getBoundingSphere(new THREE.Sphere());
+  const eye = new THREE.Vector3(...from).normalize();
+  if (side === 'R') eye.x *= -1;
+  state.ghosts.clear();
+  refresh();
+  flyTo(eye.multiplyScalar(fitDistance(radius * wide)).add(center), center);
+}
 export function toggleIsolate() {
   if(state.sel?.partner){goTo(state.sel.id,state.sel.side||'both');return;}
   if (!state.sel) return;
@@ -406,7 +465,7 @@ export function toggleIsolate() {
 export function hideSelected() {
   if (!state.sel) return;
   state.group.forEach(m => state.hidden.add(m));
-  select(null);
+  select(state.sel.within ?? null, false);
   hooks.buttons();
 }
 export function unhideAll() {
@@ -520,9 +579,9 @@ export async function setMode(mode, brainView = 'anatomy', network = 'all') {
   if (request !== modeRequest) { instance.leave(); return false; }
   finishTween();
   setHover(null);
-  const {sel,group,isolated,ghosts,hidden} = state;
+  const {sel,group,stage,isolated,ghosts,hidden} = state;
   bodyState = {
-    state:{sel,group,isolated,ghosts,hidden}, clip:clip.on, home:atHome(),
+    state:{sel,group,stage,isolated,ghosts,hidden}, clip:clip.on, home:atHome(),
     eye:camera.position.clone(), target:controls.target.clone(), rotation:camera.quaternion.clone(),
   };
   Object.assign(state,{sel:null,group:new Set(),isolated:false,ghosts:new Set(),hidden:new Set()});
@@ -546,7 +605,7 @@ function leaveBrain() {
   clip.on = clipFrame.visible = bodyState.clip;
   hooks.clip?.();
   hooks.mode?.();
-  outline.selectedObjects = state.sel?.partner ? [] : [...state.group];
+  outline.selectedObjects = [...state.group];
   refresh();
   hooks.buttons();
   hooks.select(state.sel);
@@ -707,12 +766,11 @@ function drawFrame(now, dt) {
   if (!needsRender && !motion) return false;
   // During camera movement the emissive selection is enough. Draw the full
   // multi-pass outline once the camera comes to rest.
-  const outlined = !brain && state.sel && !state.sel.partner;
+  const plain = composed(), outlined = !brain && state.sel && !plain;
   needsRender = !!outlined && motion;
-  const glow = state.sel?.partner ? 0 : 0.14;
   if (!brain) for (const m of state.group) {
-    if(!state.sel?.partner)m.material.emissive.copy(SELECT_COLOR).multiplyScalar(glow);
-    // A pair shows its nerve through the muscle, so there the nerve gives off a little light.
+    if (!plain) m.material.emissive.copy(SELECT_COLOR).multiplyScalar(.14);
+    // A nerve seen through a muscle gives off a little light.
     else m.material.emissive.copy(m.material.color).multiplyScalar(m.userData.layer === 5 ? .35 : 0);
   }
   if (outlined && !motion) composer.render();
@@ -720,6 +778,31 @@ function drawFrame(now, dt) {
   if (motion || frame.count === 0) hooks.camera?.();
   frame.count++;
   return motion;
+}
+// The model as it stands, cropped to the free part of the window. On white it suits a printer.
+export function picture(white) {
+  finishTween();
+  controls.update(0);
+  const { background } = scene, backdrop = scene.children.filter(o => o.isMesh && o.visible);
+  if (white) {
+    scene.background = null;
+    renderer.setClearColor(0xffffff);
+    for (const o of backdrop) o.visible = false;
+    // The faint setting would vanish on paper.
+    if (state.isolated) for (const [m, o] of state.stage) if (o < PICK_MIN) m.material.opacity = PICK_MIN;
+  }
+  renderer.render(scene, camera);
+  const f = hud.rect(), k = canvas.width / f.w, out = document.createElement('canvas');
+  Object.assign(out, { width: (f.right - f.left) * k, height: (f.bottom - f.top) * k });
+  out.getContext('2d').drawImage(canvas, -f.left * k, -f.top * k);
+  if (white) {
+    scene.background = background;
+    renderer.setClearColor(0);
+    for (const o of backdrop) o.visible = true;
+    refresh();
+  }
+  invalidate();
+  return out;
 }
 // Jump straight to the end of any camera move (used by ?report runs and screenshots).
 export const finishTween = () => { if (tween) { stepTween(Infinity); invalidate(); } };

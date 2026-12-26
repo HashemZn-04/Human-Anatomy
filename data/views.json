@@ -1,0 +1,1029 @@
+[
+ {
+  "id": "achilles_pain",
+  "name": "Achilles pain",
+  "terms": [
+   "back of heel pain",
+   "heel cord pain",
+   "achilles tendonitis",
+   "achilles tendinopathy",
+   "achilles tendinitis"
+  ],
+  "plain": "The Achilles tendon is the largest tendon in the body. It joins the calf muscles, the gastrocnemius and the soleus, to the heel bone. It works each time you walk, run, climb stairs or stand on tiptoe. Pain can come from the tendon itself or from the place where it meets the heel. A small fluid-filled sac, called a bursa, lies between the tendon and the bone.",
+  "show": [
+   "calcaneal_tendon",
+   "gastrocnemius",
+   "soleus",
+   "subtendinous_calcaneal_bursa"
+  ],
+  "context": [
+   "calcaneus",
+   "tibia",
+   "fibula",
+   "talus"
+  ],
+  "angles": [
+   {
+    "name": "Back",
+    "from": [
+     0.35,
+     0.05,
+     -1
+    ]
+   },
+   {
+    "name": "Heel",
+    "from": [
+     0.9,
+     0.1,
+     -0.6
+    ],
+    "frame": [
+     "calcaneus",
+     "subtendinous_calcaneal_bursa"
+    ],
+    "wide": 1.3
+   }
+  ],
+  "limits": "The tendon is shown healthy. The model cannot show swelling, thickening or a tear.",
+  "redFlags": {
+   "emergency": [
+    "your calf is swollen or painful and you are short of breath or have chest pain"
+   ],
+   "urgent": [
+    "you are in a lot of pain",
+    "you think you have torn the tendon, for example after a sudden snap or pop at the back of the ankle",
+    "you cannot walk or stand on tiptoe",
+    "your calf is swollen, bruised, throbbing or has changed colour"
+   ],
+   "routine": [
+    "the pain has not improved after a few weeks",
+    "it keeps coming back or stops your normal activities"
+   ]
+  },
+  "sources": [
+   "achillesPain",
+   "tendon",
+   "heel",
+   "spAchilles",
+   "vein"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "ankle_sprain",
+  "name": "Ankle sprain",
+  "terms": [
+   "twisted ankle",
+   "rolled ankle",
+   "turned ankle",
+   "outside ankle pain"
+  ],
+  "plain": "Ligaments are strong bands that join bone to bone. Three of them steady the outer side of the ankle. Most ankle sprains happen when the foot rolls inward. This stretches or tears the front one, the anterior talofibular ligament. The calcaneofibular ligament below it is often hurt too. The two fibularis muscles run behind the outer ankle bone and pull the foot outward. The superficial fibular nerve supplies them.",
+  "show": [
+   "anterior_talofibular_ligament",
+   "calcaneofibular_ligament",
+   "posterior_talofibular_ligament",
+   "fibularis_longus",
+   "fibularis_brevis",
+   "superficial_fibular_nerve",
+   "medial_dorsal_cutaneous_nerve_of_foot",
+   "intermediate_dorsal_cutaneous_nerve_of_foot"
+  ],
+  "context": [
+   "fibula",
+   "tibia",
+   "tarsal_bones",
+   "metatarsal_bones",
+   "foot_phalanges"
+  ],
+  "angles": [
+   {
+    "name": "Ligaments",
+    "from": [
+     1,
+     0.12,
+     0.25
+    ],
+    "frame": [
+     "anterior_talofibular_ligament",
+     "calcaneofibular_ligament",
+     "posterior_talofibular_ligament"
+    ],
+    "wide": 1.6
+   },
+   {
+    "name": "Muscles and nerve",
+    "from": [
+     1,
+     0.05,
+     0.3
+    ]
+   }
+  ],
+  "limits": "The three ligaments are drawn as short patches, not full bands, and the fibularis tendons hide most of the calcaneofibular ligament. The model cannot show how badly a ligament is hurt.",
+  "redFlags": {
+   "emergency": [
+    "you heard a crack when you were injured",
+    "the ankle has changed shape or points at an odd angle",
+    "the foot is numb, tingling, cold or has changed colour"
+   ],
+   "urgent": [
+    "it is very painful or getting worse",
+    "you cannot put weight on it or walk more than a few steps",
+    "there is a lot of swelling or bruising",
+    "you also have a high temperature, or feel hot, cold or shivery"
+   ],
+   "routine": [
+    "it is not getting better after you have looked after it at home"
+   ]
+  },
+  "sources": [
+   "ankleSprain",
+   "sprain",
+   "ankle",
+   "spFootAnkle"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "carpal_tunnel",
+  "name": "Carpal tunnel",
+  "terms": [
+   "carpal tunnel syndrome",
+   "trapped nerve in the wrist",
+   "median nerve at the wrist"
+  ],
+  "plain": "The carpal tunnel is a narrow passage at the wrist. Small wrist bones form its floor and sides. A strong band, the flexor retinaculum, forms its roof. The median nerve passes through it with the tendons that bend the fingers and thumb. It gives feeling to the thumb, the index and middle fingers and half of the ring finger. Carpal tunnel syndrome is pressure on the nerve here. It can cause tingling, numbness or pain in the hand and a weak thumb, because the nerve also supplies muscles at the base of the thumb.",
+  "show": [
+   "median_nerve",
+   "flexor_retinaculum_of_wrist",
+   "recurrent_branch_of_median_nerve",
+   "abductor_pollicis_brevis",
+   "opponens_pollicis"
+  ],
+  "context": [
+   "flexor_digitorum_superficialis",
+   "flexor_digitorum_profundus",
+   "flexor_pollicis_longus",
+   "carpal_bones",
+   "metacarpal_bones",
+   "radius",
+   "ulna",
+   "humerus",
+   "hand_phalanges"
+  ],
+  "angles": [
+   {
+    "name": "Wrist",
+    "from": [
+     0.1,
+     0,
+     1
+    ],
+    "frame": [
+     "flexor_retinaculum_of_wrist",
+     "abductor_pollicis_brevis",
+     "carpal_bones"
+    ],
+    "wide": 1.5
+   },
+   {
+    "name": "Whole nerve",
+    "from": [
+     0.25,
+     0.05,
+     1
+    ]
+   }
+  ],
+  "limits": "The small branch to the thumb muscles is an estimate, and its course varies between people. The model cannot show pressure on the nerve. Numb or tingling fingers can have other causes that this view does not show.",
+  "redFlags": {
+   "emergency": [
+    "your hand or wrist is numb or tingling after an injury, or has changed shape or colour",
+    "numbness or weakness came on suddenly down one side of your body, your face droops or your speech is slurred"
+   ],
+   "urgent": [
+    "you have lost the feeling in part or all of your hand",
+    "you have severe wrist pain"
+   ],
+   "routine": [
+    "the symptoms are getting worse or not going away",
+    "looking after it at home is not helping",
+    "your thumb or grip is weak"
+   ]
+  },
+  "sources": [
+   "wrist",
+   "carpalTunnel",
+   "spCarpalBones",
+   "wristPain",
+   "arm",
+   "stroke"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "front_of_knee_pain",
+  "name": "Front of knee pain",
+  "terms": [
+   "kneecap pain",
+   "runner's knee",
+   "patellofemoral pain",
+   "pain below the kneecap",
+   "anterior knee pain"
+  ],
+  "plain": "The kneecap, or patella, sits inside a strong band at the front of the knee. Above it, the quadriceps muscles join through the quadriceps tendon. Below it, the patellar ligament runs to the shin bone. As the knee bends and straightens, the kneecap slides in a groove at the end of the thigh bone. Pain at the front of the knee can come from several of these parts, including the fat pad behind the patellar ligament.",
+  "show": [
+   "patella",
+   "patellar_ligament",
+   "quadriceps_tendon",
+   "infrapatellar_fat_pad",
+   "rectus_femoris",
+   "vastus_medialis",
+   "vastus_lateralis"
+  ],
+  "context": [
+   "femur",
+   "tibia",
+   "fibula"
+  ],
+  "angles": [
+   {
+    "name": "Knee",
+    "from": [
+     0.35,
+     0.05,
+     1
+    ],
+    "frame": [
+     "patella",
+     "patellar_ligament",
+     "quadriceps_tendon"
+    ],
+    "wide": 1.2
+   },
+   {
+    "name": "Thigh and knee",
+    "from": [
+     0.35,
+     0.05,
+     1
+    ]
+   },
+   {
+    "name": "Side",
+    "from": [
+     1,
+     0.05,
+     0.2
+    ],
+    "frame": [
+     "patella",
+     "patellar_ligament",
+     "infrapatellar_fat_pad"
+    ],
+    "wide": 1.4
+   }
+  ],
+  "limits": "The model stands still, so it cannot show how the kneecap moves. The smooth cartilage behind the kneecap is not shown separately.",
+  "redFlags": {
+   "emergency": [
+    "the knee has moved out of place, changed shape or points at an odd angle",
+    "you have tingling or no feeling in the knee, leg or toes"
+   ],
+   "urgent": [
+    "your knee is very painful or badly swollen",
+    "you cannot move the knee or put weight on it",
+    "the knee is hot and swollen, or you have a high temperature",
+    "your knee locks, gives way or clicks painfully"
+   ],
+   "routine": [
+    "the pain has not improved within a few weeks"
+   ]
+  },
+  "sources": [
+   "kneecap",
+   "knee",
+   "meniscus",
+   "spKnee"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "knee_ligaments",
+  "name": "Knee ligaments and menisci",
+  "terms": [
+   "torn cartilage in the knee",
+   "torn knee ligament",
+   "twisted knee",
+   "cruciate injury",
+   "meniscus tear"
+  ],
+  "plain": "Four main ligaments hold the knee steady. Two cross inside the joint: the anterior cruciate ligament in front and the posterior cruciate ligament behind. They limit how far the shin bone slides forwards and backwards. One collateral ligament on each side limits sideways movement. Between the thigh bone and the shin bone lie two crescents of cartilage, the medial and lateral menisci, which protect the ends of the bones.",
+  "show": [
+   "anterior_cruciate_ligament",
+   "posterior_cruciate_ligament",
+   "medial_meniscus",
+   "lateral_meniscus",
+   "medial_collateral_ligament",
+   "lateral_collateral_ligament"
+  ],
+  "context": [
+   "femur",
+   "tibia",
+   "fibula",
+   "patella"
+  ],
+  "angles": [
+   {
+    "name": "Front",
+    "from": [
+     0.15,
+     0.15,
+     1
+    ]
+   },
+   {
+    "name": "Back",
+    "from": [
+     0.15,
+     0.15,
+     -1
+    ]
+   }
+  ],
+  "limits": "The ligaments and menisci are shown intact. The model cannot show a tear. Where the two cruciate ligaments cross they almost touch here, so from the front the posterior one can look as if it lies in front.",
+  "redFlags": {
+   "emergency": [
+    "the knee has moved out of place, changed shape or points at an odd angle",
+    "you have tingling or no feeling in the knee, leg or toes"
+   ],
+   "urgent": [
+    "you have very bad knee pain after a fall or injury",
+    "you cannot walk or put weight on the knee",
+    "you cannot bend or straighten the leg",
+    "the knee is hot and swollen, or you have a high temperature",
+    "your knee locks, gives way or clicks painfully"
+   ],
+   "routine": [
+    "the pain is getting worse, keeps coming back or affects your sleep",
+    "the knee stays stiff for more than 30 minutes after waking"
+   ]
+  },
+  "sources": [
+   "acl",
+   "meniscus",
+   "spKnee",
+   "knee"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "low_back_pain",
+  "name": "Low back pain",
+  "terms": [
+   "lower back pain",
+   "lumbar pain",
+   "lumbago",
+   "bad back",
+   "back strain"
+  ],
+  "side": "both",
+  "plain": "Five lumbar vertebrae, with cushioning discs between them, carry the weight of the upper body. Muscles steady and move them. The erector spinae and multifidus run along the back of the spine, the quadratus lumborum sits at each side and the psoas major lies in front. Back pain can have many causes, and it is not always clear which part it comes from. It often gets better on its own within a few weeks.",
+  "show": [
+   "erector_spinae",
+   "multifidus",
+   "quadratus_lumborum",
+   "psoas_major",
+   "lumbar_intervertebral_discs"
+  ],
+  "context": [
+   "lumbar_vertebrae",
+   "thoracolumbar_fascia",
+   "sacrum",
+   "hip_bone",
+   "femur"
+  ],
+  "angles": [
+   {
+    "name": "Back",
+    "from": [
+     0.45,
+     0.1,
+     -1
+    ],
+    "frame": [
+     "lumbar_vertebrae",
+     "quadratus_lumborum",
+     "sacrum"
+    ],
+    "wide": 1.15
+   },
+   {
+    "name": "Front",
+    "from": [
+     0.45,
+     0.1,
+     1
+    ],
+    "frame": [
+     "lumbar_vertebrae",
+     "quadratus_lumborum",
+     "sacrum"
+    ],
+    "wide": 1.15
+   }
+  ],
+  "limits": "The view shows healthy anatomy. It cannot show which part is causing pain, and often no single part can be named.",
+  "redFlags": {
+   "emergency": [
+    "you have pain, tingling, weakness or numbness in both legs",
+    "you have lost feeling around your genitals or bottom",
+    "you have new difficulty peeing, or cannot control your bladder or bowels",
+    "you have changes in feeling during sex, cannot get or keep an erection, or cannot orgasm",
+    "you also have chest pain",
+    "it started after a serious accident"
+   ],
+   "urgent": [
+    "you feel hot, cold, shivery or generally unwell",
+    "the pain is severe and started suddenly, or is quickly getting worse"
+   ],
+   "routine": [
+    "it has not improved after a few weeks",
+    "it is worse at night, or does not ease with rest",
+    "you have lost weight without trying"
+   ]
+  },
+  "sources": [
+   "back",
+   "openstax7_3",
+   "spBackMuscles",
+   "spDiscs"
+  ],
+  "reviewed": null
+ },
+ {
+  "id": "neck_pain_with_arm_symptoms",
+  "name": "Neck pain with arm symptoms",
+  "terms": [
+   "trapped nerve in the neck",
+   "pinched nerve in the neck",
+   "cervical radiculopathy"
+  ],
+  "plain": "Nerve roots branch off the spinal cord and pass out through small gaps between the bones of the neck. Several of them join to form the brachial plexus. This network supplies the shoulder, arm and hand. A bulging disc, or changes that come with age, can squeeze or irritate a root where it leaves the spine. Pain, tingling, numbness or weakness can then spread into the arm. This view marks two levels: the C6 root beside the C5-C6 disc, and the C7 root beside the C6-C7 disc.",
+  "show": [
+   "intervertebral_disc_c5_c6",
+   "intervertebral_disc_c6_c7",
+   "brachial_plexus",
+   "anterior_root_of_spinal_nerve_c6",
+   "posterior_root_of_spinal_nerve_c6",
+   "spinal_ganglion_c6",
+   "anterior_root_of_spinal_nerve_c7",
+   "posterior_root_of_spinal_nerve_c7",
+   "spinal_ganglion_c7"
+  ],
+  "context": [
+   "cervical_vertebrae",
+   "spinal_cord",
+   "clavicle",
+   "scapula",
+   "humerus"
+  ],
+  "angles": [
+   {
+    "name": "Neck",
+    "from": [
+     0.75,
+     0.1,
+     0.8
+    ],
+    "frame": [
+     "cervical_vertebrae"
+    ],
+    "wide": 0.75
+   },
+   {
+    "name": "Neck to arm",
+    "from": [
+     0.6,
+     0.1,
+     1
+    ]
+   }
+  ],
+  "limits": "The level of each root is worked out from its order in the model. Part of the brachial plexus is an estimate. The discs are shown healthy. The marked C6 and C7 roots are the short orange and white strands.",
+  "redFlags": {
+   "emergency": [
+    "you also have chest pain, or pressure, heaviness or squeezing across your chest",
+    "you have new problems walking",
+    "you have lost control of your bladder or bowels",
+    "you suddenly become clumsy, for example when buttoning a shirt",
+    "your face droops on one side, you cannot lift both arms or your speech is slurred"
+   ],
+   "urgent": [
+    "you have severe neck pain that started suddenly or is quickly getting worse",
+    "your arms or legs feel heavy or weak",
+    "you have pins and needles in an arm as well as neck or arm pain",
+    "you have pain between your shoulder blades"
+   ],
+   "routine": [
+    "neck pain or stiffness has not gone away after a few weeks"
+   ]
+  },
+  "sources": [
+   "neckNerve",
+   "spondylosis",
+   "neck",
+   "spBrachialPlexus",
+   "infarct"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "outer_elbow_pain",
+  "name": "Outer elbow pain",
+  "terms": [
+   "tennis elbow",
+   "lateral elbow pain",
+   "lateral epicondylitis",
+   "elbow tendon pain"
+  ],
+  "plain": "Muscles that bend the wrist back and straighten the fingers start from a bony point on the outside of the elbow. The tendon most often involved in tennis elbow belongs to one of them, the extensor carpi radialis brevis. It helps to keep the wrist steady when you grip. The radial nerve passes in front of the elbow close by, and its deep branch goes on to muscles at the back of the forearm.",
+  "show": [
+   "extensor_carpi_radialis_brevis",
+   "radial_nerve",
+   "deep_branch_of_radial_nerve"
+  ],
+  "context": [
+   "extensor_digitorum",
+   "supinator",
+   "radial_collateral_ligament",
+   "humerus",
+   "radius",
+   "ulna"
+  ],
+  "angles": [
+   {
+    "name": "Elbow",
+    "from": [
+     1,
+     0.1,
+     0.25
+    ],
+    "frame": [
+     "supinator",
+     "radial_collateral_ligament"
+    ],
+    "wide": 1.4
+   },
+   {
+    "name": "Whole forearm",
+    "from": [
+     1,
+     0.05,
+     0.25
+    ],
+    "frame": [
+     "extensor_carpi_radialis_brevis"
+    ]
+   }
+  ],
+  "limits": "The bony point, called the lateral epicondyle, is part of the upper arm bone here and has no label of its own. The tendon is shown healthy.",
+  "redFlags": {
+   "emergency": [
+    "arm pain came on suddenly with pressure, heaviness or squeezing across your chest",
+    "you injured your arm and heard a snap, or the arm has changed shape",
+    "your arm is numb or tingling after an injury"
+   ],
+   "urgent": [
+    "you are in a lot of pain",
+    "you think you have torn a tendon"
+   ],
+   "routine": [
+    "you still have pain after resting the elbow for at least 2 weeks",
+    "you have tingling, numbness or weakness in the arm or hand that came on slowly"
+   ]
+  },
+  "sources": [
+   "tennis",
+   "elbow",
+   "tendon",
+   "radial",
+   "armPain",
+   "spRadial"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "outer_hip_pain",
+  "name": "Outer hip pain",
+  "terms": [
+   "side of hip pain",
+   "lateral hip pain",
+   "hip bursitis",
+   "trochanteric bursitis",
+   "greater trochanteric pain syndrome"
+  ],
+  "plain": "You can feel a bony point on the outside of the hip, at the top of the thigh bone. The gluteus medius and gluteus minimus attach there and keep the pelvis level when you stand on one leg. The superior gluteal nerve supplies both. Small fluid-filled sacs, called bursae, cushion the tendons, and a long band called the iliotibial tract passes over them. Pain here often comes from irritated tendons or bursae.",
+  "show": [
+   "gluteus_medius",
+   "gluteus_minimus",
+   "superior_gluteal_nerve",
+   "iliotibial_tract",
+   "tensor_fasciae_latae",
+   "trochanteric_bursa_of_gluteus_maximus_muscle",
+   "trochanteric_bursa_of_gluteus_medius_muscle",
+   "trochanteric_bursa_of_gluteus_minimus_muscle"
+  ],
+  "context": [
+   "femur",
+   "hip_bone",
+   "sacrum"
+  ],
+  "angles": [
+   {
+    "name": "Side",
+    "from": [
+     1,
+     0.1,
+     0.15
+    ],
+    "frame": [
+     "gluteus_medius",
+     "trochanteric_bursa_of_gluteus_maximus_muscle"
+    ],
+    "wide": 1.15
+   },
+   {
+    "name": "Back",
+    "from": [
+     0.35,
+     0.1,
+     -1
+    ],
+    "frame": [
+     "gluteus_medius",
+     "trochanteric_bursa_of_gluteus_maximus_muscle"
+    ],
+    "wide": 1.15
+   }
+  ],
+  "limits": "The gluteus maximus, the large buttock muscle, is left out. The bursae are shown at a normal size, and people vary in how many they have. The model cannot show which part is irritated.",
+  "redFlags": {
+   "emergency": [
+    "you have severe hip pain after a fall or injury",
+    "you cannot walk or put weight on the leg",
+    "you have tingling or loss of feeling in the hip or leg after an injury"
+   ],
+   "urgent": [
+    "severe hip pain started suddenly without an injury",
+    "the hip is swollen and hot, or the skin has changed colour",
+    "you have hip pain with a high temperature or feel generally unwell"
+   ],
+   "routine": [
+    "the pain has not improved after 2 weeks",
+    "it stops normal activities or affects your sleep"
+   ]
+  },
+  "sources": [
+   "outerHip",
+   "hip",
+   "spHipJoint"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "plantar_heel_pain",
+  "name": "Plantar heel pain",
+  "terms": [
+   "heel pain",
+   "plantar fasciitis",
+   "pain under the heel",
+   "sole of foot pain",
+   "policeman's heel"
+  ],
+  "plain": "The plantar fascia is a strong band under the skin of the sole. It runs from the heel bone towards the toes and supports the arch of the foot. Plantar fasciitis is pain where this band has been strained, usually around the heel and arch. Small foot muscles lie just above it and beside it. The tibial nerve passes behind the inner ankle and divides into the medial and lateral plantar nerves, which supply the sole.",
+  "show": [
+   "plantar_fascia",
+   "flexor_digitorum_brevis",
+   "abductor_hallucis",
+   "tibial_nerve",
+   "medial_plantar_nerve",
+   "lateral_plantar_nerve"
+  ],
+  "context": [
+   "calcaneus",
+   "tarsal_bones",
+   "metatarsal_bones",
+   "foot_phalanges"
+  ],
+  "angles": [
+   {
+    "name": "Sole",
+    "from": [
+     -0.15,
+     -1,
+     -0.2
+    ],
+    "frame": [
+     "plantar_fascia",
+     "calcaneus",
+     "metatarsal_bones"
+    ]
+   },
+   {
+    "name": "Inner side",
+    "from": [
+     -1,
+     0.05,
+     0.1
+    ],
+    "frame": [
+     "plantar_fascia",
+     "calcaneus",
+     "metatarsal_bones"
+    ]
+   }
+  ],
+  "limits": "The band is shown healthy. The model does not show the fat pad under the heel or any swelling.",
+  "redFlags": {
+   "urgent": [
+    "you have severe heel pain after an injury",
+    "the foot has changed shape, or you heard a snap or pop",
+    "you cannot walk"
+   ],
+   "routine": [
+    "the pain has not improved after 2 weeks",
+    "it is severe, getting worse or keeps coming back",
+    "you have tingling or loss of feeling in the foot",
+    "you have diabetes, because foot problems can be more serious"
+   ]
+  },
+  "sources": [
+   "plantarFascia",
+   "plantar",
+   "heel",
+   "spFootAnkle"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "rotator_cuff",
+  "name": "Rotator cuff and its nerves",
+  "terms": [
+   "shoulder rotator muscles",
+   "rotator cuff tear",
+   "rotator cuff injury"
+  ],
+  "plain": "Four muscles wrap round the shoulder joint and keep the ball of the arm bone in its shallow socket. The supraspinatus helps to lift the arm. The infraspinatus and teres minor turn it outwards. The subscapularis, on the rib side of the shoulder blade, turns it inwards. The suprascapular nerve supplies the first two, the axillary nerve supplies the teres minor and the subscapular nerves supply the subscapularis. A bursa lets the tendons glide under the bone above.",
+  "show": [
+   "supraspinatus",
+   "infraspinatus",
+   "teres_minor",
+   "subscapularis",
+   "suprascapular_nerve",
+   "axillary_nerve",
+   "superior_subscapular_nerve",
+   "inferior_subscapular_nerve"
+  ],
+  "context": [
+   "subacromial_bursa",
+   "scapula",
+   "humerus",
+   "clavicle"
+  ],
+  "angles": [
+   {
+    "name": "Back",
+    "from": [
+     0.35,
+     0.15,
+     -1
+    ],
+    "frame": [
+     "scapula"
+    ],
+    "wide": 1.1
+   },
+   {
+    "name": "Front",
+    "from": [
+     0.25,
+     0.1,
+     1
+    ],
+    "frame": [
+     "scapula"
+    ],
+    "wide": 1.1
+   }
+  ],
+  "limits": "The ribs, and the deltoid muscle that covers the shoulder, are left out so the rotator cuff can be seen. The tendons are shown intact. Shoulder pain can have other causes that this view does not show.",
+  "redFlags": {
+   "emergency": [
+    "you also have chest pain, or pressure, heaviness or squeezing across your chest",
+    "after an injury, you cannot move your arm or your shoulder has changed shape"
+   ],
+   "urgent": [
+    "the pain is sudden or very bad, or started after a fall or accident",
+    "you cannot move the arm, even without an injury",
+    "the arm or shoulder is badly swollen",
+    "you have pins and needles that do not go away, or no feeling in the arm",
+    "the shoulder is hot or cold to touch, or you feel feverish or unwell",
+    "you have severe pain in both shoulders"
+   ],
+   "routine": [
+    "the pain is getting worse or has not improved after 2 weeks",
+    "it is very hard to move the arm or shoulder"
+   ]
+  },
+  "sources": [
+   "cuffTear",
+   "shoulder",
+   "spBrachialPlexus",
+   "dislocatedShoulder",
+   "infarct"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "sciatica",
+  "name": "Sciatica",
+  "terms": [
+   "slipped disc",
+   "trapped nerve in the back",
+   "sciatic nerve"
+  ],
+  "plain": "The sciatic nerve is the thickest nerve in the body. Its fibres leave the lower spine and pass through the buttock, usually under a small muscle called the piriformis. They run down the back of the leg to the foot. The nerve works the hamstrings, the muscles at the back of the thigh. Sciatica is pain, tingling, numbness or weakness along this path when the nerve, or a root that feeds it, is irritated or squeezed. A slipped disc in the lower back is one cause, and there are others. It usually gets better in a few weeks to a few months, but it can last longer or come back.",
+  "show": [
+   "intervertebral_disc_l4_l5",
+   "intervertebral_disc_l5_s1",
+   "cauda_equina",
+   "sciatic_nerve",
+   "piriformis",
+   "biceps_femoris",
+   "semitendinosus",
+   "semimembranosus"
+  ],
+  "context": [
+   "vertebra_l4",
+   "vertebra_l5",
+   "sacrum",
+   "hip_bone",
+   "femur",
+   "tibia",
+   "fibula"
+  ],
+  "angles": [
+   {
+    "name": "From behind",
+    "from": [
+     0.35,
+     0.1,
+     -1
+    ],
+    "frame": [
+     "intervertebral_disc_l4_l5",
+     "intervertebral_disc_l5_s1",
+     "piriformis"
+    ],
+    "wide": 1.25
+   },
+   {
+    "name": "Whole nerve",
+    "from": [
+     0.4,
+     0,
+     -1
+    ]
+   }
+  ],
+  "limits": "The lowest nerve roots (L5 and S1) are bundled together in this model, so it cannot show which root is involved. The discs are shown healthy. In some people part or all of the nerve passes through the piriformis muscle, not below it.",
+  "redFlags": {
+   "emergency": [
+    "you have sciatica on both sides",
+    "weakness or numbness in both legs is severe or getting worse",
+    "you have numbness around your genitals or bottom",
+    "you find it hard to start peeing, cannot pee or cannot control when you pee, and this is new",
+    "you do not notice when you need to poo or cannot control when you poo, and this is new",
+    "you have changes in feeling during sex, cannot get or keep an erection, or cannot orgasm"
+   ],
+   "urgent": [
+    "you also feel hot, cold, shivery or generally unwell",
+    "the pain is severe and started suddenly, or is quickly getting worse"
+   ],
+   "routine": [
+    "the pain has not improved after a few weeks",
+    "it is getting worse or stops your normal activities",
+    "you find it hard to lift the front of your foot or your toes"
+   ]
+  },
+  "sources": [
+   "sciatica",
+   "spSciatic",
+   "spDiscs",
+   "back",
+   "footdrop"
+  ],
+  "side": "R",
+  "reviewed": null
+ },
+ {
+  "id": "ulnar_nerve_at_the_elbow",
+  "name": "Ulnar nerve at the elbow",
+  "terms": [
+   "funny bone",
+   "cubital tunnel syndrome",
+   "trapped nerve in the elbow"
+  ],
+  "plain": "The ulnar nerve runs behind the bony point on the inside of the elbow, close to the skin. Knocking it there gives the funny bone feeling. It goes on through the forearm to the little finger side of the hand. It gives feeling to the little finger and half of the ring finger and controls most of the small hand muscles used for fine movements. Pressure or stretch at the elbow can cause tingling, numbness or a weak grip.",
+  "show": [
+   "ulnar_nerve",
+   "flexor_carpi_ulnaris",
+   "adductor_pollicis",
+   "palmar_interossei",
+   "dorsal_interossei_hand"
+  ],
+  "context": [
+   "flexor_digitorum_profundus",
+   "ulnar_collateral_ligament",
+   "humerus",
+   "radius",
+   "ulna",
+   "carpal_bones",
+   "metacarpal_bones",
+   "hand_phalanges"
+  ],
+  "angles": [
+   {
+    "name": "Elbow",
+    "from": [
+     -0.7,
+     0.1,
+     -0.8
+    ],
+    "frame": [
+     "ulnar_collateral_ligament"
+    ],
+    "wide": 3
+   },
+   {
+    "name": "Hand",
+    "from": [
+     -0.15,
+     0,
+     1
+    ],
+    "frame": [
+     "adductor_pollicis",
+     "palmar_interossei",
+     "carpal_bones"
+    ],
+    "wide": 1.3
+   },
+   {
+    "name": "Whole nerve",
+    "from": [
+     -0.6,
+     0.05,
+     -1
+    ]
+   }
+  ],
+  "limits": "The bony point, called the medial epicondyle, is part of the upper arm bone here and has no label of its own. The model cannot show pressure on the nerve or how it moves when the elbow bends.",
+  "redFlags": {
+   "emergency": [
+    "your arm or hand stays numb or tingling after a fall or other injury",
+    "your arm has changed shape or colour after an injury",
+    "numbness or weakness came on suddenly down one side of your body, your face droops or your speech is slurred"
+   ],
+   "urgent": [
+    "your arm is very painful or badly swollen after an injury"
+   ],
+   "routine": [
+    "tingling or numbness keeps coming back or does not go away",
+    "your hand is getting weaker, clumsy or thinner"
+   ]
+  },
+  "sources": [
+   "ulnar",
+   "tingling",
+   "spBrachialPlexus",
+   "arm",
+   "stroke"
+  ],
+  "side": "R",
+  "reviewed": null
+ }
+]

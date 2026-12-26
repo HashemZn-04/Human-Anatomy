@@ -167,11 +167,12 @@ function buildLayer(decoded){
   return layer;
 }
 
-export async function loadAtlas(progress, only){
+// `only` limits the atlas to some regions. `view` loads the small model of one ready-made view.
+export async function loadAtlas(progress, only, view){
   const root=new THREE.Group(), parts={}, meshes=[];
   const wanted=only && Object.values(DATA).filter(d=>only.includes(d.part));
   const requested=wanted && new Set(wanted.map(d=>d.layer));
-  const layers=files.filter((_,index)=>!requested || requested.has(index+1));
+  const layers=view?['views/'+view]:files.filter((_,index)=>!requested || requested.has(index+1));
   const warmRest=samples.children.length?()=>{}:warm();
   const loading=readLayers(layers,wanted?.map(d=>d.id));
   let done=0;

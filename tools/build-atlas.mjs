@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { sources } from './atlas-source.mjs';
 import { prepare, nerveSurface, grainOf } from './atlas-geometry.mjs';
@@ -7,7 +8,7 @@ import { identify,tissueOf,layerOf,groups,parentOf } from './atlas-labels.mjs';
 import { supplements } from './atlas-supplements.mjs';
 
 const data=new Map();
-for(const file of readdirSync('data').filter(f=>f.endsWith('.json') && f!=='brain-research.json')){
+for(const file of readdirSync('data').filter(f=>f.endsWith('.json') && !['brain-research.json','views.json'].includes(f))){
   for(const entry of JSON.parse(readFileSync('data/'+file)))data.set(entry.id,{...entry,part:file.slice(0,-5)});
 }
 const extra=new Map(), mapped=new Map(), parts=[];
@@ -116,4 +117,5 @@ if(!process.argv.includes('--check')){
   console.log('Total',(size/1e6).toFixed(2)+' MB');
   writeFileSync('models/catalog.json',JSON.stringify([...extra.values()],null,1)+'\n');
   writeFileSync('models/coverage.json',JSON.stringify(report,null,2)+'\n');
+  execFileSync(process.execPath,['tools/pack-views.mjs'],{stdio:'inherit'}); // the light models follow the layers
 }

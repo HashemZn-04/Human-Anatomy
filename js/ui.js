@@ -1,10 +1,11 @@
 // DOM: control panel (layers, peel, sex, browser, cross-section, views, model), inspector drawer, search, input.
 import { connections, linkNote } from './connections.js';
-import { DATA, ancestors, descendants, resolveGuidance } from './data.js';
+import { DATA, ancestors, descendants, resolveGuidance, topics, topicSources } from './data.js';
 import { PARTS } from './rig/index.js';
 import {
   brain, setMode, setBrainView, setNetwork, refitBrain, refitBody, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
   compareWith, indexMeshes, refresh, select, focusOn, toggleIsolate, hideSelected, unhideAll, resetCamera, view, goTo, setSex, updateClip, dropHiddenSelection, hitAt, pivotTo, schedule, invalidate, camera, setHover,
+  showTopic, showPart, frameTopic, picture,
 } from './app.js';
 
 const $ = id => document.getElementById(id);
@@ -25,6 +26,8 @@ const search = $('search'), results = $('parts');
 const compareNames = new Intl.Collator('en', { numeric: true }).compare;
 const dot = n => `<i class="dot" style="background:${LAYERS[n].color}"></i>`;
 const setPressed = (b, on) => b.setAttribute('aria-pressed', String(on));
+// The page behind a patient link: one ready-made view and its text, without the controls.
+const light = () => document.body.classList.contains('light');
 const setText = (el, text) => { if (el.textContent !== text) el.textContent = text; };
 
 // The camera, hit testing and floating tools share one unobstructed rectangle.
@@ -152,7 +155,8 @@ function initStudy(){
       state.schematics=e.target.checked;
       indexMeshes();
       const sel=state.sel;
-      if(sel)select(presentIdSet().has(sel.id)?{...sel,partner:presentIdSet().has(sel.partner)?sel.partner:null}:null,false);
+      if(sel?.topic)select(sel,false);
+      else if(sel)select(presentIdSet().has(sel.id)?{...sel,partner:presentIdSet().has(sel.partner)?sel.partner:null}:null,false);
       onModel();
       if (clip.on) updateClip();
     }
@@ -293,7 +297,7 @@ export function syncButtons() {
   setText($('btn-isolate'), label);
   setText($('d-isolate').querySelector('span'), label);
   for (const b of [$('btn-isolate'), $('d-isolate')]) setPressed(b, state.isolated);
-  $('d-hide').disabled = !state.sel || !!state.sel.partner;
+  $('d-hide').disabled = !state.sel || !!state.sel.partner || !!state.sel.topic;
   $('btn-unhide').disabled = !state.hidden.size;
   const badge = $('btn-unhide').querySelector('b');
   badge.hidden = !state.hidden.size;
@@ -354,6 +358,9 @@ function disclosure(title, body, key, open = false) {
   return body ? `<details class="reading" data-topic="${key}"${open ? ' open' : ''}>
     <summary>${title}</summary><div>${body}</div></details>` : '';
 }
+// One purpose statement, word for word the same here and in the README.
+const PURPOSE = 'Human Anatomy Explorer is an educational anatomy atlas. It shows where structures are and how they relate. It does not assess symptoms or recommend treatment.';
+const CREDIT = 'Model: Z-Anatomy, BodyParts3D and contributors, adapted. CC BY-SA 4.0.';
 const disclaimer = '<p class="disclaimer">For learning only. Training and recovery guidance is general. A clinician can assess your symptoms and advise on safe activity.</p>';
 function anatomyNotes(d, sel, types, metadata) {
   if (!d) return '<p>This mesh has no matching atlas entry. Its layer is estimated from its name.</p>';
@@ -373,10 +380,11 @@ function anatomyNotes(d, sel, types, metadata) {
     section('Explanation', `<p data-tier="${guide.tier}">${esc(guide.summary)}</p>` +
       (context ? `<p class="note">${esc(context)}</p>` : '')),
     motorSupply(d, sel, types),
-    disclosure('How to train', bullets('training'), 'training', true),
+    // A common problem never leads on to exercises or self-care.
+    sel.within ? '' : disclosure('How to train', bullets('training'), 'training', true),
     disclosure('When to seek help', bullets('redFlags'), 'redFlags', true),
-    disclosure('Maintenance &amp; injury prevention', bullets('maintenance'), 'maintenance'),
-    disclosure('First steps for symptoms', bullets('resolution'), 'resolution'),
+    sel.within ? '' : disclosure('Maintenance', bullets('maintenance'), 'maintenance') +
+      disclosure('General self-care information', bullets('resolution'), 'resolution'),
     disclaimer,
     d.function && guide.summary !== d.function ? disclosure('Anatomy in detail', '<p>' + esc(d.function) + '</p>' + shown, 'anatomy') : '',
     d.facts && Object.keys(d.facts).length ? disclosure('Key facts', factsTable(d.facts) + shown, 'facts') : '',
@@ -387,6 +395,87 @@ function anatomyNotes(d, sel, types, metadata) {
     links('Referenced by', reverse),
   ].join('');
 }
+/* Ready-made views of common problems */
+const helpLevels = { emergency:'Call 999 or go to A&E if', urgent:'Contact NHS 111 if', routine:'See a GP if' };
+const helpText = flags => Object.entries(helpLevels).filter(([k]) => flags[k]).map(([k, title]) =>
+  `<h4>${esc(title)}</h4>${list(flags[k])}${k === 'emergency' ? '<p class="note">Do not drive yourself to A&amp;E. Ask someone to drive you, or call 999.</p>' : ''}`).join('') + '<p class="note">Outside the UK, use your local emergency or medical service.</p>';
+const reviewed = ({ reviewed:r }) => r ? `Reviewed by ${esc(r.name)}, ${esc(r.credentials)}, ${esc(r.date)}.` : 'Written from the sources listed. Not yet reviewed by a clinician.';
+const topicLegend = sel => {
+  const ms = meshesOf(sel), muscle = ms.some(m => m.userData.tissue === 'muscle');
+  return !ms.some(m => m.userData.layer === 5) ? 'The faint parts show where you are.' :
+    muscle ? 'Nerves are yellow and muscles are red. What covers a nerve is see-through.' : 'Nerves are yellow.';
+};
+function openTopic(sel) {
+  const t = topics.get(sel.topic), nerve = meshesOf(sel).some(m => m.userData.layer === 5);
+  $('empty').hidden = true;
+  $('selection').hidden = $('d-close').hidden = false;
+  $('mobile-inspect').classList.add('selected');
+  $('d-body').querySelector('.actions').hidden = light();
+  $('d-name').textContent = t.name;
+  $('d-latin').textContent = $('d-warning').textContent = '';
+  $('d-path').textContent = 'Common problems';
+  const estimated = meshesOf(sel).some(m => m.userData.source === 'schematic');
+  $('d-badges').innerHTML = dot(nerve ? 5 : 2) + '<span>Ready-made view</span>' + (estimated ? '<span class="estimated">Includes schematic parts</span>' : '');
+  $('d-side').innerHTML = t.side === 'both' ? '' : '<div class="seg laterality" role="group" aria-label="Side">' + Object.entries(sideNames).map(([k, name]) =>
+    `<button data-problem="${t.id}" data-side="${k}" aria-pressed="${(sel.side || 'both') === k}">${name}</button>`).join('') + '</div>';
+  if (light()) document.title = t.name + ' · Human Anatomy Explorer';
+  $('notes').innerHTML = [
+    light() ? `<p>Drag the picture to turn it. ${topicLegend(sel)}</p>` : '',
+    `<section><p>${esc(t.plain)}</p></section>`,
+    '<div class="seg angles" role="group" aria-label="Viewpoint">' + t.angles.map((a, i) => `<button data-angle="${i}" aria-pressed="${!i}">${esc(a.name)}</button>`).join('') + '</div>',
+    light() ? `<p class="note">Parts shown, by their medical names: ${esc(t.show.map(id => DATA[id].name).join(', '))}.</p>` :
+      section('In this view', t.show.map(id => `<button type="button" class="chip" data-part="${id}">${esc(DATA[id].name)}</button>`).join('')),
+    `<p class="note">${light() ? '' : topicLegend(sel) + ' '}${esc(t.limits)}</p>`,
+    disclosure('When to seek help', helpText(t.redFlags), 'redFlags', true),
+    references(topicSources(t)),
+    `<p class="disclaimer">${reviewed(t)} ${PURPOSE} A clinician can explain what applies to you.</p>`,
+    light() ? `<a class="full" href="${location.pathname}?topic=${t.id}&amp;side=${sel.side || 'both'}">Open the full atlas (20 MB)</a><p class="note">${CREDIT}</p>` : '',
+  ].join('');
+  showInspector();
+  $('selection').scrollTop = 0;
+  markTree(null);
+}
+
+/* Share: a printed page, a picture or a link */
+function printHandout() {
+  const sel = state.sel, t = topics.get(sel.topic), side = sideNames[sel.side];
+  const chosen = t ? [] : [sel.id, sel.partner].filter(Boolean).map(id => DATA[id]);
+  const guides = chosen.map(d => resolveGuidance(d.id, [...new Set(meshesOf({ id:d.id }).map(m => m.userData.tissue))]));
+  const estimated = meshesOf(sel).some(m => m.userData.source === 'schematic');
+  const sources = t ? topicSources(t) : [...new Set(guides.flatMap(g => g.sources))];
+  const page = $('handout');
+  page.innerHTML = `<h1>${esc(t ? t.name : chosen.map(d => d.name).join(' and '))}</h1>${side ? `<p>${side} side</p>` : ''}
+    <img alt="">
+    ${t ? `<p>${esc(t.plain)}</p><p>${topicLegend(sel)} ${esc(t.limits)}</p>` : guides.map(g => `<p>${esc(g.summary)}</p>`).join('')}
+    ${estimated ? '<p>Some parts are estimated reconstructions. Their position, thickness and course have not been clinically verified.</p>' : ''}
+    <h2>When to seek help</h2>${t ? helpText(t.redFlags) : list([...new Set(guides.flatMap(g => g.redFlags))])}
+    <h2>Sources</h2><ul>${sources.map(s => `<li>${esc(s.label)}: ${esc(s.url)}</li>`).join('')}</ul>
+    <p>${t ? reviewed(t) + ' ' : ''}${PURPOSE} A clinician can explain what applies to you.</p><p>${CREDIT}</p>`;
+  const image = page.querySelector('img');
+  image.src = picture(true).toDataURL();
+  image.decode().then(() => print());
+}
+function savePicture() {
+  const shot = picture(), out = document.createElement('canvas'), bar = Math.round(shot.width / 32) + 16, g = out.getContext('2d');
+  Object.assign(out, { width:shot.width, height:shot.height + bar });
+  g.drawImage(shot, 0, 0);
+  Object.assign(g, { fillStyle:'#b0bac9', textBaseline:'middle', font:Math.round(bar * .36) + "px 'Segoe UI', system-ui, sans-serif" });
+  g.fillText('Human Anatomy Explorer. ' + CREDIT, bar * .4, shot.height + bar / 2, shot.width - bar * .8);
+  out.toBlob(blob => {
+    const a = Object.assign(document.createElement('a'), { href:URL.createObjectURL(blob), download:(state.sel?.topic || state.sel?.id || 'anatomy') + '.png' });
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+}
+async function copyLink(url) {
+  if (!url) return toast('A link can only open the bundled atlas, not a model from your computer.');
+  const here = /^(localhost|127\.|\[::1\])/.test(location.hostname);
+  try {
+    await navigator.clipboard.writeText(url);
+    toast(here ? 'Link copied. It works on this computer only, until the atlas is hosted online.' : 'Link copied.');
+  } catch { prompt('Copy this link', url); }
+}
+
 /* Brain rail and research inspector */
 const brainChip = id => {
   const p = brain.profile(id);
@@ -514,6 +603,7 @@ function openBrainDrawer(sel) {
 }
 
 function openDrawer(sel) {
+  if (sel.topic) return openTopic(sel);
   $('d-body').querySelector('.actions').hidden = false;
   const d = DATA[sel.id], pieces = meshesOf(sel), own = sel.partner ? meshesOf({ id: sel.id, side: sel.side }) : pieces;
   const layer = d?.layer ?? sel.mesh?.userData.layer ?? 2;
@@ -533,6 +623,7 @@ function openDrawer(sel) {
   $('d-latin').textContent = d?.latin || d?.aliases?.[0] || '';
   const path = d ? ancestors(d.id).reverse() : [];
   $('d-path').innerHTML = [
+    sel.within ? `<button data-problem="${sel.within.topic}" data-side="${sel.within.side || 'both'}">${esc(topics.get(sel.within.topic).name)}</button>` : '',
     d?.region ? esc(d.region) : '',
     ...path.map(id => `<button data-go="${id}" data-side="${sel.side ?? ''}">${esc(DATA[id].name)}</button>`),
   ].filter(Boolean).join(' <span>›</span> ');
@@ -562,6 +653,14 @@ function closeDrawer() {
 function onGo(e) {
   const partner = e.target.closest('[data-pair]')?.dataset.pair;
   if (partner) { compareWith(partner); return; }
+  const { problem, side:shown, part, angle } = e.target.closest('[data-problem],[data-part],[data-angle]')?.dataset ?? {};
+  if (problem) { showTopic(problem, shown); return; }
+  if (part) { showPart(part); return; }
+  if (angle) {
+    frameTopic(state.sel, +angle);
+    for (const b of document.querySelectorAll('[data-angle]')) setPressed(b, b.dataset.angle === angle);
+    return;
+  }
   const b = e.target.closest('[data-go]');
   if (!b) return;
   e.preventDefault();
@@ -611,12 +710,17 @@ function indexSearch() {
     }));
     return;
   }
-  searchIndex = Object.values(DATA).filter(d => presentIdSet().has(d.id)).map(d => {
+  // Lay words find a ready-made view. Structure names still win for an exact match.
+  const views = [...topics.values()].filter(t => meshesOf({ topic:t.id }).length).map(t => ({
+    d:{ id:t.id, name:t.name, layer:meshesOf({ topic:t.id }).some(m => m.userData.layer === 5) ? 5 : 2 }, topic:true,
+    keys:[t.name, ...t.terms].map(normalize), sides:new Set(t.side === 'both' ? [null] : ['L','R']),
+  }));
+  searchIndex = views.concat(Object.values(DATA).filter(d => presentIdSet().has(d.id)).map(d => {
     const parts = meshesOf({ id:d.id });
     const keys = [d.name, d.id, d.latin, ...(d.aliases || [])].filter(Boolean).map(normalize);
     const sides = new Set(parts.map(m => m.userData.side));
     return { d, keys, sides, schematic: parts.some(m => m.userData.id === d.id && m.userData.source === 'schematic') };
-  });
+  }));
 }
 function lookup(query) {
   let q = normalize(query), side;
@@ -662,10 +766,10 @@ function choose(index) {
 function showResults() {
   if (!search.value.trim()) return closeSearch();
   matches = lookup(search.value);
-  results.innerHTML = matches.map(({d, side, sides, schematic}, i) => {
+  results.innerHTML = matches.map(({d, side, sides, schematic, topic}, i) => {
     const tag = side || (sides.has('L') && sides.has('R') ? 'L/R' : sides.has('L') ? 'L' : sides.has('R') ? 'R' : '');
     return `<div role="option" id="match-${i}" data-match="${i}">
-      ${dot(d.layer)}<span>${esc(d.name)}</span>${schematic ? '<small class="estimated">Schematic</small>' : ''}<small>${tag}</small>
+      ${dot(d.layer)}<span>${esc(d.name)}</span>${schematic ? '<small class="estimated">Schematic</small>' : topic ? '<small>View</small>' : ''}<small>${tag}</small>
     </div>`;
   }).join('') || '<div class="no-match">No matching structures</div>';
   results.hidden = false;
@@ -676,7 +780,7 @@ function showResults() {
 }
 function runSearch(index) {
   const hit = index == null ? lookup(search.value)[0] : matches[index];
-  if (!hit || !goTo(hit.d.id, hit.side)) { showResults(); return; }
+  if (!hit || !(hit.topic ? showTopic : goTo)(hit.d.id, hit.side)) { showResults(); return; }
   search.value = '';
   closeSearch();
   search.blur();
@@ -788,6 +892,7 @@ function closeTools() {
   openTool = null;
 }
 function clearSelection() {
+  if (light()) return;
   if (brain?.view === 'networks') collapseInspector();
   else select(null);
 }
@@ -822,11 +927,12 @@ function initTools() {
   controls.addEventListener('mode', syncOrbit);
   $('orbit-mode').onclick = e => controls.setMode(e.target.closest('[data-orbit]')?.dataset.orbit);
   syncOrbit();
-  for (const button of [$('help-toggle'), $('view-toggle'), $('env-toggle')]) button.onclick = () => {
+  for (const button of [$('help-toggle'), $('view-toggle'), $('env-toggle'), $('share-toggle')]) button.onclick = () => {
     const reopen = openTool !== button;
     closeTools();
     if (reopen) {
       openTool = button;
+      $('share-print').disabled = !!brain || !(state.sel?.topic || DATA[state.sel?.id]);
       $(button.getAttribute('aria-controls')).hidden = false;
       hooks.camera();
       button.setAttribute('aria-expanded', true);
@@ -852,7 +958,7 @@ export function onModel() {
   const atlas = model.name === 'Z-Anatomy';
   $('btn-rig').disabled = atlas;
   $('mode-switch').hidden = !atlas || !meshes.some(m => m.userData.tissue === 'brain');
-  $('study').hidden = $('tissue-menu').hidden = $('origin').hidden = !atlas;
+  $('study').hidden = $('problem-menu').hidden = $('tissue-menu').hidden = $('origin').hidden = !atlas;
   $('specimen').textContent = atlas ? 'Adult male reference' : model.name;
   syncCounts();
   syncLayerUI();
@@ -865,7 +971,7 @@ export function onModel() {
   $('tree').replaceChildren();
   buildTree();
 }
-export function initUI({ loadFile, loadRig }) {
+export function initUI({ loadFile, loadRig, link }) {
   for (const d of Object.values(DATA)) {
     for (const related of d.related ?? []) {
       if (!referencedBy.has(related)) referencedBy.set(related, []);
@@ -894,7 +1000,17 @@ export function initUI({ loadFile, loadRig }) {
   initClip();
   initTools();
   $('structure-menu').ontoggle = buildTree;
-  for (const id of ['featured','d-body','d-path','tree']) $(id).addEventListener('click', onGo);
+  $('problems').innerHTML = [...topics.values()].map(t => `<button type="button" data-problem="${t.id}">${esc(t.name)}</button>`).join('');
+  $('share').onclick = e => {
+    const { id } = e.target;
+    if (id === 'share') return;
+    closeTools();
+    $('share-toggle').focus();
+    if (id === 'share-print') printHandout();
+    if (id === 'share-picture') savePicture();
+    if (id === 'share-link') copyLink(link());
+  };
+  for (const id of ['featured','problems','d-body','d-path','tree']) $(id).addEventListener('click', onGo);
   $('sex').onclick = e => { if (e.target.dataset.sex) setSex(e.target.dataset.sex); };
   $('model-file').addEventListener('change', e => { if (e.target.files[0]) loadFile(e.target.files[0]); e.target.value = ''; });
   $('btn-rig').addEventListener('click', loadRig);
@@ -926,6 +1042,7 @@ export function initUI({ loadFile, loadRig }) {
     tapped = null;
     if (last && e.timeStamp - last.t < 400 && Math.hypot(e.clientX - last.x, e.clientY - last.y) < 8) return pivotTo(last.point);
     const hit = hitAt(e.clientX, e.clientY);
+    if (light()) { if (hit) toast(labelOf(selectionOf(hit.object)), 2500); return; }
     if (hit && !e.altKey) {
       tapped = { t: e.timeStamp, x: e.clientX, y: e.clientY, point: hit.point };
       select(hit.object);
@@ -934,7 +1051,7 @@ export function initUI({ loadFile, loadRig }) {
   canvas.addEventListener('pointercancel', () => { downAt = null; });
   canvas.addEventListener('pointerleave', () => { pointer.in = pointer.dirty = false; setHover(null); });
   addEventListener('keydown', e => {
-    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || light()) return;
     if (e.target.matches?.('input[type=search], input[type=text], textarea, select')) { if (e.key === 'Escape') e.target.blur(); return; }
     const k = e.key.toLowerCase();
     if (k === '/') { e.preventDefault(); openSearch(); }

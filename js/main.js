@@ -10,8 +10,11 @@
 //   ?clip=x:0.5[&scope=body][&flip=1]     cross-section            ?model=<url>      load a .glb
 //   ?parts=skin,nervous-brain             build only these parts   ?report=1         write a JSON report into the page
 //   ?cam=ex,ey,ez,tx,ty,tz                exact camera eye and target (applied last)
+//   ?topic=<view id>[&side=L|R|both]      open a ready-made view    ?pair=<id>       isolate the focus with this nerve or muscle
+//   ?off=<tissue>,<tissue>                tissue types switched off    ?schematics=0  leave out the reconstructions
+//   #view=<view id>[&side=L|R|both]       the light page behind a patient link. A browser keeps this part to itself.
 import * as THREE from 'three';
-import { DATA, loadData } from './data.js';
+import { DATA, loadData, topics } from './data.js';
 import { buildRig } from './rig/index.js';
 import { bodySDF } from './rig/body.js';
 import { loadAtlas } from './atlas.js';
@@ -112,7 +115,9 @@ async function applyParams() {
   }
   if (validLayer(q.get('solo'))) app.state.solo = +q.get('solo');
   if (q.has('only')) { const parts = list('only'); app.meshes.forEach(m => { if (!parts.includes(m.userData.part)) app.state.hidden.add(m); }); }
-  for (const id of list('hide')) app.meshesOf({ id }).forEach(m => app.state.hidden.add(m));
+  for (const [id, side] of list('hide').map(v => v.split(':'))) app.meshesOf({ id, side }).forEach(m => app.state.hidden.add(m));
+  if (q.has('off')) app.state.excluded = new Set(list('off'));
+  if (q.get('schematics') === '0') { app.state.schematics = false; app.indexMeshes(); onModel(); }
   if (q.has('clip')) {
     const [axis, pos] = q.get('clip').split(':');
     if (['x','y','z'].includes(axis)) Object.assign(app.clip, { on:true, axis,
@@ -132,8 +137,10 @@ async function applyParams() {
   } else if (mode && mode !== 'body') toast('Unknown mode. Showing the full atlas.');
   if (q.has('focus')) {
     if (!app.goTo(q.get('focus'), q.get('side'))) toast(`"${q.get('focus')}" is not in the loaded model`);
+    else if (q.has('pair')) app.compareWith(q.get('pair'));
     else if (q.get('isolate') === '1') app.toggleIsolate();
   }
+  if (q.has('topic') && !app.showTopic(q.get('topic'), q.get('side'))) toast(`"${q.get('topic')}" is not a ready-made view`);
   if (q.has('view')) setTimeout(() => app.view(q.get('view')), q.has('focus') ? 1100 : 0);
   if (q.has('cam')) setTimeout(() => { // exact camera: eye x,y,z, target x,y,z
     const coords = list('cam').map(Number);
@@ -143,7 +150,28 @@ async function applyParams() {
     app.camera.position.set(ex, ey, ez);
     app.controls.target.set(tx, ty, tz);
     app.invalidate();
-  }, q.has('focus') || q.has('view') ? 2200 : 0);
+  }, q.has('view') ? 2200 : 0);
+}
+// The address of what is on screen. applyParams() reads it back.
+function link() {
+  const { state, clip, LAYERS, brain, camera, controls } = app, { sel } = state, page = location.origin + location.pathname;
+  if (sel?.topic) return `${page}#view=${sel.topic}&side=${sel.side || 'both'}`;
+  if (app.model.name !== 'Z-Anatomy') return null;
+  const p = {}, layers = Object.entries(LAYERS), pick = (test, text) => layers.filter(([, L]) => test(L)).map(text).join();
+  if (brain) Object.assign(p, { mode:'brain', brainView:brain.view, network:brain.view === 'networks' && brain.network });
+  else {
+    const hidden = new Set([...state.hidden].map(({ userData:{ id, side } }) => id + (side ? ':' + side : '')));
+    Object.assign(p, {
+      layers:pick(L => L.on, ([n]) => n), op:pick(L => L.opacity < 1, ([n, L]) => n + ':' + Math.round(L.opacity * 100)),
+      peel:pick(L => L.peel, ([n, L]) => n + ':' + L.peel), solo:state.solo, off:[...state.excluded].join(), schematics:!state.schematics && '0',
+      hide:[...hidden].join(), pair:sel?.partner, isolate:state.isolated && !sel?.partner && 1,
+      clip:clip.on && clip.axis + ':' + clip.pos.toFixed(3), scope:clip.on && clip.scope, flip:clip.on && clip.flip && 1,
+    });
+  }
+  Object.assign(p, { focus:sel?.id, side:sel?.id && (sel.side || 'both'), env:app.environments.current,
+    cam:[...camera.position, ...controls.target].map(v => +v.toFixed(3)).join() });
+  // Commas and colons are legal in a query, and a readable link is easier to trust.
+  return page + '?' + Object.entries(p).filter(([k, v]) => v || k === 'off').map(([k, v]) => k + '=' + encodeURIComponent(v).replace(/%2C/g, ',').replace(/%3A/g, ':')).join('&');
 }
 
 function fail(err) {
@@ -155,16 +183,31 @@ function fail(err) {
   throw err;
 }
 await loadData().catch(fail);
-initUI({ loadFile, loadRig: () => loadRig(false).then(() => app.resetCamera()).catch(fail) });
+const hash = new URLSearchParams(location.hash.slice(1)), topic = topics.has(hash.get('view')) && hash.get('view');
+addEventListener('hashchange', () => location.reload());
+document.body.classList.toggle('light', !!topic);
+initUI({ link, loadFile, loadRig: () => loadRig(false).then(() => app.resetCamera()).catch(fail) });
 app.fitBody();
 app.camera.position.copy(app.HOME.eye);
 // A standalone model does not need any of the six bundled layers.
-if (!q.get('model') || !await loadModel(q.get('model'))) await loadRig().catch(fail);
-const test = selfTest();
-await applyParams();
-window.anatomy = { ...app, get brain(){return app.brain;}, get pickables(){return app.pickables;}, DATA, setModel, loadModel, loadRig, parseName, resolveByKnowledge, resolveMeshName, selfTest, outsideSkin };
+let test;
+if (topic) {
+  await loadAtlas(fraction => { bar.style.width = Math.round(fraction*100)+'%'; }, null, topic).catch(fail);
+  onModel();
+  app.showTopic(topic, hash.get('side'));
+  app.finishTween();
+  loading.classList.add('done');
+} else if (hash.has('view')) {
+  // Never answer a damaged patient link with the whole atlas.
+  loading.innerHTML = `<p>This link is not complete. Ask the person who sent it for a new one.</p><p><a href="${location.pathname}">Open the full atlas (20 MB)</a></p>`;
+} else {
+  if (!q.get('model') || !await loadModel(q.get('model'))) await loadRig().catch(fail);
+  test = selfTest();
+  await applyParams();
+}
+window.anatomy = { ...app, get brain(){return app.brain;}, get pickables(){return app.pickables;}, DATA, topics, link, setModel, loadModel, loadRig, parseName, resolveByKnowledge, resolveMeshName, selfTest, outsideSkin };
 
-if (q.get('report') === '1') {
+if (test && q.get('report') === '1') {
   setTimeout(() => {
     app.finishTween();
     const leaves = Object.values(DATA).filter(d => !d.children.length);

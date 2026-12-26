@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:,">
 <title>Human Anatomy Explorer</title>
+<meta name="description" content="An educational 3D anatomy atlas. It shows where structures are and how they relate.">
 <link rel="stylesheet" href="css/app.css">
 <script type="importmap">
 {
@@ -84,6 +85,10 @@
         </div>
         <div id="layers"></div>
       </section>
+      <details id="problem-menu" class="fold">
+        <summary>Common problems</summary>
+        <div id="problems"></div>
+      </details>
       <details id="tissue-menu" class="fold">
         <summary>Tissue types <span id="filter-status"></span></summary>
         <div id="tissues"></div>
@@ -134,10 +139,19 @@
   <header class="rail-head">
     <button id="collapse-drawer" title="Collapse inspector" aria-label="Collapse inspector"><svg class="mirror"><use href="#rail-icon"/></svg></button>
     <strong>Inspector</strong>
+    <div class="tool">
+      <button id="share-toggle" aria-controls="share" aria-expanded="false">Share</button>
+      <div id="share" class="popover" hidden>
+        <button id="share-print">Print handout</button>
+        <button id="share-picture">Save picture</button>
+        <button id="share-link">Copy link</button>
+      </div>
+    </div>
     <button id="d-close" title="Clear selection (Esc)" aria-label="Clear selection"><svg><use href="#close-icon"/></svg></button>
   </header>
   <div id="empty">
     <h2 id="specimen">Adult male reference</h2>
+    <p>Human Anatomy Explorer is an educational anatomy atlas. It shows where structures are and how they relate. It does not assess symptoms or recommend treatment.</p>
     <p class="mouse-hint">Drag to orbit · Right-drag to pan · Scroll to zoom</p>
     <p class="touch-hint">Drag to orbit · Two fingers to pan · Pinch to zoom</p>
     <h3>Inspect a structure</h3>
@@ -164,6 +178,7 @@
 </aside>
 
 <div id="tip" hidden></div>
+<article id="handout"></article>
 <nav id="camera-tools" aria-label="Viewport controls">
   <div class="tool">
     <button id="view-toggle" aria-label="Views" aria-controls="views" aria-expanded="false"><svg><use href="#view-icon"/></svg><span>Views</span></button>
@@ -232,6 +247,9 @@
   <p id="loading-text">Loading anatomy atlas…</p>
   <p id="file-hint" hidden>Browsers block ES modules on <code>file://</code>. Double-click <b>start.cmd</b>, or run <code>python3 tools/serve.py</code> in this folder.</p>
 </div>
-<script>if (location.protocol === 'file:') document.getElementById('file-hint').hidden = false;</script>
+<script>
+if (location.protocol === 'file:') document.getElementById('file-hint').hidden = false;
+if (location.hash.startsWith('#view=')) document.getElementById('loading-text').textContent = 'Loading your 3D picture…';
+</script>
 </body>
 </html>

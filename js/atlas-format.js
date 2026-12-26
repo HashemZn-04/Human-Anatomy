@@ -153,46 +153,53 @@ function directions(S, first, second, n) {
   }
   return new Int8Array(out.buffer);
 }
-// Returns typed arrays, with positions in metres. `want` can skip meshes by their extras.
-export function decodeLayer(buffer, want = () => true) {
+// The mesh list and where each mesh's bytes start in every plane.
+function readLayer(buffer) {
   const S = new Uint8Array(buffer.buffer ?? buffer, buffer.byteOffset ?? 0, buffer.byteLength);
   const view = new DataView(S.buffer, S.byteOffset, S.byteLength), word = at => view.getUint32(at, true);
   const bad = why => { throw Error('This atlas layer cannot be read: ' + why); };
   if (S.length < 28 || word(0) !== 0x46546c67 || word(4) !== 2 || word(16) !== 0x4e4f534a) bad('not a GLB file');
   if (word(8) !== S.length) bad('the file is incomplete');
-  const base = 28 + word(12);
-  const layer = JSON.parse(new TextDecoder().decode(S.subarray(20, base - 8))).extensions?.[EXTENSION];
+  const base = 28 + word(12), json = JSON.parse(new TextDecoder().decode(S.subarray(20, base - 8)));
+  const layer = json.extensions?.[EXTENSION];
   if (!layer) bad('it does not use ' + EXTENSION);
-  const { origin, step, meshes } = layer, out = [];
-  const sizes = m => {
-    const absent = Object.keys(optional).filter(k => !m.streams.includes(k)).flatMap(k => optional[k]);
-    return order.map(key => key[0] === 'i' ? m.indices : absent.includes(key) ? 0 : m.vertices);
+  const size = (m, key) => {
+    if (key[0] === 'i') return m.indices;
+    const owner = Object.keys(optional).find(k => optional[k].includes(key));
+    return !owner || m.streams.includes(owner) ? m.vertices : 0;
   };
-  // Where the next mesh starts in each plane.
-  const at = {};
+  const starts = layer.meshes.map(() => ({}));
   let end = base;
-  const totals = meshes.map(sizes).reduce((sum, row) => sum.map((v, i) => v + row[i]), order.map(() => 0));
-  order.forEach((key, i) => { at[key] = end; end += totals[i]; });
+  for (const key of order) layer.meshes.forEach((m, i) => { starts[i][key] = end; end += size(m, key); });
   if (Math.ceil(end / 4) * 4 !== Math.ceil(S.length / 4) * 4) bad('its planes do not match its size');
-  for (const mesh of meshes) {
-    const { name, extras, vertices: n, indices: count, min, max, streams } = mesh;
-    if (want(extras)) {
-      const metres = v => v.map((s, k) => origin[k] + s * step[k]);
-      const m = { name, extras, min: metres(min), max: metres(max), position: new Float32Array(3 * n) };
-      for (const [k, key] of ['x', 'y', 'z'].entries()) positions(S, at[key], at[key + '+'], n, m.position, k, origin[k], step[k]);
-      m.normal = directions(S, at.n, at['n+'], n);
-      if (streams.includes('fiber')) {
-        m.fiber = new Int16Array(2 * n);
-        for (const [k, key] of ['u', 'v'].entries()) pairs16(S, at[key], at[key + '+'], n, m.fiber, k);
-      }
-      if (streams.includes('axis')) m.axis = directions(S, at.a, at['a+'], n);
-      for (const key of ['blend', 'shade']) if (streams.includes(key)) m[key] = bytes(S, at[key], n);
-      m.index = indices(S, at.i, at['i+'], count);
-      out.push(m);
+  return { S, json, layer, starts, size };
+}
+// Returns typed arrays, with positions in metres. `want` can skip meshes by their extras.
+export function decodeLayer(buffer, want = () => true) {
+  const { S, layer: { origin, step, meshes }, starts } = readLayer(buffer), out = [];
+  for (const [i, { name, extras, vertices: n, indices: count, min, max, streams }] of meshes.entries()) {
+    if (!want(extras)) continue;
+    const at = starts[i], metres = v => v.map((s, k) => origin[k] + s * step[k]);
+    const m = { name, extras, min: metres(min), max: metres(max), position: new Float32Array(3 * n) };
+    for (const [k, key] of ['x', 'y', 'z'].entries()) positions(S, at[key], at[key + '+'], n, m.position, k, origin[k], step[k]);
+    m.normal = directions(S, at.n, at['n+'], n);
+    if (streams.includes('fiber')) {
+      m.fiber = new Int16Array(2 * n);
+      for (const [k, key] of ['u', 'v'].entries()) pairs16(S, at[key], at[key + '+'], n, m.fiber, k);
     }
-    sizes(mesh).forEach((v, i) => { at[order[i]] += v; });
+    if (streams.includes('axis')) m.axis = directions(S, at.a, at['a+'], n);
+    for (const key of ['blend', 'shade']) if (streams.includes(key)) m[key] = bytes(S, at[key], n);
+    m.index = indices(S, at.i, at['i+'], count);
+    out.push(m);
   }
   return out;
+}
+// One layer that holds chosen meshes of several, copied byte for byte.
+export function filterLayer(buffers, want) {
+  const layers = buffers.map(readLayer), { json, layer: { origin, step } } = layers[0];
+  const kept = layers.flatMap(({ S, layer, starts, size }) => layer.meshes.flatMap((mesh, i) => want(mesh.extras) ? { S, mesh, at: starts[i], size } : []));
+  return container({ ...json, extensions: { [EXTENSION]: { origin, step, meshes: kept.map(k => k.mesh) } } },
+    order.flatMap(key => kept.map(({ S, mesh, at, size }) => S.slice(at[key], at[key] + size(mesh, key)))));
 }
 
 /* ── Export ── */

@@ -1,14 +1,14 @@
 # Human Anatomy Explorer
 
-An interactive 3D atlas of an adult male body. Six aligned layers cover skin, the muscular system and connective tissues, organs, circulation, the nervous system and the skeleton. The atlas is for learning. It has not been clinically validated.
+An interactive 3D atlas of an adult male body. Six aligned layers cover skin, the muscular system and connective tissues, organs, circulation, the nervous system and the skeleton. Human Anatomy Explorer is an educational anatomy atlas. It shows where structures are and how they relate. It does not assess symptoms or recommend treatment. Its content has not been clinically validated.
 
-[Brain](tools/previews/brain.png) · [Brain networks](tools/previews/connectome.png) · [Full body](tools/previews/front.png) · [Chest and shoulder](tools/previews/chest.png) · [Nerves](tools/previews/nerves.png) · [Tendons](tools/previews/tendons.png) · [Muscle and nerve together](tools/previews/pair.png)
+[Brain](tools/previews/brain.png) · [Brain networks](tools/previews/connectome.png) · [Full body](tools/previews/front.png) · [Chest and shoulder](tools/previews/chest.png) · [Nerves](tools/previews/nerves.png) · [Tendons](tools/previews/tendons.png) · [Muscle and nerve together](tools/previews/pair.png) · [Ready-made view](tools/previews/topic.png) · [Patient link](tools/previews/patient-link.png)
 
 ## Open the viewer
 
 On Windows, double-click **start.cmd**. Leave the console open while using the atlas. It starts a local server, opens your browser and automatically chooses another port if 8000 is busy. Close the console or press Ctrl+C to stop. The launcher needs Python 3. On other systems run `python3 tools/serve.py`. Use `--no-browser` to just print the local address.
 
-Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file directly blocks module loading. All six default layers and their JS dependencies are local. The compressed models occupy about 16 MiB and take extra memory to decode. An internet connection is only needed for external links, remote model imports or a first rebuild from source.
+Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file directly blocks module loading. All six default layers and their JS dependencies are local. The compressed models occupy about 16 MiB, plus 4 MiB of small files for patient links. They take extra memory to decode. An internet connection is only needed for external links, remote model imports or a first rebuild from source.
 
 ## Explore
 
@@ -20,7 +20,9 @@ Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file d
 6. Click a layer's name to show or hide it. Point at a layer for **Solo**, or press [**Adjust**](tools/previews/controls.png) to open opacity, solo and peel for every layer. The browser remembers that choice. With **Adjust** closed, a layer shows a value only when you have changed it. A tick marks 35% on each opacity slider. Below that mark, clicks pass through the layer.
 7. Open **Cross-section** and pick **Sagittal**, **Axial** or **Coronal** to cut the head or whole body. While something alters the view, the bottom bar says so in blue: **Show hidden** brings structures back, **Cut: Sagittal** leads to the slider and the × beside it ends the cut. With the panel closed, a solo layer appears there too.
 8. Use **Views** to look straight down from the top or up from below. The default **Turntable** rotation keeps the horizon level and stops gently at each pole. Choose **Free orbit** in the same menu to tumble without limits. Double-click a surface to orbit around that point. The wheel zooms towards the surface under the pointer and pinching zooms towards the midpoint of your fingers. The labelled axes in the bottom-right corner show your orientation. Click one to look from that side. Use **Reset view** to restore the standard orientation.
-9. Choose **Holographic**, [Forest](tools/previews/forest.png) or [Alaska](tools/previews/alaska.png) from **Scene**. The browser remembers your selection when storage is available. A link with `?env=` overrides it for that page.
+9. Open **Common problems** for 13 ready-made views, or search in everyday words such as **slipped disc** or **funny bone**. Each view shows a few structures in a faint setting, with a short explanation, its limits, warning signs and sources. Use the buttons to change the side and the viewpoint. Click a part to read about it and the view's name to go back.
+10. Use **Share** in the inspector to print a handout, save a picture with its credits or copy a link. See [Links for patients](#links-for-patients).
+11. Choose **Holographic**, [Forest](tools/previews/forest.png) or [Alaska](tools/previews/alaska.png) from **Scene**. The browser remembers your selection when storage is available. A link with `?env=` overrides it for that page.
 
 | Control | Action |
 | --- | --- |
@@ -32,7 +34,7 @@ Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file d
 
 ## Inspector guidance
 
-The [inspector](tools/previews/biceps.png) gives an explanation, training where applicable, prevention, first steps for symptoms, warning signs and references. In the default atlas, 721 selectable IDs or groups have a direct explanation, 573 use parent context and 975 use regional or tissue guidance. Each advice section can draw from a more specific source. For example, a tendon surface can inherit its muscle's training guidance while keeping tendon-specific precautions. The source links need a connection. Reading the notes works offline.
+The [inspector](tools/previews/biceps.png) gives an explanation, training where applicable, maintenance, general self-care information, warning signs and references. In the default atlas, 721 selectable IDs or groups have a direct explanation, 573 use parent context and 975 use regional or tissue guidance. Each advice section can draw from a more specific source. For example, a tendon surface can inherit its muscle's training guidance while keeping tendon-specific precautions. The source links need a connection. Reading the notes works offline.
 
 These are educational examples. A clinician can assess symptoms and advise on safe loading and recovery.
 
@@ -62,9 +64,19 @@ This is an incomplete anatomical reference. It includes **55 schematic additions
 
 Open **Coverage** in the viewer for [sortable tables](tools/previews/coverage.png) and links to inspect each schematic addition. The same information is available in [coverage.json](models/coverage.json). See [model credits, changes and references](models/CREDITS.md). The adapted atlas models use [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
+## Links for patients
+
+**Copy link** on a ready-made view gives an address such as `#view=sciatica&side=R`. It opens a light page with the model, its name, a short explanation, side and viewpoint buttons, when to seek help, sources and a way to the full atlas. The page needs no account. It has no exercises and nowhere to type, so nobody can put a name in it. It downloads about 1 MB on a host that compresses files. The part after `#` stays in the browser and is never sent to the server.
+
+A link made on your own computer only works there. Host the folder online before you send one to anybody.
+
+**Print handout** makes a page with the picture on white, the explanation, warning signs, sources and credits. It leaves training notes out and works offline.
+
+The 13 views are written from the sources they list. No clinician has reviewed them yet, and each page says so. After a review, fill in `reviewed` in `data/views.json` with the reviewer's name, credentials and date. The page then shows them.
+
 ## Saved views and external models
 
-Append a query to the local address shown by the launcher.
+**Copy link** also captures an ordinary view: layers, tissue types, peel, selection, pair, cut, scene and camera. You can also append a query to the local address shown by the launcher.
 
 - `?mode=brain&brainView=anatomy&focus=broca`
 - `?mode=brain&brainView=networks&network=dmn`
@@ -76,6 +88,8 @@ Append a query to the local address shown by the launcher.
 - `?study=deep&view=back`
 - `?layers=1,2,6&op=1:15,2:85&peel=2:1`
 - `?study=organs&clip=x:0.5&scope=body`
+- `?topic=carpal_tunnel&side=L`
+- `?study=muscles&focus=biceps_brachii&side=R&pair=musculocutaneous_nerve`
 
 Environment IDs are `holo`, `forest` and `alaska`. Network IDs are `all`, `triple`, `dmn`, `sn`, `cen`, `dan`, `van`, `smn`, `vn` and `limbic`.
 
@@ -113,4 +127,5 @@ These changes keep the viewer offline with no build step. A Rust/WebAssembly por
 - `js/brain.js` and `data/brain-research.json` load on entry to brain mode. They define anatomy profiles, sources, landmark positions, network memberships and illustrative connections.
 - `js/atlas-stream.js` starts `js/atlas-worker.js`, which loads the six layers and decodes them with `js/atlas-format.js`. `js/atlas.js` shades them. `node tools/atlas-export.mjs <folder>` writes them as ordinary GLB files. `js/app.js` controls the scene, picking, isolation, camera and clipping. `js/ui.js` handles the study views, controls and inspector.
 - `js/data.js` combines 24 regional JSON files from `data/` with the generated `models/catalog.json`. A record has an ID, name, layer, part and optional parent. The regional records include notes, aliases, optional facts and related IDs. The files in `data/guidance/` add targeted notes for generated IDs, tissue and regional profiles and the reference directory. `js/connections.js` contains motor relationships.
+- `data/views.json` holds the ready-made views. `node tools/pack-views.mjs` copies their structures from the six layers into `models/views/`, one small file for each patient link.
 - `tools/build-atlas.mjs` rebuilds the assets from pinned exports. No build step is required to view the shipped atlas. See [the handoff](HANDOFF.md) for build and verification instructions.

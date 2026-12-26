@@ -275,7 +275,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 #d-latin { font-size: 12px; color: var(--secondary); margin-top: 4px; }
 #drawer :is(#d-path,#d-latin):empty { display: none; }
 #d-badges { display: flex; align-items: center; gap: 7px; margin-top: 12px; color: var(--secondary); font-size: 12px; }
-#d-badges span:last-child { margin-left: auto; text-align: right; flex-shrink: 0; max-width: 60%; }
+#d-badges span:last-child:not(:only-of-type) { margin-left: auto; text-align: right; flex-shrink: 0; max-width: 60%; }
 .laterality, .actions { margin-top: 14px; }
 .actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
 .viewer .actions button[aria-pressed=false], .actions button:not([aria-pressed]) { border-color: transparent; }
@@ -309,6 +309,24 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 [data-pair][aria-pressed=true]::before { width: 6px; height: 6px; border-radius: 50%; background: var(--amber); content: ""; flex: none; }
 [data-pair][aria-pressed=true]::after { display: none; }
 [data-pair] small { display: block; color: var(--amber); font-size: 11.5px; margin-top: 2px; }
+
+/* Ready-made views: a list in the rail, a viewpoint switch in the inspector */
+#problems button { width: 100%; justify-content: flex-start; background: none; border-color: transparent; font-weight: 400; min-height: 28px; margin-left: -8px; }
+.angles { margin-top: 14px; }
+.angles + section { border-top: 0 !important; padding-top: 0 !important; }
+.rail-head .tool { margin-left: auto; position: relative; }
+.rail-head .tool + #d-close { margin-left: 0; }
+.rail-head #share-toggle { width: auto; padding: 0 8px; font-size: 12px; }
+#share { bottom: auto; top: calc(100% + 6px); right: 0; width: 150px; padding: 6px; }
+#share button { width: 100%; justify-content: flex-start; padding: 0 8px; }
+
+/* The light page behind a patient link: one model and its text, in larger type. */
+.light :is(#panel, #open-panel, #mobile-bar, #inspector-tools, #camera-tools, #gizmo, .rail-head, #d-path, #d-badges) { display: none; }
+.light { --pad: 20px; --inspector-width: min(420px, 42vw); }
+.light #drawer h2 { font-size: 22px; }
+.light #notes, .light #notes :is(p, li, .full) { font-size: 15px; }
+.light #notes :is(.note, .disclaimer), .light .reading summary { font-size: 13.5px; }
+#notes .full { display: block; margin-top: 16px; color: #91bce9; text-decoration: underline; text-underline-offset: 3px; }
 
 /* Viewport tools */
 #camera-tools {
@@ -503,7 +521,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 
 /* Brain mode shares the inspector and the exposed canvas with the body atlas. */
 #mode-switch { margin: 0 var(--end) 16px var(--pad); }
-.brain-mode :is(#study,.layers-section,#tissue-menu,#section-menu,#structure-menu) { display: none; }
+.brain-mode :is(#study,.layers-section,#problem-menu,#tissue-menu,#section-menu,#structure-menu) { display: none; }
 #brain-views { display: grid; grid-template-columns: 1fr 1fr; margin: 0 var(--end) 8px var(--pad); }
 #brain-views button { background: none; }
 #brain-views button:hover { color: var(--text); }
@@ -562,3 +580,20 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 }
 /* Painting the gizmo under the loading screen contends with shader compilation, costing 150 ms. */
 .viewer:has(#loading:not(.done)) #gizmo { display: none; }
+
+/* A handout prints black on white, on its own. */
+#handout { display: none; }
+@media print {
+  :root { background: #fff; color-scheme: light; }
+  html:has(.viewer), .viewer { width: auto; height: auto; overflow: visible; }
+  .viewer > :not(#handout) { display: none !important; }
+  .viewer #handout { display: block; color: #000; font-size: 11pt; line-height: 1.45; }
+  #handout :is(h1, h2, h4, p, li) { color: #000; max-width: none; }
+  #handout h1 { font-size: 20pt; }
+  #handout h2 { font-size: 13pt; margin: 12pt 0 3pt; }
+  #handout h4 { font-size: 11pt; margin: 6pt 0 2pt; }
+  #handout p { font-size: 11pt; margin: 6pt 0; }
+  #handout ul { margin: 0; padding-left: 16pt; }
+  #handout li { overflow-wrap: anywhere; }
+  #handout img { display: block; max-width: 100%; max-height: 95mm; margin: 6pt auto; }
+}

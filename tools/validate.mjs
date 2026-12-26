@@ -1,14 +1,17 @@
 // Validate anatomy data files.  node validate.mjs [--links] [data/file.json ...]
 // No file args = all files. --links also checks parent/related ids across ALL files.
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validateBrain } from './validate-brain.mjs';
+import { packViews, views } from './pack-views.mjs';
+import { decodeLayer } from '../js/atlas-format.js';
+import { gunzipSync } from 'node:zlib';
 
 const ROOT = fileURLToPath(new URL('../data/', import.meta.url));
 const args = process.argv.slice(2), links = args.includes('--links');
 const files = args.filter(a => !a.startsWith('--')).map(f => basename(f));
-const all = readdirSync(ROOT).filter(f => f.endsWith('.json') && f !== 'brain-research.json');
+const all = readdirSync(ROOT).filter(f => f.endsWith('.json') && !['brain-research.json','views.json'].includes(f));
 const LAYER = f => f === 'skin.json' ? 1 : f.startsWith('muscles') ? 2 : f.startsWith('organs') ? 3 : f.startsWith('vessels') ? 4 : f.startsWith('nervous') ? 5 : 6;
 const errs = [], warn = [], byId = new Map();
 const E = (f, id, m) => errs.push(`${f} ${id ?? ''}: ${m}`);
@@ -69,6 +72,36 @@ for (const [map, known] of [['regions', key => all.includes(key+'.json')], ['rec
     if (!strArr(refs) || !refs.length) E('guidance/anatomy.json',key,'invalid source list');
     else for (const ref of refs) if (!Object.hasOwn(sources,ref)) E('guidance/anatomy.json',key,'unknown reference '+ref);
   }
+// Ready-made views: real structures, a source, plain wording, and never an unsigned review.
+const helpLevels = ['emergency','urgent','routine'], claims = /\b(triage|assess(ment)?|differential|diagnos\w*|protocols?|treats?|fix(es)?|clinically (proven|reviewed)|validated)\b/i;
+const viewNames = views.map(v => v.name);
+if (viewNames.join() !== viewNames.toSorted((a, b) => a.localeCompare(b, 'en')).join()) E('views.json',null,'list the views alphabetically, never by likelihood or severity');
+const packed = new Map(packViews().map(v => [v.id, v.bytes]));
+for (const v of views) {
+  const bad = m => E('views.json',v.id,m);
+  if (views.filter(o => o.id === v.id).length > 1 || !/^[a-z_]+$/.test(v.id)) bad('id must be unique, in lowercase snake_case');
+  for (const k of ['name','plain','limits']) if (!nonempty(v[k])) bad('missing '+k);
+  for (const k of ['terms','show','context','sources']) if (!strArr(v[k]) || !v[k].length) bad('invalid '+k);
+  for (const id of [...v.show, ...v.context]) if (!byId.has(id)) bad('unknown structure '+id);
+  for (const id of v.angles.flatMap(a => a.frame ?? [])) if (![...v.show, ...v.context].includes(id)) bad('an angle frames '+id+', which the view does not hold');
+  for (const ref of v.sources) if (!Object.hasOwn(sources,ref)) bad('unknown reference '+ref);
+  if (!['L','R','both'].includes(v.side)) bad('invalid side');
+  if (!v.angles.length || v.angles.some(a => !nonempty(a.name) || a.from?.length !== 3 || !a.from.every(Number.isFinite))) bad('invalid angles');
+  if (!v.redFlags.routine || Object.entries(v.redFlags).some(([k, list]) => !helpLevels.includes(k) || !strArr(list) || !list.length)) bad('invalid redFlags');
+  if (v.reviewed !== null && !(nonempty(v.reviewed?.name) && nonempty(v.reviewed.credentials) && /^\d{1,2} \w+ \d{4}$/.test(v.reviewed.date))) bad('a review needs a name, credentials and a date');
+  const text = [v.name, v.plain, v.limits, ...Object.values(v.redFlags).flat()].join(' ');
+  if (claims.test(text)) bad('wording that makes a medical claim: '+text.match(claims)[0]);
+  // The light model must match the shipped layers, include every structure and stay small.
+  const file = new URL(`../models/views/${v.id}.glb.gz`, import.meta.url), bytes = packed.get(v.id);
+  if (!existsSync(file) || !readFileSync(file).equals(bytes)) bad('its light model is out of date. Run node tools/pack-views.mjs');
+  if (bytes.length > 1e6) bad('its light model is over 1 MB');
+  const drawn = new Set(decodeLayer(gunzipSync(bytes)).map(m => m.extras.id));
+  const has = id => drawn.has(id) || (children.get(id) ?? []).some(has);
+  for (const id of [...v.show, ...v.context]) if (!has(id)) bad('no geometry for '+id);
+}
+const purpose = readFileSync(new URL('../js/ui.js',import.meta.url),'utf8').match(/PURPOSE = '(.+)'/)[1];
+for (const f of ['README.md','index.html']) if (!readFileSync(new URL('../'+f,import.meta.url),'utf8').includes(purpose)) E(f,null,'the purpose statement differs');
+console.log('Ready-made views', views.length, 'largest light model', Math.round(Math.max(...[...packed.values()].map(b => b.length))/1024)+' KiB');
 console.log('Body guidance', {profiles:Object.keys(profiles).length, additions:Object.keys(additions).length, sources:Object.keys(sources).length});
 
 for (const [id, { f, d, catalog }] of byId) {

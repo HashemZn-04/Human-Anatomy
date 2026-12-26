@@ -726,5 +726,69 @@
   "spAorta": {
     "label": "StatPearls · Heart aorta",
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK538140/"
+  },
+  "spondylosis": {
+    "label": "NHS · Cervical spondylosis",
+    "url": "https://www.nhs.uk/conditions/cervical-spondylosis/"
+  },
+  "heel": {
+    "label": "NHS · Heel pain",
+    "url": "https://www.nhs.uk/symptoms/foot-pain/heel-pain/"
+  },
+  "outerHip": {
+    "label": "NHS inform · Greater trochanteric pain syndrome",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/leg-and-foot-problems-and-conditions/greater-trochanteric-pain-syndrome/"
+  },
+  "neckNerve": {
+    "label": "AAOS · Pinched nerve in the neck",
+    "url": "https://www.orthoinfo.org/bodypart/neck/cervical-radiculopathy-pinched-nerve/"
+  },
+  "cuffTear": {
+    "label": "AAOS · Rotator cuff tears",
+    "url": "https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-tears/"
+  },
+  "tennis": {
+    "label": "AAOS · Tennis elbow",
+    "url": "https://www.orthoinfo.org/bodypart/elbow/tennis-elbow-lateral-epicondylitis/"
+  },
+  "kneecap": {
+    "label": "AAOS · Patellofemoral pain",
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/patellofemoral-pain-syndrome/"
+  },
+  "acl": {
+    "label": "AAOS · Anterior cruciate ligament injuries",
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/"
+  },
+  "achillesPain": {
+    "label": "AAOS · Achilles tendinitis",
+    "url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendinitis/"
+  },
+  "ankleSprain": {
+    "label": "AAOS · Sprained ankle",
+    "url": "https://www.orthoinfo.org/bodypart/foot-ankle/sprained-ankle/"
+  },
+  "plantarFascia": {
+    "label": "AAOS · Plantar fasciitis",
+    "url": "https://www.orthoinfo.org/bodypart/foot-ankle/plantar-fasciitis-and-bone-spurs/"
+  },
+  "carpalTunnel": {
+    "label": "AAOS · Carpal tunnel syndrome",
+    "url": "https://www.orthoinfo.org/bodypart/hand-wrist/carpal-tunnel-syndrome/"
+  },
+  "wristPain": {
+    "label": "NHS · Wrist pain",
+    "url": "https://www.nhs.uk/symptoms/hand-pain/wrist-pain/"
+  },
+  "dislocatedShoulder": {
+    "label": "NHS · Dislocated shoulder",
+    "url": "https://www.nhs.uk/conditions/dislocated-shoulder/"
+  },
+  "armPain": {
+    "label": "NHS · Elbow and arm pain",
+    "url": "https://www.nhs.uk/symptoms/elbow-and-arm-pain/"
+  },
+  "spRadial": {
+    "label": "StatPearls · Radial nerve",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK534840/"
   }
 }

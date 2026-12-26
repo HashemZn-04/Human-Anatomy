@@ -5,8 +5,12 @@ import profiles from '../data/guidance/profiles.json' with { type: 'json' };
 import additions from '../data/guidance/catalog.json' with { type: 'json' };
 import references from '../data/guidance/references.json' with { type: 'json' };
 import anatomy from '../data/guidance/anatomy.json' with { type: 'json' };
+import views from '../data/views.json' with { type: 'json' };
 
 export const DATA = {};
+// Ready-made views of common problems: several structures, a faint setting and plain text.
+export const topics = new Map(views.map(v => [v.id, v]));
+export const topicSources = v => v.sources.map(key => references[key]);
 
 export async function loadData() {
   const catalogue = fetch('models/catalog.json');
