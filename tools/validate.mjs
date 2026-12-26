@@ -36,7 +36,7 @@ const children = new Map();
 for (const { d } of byId.values()) if (d.parent) (children.get(d.parent) ?? children.set(d.parent, []).get(d.parent)).push(d.id);
 
 const guidance = name => JSON.parse(readFileSync(join(ROOT,'guidance',name+'.json'),'utf8'));
-const sources = guidance('references'), profiles = guidance('profiles'), additions = guidance('catalog');
+const sources = guidance('references'), profiles = guidance('profiles'), additions = guidance('catalog'), anatomy = guidance('anatomy');
 const arrays = ['training', 'maintenance', 'resolution', 'redFlags', 'references'];
 const nonempty = s => typeof s === 'string' && s.trim().length > 0;
 function checkGuidance(f,id,d,required = false) {
@@ -63,6 +63,12 @@ for (const [id,d] of Object.entries(additions)) {
   for (const key of Object.keys(d)) if (!['summary',...arrays].includes(key)) E(file,id,'unknown field '+key);
   checkGuidance(file,id,d);
 }
+for (const [map, known] of [['regions', key => all.includes(key+'.json')], ['records', key => byId.has(key) && !byId.get(key).catalog]])
+  for (const [key, refs] of Object.entries(anatomy[map])) {
+    if (links && !known(key)) E('guidance/anatomy.json',key,'unknown entry in '+map);
+    if (!strArr(refs) || !refs.length) E('guidance/anatomy.json',key,'invalid source list');
+    else for (const ref of refs) if (!Object.hasOwn(sources,ref)) E('guidance/anatomy.json',key,'unknown reference '+ref);
+  }
 console.log('Body guidance', {profiles:Object.keys(profiles).length, additions:Object.keys(additions).length, sources:Object.keys(sources).length});
 
 for (const [id, { f, d, catalog }] of byId) {
@@ -95,6 +101,8 @@ for (const [id, { f, d, catalog }] of byId) {
   checkGuidance(f,id,d);
   const extra = Object.keys(d).filter(k => !['id', 'name', 'latin', 'layer', 'system', 'region', 'parent', 'sided', 'sex', 'depth', 'aliases', 'facts', 'function', 'related', 'summary', ...arrays].includes(k));
   if (extra.length) E(f, id, `unknown keys: ${extra.join(', ')}`);
+  // A record may lean on its region's chapter, so a new region cannot ship without one.
+  if (!anatomy.regions[f.slice(0,-5)]) E(f, id, 'no anatomy source');
   if (links) {
     if (d.parent && !byId.has(d.parent)) E(f, id, `parent "${d.parent}" does not exist`);
     if (d.parent === id) E(f, id, 'parent is itself');

@@ -783,7 +783,7 @@
    "Articulations": "Heads of ribs 4 (upper demifacet) and 5 (lower demifacet); tubercle of rib 4 on the transverse costal facet",
    "Key landmarks": "Heart-shaped body, long downward-sloping spinous process, costal demifacets, transverse costal facets",
    "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
-   "Attachments": "Rhomboid major, serratus posterior superior, trapezius, erector spinae, semispinalis thoracis, multifidus, rotatores",
+   "Attachments": "Rhomboid major, trapezius, erector spinae, semispinalis thoracis, multifidus, rotatores",
    "Surface/level landmark": "Level of the sternal angle (T4-T5 disc): the trachea bifurcates at the carina, the aortic arch ends and the azygos vein arches over the right main bronchus"
   },
   "function": "T4 lies at the plane of the sternal angle, one of the most useful thoracic landmarks. At about this level the trachea bifurcates, the aortic arch begins and ends, the azygos vein enters the superior vena cava, the thoracic duct crosses to the left and the superior mediastinum meets the inferior mediastinum.",
@@ -816,7 +816,7 @@
    "Articulations": "Heads of ribs 5 (upper demifacet) and 6 (lower demifacet); tubercle of rib 5 on the transverse costal facet",
    "Key landmarks": "Heart-shaped body, costal demifacets, long spinous process with slightly less overlap than at T3-T4",
    "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
-   "Attachments": "Rhomboid major (lower fibres), trapezius, erector spinae, semispinalis thoracis, multifidus, rotatores",
+   "Attachments": "Rhomboid major (lower fibres), trapezius, erector spinae, semispinalis cervicis and capitis, multifidus, rotatores",
    "Surface/level landmark": "Just below the T4-T5 plane through the sternal angle and carina"
   },
   "function": "T5 is a typical mid-upper thoracic vertebra with costal demifacets for ribs 5 and 6. The mid-thoracic cord segments have a narrow canal and a sparse blood supply (a watershed region), so spinal lesions here are less well tolerated.",
@@ -1048,7 +1048,7 @@
    "Key landmarks": "Single costal facet, lumbar-type inferior facets, three tubercles on each transverse process (superior, inferior, lateral) corresponding to lumbar mammillary, accessory and transverse processes, short blunt spinous process",
    "Ossification": "Typical pattern: centrum and two neural arch centres from fetal weeks 7-8; arches fuse to the body at 3-6 years; five secondary centres (spinous tip, two transverse tips, two ring apophyses) appear at puberty and fuse by about 25",
    "Attachments": "Trapezius (lowest fibres), latissimus dorsi, serratus posterior inferior, erector spinae, multifidus, rotatores, psoas major (body and T12-L1 disc); the median arcuate ligament of the diaphragm arches in front of the body",
-   "Surface/level landmark": "Level of the aortic hiatus of the diaphragm behind the median arcuate ligament (T12): the aorta, thoracic duct and azygos vein pass into the abdomen"
+   "Surface/level landmark": "Level of the aortic hiatus of the diaphragm behind the median arcuate ligament (T12): the aorta, thoracic duct and azygos vein pass between the thorax and abdomen"
   },
   "function": "T12 is the thoracolumbar hinge: its upper facets face backward like the thoracic spine, whereas its inferior facets face laterally like the lumbar spine, so rotation is restricted below it and stress concentrates at the junction. The aortic hiatus lies in front, behind the median arcuate ligament, transmitting the aorta, thoracic duct and azygos vein. Because it joins the rib-stiffened thoracic spine to the mobile lumbar spine, T12 and L1 are the commonest sites for burst and flexion-distraction injuries.",
   "related": [
@@ -1606,7 +1606,7 @@
    "Ossification": "Primary centre near the angle at fetal weeks 8-9; secondary centres for the head and tubercle at puberty, fused by 20-25 years",
    "Attachments": "Serratus anterior, external oblique, rectus abdominis (cartilage), transversus abdominis (cartilage), diaphragm, intercostals"
   },
-  "function": "Rib 7 is the longest of the true ribs and the last to reach the sternum directly, at the lowest part of the body near the xiphisternal joint. Its cartilage forms the highest point of the costal margin and gives origin to rectus abdominis, with the cartilages of ribs 5-6, and to transversus abdominis and diaphragm on its inner surface. The inferior angle of the scapula usually overlies it.",
+  "function": "Rib 7 is the longest of the true ribs and the last to reach the sternum directly, at the lowest part of the body near the xiphisternal joint. Its cartilage forms the highest point of the costal margin and gives attachment to rectus abdominis, with the cartilages of ribs 5-6, and to transversus abdominis and diaphragm on its inner surface. The inferior angle of the scapula usually overlies it.",
   "related": [
    "vertebra_t7",
    "vertebra_t6",

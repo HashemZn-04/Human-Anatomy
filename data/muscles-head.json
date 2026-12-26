@@ -582,7 +582,7 @@
    "Blood supply": "Superior labial artery (facial artery)",
    "Action": "Pulls the nasal tip and septum down and narrows the nostrils"
   },
-  "function": "Depressor septi nasi is a small muscle under the upper lip, deep to orbicularis oris, running from the maxilla above the central incisor up into the columella and septum. It pulls the nasal tip downward and narrows the nostrils, assisting the alar part of nasalis during deep breathing. In some people it is strong enough to droop the nasal tip and shorten the upper lip on smiling, a consideration in rhinoplasty.",
+  "function": "Depressor septi nasi is a small muscle under the upper lip, deep to orbicularis oris, running from the maxilla above the central incisor up into the columella and septum. It pulls the nasal tip downward and narrows the nostrils. In some people it is strong enough to droop the nasal tip and shorten the upper lip on smiling, a consideration in rhinoplasty.",
   "related": [
    "nasal_muscles",
    "nasalis",
@@ -2929,7 +2929,7 @@
    "Action": "Constricts the upper pharynx; forms the Passavant ridge for velopharyngeal closure",
    "Parts": "Pterygopharyngeal, buccopharyngeal, mylopharyngeal and glossopharyngeal parts (named by origin)"
   },
-  "function": "The superior constrictor is the uppermost and weakest of the three constrictors, forming a quadrilateral sheet around the oropharynx and nasopharynx. Its lower border overlaps the middle constrictor, and its upper free border leaves a gap (sinus of Morgagni) through which the pharyngotympanic tube, levator veli palatini and ascending palatine artery pass. Together with palatopharyngeus it creates the Passavant ridge that seals the nasopharynx from the oropharynx in swallowing and speech.",
+  "function": "The superior constrictor is the uppermost and weakest of the three constrictors, forming a quadrilateral sheet around the oropharynx and nasopharynx. Its lower border is overlapped by the middle constrictor, and its upper free border leaves a gap (sinus of Morgagni) through which the pharyngotympanic tube, levator veli palatini and ascending palatine artery pass. Together with palatopharyngeus it creates the Passavant ridge that seals the nasopharynx from the oropharynx in swallowing and speech.",
   "related": [
    "pterygomandibular_raphe",
    "pharyngobasilar_fascia",

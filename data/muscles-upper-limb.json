@@ -790,7 +790,7 @@
    "Blood supply": "Muscular branches of the brachial artery",
    "Action": "Elbow flexion and supination; assists shoulder flexion and adduction"
   },
-  "function": "Forms the medial (inner) part of the biceps belly, arising outside the joint from the coracoid process alongside coracobrachialis. Its fibres insert more distally on the radial tuberosity than the long head, giving it the better lever for elbow flexion, whereas the long head has the better lever for supination; much of the bicipital aponeurosis arises from short-head fibres. It is rarely torn at its origin, and its conjoint tendon is moved with the coracoid tip in the Latarjet shoulder stabilisation, where it acts as a sling in front of the joint.",
+  "function": "Forms the medial (inner) part of the biceps belly, arising outside the joint from the coracoid process alongside coracobrachialis. Its fibres insert more distally on the radial tuberosity than the long head, giving it the better lever for elbow flexion, whereas the head with the better lever for supination changes with forearm position; much of the bicipital aponeurosis arises from short-head fibres. It is rarely torn at its origin, and its conjoint tendon is moved with the coracoid tip in the Latarjet shoulder stabilisation, where it acts as a sling in front of the joint.",
   "related": [
    "coracobrachialis",
    "scapula",
@@ -884,7 +884,7 @@
    "Blood supply": "Profunda brachii artery; posterior circumflex humeral artery",
    "Action": "Elbow extension; extension and adduction of the shoulder"
   },
-  "function": "The only head that crosses the shoulder, forming the medial bulk of the back of the arm. It descends between teres minor and teres major, separating the quadrangular space laterally from the triangular space medially, and bounds the triangular interval below teres major. Because it spans two joints, it is stretched with the arm overhead and generates most force with the shoulder flexed. It also supports the inferior shoulder capsule and helps resist downward displacement of the humeral head when carrying loads.",
+  "function": "The only head that crosses the shoulder, forming the medial bulk of the back of the arm. It descends between teres minor and teres major, separating the quadrangular space laterally from the triangular space medially, and bounds the triangular interval below teres major. Because it spans two joints, it is stretched with the arm overhead. It also supports the inferior shoulder capsule and helps resist downward displacement of the humeral head when carrying loads.",
   "related": [
    "radial_nerve",
    "scapula",

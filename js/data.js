@@ -4,6 +4,7 @@ import { PARTS } from './rig/index.js';
 import profiles from '../data/guidance/profiles.json' with { type: 'json' };
 import additions from '../data/guidance/catalog.json' with { type: 'json' };
 import references from '../data/guidance/references.json' with { type: 'json' };
+import anatomy from '../data/guidance/anatomy.json' with { type: 'json' };
 
 export const DATA = {};
 
@@ -260,6 +261,9 @@ export function resolveGuidance(id, types = []) {
     for (const ref of from?.references ?? []) sources.add(ref);
   }
   for (const ref of profile.references ?? []) sources.add(ref);
-  return { summary, ...fields, tier, inheritedFrom, context,
-    sources: [...sources].map(ref => references[ref]).filter(Boolean) };
+  // Chapters behind the anatomy text: the record's own, its group's, or only its region's.
+  const chapter = [d, ...lineage].map(entry => anatomy.records[entry.id]).find(Boolean);
+  const named = keys => [...keys].map(ref => references[ref]).filter(Boolean);
+  return { summary, ...fields, tier, inheritedFrom, context, sources: named(sources),
+    anatomySources: named(chapter ?? anatomy.regions[d.part] ?? []), regional: !chapter };
 }

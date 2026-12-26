@@ -1607,10 +1607,10 @@
   ],
   "facts": {
    "Attachments": "Tip of the styloid process of the temporal bone to the lesser horn of the hyoid",
-   "Function": "Suspends the hyoid from the skull base; gives origin to the lowest fibres of the middle pharyngeal constrictor and part of styloglossus",
+   "Function": "Suspends the hyoid from the skull base; gives origin to the highest fibres of the middle pharyngeal constrictor and part of styloglossus",
    "Clinical test (for clinicians)": "In Eagle syndrome, palpating an elongated styloid through the tonsillar fossa reproduces the pain"
   },
-  "function": "A fibrous cord running from the tip of the styloid process to the lesser horn of the hyoid along the lateral wall of the oropharynx, deep to the stylohyoid muscle. It is the remnant of the second pharyngeal arch (Reichert's) cartilage, which also forms the styloid process and lesser horn, so it can partly or completely ossify to give an elongated styloid-stylohyoid complex. It suspends the hyoid and gives origin to the lowest fibres of the middle pharyngeal constrictor; the internal carotid artery passes medial and the external carotid lateral to the styloid process above it.",
+  "function": "A fibrous cord running from the tip of the styloid process to the lesser horn of the hyoid along the lateral wall of the oropharynx, deep to the stylohyoid muscle. It is the remnant of the second pharyngeal arch (Reichert's) cartilage, which also forms the styloid process and lesser horn, so it can partly or completely ossify to give an elongated styloid-stylohyoid complex. It suspends the hyoid and gives origin to the highest fibres of the middle pharyngeal constrictor; the internal carotid artery passes medial and the external carotid lateral to the styloid process above it.",
   "related": [
    "temporal_bone",
    "hyoid_bone",

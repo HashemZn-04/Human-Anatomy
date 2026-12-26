@@ -345,11 +345,10 @@ function motorSupply(d, sel, types) {
       ? 'The nerve is gold. The muscle is translucent.'
       : 'Select a link to isolate the pair. Only selected motor links are shown.'}</p>`);
 }
+const sourceLinks = sources => sources.map(({label, title, url}) =>
+  /^https:\/\//i.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label || title)}</a>` : esc(label || title));
 function references(sources) {
-  if (!sources?.length) return '';
-  const items = sources.map(({label, title, url}) =>
-    /^https:\/\//i.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label || title)}</a>` : esc(label || title));
-  return disclosure('References', items.join(''), 'references');
+  return sources?.length ? disclosure('References', sourceLinks(sources).join(''), 'references') : '';
 }
 function disclosure(title, body, key, open = false) {
   return body ? `<details class="reading" data-topic="${key}"${open ? ' open' : ''}>
@@ -366,6 +365,8 @@ function anatomyNotes(d, sel, types, metadata) {
   const reverse = (referencedBy.get(d.id) ?? []).filter(id => presentIdSet().has(id) && !related.includes(id));
   const kids = d.children.filter(id => presentIdSet().has(id)).sort((a, b) => compareNames(DATA[a].name, DATA[b].name));
   const links = (label, ids) => ids.length ? section(label, ids.map(chipFor).join('')) : '';
+  const shown = guide.anatomySources?.length ? `<p class="note sources">Sources shown: ${sourceLinks(guide.anatomySources).join(', ')}.${
+    guide.regional ? ' They cover this body region, not this structure on its own.' : ''}</p>` : '';
   return [
     d.inferredLevel ? '<p class="note">Level inferred from the order of the roots and their exits alongside the vertebrae. The source groups several levels together.</p>' : '',
     d.id.endsWith('_tendon_surface') ? '<p class="note">This selection follows the attachment markings on the muscle surface. It may include more than one attachment.</p>' : '',
@@ -377,8 +378,8 @@ function anatomyNotes(d, sel, types, metadata) {
     disclosure('Maintenance &amp; injury prevention', bullets('maintenance'), 'maintenance'),
     disclosure('First steps for symptoms', bullets('resolution'), 'resolution'),
     disclaimer,
-    d.function && guide.summary !== d.function ? disclosure('Anatomy in detail', '<p>' + esc(d.function) + '</p>', 'anatomy') : '',
-    d.facts && Object.keys(d.facts).length ? disclosure('Key facts', factsTable(d.facts), 'facts') : '',
+    d.function && guide.summary !== d.function ? disclosure('Anatomy in detail', '<p>' + esc(d.function) + '</p>' + shown, 'anatomy') : '',
+    d.facts && Object.keys(d.facts).length ? disclosure('Key facts', factsTable(d.facts) + shown, 'facts') : '',
     d.catalog && !d.function ? disclosure('Structure details', factsTable(metadata), 'metadata') : '',
     references(guide.sources),
     links('Includes (' + kids.length + ')', kids),

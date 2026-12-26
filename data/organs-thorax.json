@@ -550,7 +550,7 @@
    "Auscultation": "Apex (left 5th intercostal space, midclavicular line), radiating to the axilla",
    "Closes": "At the start of left ventricular systole (main component of S1)"
   },
-  "function": "The mitral valve guards the left atrioventricular orifice with two leaflets: a large anterior leaflet in fibrous continuity with the aortic valve, and a longer, scalloped posterior leaflet. Chordae tendineae anchor both leaflets to the anterolateral and posteromedial papillary muscles, which tense in systole so the leaflets meet and do not prolapse under left ventricular pressure. It opens in diastole for ventricular filling, and its closure is the loudest part of the first heart sound.",
+  "function": "The mitral valve guards the left atrioventricular orifice with two leaflets: a large anterior leaflet in fibrous continuity with the aortic valve, and a shorter, scalloped posterior leaflet that occupies about two-thirds of the annulus. Chordae tendineae anchor both leaflets to the anterolateral and posteromedial papillary muscles, which tense in systole so the leaflets meet and do not prolapse under left ventricular pressure. It opens in diastole for ventricular filling, and its closure is the loudest part of the first heart sound.",
   "related": [
    "left_atrium",
    "left_ventricle",

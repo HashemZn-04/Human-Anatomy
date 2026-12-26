@@ -386,5 +386,345 @@
   "gbs": {
     "label": "NHS · Guillain-Barré syndrome",
     "url": "https://www.nhs.uk/conditions/guillain-barre-syndrome/"
+  },
+  "openstax11_5": {
+    "label": "OpenStax · Muscles of the Pectoral Girdle and Upper Limbs",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+  },
+  "spShoulderMuscles": {
+    "label": "StatPearls · Shoulder muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK534836/"
+  },
+  "spArmMuscles": {
+    "label": "StatPearls · Arm muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK554420/"
+  },
+  "spForearmCompartments": {
+    "label": "StatPearls · Forearm compartments",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539784/"
+  },
+  "spHandIntrinsic": {
+    "label": "StatPearls · Hand intrinsic muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539810/"
+  },
+  "spRadiocarpalJoint": {
+    "label": "StatPearls · Radiocarpal joint",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539744/"
+  },
+  "spCarpalLigaments": {
+    "label": "StatPearls · Carpal ligament instability",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK557729/"
+  },
+  "openstax11_3": {
+    "label": "OpenStax · Axial Muscles of the Head, Neck, and Back",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back"
+  },
+  "spNeckFascia": {
+    "label": "StatPearls · Deep cervical neck fascia",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK541091/"
+  },
+  "spScalenes": {
+    "label": "StatPearls · Scalenus muscle",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK519058/"
+  },
+  "spSuboccipital": {
+    "label": "StatPearls · Suboccipital muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK567762/"
+  },
+  "spInfrahyoid": {
+    "label": "StatPearls · Thyroid (infrahyoid) muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK541063/"
+  },
+  "spLaryngealMuscles": {
+    "label": "StatPearls · Laryngeal muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/"
+  },
+  "openstax11_4": {
+    "label": "OpenStax · Axial Muscles of the Abdominal Wall, and Thorax",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"
+  },
+  "spPectoralMuscles": {
+    "label": "StatPearls · Pectoral muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545241/"
+  },
+  "openstax8_1": {
+    "label": "OpenStax · The Pectoral Girdle",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+  },
+  "openstax8_2": {
+    "label": "OpenStax · Bones of the Upper Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+  },
+  "spCarpalBones": {
+    "label": "StatPearls · Carpal bones",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK535382/"
+  },
+  "spHandBones": {
+    "label": "StatPearls · Hand bones",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK547684/"
+  },
+  "spBrachialPlexus": {
+    "label": "StatPearls · Brachial plexus",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK531473/"
+  },
+  "spUpperLimbNerves": {
+    "label": "StatPearls · Upper limb nerves",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK526056/"
+  },
+  "openstax19_1": {
+    "label": "OpenStax · Heart Anatomy",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+  },
+  "spPericardium": {
+    "label": "StatPearls · Pericardium",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482256/"
+  },
+  "spMitralValve": {
+    "label": "StatPearls · Mitral valve",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK549884/"
+  },
+  "openstax22_1": {
+    "label": "OpenStax · Organs and Structures of the Respiratory System",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+  },
+  "spLungs": {
+    "label": "StatPearls · Lungs",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470197/"
+  },
+  "openstax23_3": {
+    "label": "OpenStax · The Mouth, Pharynx, and Esophagus",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+  },
+  "spLarynx": {
+    "label": "StatPearls · Larynx",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538202/"
+  },
+  "spThyroid": {
+    "label": "StatPearls · Thyroid",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470452/"
+  },
+  "spParathyroid": {
+    "label": "StatPearls · Parathyroid",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537203/"
+  },
+  "openstax25_2": {
+    "label": "OpenStax · Gross Anatomy of Urine Transport",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+  },
+  "spBladder": {
+    "label": "StatPearls · Bladder",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK531465/"
+  },
+  "spAbdomen": {
+    "label": "StatPearls · Abdomen",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK553104/"
+  },
+  "spStomach": {
+    "label": "StatPearls · Stomach",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482334/"
+  },
+  "spKidneys": {
+    "label": "StatPearls · Kidneys",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482385/"
+  },
+  "spSpleen": {
+    "label": "StatPearls · Spleen",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482235/"
+  },
+  "openstax11_6": {
+    "label": "OpenStax · Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+  },
+  "openstax7_3": {
+    "label": "OpenStax · The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column"
+  },
+  "openstax7_4": {
+    "label": "OpenStax · The Thoracic Cage",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-4-the-thoracic-cage"
+  },
+  "openstax8_3": {
+    "label": "OpenStax · The Pelvic Girdle and Pelvis",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-the-pelvic-girdle-and-pelvis"
+  },
+  "openstax8_4": {
+    "label": "OpenStax · Bones of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb"
+  },
+  "openstax9_6": {
+    "label": "OpenStax · Anatomy of Selected Synovial Joints",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints"
+  },
+  "openstax13_4": {
+    "label": "OpenStax · The Peripheral Nervous System",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system"
+  },
+  "spBackMuscles": {
+    "label": "StatPearls · Back muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537074/"
+  },
+  "spVertebralColumn": {
+    "label": "StatPearls · Vertebral column",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK525969/"
+  },
+  "spDiscs": {
+    "label": "StatPearls · Intervertebral discs",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470583/"
+  },
+  "spRibs": {
+    "label": "StatPearls · Ribs",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538328/"
+  },
+  "spSternum": {
+    "label": "StatPearls · Sternum",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK541141/"
+  },
+  "spPiriformis": {
+    "label": "StatPearls · Piriformis muscle",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK519497/"
+  },
+  "spThighMuscles": {
+    "label": "StatPearls · Thigh muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482445/"
+  },
+  "spHipJoint": {
+    "label": "StatPearls · Hip joint",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470555/"
+  },
+  "spKnee": {
+    "label": "StatPearls · Knee",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK500017/"
+  },
+  "spLegAnterior": {
+    "label": "StatPearls · Anterior compartment of the leg",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539725/"
+  },
+  "spLegLateral": {
+    "label": "StatPearls · Lateral compartment of the leg",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK519526/"
+  },
+  "spLegPosterior": {
+    "label": "StatPearls · Posterior compartment of the leg",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537340/"
+  },
+  "spAchilles": {
+    "label": "StatPearls · Achilles tendon",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK499917/"
+  },
+  "spFootAnkle": {
+    "label": "StatPearls · Foot and ankle",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK546698/"
+  },
+  "spSciatic": {
+    "label": "StatPearls · Sciatic nerve",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482431/"
+  },
+  "spFemoralNerve": {
+    "label": "StatPearls · Femoral nerve",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK556065/"
+  },
+  "spCommonFibular": {
+    "label": "StatPearls · Common fibular nerve",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532968/"
+  },
+  "openstax7_2": {
+    "label": "OpenStax · The Skull",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+  },
+  "openstax13_2": {
+    "label": "OpenStax · The Central Nervous System",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+  },
+  "openstax5_1": {
+    "label": "OpenStax · Layers of the Skin",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin"
+  },
+  "spFacialMuscles": {
+    "label": "StatPearls · Facial muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK493209/"
+  },
+  "spScalp": {
+    "label": "StatPearls · Scalp",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK551565/"
+  },
+  "spMastication": {
+    "label": "StatPearls · Mastication muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK541027/"
+  },
+  "spExtraocular": {
+    "label": "StatPearls · Eye extraocular muscles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK519565/"
+  },
+  "spTongue": {
+    "label": "StatPearls · Tongue",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK507782/"
+  },
+  "spPalate": {
+    "label": "StatPearls · Palate",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK557817/"
+  },
+  "spPharynx": {
+    "label": "StatPearls · Pharynx",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK544271/"
+  },
+  "spTmj": {
+    "label": "StatPearls · Temporomandibular joint",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538486/"
+  },
+  "spMiddleEar": {
+    "label": "StatPearls · Middle ear anatomy and physiology",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482338/"
+  },
+  "spExternalEar": {
+    "label": "StatPearls · External ear anatomy",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK470359/"
+  },
+  "spSkull": {
+    "label": "StatPearls · Skull",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK499834/"
+  },
+  "spSkullForamen": {
+    "label": "StatPearls · Skull foramen",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK546621/"
+  },
+  "spOrbit": {
+    "label": "StatPearls · Orbit",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539843/"
+  },
+  "spHyoid": {
+    "label": "StatPearls · Hyoid bone",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK539726/"
+  },
+  "spTeeth": {
+    "label": "StatPearls · Teeth",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK557543/"
+  },
+  "spFontanelles": {
+    "label": "StatPearls · Fontanelles",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK542197/"
+  },
+  "spCortex": {
+    "label": "StatPearls · Cerebral cortex",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/"
+  },
+  "spBasalGanglia": {
+    "label": "StatPearls · Basal ganglia",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537141/"
+  },
+  "spSpinalCord": {
+    "label": "StatPearls · Spinal cord",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK559056/"
+  },
+  "spVagus": {
+    "label": "StatPearls · Cranial nerve 10 (vagus nerve)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537171/"
+  },
+  "spSkin": {
+    "label": "StatPearls · Skin (integument)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK441980/"
+  },
+  "spAorta": {
+    "label": "StatPearls · Heart aorta",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538140/"
   }
 }
