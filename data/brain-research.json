@@ -1,0 +1,3742 @@
+{
+  "disclaimer": "For learning only. These examples illustrate general study and health habits. They cannot target a single brain area or replace clinical advice.",
+  "sections": [
+    {
+      "name": "Cerebral lobes",
+      "ids": [
+        "frontal_lobe",
+        "parietal_lobe",
+        "temporal_lobe",
+        "occipital_lobe",
+        "insula",
+        "limbic_lobe"
+      ]
+    },
+    {
+      "name": "Functional cortical areas",
+      "ids": [
+        "broca",
+        "wernicke",
+        "motor",
+        "somatosensory",
+        "visual",
+        "prefrontal"
+      ]
+    },
+    {
+      "name": "Deep structures and pathways",
+      "ids": [
+        "amygdala",
+        "hippocampus",
+        "thalamus",
+        "hypothalamus",
+        "basal_ganglia",
+        "nucleus_accumbens",
+        "substantia_nigra",
+        "cingulate_gyrus",
+        "fornix",
+        "commissures",
+        "corpus_callosum",
+        "pituitary_gland",
+        "cerebellum",
+        "brainstem",
+        "ventricles"
+      ]
+    },
+    {
+      "name": "Frontal cortex and central sulcus",
+      "ids": [
+        "precentral_gyrus",
+        "central_sulcus",
+        "precentral_sulcus_superior_part",
+        "precentral_sulcus_inferior_part",
+        "paracentral_gyrus_and_sulcus",
+        "paracentral_sulcus",
+        "superior_frontal_gyrus",
+        "middle_frontal_gyrus",
+        "superior_frontal_sulcus",
+        "inferior_frontal_sulcus",
+        "opercular_part_of_inferior_frontal_gyrus",
+        "triangular_part_of_inferior_frontal_gyrus",
+        "orbital_part_of_inferior_frontal_gyrus",
+        "transverse_frontopolar_gyrus_and_sulcus",
+        "orbital_gyri",
+        "orbital_gyri_frontomarginal_gyrus_and_sulcus",
+        "orbital_sulci_h_shaped_orbital_sulci",
+        "orbital_sulci_lateral_orbital_sulcus",
+        "straight_gyrus_gyrus_rectus",
+        "olfactory_sulcus"
+      ]
+    },
+    {
+      "name": "Lateral fissure and insula",
+      "ids": [
+        "circular_sulcus_of_insula",
+        "anterior_horizontal_ramus_of_lateral_sulcus",
+        "anterior_ascending_ramus_of_lateral_sulcus",
+        "posterior_ramus_of_lateral_sulcus"
+      ]
+    },
+    {
+      "name": "Parietal cortex",
+      "ids": [
+        "postcentral_gyrus",
+        "postcentral_sulcus",
+        "superior_parietal_lobule",
+        "intraparietal_sulcus",
+        "supramarginal_gyrus",
+        "angular_gyrus",
+        "intermediate_sulcus_of_jensen",
+        "precuneus",
+        "subparietal_sulcus",
+        "parieto_occipital_sulcus"
+      ]
+    },
+    {
+      "name": "Temporal and ventral cortex",
+      "ids": [
+        "temporal_pole",
+        "superior_temporal_gyrus_lateral_part",
+        "superior_temporal_sulcus",
+        "middle_temporal_gyrus",
+        "inferior_temporal_sulcus",
+        "inferior_temporal_gyrus",
+        "transverse_temporal_gyri",
+        "temporal_plane",
+        "lateral_occipitotemporal_gyrus",
+        "medial_occipitotemporal_gyrus_parahippocampal",
+        "collateral_sulcus",
+        "posterior_transverse_collateral_sulcus",
+        "occipitotemporal_sulcus_lateral_part"
+      ]
+    },
+    {
+      "name": "Occipital cortex",
+      "ids": [
+        "calcarine_sulcus",
+        "cuneus",
+        "lingual_gyrus",
+        "occipital_pole",
+        "superior_occipital_gyri",
+        "lateral_occipital_gyrus_middle_occipital_gyrus",
+        "inferior_occipital_gyrus_and_sulcus",
+        "anterior_occipital_sulcus",
+        "transverse_occipital_sulcus",
+        "lunate_sulcus"
+      ]
+    },
+    {
+      "name": "Cingulate and limbic anatomy",
+      "ids": [
+        "cingulate_gyrus_and_sulcus_middle_anterior_part",
+        "cingulate_gyrus_and_sulcus_middle_posterior_part",
+        "cingulate_gyrus_and_sulcus_posterior_dorsal_part",
+        "cingulate_gyrus_posteroventral_part",
+        "cingulate_sulcus_marginal_part",
+        "mamillary_body",
+        "septal_nuclei",
+        "stria_terminalis",
+        "habenula",
+        "stria_medullaris_thalami"
+      ]
+    },
+    {
+      "name": "Basal nuclei and white matter",
+      "ids": [
+        "caudate_nucleus",
+        "putamen",
+        "globus_pallidus",
+        "lentiform_nucleus",
+        "cerebral_white_matter",
+        "anterior_commissure",
+        "posterior_commissure",
+        "hippocampal_commissure"
+      ]
+    },
+    {
+      "name": "Ventricles, meninges and pituitary",
+      "ids": [
+        "lateral_ventricles",
+        "third_ventricle",
+        "aqueduct_of_midbrain",
+        "fourth_ventricle",
+        "central_canal_of_medulla",
+        "choroid_plexus",
+        "septum_pellucidum",
+        "falx_cerebri",
+        "tentorium_cerebelli",
+        "adenohypophysis",
+        "neurohypophysis"
+      ]
+    },
+    {
+      "name": "Visual and auditory pathways",
+      "ids": [
+        "optic_chiasm",
+        "optic_tract",
+        "lateral_geniculate_body",
+        "medial_geniculate_body",
+        "inferior_colliculus",
+        "anterior_cochlear_nucleus",
+        "posterior_cochlear_nucleus"
+      ]
+    },
+    {
+      "name": "Brainstem anatomy",
+      "ids": [
+        "midbrain",
+        "pons",
+        "medulla_oblongata",
+        "base_of_peduncle",
+        "interpeduncular_fossa",
+        "red_nucleus",
+        "superior_colliculus",
+        "olive",
+        "pyramid_of_medulla_oblongata"
+      ]
+    },
+    {
+      "name": "Cranial nerve nuclei",
+      "ids": [
+        "nucleus_of_oculomotor_nerve",
+        "accessory_nucleus_of_oculomotor_nerve",
+        "nucleus_of_trochlear_nerve",
+        "nucleus_of_abducens_nerve",
+        "motor_nucleus_of_facial_nerve",
+        "superior_salivatory_nucleus",
+        "vestibular_nuclei",
+        "inferior_salivatory_nucleus",
+        "nucleus_of_solitary_tract",
+        "nucleus_ambiguus",
+        "posterior_nucleus_of_vagus_nerve",
+        "nucleus_of_accessory_nerve",
+        "nucleus_of_hypoglossal_nerve"
+      ]
+    },
+    {
+      "name": "Cerebellar lobules and connections",
+      "ids": [
+        "lingula_of_cerebellum",
+        "central_lobule",
+        "wing_of_central_lobule",
+        "culmen",
+        "anterior_quadrangular_lobule",
+        "declive",
+        "posterior_quadrangular_lobule",
+        "folium_of_vermis",
+        "superior_semilunar_lobule",
+        "tuber_of_vermis",
+        "inferior_semilunar_lobule",
+        "gracile_lobule",
+        "pyramis_of_vermis",
+        "biventral_lobule",
+        "uvula_of_vermis",
+        "tonsil_of_cerebellum",
+        "nodule_of_vermis",
+        "flocculus",
+        "peduncle_of_flocculus",
+        "superior_cerebellar_peduncle"
+      ]
+    }
+  ],
+  "profiles": {
+    "frontal_lobe": {
+      "name": "Frontal lobe",
+      "ids": [
+        "superior_frontal_gyrus",
+        "middle_frontal_gyrus",
+        "orbital_gyri",
+        "orbital_part_of_inferior_frontal_gyrus",
+        "triangular_part_of_inferior_frontal_gyrus",
+        "opercular_part_of_inferior_frontal_gyrus",
+        "precentral_gyrus",
+        "precentral_sulcus_superior_part",
+        "precentral_sulcus_inferior_part",
+        "transverse_frontopolar_gyrus_and_sulcus",
+        "inferior_frontal_sulcus",
+        "superior_frontal_sulcus",
+        "straight_gyrus_gyrus_rectus",
+        "orbital_gyri_frontomarginal_gyrus_and_sulcus",
+        "olfactory_sulcus",
+        "orbital_sulci_h_shaped_orbital_sulci",
+        "orbital_sulci_lateral_orbital_sulcus"
+      ],
+      "anatomy": "The frontal lobe extends from the forehead to the central sulcus. Its rear edge includes motor cortex. Further forward are several prefrontal regions.",
+      "function": "Frontal circuits help choose actions, maintain a goal, switch rules and organise language. Different tasks engage different parts of the lobe.",
+      "research": "Individual brain mapping shows regions for control and language side by side in the frontal lobe. Motor maps also include areas that coordinate several parts of the body.",
+      "practice": "Plan the steps of a familiar task, then revise the order under one new constraint. Check the result against your original goal. Improvements often stay close to what you practise.",
+      "refs": [
+        "frontal",
+        "motor",
+        "language",
+        "training"
+      ]
+    },
+    "parietal_lobe": {
+      "name": "Parietal lobe",
+      "ids": [
+        "postcentral_gyrus",
+        "postcentral_sulcus",
+        "superior_parietal_lobule",
+        "intraparietal_sulcus",
+        "supramarginal_gyrus",
+        "angular_gyrus",
+        "intermediate_sulcus_of_jensen",
+        "precuneus",
+        "subparietal_sulcus"
+      ],
+      "anatomy": "Behind the central sulcus, the parietal lobe spans the postcentral gyrus, superior and inferior parietal regions and the medial precuneus.",
+      "function": "It combines touch, position sense, vision and attention to represent the body and guide actions in space. Some inferior regions also participate in language and memory.",
+      "research": "During a 7 T imaging study, patterns in superior parietal and primary sensory areas carried information about hand posture when the hand was touched.",
+      "practice": "Draw a familiar room from memory. Rotate the page, point out where objects should be from a different viewpoint, then check your sketch.",
+      "refs": [
+        "cortex",
+        "touch",
+        "search",
+        "practice"
+      ]
+    },
+    "temporal_lobe": {
+      "name": "Temporal lobe",
+      "ids": [
+        "temporal_pole",
+        "transverse_temporal_gyri",
+        "temporal_plane",
+        "superior_temporal_gyrus_lateral_part",
+        "superior_temporal_sulcus",
+        "middle_temporal_gyrus",
+        "inferior_temporal_sulcus",
+        "inferior_temporal_gyrus",
+        "lateral_occipitotemporal_gyrus",
+        "medial_occipitotemporal_gyrus_parahippocampal",
+        "hippocampus",
+        "amygdala"
+      ],
+      "anatomy": "The temporal lobe lies below the lateral sulcus. It includes hearing regions on its upper surface and memory structures deep on its medial side.",
+      "function": "Its networks help recognise sounds and objects, interpret language and link events to their context.",
+      "research": "Research separates regions that track acoustic timing from areas that combine words into meaningful messages. These processes interact during conversation.",
+      "practice": "Listen to a short account and retell it without looking at the text. Check what changed, then try recalling the main points another day.",
+      "refs": [
+        "cortex",
+        "language",
+        "timing",
+        "recognition",
+        "spacing",
+        "practice"
+      ]
+    },
+    "occipital_lobe": {
+      "name": "Occipital lobe",
+      "ids": [
+        "calcarine_sulcus",
+        "cuneus",
+        "lingual_gyrus",
+        "occipital_pole",
+        "superior_occipital_gyri",
+        "inferior_occipital_gyrus_and_sulcus",
+        "lateral_occipital_gyrus_middle_occipital_gyrus",
+        "lunate_sulcus",
+        "anterior_occipital_sulcus",
+        "transverse_occipital_sulcus",
+        "posterior_transverse_collateral_sulcus"
+      ],
+      "anatomy": "The rear of each cerebral hemisphere contains visual cortex. Its medial surface includes the calcarine sulcus between the cuneus and lingual gyrus.",
+      "function": "Several maps represent where things fall in the opposite half of visual space. Their signals support both object recognition and visually guided action.",
+      "research": "Fine folds can help predict some human visual map boundaries. Studies also find individual variation, especially in areas bordering primary visual cortex.",
+      "practice": "Identify the same object in outline, from behind and at a different scale. Check your answer before moving to another example.",
+      "refs": [
+        "visualPath",
+        "visFolds",
+        "visMaps",
+        "practice"
+      ]
+    },
+    "insula": {
+      "name": "Insular lobe (insula)",
+      "ids": [
+        "insula"
+      ],
+      "anatomy": "Folded cortex deep in the lateral sulcus, covered by parts of the frontal, parietal and temporal lobes.",
+      "function": "Insular regions integrate signals about touch, temperature and internal bodily state. Anterior regions also contribute to deciding which signals deserve attention.",
+      "research": "In 2026, stimulation and recordings in 87 people with implanted electrodes distinguished four functional zones. Responses ranged from bodily sensations to more integrated internal states.",
+      "practice": "Briefly notice a neutral sensation such as contact with a chair. Then let attention widen to nearby sounds. This illustrates changes of focus without measuring insular activity.",
+      "refs": [
+        "cortex",
+        "insula",
+        "salience",
+        "attention"
+      ]
+    },
+    "limbic_lobe": {
+      "name": "Limbic lobe",
+      "ids": [
+        "cingulate_gyrus_and_sulcus_middle_anterior_part",
+        "cingulate_gyrus_and_sulcus_middle_posterior_part",
+        "cingulate_gyrus_and_sulcus_posterior_dorsal_part",
+        "cingulate_gyrus_posteroventral_part",
+        "medial_occipitotemporal_gyrus_parahippocampal"
+      ],
+      "approximate": "Selected medial folds illustrate the anatomical lobe. The affective network includes additional structures.",
+      "anatomy": "A ring of cortex on the inner hemisphere includes cingulate and parahippocampal regions around the corpus callosum and upper brainstem.",
+      "function": "It connects information about places and events with motivational context and bodily state.",
+      "research": "Modern accounts expand the classic memory circuit into several linked routes through cortex, hippocampus and thalamus. The label “limbic” has different meanings in anatomy and functional imaging.",
+      "practice": "Recall where a recent conversation took place and the order of events. Compare this account with a calendar entry or another person’s recollection.",
+      "refs": [
+        "limbic",
+        "memory",
+        "practice"
+      ]
+    },
+    "broca": {
+      "name": "Broca's area",
+      "ids": [
+        "opercular_part_of_inferior_frontal_gyrus",
+        "triangular_part_of_inferior_frontal_gyrus"
+      ],
+      "side": "L",
+      "approximate": "Classical left-sided approximation. A person’s language areas and dominant hemisphere can differ.",
+      "anatomy": "A classical language landmark in the dominant inferior frontal gyrus. The left opercular and triangular parts are shown here.",
+      "function": "Contributes to combining words and organising speech. Neighbouring frontal circuits also help programme articulation and select among competing actions.",
+      "research": "Current models distinguish a dorsal pathway linking heard speech to articulation and a ventral pathway connecting sounds to meaning. Individual maps place language-responsive patches beside areas for other tasks.",
+      "practice": "Describe a picture in one sentence, then change its tense or word order while keeping the meaning. Revisit the exercise later and check it against a model answer.",
+      "refs": [
+        "language",
+        "dual",
+        "practice",
+        "spacing"
+      ]
+    },
+    "wernicke": {
+      "name": "Wernicke's area",
+      "ids": [
+        "superior_temporal_gyrus_lateral_part",
+        "supramarginal_gyrus",
+        "angular_gyrus"
+      ],
+      "side": "L",
+      "approximate": "The posterior temporal and adjacent parietal landmarks illustrate a broad historical region. Its boundaries and lateralisation vary.",
+      "anatomy": "A historical label centred on posterior superior temporal cortex. This view includes adjacent inferior parietal landmarks on the left.",
+      "function": "Temporal and parietal regions contribute to recognising speech sounds, retrieving meaning and linking sounds with speech movements. Understanding a sentence also recruits frontal and other temporal regions.",
+      "research": "The dual-stream model distinguishes sound-to-meaning routes from sound-to-action routes. Modern language mapping finds multiple interacting regions with variable boundaries across people.",
+      "practice": "Listen to a short passage. Paraphrase it, then check the original for missing details and implied meanings. Repeat with a new passage after a break.",
+      "refs": [
+        "dual",
+        "language",
+        "practice",
+        "spacing"
+      ]
+    },
+    "motor": {
+      "name": "Primary motor cortex",
+      "ids": [
+        "precentral_gyrus"
+      ],
+      "approximate": "The precentral gyrus is a surface landmark. Its full extent includes tissue outside M1.",
+      "anatomy": "Primary motor cortex (M1) lies on the precentral gyrus and extends into the front bank of the central sulcus.",
+      "function": "Descending pathways carry signals for voluntary movement, especially precise control of the opposite hand and fingers.",
+      "research": "In 2023, high-resolution mapping identified zones related to broader action planning between foot, hand and mouth representations. Movement maps are more complex than a continuous body diagram.",
+      "practice": "Learn a short finger pattern slowly and accurately. Once it is familiar, alternate it with another pattern and test both after a break.",
+      "refs": [
+        "motor",
+        "plasticity",
+        "skills"
+      ]
+    },
+    "somatosensory": {
+      "name": "Primary somatosensory cortex",
+      "ids": [
+        "postcentral_gyrus"
+      ],
+      "approximate": "The highlighted gyrus approximates several adjoining sensory maps.",
+      "anatomy": "Primary somatosensory cortex (S1) covers much of the postcentral gyrus immediately behind the central sulcus.",
+      "function": "Receives information about touch and body position, mainly from the opposite side. Neighbouring populations encode different features of the same contact.",
+      "research": "In a high-field MRI experiment, S1 activity during touch distinguished an open hand from a closed hand. The pattern carried information about posture alongside contact.",
+      "practice": "With your eyes closed and seated, identify a few familiar, safe objects by touch. Check each answer and note which textures or shapes were most informative.",
+      "refs": [
+        "touch",
+        "cortex",
+        "practice"
+      ]
+    },
+    "visual": {
+      "name": "Primary visual cortex",
+      "ids": [
+        "calcarine_sulcus",
+        "cuneus",
+        "lingual_gyrus"
+      ],
+      "approximate": "V1 occupies parts of the highlighted banks. Its measured visual field borders are unavailable in this atlas.",
+      "anatomy": "Primary visual cortex (V1) runs along the upper and lower banks of the calcarine sulcus on the inner occipital surface.",
+      "function": "Neighbouring points of visual space map to nearby cortical locations. The upper bank represents the opposite lower visual field and the lower bank represents the opposite upper field.",
+      "research": "Imaging can estimate visual field maps in individuals. Predictive processing models explore how signals from higher areas interact with the incoming visual pattern.",
+      "practice": "Sketch the calcarine sulcus from memory. Label the banks for upper and lower visual fields, then compare the drawing with this view.",
+      "refs": [
+        "visualPath",
+        "visMaps",
+        "prediction",
+        "practice"
+      ]
+    },
+    "prefrontal": {
+      "name": "Prefrontal cortex",
+      "ids": [
+        "superior_frontal_gyrus",
+        "middle_frontal_gyrus",
+        "orbital_gyri"
+      ],
+      "approximate": "Selected frontal gyri illustrate this large territory. Their posterior parts can extend into motor planning regions.",
+      "anatomy": "Association cortex towards the front of the frontal lobes includes lateral, medial and orbital regions with different connections.",
+      "function": "Supports planning and adapting behaviour by maintaining rules, comparing possible outcomes and using context to choose an action.",
+      "research": "Studies of lateral prefrontal cortex show gradual changes in how regions represent task information. Orbitofrontal studies also find signals about the current situation as well as expected value.",
+      "practice": "Set a concrete goal and choose two possible strategies. Record a prediction, try one strategy and revise it using feedback. Test the skill in the setting where you need it.",
+      "refs": [
+        "control",
+        "valuation",
+        "training"
+      ]
+    },
+    "amygdala": {
+      "name": "Amygdala",
+      "ids": [
+        "amygdala"
+      ],
+      "anatomy": "A collection of nuclei deep in each anterior temporal lobe, immediately in front of the hippocampus.",
+      "function": "Learns which cues predict significant outcomes, including threats and rewards. Through links with memory and autonomic circuits, that learning can influence future choices and bodily responses.",
+      "research": "Human intracranial recordings in 2026 found changes in rhythmic activity across the amygdala, hippocampus and frontal areas during approach and avoidance. Differences between amygdala nuclei are hidden in this mesh.",
+      "practice": "Use a low-stakes choice as an example. Write down a predicted outcome, what actually happened and which cue influenced your judgement. Revisit the prediction another day.",
+      "refs": [
+        "affect",
+        "amygdala",
+        "threat",
+        "practice"
+      ]
+    },
+    "hippocampus": {
+      "name": "Hippocampus",
+      "ids": [
+        "hippocampus"
+      ],
+      "anatomy": "A curved structure on the medial floor of each temporal horn of the lateral ventricles. Its head lies behind the amygdala.",
+      "function": "Helps bind events to a place, time and context. It contributes to forming new episodic memories and to spatial navigation.",
+      "research": "A 2025 study found a gradient along the human hippocampus in responses to the spatial scale of novelty. Regions of posterior medial cortex showed a related pattern.",
+      "practice": "Sketch a route without a map, check it, then recall it again the next day. Spacing retrieval and allowing regular sleep can help stabilise new memories.",
+      "refs": [
+        "novelty",
+        "memory",
+        "spacing",
+        "practice",
+        "sleep"
+      ]
+    },
+    "thalamus": {
+      "name": "Thalamus",
+      "ids": [
+        "thalamus"
+      ],
+      "anatomy": "Paired collections of nuclei form much of the side walls of the third ventricle above the midbrain.",
+      "function": "Routes sensory and movement-related signals to cortex and receives extensive feedback. Different nuclei also contribute to alertness, attention and reasoning.",
+      "research": "In a 7 T imaging experiment, harder reasoning problems changed coupling between thalamus and frontal regions. A single thalamic surface hides many specialised circuits.",
+      "practice": "Compare two ways of solving the same puzzle. After a break, explain why each step was necessary and check your reasoning.",
+      "refs": [
+        "thalamus",
+        "reasoning",
+        "practice"
+      ]
+    },
+    "hypothalamus": {
+      "name": "Hypothalamus",
+      "ids": [
+        "hypothalamus"
+      ],
+      "anatomy": "A small region below the thalamus in the floor and lower walls of the third ventricle, connected to the pituitary stalk.",
+      "function": "Coordinates temperature, hunger, thirst, daily rhythms and hormonal responses by linking neural signals to autonomic and endocrine systems.",
+      "research": "In 2025, high-field imaging of six hypothalamic regions found different patterns of cortical coupling. The lateral region showed particularly widespread connections.",
+      "practice": "Protect a regular sleep routine. To study this pathway, trace how a hypothalamic signal could reach each lobe of the pituitary by a different route.",
+      "refs": [
+        "hypothalamus",
+        "neuralLobe",
+        "health"
+      ]
+    },
+    "basal_ganglia": {
+      "name": "Basal ganglia",
+      "ids": [
+        "caudate_nucleus",
+        "putamen",
+        "globus_pallidus",
+        "lentiform_nucleus"
+      ],
+      "approximate": "The lentiform nucleus includes the putamen and globus pallidus. These overlapping atlas labels describe the same anatomy at different levels.",
+      "anatomy": "The caudate, putamen and pallidum lie deep within the cerebral hemispheres. Related circuitry also includes midbrain and subthalamic nuclei.",
+      "function": "Loops with cortex and thalamus help select actions and adapt behaviour from feedback. Different loops support movement, motivation and cognition.",
+      "research": "Direct human recordings have detected changes in striatal dopamine after both better and worse outcomes than expected. Timing differed for reward and punishment signals.",
+      "practice": "Try a short sequence of movements with clear accuracy feedback. Vary the order once familiar and reassess after a break. Track accuracy alongside speed.",
+      "refs": [
+        "basal",
+        "dopamine",
+        "skills"
+      ]
+    },
+    "nucleus_accumbens": {
+      "name": "Nucleus accumbens",
+      "ids": [],
+      "marker": [
+        0.012,
+        1.62,
+        0.022
+      ],
+      "approximate": "Schematic landmark at the ventral caudate and putamen junction. The model has no separate surface for this nucleus. Marker size is illustrative.",
+      "anatomy": "Ventral striatal tissue where the head of the caudate meets the front of the putamen, near the anterior commissure.",
+      "function": "Links cues about likely outcomes to motivation, learning and willingness to expend effort.",
+      "research": "The borders with adjacent striatal tissue blend gradually on anatomical scans. Human dopamine studies also show that learning signals can reflect both rewards and penalties.",
+      "practice": "Predict which of two study strategies will help you recall a fact. Try them on comparable examples, then check actual recall the next day.",
+      "refs": [
+        "accumbens",
+        "dopamine",
+        "practice"
+      ]
+    },
+    "substantia_nigra": {
+      "name": "Substantia nigra",
+      "ids": [],
+      "marker": [
+        0.009,
+        1.61,
+        0.001
+      ],
+      "approximate": "Schematic midbrain landmark between the peduncle base and red nucleus. No separate surface is available. Marker size does not represent the nucleus.",
+      "anatomy": "A band of grey matter in each side of the midbrain between the base of the cerebral peduncle and the tegmentum, near the red nucleus.",
+      "function": "The compact part sends dopamine to the striatum. The reticular part carries inhibitory output from the basal ganglia to targets involved in movement and gaze.",
+      "research": "High-field microscopy combined with tissue sections distinguishes boundaries that standard imaging can miss. Dopamine recordings in the striatum show outcome signals with different time courses.",
+      "practice": "Trace a route from the midbrain to the striatum, then name the two parts of the substantia nigra from memory. General physical activity supports health but cannot selectively exercise this nucleus.",
+      "refs": [
+        "nigra",
+        "midbrain",
+        "dopamine",
+        "exercise",
+        "practice"
+      ]
+    },
+    "cingulate_gyrus": {
+      "name": "Cingulate gyrus",
+      "ids": [
+        "cingulate_gyrus_and_sulcus_middle_anterior_part",
+        "cingulate_gyrus_and_sulcus_middle_posterior_part",
+        "cingulate_gyrus_and_sulcus_posterior_dorsal_part",
+        "cingulate_gyrus_posteroventral_part"
+      ],
+      "approximate": "The available middle and posterior segments show only part of the full cingulate arch.",
+      "anatomy": "This medial cortical arch curves above and behind the corpus callosum. Its different sectors connect to different networks.",
+      "function": "Anterior and middle regions participate in monitoring demands, internal state and action. Posterior regions contribute to contextual and autobiographical memory.",
+      "research": "Functional imaging reveals gradual transitions in connectivity along the cingulate. Recent stimulation studies also report distinct bodily experiences from nearby sites.",
+      "practice": "Compare remembering a past journey with deciding what to do after a delay. List the memory, monitoring and planning demands that each example creates.",
+      "refs": [
+        "cingulate",
+        "awareness",
+        "dmn",
+        "salience",
+        "practice"
+      ]
+    },
+    "fornix": {
+      "name": "Fornix",
+      "ids": [
+        "fornix"
+      ],
+      "anatomy": "An arched white matter bundle below the corpus callosum. Fibres run from the hippocampal formation towards the septal region and mammillary bodies.",
+      "function": "Carries signals important for recalling an event together with its context through a wider hippocampal and diencephalic circuit.",
+      "research": "In patients with variable fornix damage, mammillary body volume was associated with event recall. Some other memory tests showed a different pattern, illustrating distinct contributions to memory.",
+      "practice": "Close the labels and trace the path from the hippocampus to the mammillary body. Later, draw the route and check which landmarks you retained.",
+      "refs": [
+        "memory",
+        "limbic",
+        "practice"
+      ]
+    },
+    "commissures": {
+      "name": "Commissures",
+      "ids": [
+        "corpus_callosum",
+        "anterior_commissure",
+        "posterior_commissure",
+        "hippocampal_commissure"
+      ],
+      "anatomy": "Several bundles cross the midline. The large corpus callosum lies above the ventricles, the anterior commissure near the front of the third ventricle and the posterior commissure above the cerebral aqueduct.",
+      "function": "Crossing fibres support communication between hemispheres and, in the posterior commissure, coordination of eye movements.",
+      "research": "Diffusion MRI estimates routes through white matter. Crossing fibres and reconstruction choices can yield false links or miss real ones. The same limits matter when interpreting a tract diagram.",
+      "practice": "Locate the anterior and posterior commissures in side view. Hide them and use the third ventricle and aqueduct to predict their positions.",
+      "refs": [
+        "anterior",
+        "eye",
+        "tracts",
+        "practice"
+      ]
+    },
+    "corpus_callosum": {
+      "name": "Corpus callosum",
+      "ids": [
+        "corpus_callosum"
+      ],
+      "anatomy": "The largest bundle connecting the cerebral hemispheres arches over the lateral ventricles. Its front bends into the genu and its thick rear end forms the splenium.",
+      "function": "Supports coordination of sensory, motor and higher cognitive information between the two cerebral hemispheres.",
+      "research": "Modern tractography estimates callosal pathways from diffusion patterns. Resolving where fibres end becomes harder where several bundles cross or fan out.",
+      "practice": "Use a simple two-hand rhythm to study coordination. Practise it accurately, then swap the sequence and compare errors. Changes in performance reflect a distributed system.",
+      "refs": [
+        "brain",
+        "tracts",
+        "skills"
+      ]
+    },
+    "pituitary_gland": {
+      "name": "Pituitary gland",
+      "ids": [
+        "adenohypophysis",
+        "neurohypophysis"
+      ],
+      "anatomy": "A small endocrine gland below the hypothalamus in the sella turcica. A stalk connects it to the brain.",
+      "function": "The anterior lobe responds to signals arriving through portal blood vessels. The posterior lobe releases hormones made by hypothalamic neurons.",
+      "research": "High-field MRI can compare functional connections among neighbouring hypothalamic regions. Functional signals alone cannot establish how much hormone the pituitary releases.",
+      "practice": "Sketch both signalling routes to the gland and recall one hormone released by each lobe. Check your answer using the two lobe profiles.",
+      "refs": [
+        "pituitary",
+        "neuralLobe",
+        "hypothalamus",
+        "practice"
+      ]
+    },
+    "cerebellum": {
+      "name": "Cerebellum",
+      "ids": [
+        "lingula_of_cerebellum",
+        "central_lobule",
+        "wing_of_central_lobule",
+        "culmen",
+        "anterior_quadrangular_lobule",
+        "declive",
+        "posterior_quadrangular_lobule",
+        "folium_of_vermis",
+        "superior_semilunar_lobule",
+        "tuber_of_vermis",
+        "inferior_semilunar_lobule",
+        "gracile_lobule",
+        "pyramis_of_vermis",
+        "biventral_lobule",
+        "uvula_of_vermis",
+        "tonsil_of_cerebellum",
+        "nodule_of_vermis",
+        "flocculus",
+        "peduncle_of_flocculus",
+        "superior_cerebellar_peduncle"
+      ],
+      "anatomy": "Below the occipital lobes and behind the brainstem, two folded hemispheres meet at the midline vermis.",
+      "function": "Helps predict the sensory consequences of actions and adjust coordination, timing and balance. Other regions contribute to language and cognition.",
+      "research": "Individual scans reveal nearby cerebellar regions connected to different cerebral networks. Repeated movement mapping has also found evidence for an additional body map near the vermis.",
+      "practice": "Try alternating two short tapping rhythms. Use a steady beat for feedback, pause, then test how accurately you can reproduce each rhythm without the cue.",
+      "refs": [
+        "cb",
+        "cbCognition",
+        "cbMaps",
+        "skills"
+      ]
+    },
+    "brainstem": {
+      "name": "Brainstem",
+      "ids": [
+        "midbrain",
+        "pons",
+        "medulla_oblongata"
+      ],
+      "anatomy": "The midbrain, pons and medulla link the forebrain, cerebellum and spinal cord. Numerous cranial nerve nuclei lie within these three levels.",
+      "function": "Provides pathways for movement and sensation and supports breathing, circulation, arousal and coordinated eye and facial movements.",
+      "research": "Researchers compare high-field MRI with tissue sections to identify small neighbouring nuclei. The visibility of individual boundaries varies with imaging method.",
+      "practice": "Recall the three levels from top to bottom. Match each to a cranial nerve and verify its position. This is a geography exercise for structures whose essential functions run automatically.",
+      "refs": [
+        "stem",
+        "cn",
+        "stemMR",
+        "practice"
+      ]
+    },
+    "ventricles": {
+      "name": "Ventricular system",
+      "ids": [
+        "lateral_ventricles",
+        "third_ventricle",
+        "aqueduct_of_midbrain",
+        "fourth_ventricle",
+        "choroid_plexus"
+      ],
+      "anatomy": "Paired lateral ventricles communicate with a narrow third ventricle, which connects through the cerebral aqueduct to the fourth ventricle.",
+      "function": "These cavities contain cerebrospinal fluid (CSF). Fluid produced mainly by the choroid plexus circulates through the ventricles and around the brain and spinal cord.",
+      "research": "Measurements of fluid movement in people show pulsations on several timescales, including breathing and heartbeat. A static model shows the spaces but cannot depict individual flow patterns.",
+      "practice": "Follow a drop of fluid through the four ventricles. Close the labels and name the connecting passages, then check the route.",
+      "refs": [
+        "ventricles",
+        "fluid",
+        "practice"
+      ]
+    },
+    "precentral_gyrus": {
+      "name": "Precentral gyrus",
+      "ids": [
+        "precentral_gyrus"
+      ],
+      "anatomy": "The ridge immediately in front of the central sulcus, extending towards the medial surface.",
+      "function": "Contains much of primary motor cortex. Its descending signals help control voluntary movement on the opposite side.",
+      "research": "Detailed mapping has revealed planning-related zones interleaved with regions for particular body parts along the precentral gyrus.",
+      "practice": "Trace the ridge from its upper end towards the lateral sulcus, then point to it again with labels hidden.",
+      "refs": [
+        "motor",
+        "plasticity",
+        "practice"
+      ]
+    },
+    "central_sulcus": {
+      "name": "Central sulcus",
+      "ids": [
+        "central_sulcus"
+      ],
+      "anatomy": "A deep groove running down and forwards from the upper edge of each hemisphere.",
+      "function": "Separates frontal and parietal lobes. The front bank is mainly motor and the rear bank mainly sensory.",
+      "research": "Detailed mapping has revealed planning-related zones interleaved with regions for particular body parts along the precentral gyrus.",
+      "practice": "Use the groove to predict which adjacent ridge is motor and which is sensory. Verify both in turn.",
+      "refs": [
+        "motor",
+        "plasticity",
+        "practice",
+        "folds"
+      ]
+    },
+    "precentral_sulcus_superior_part": {
+      "name": "Superior precentral sulcus",
+      "ids": [
+        "precentral_sulcus_superior_part"
+      ],
+      "anatomy": "Upper segment of the groove immediately in front of the precentral gyrus.",
+      "function": "Marks a border of motor cortex. Its junction with the superior frontal sulcus helps locate areas for deliberate shifts of gaze.",
+      "research": "A visual search study distinguished activity for a relevant target from activity for an equally rare distraction. The response depended on the task as well as the display.",
+      "practice": "Locate the junction from above, then recognise it again in side view.",
+      "refs": [
+        "search",
+        "orient",
+        "practice",
+        "folds"
+      ]
+    },
+    "precentral_sulcus_inferior_part": {
+      "name": "Inferior precentral sulcus",
+      "ids": [
+        "precentral_sulcus_inferior_part"
+      ],
+      "anatomy": "Lower portion of the groove in front of the precentral gyrus, near the inferior frontal gyrus.",
+      "function": "Helps distinguish ventral movement-related cortex from neighbouring inferior frontal regions involved in language and control.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Find the lower precentral groove and predict where the opercular part of the inferior frontal gyrus sits.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice",
+        "motor"
+      ]
+    },
+    "paracentral_gyrus_and_sulcus": {
+      "name": "Paracentral gyrus and sulcus",
+      "ids": [
+        "paracentral_gyrus_and_sulcus"
+      ],
+      "anatomy": "The medial continuation of cortex around the upper end of the central sulcus.",
+      "function": "Includes areas involved in movement and sensation of the opposite leg and foot.",
+      "research": "Detailed mapping has revealed planning-related zones interleaved with regions for particular body parts along the precentral gyrus.",
+      "practice": "Start on the medial surface. Find where the motor and sensory strips bend over the upper edge.",
+      "refs": [
+        "motor",
+        "plasticity",
+        "practice",
+        "cortex"
+      ]
+    },
+    "paracentral_sulcus": {
+      "name": "Paracentral sulcus",
+      "ids": [
+        "paracentral_sulcus"
+      ],
+      "anatomy": "A groove usually identified on the medial frontal surface in front of the paracentral lobule.",
+      "function": "An anatomical landmark for medial motor territory. Its course and the way atlases divide nearby folds can vary.",
+      "research": "Anatomical atlases use the pattern of neighbouring grooves to label the cortex. Functional maps can run across these boundaries or occupy only part of one fold.",
+      "practice": "Predict the position of the leg area relative to the central sulcus and compare with the paracentral gyrus.",
+      "refs": [
+        "folds",
+        "cortex",
+        "atlases",
+        "practice",
+        "motor"
+      ]
+    },
+    "superior_frontal_gyrus": {
+      "name": "Superior frontal gyrus",
+      "ids": [
+        "superior_frontal_gyrus"
+      ],
+      "anatomy": "A long upper frontal ridge extending onto the medial wall of the hemisphere.",
+      "function": "Anterior regions participate in planning and control. Further back, medial regions help prepare movement sequences.",
+      "research": "Functional studies find that frontal and parietal control regions can coordinate differently when actions depend on an active rule or on familiar knowledge.",
+      "practice": "Compare planning a sequence of actions with performing it. Identify the anterior and posterior ends of this fold.",
+      "refs": [
+        "control",
+        "executive",
+        "practice",
+        "motor"
+      ]
+    },
+    "middle_frontal_gyrus": {
+      "name": "Middle frontal gyrus",
+      "ids": [
+        "middle_frontal_gyrus"
+      ],
+      "anatomy": "The broad lateral ridge between the superior and inferior frontal sulci.",
+      "function": "Includes part of dorsolateral prefrontal cortex, which helps maintain and apply rules when choosing actions.",
+      "research": "Functional studies find that frontal and parietal control regions can coordinate differently when actions depend on an active rule or on familiar knowledge.",
+      "practice": "Write a rule for sorting items, reverse it midway through and check your sorting errors.",
+      "refs": [
+        "control",
+        "executive",
+        "practice",
+        "training"
+      ]
+    },
+    "superior_frontal_sulcus": {
+      "name": "Superior frontal sulcus",
+      "ids": [
+        "superior_frontal_sulcus"
+      ],
+      "anatomy": "The long groove separating the superior and middle frontal gyri.",
+      "function": "Marks the boundary between two large frontal ridges. Its posterior end helps locate frontal gaze-control regions.",
+      "research": "A visual search study distinguished activity for a relevant target from activity for an equally rare distraction. The response depended on the task as well as the display.",
+      "practice": "Look for its meeting point with the upper precentral sulcus and identify each neighbouring gyrus.",
+      "refs": [
+        "search",
+        "orient",
+        "practice",
+        "folds"
+      ]
+    },
+    "inferior_frontal_sulcus": {
+      "name": "Inferior frontal sulcus",
+      "ids": [
+        "inferior_frontal_sulcus"
+      ],
+      "anatomy": "The groove between the middle and inferior frontal gyri.",
+      "function": "Helps locate inferior frontal language and control regions below the groove and parts of prefrontal control cortex above it.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Trace it from back to front and recall the names of the two bordering ridges.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice",
+        "frontal"
+      ]
+    },
+    "opercular_part_of_inferior_frontal_gyrus": {
+      "name": "Inferior frontal gyrus, opercular part",
+      "ids": [
+        "opercular_part_of_inferior_frontal_gyrus"
+      ],
+      "anatomy": "The rear part of the inferior frontal gyrus, behind the ascending branch of the lateral sulcus.",
+      "function": "Contributes to language processing in the dominant hemisphere. Nearby motor systems coordinate speech movements.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Contrast silently planning a phrase with saying it. Locate the opercular fold beside precentral cortex.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice"
+      ]
+    },
+    "triangular_part_of_inferior_frontal_gyrus": {
+      "name": "Inferior frontal gyrus, triangular part",
+      "ids": [
+        "triangular_part_of_inferior_frontal_gyrus"
+      ],
+      "anatomy": "The wedge of inferior frontal cortex between ascending and horizontal branches of the lateral sulcus.",
+      "function": "This classical part of Broca’s area participates in selecting and combining linguistic information in the dominant hemisphere.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Name three ways to complete a sentence and check how each changes the meaning. Then identify the two grooves bordering this fold.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice"
+      ]
+    },
+    "orbital_part_of_inferior_frontal_gyrus": {
+      "name": "Inferior frontal gyrus, orbital part",
+      "ids": [
+        "orbital_part_of_inferior_frontal_gyrus"
+      ],
+      "anatomy": "The lower front portion of the inferior frontal gyrus, below the horizontal branch of the lateral sulcus.",
+      "function": "Borders orbital cortex and contributes to context-sensitive retrieval and selection of meaning in language tasks.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Think of a word with two meanings. Use it in two sentences and identify the context that resolves the ambiguity.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice",
+        "valuation"
+      ]
+    },
+    "transverse_frontopolar_gyrus_and_sulcus": {
+      "name": "Transverse frontopolar fold",
+      "ids": [
+        "transverse_frontopolar_gyrus_and_sulcus"
+      ],
+      "anatomy": "A short fold and groove across the front tip of the hemisphere.",
+      "function": "Marks the frontal pole, an association region involved in maintaining longer-range goals and considering alternative actions.",
+      "research": "Functional studies find that frontal and parietal control regions can coordinate differently when actions depend on an active rule or on familiar knowledge.",
+      "practice": "Plan a task with two possible endings. Decide in advance which observation would make you switch strategy.",
+      "refs": [
+        "control",
+        "executive",
+        "practice",
+        "frontal"
+      ]
+    },
+    "orbital_gyri": {
+      "name": "Orbital gyri",
+      "ids": [
+        "orbital_gyri"
+      ],
+      "anatomy": "The folds of frontal cortex above the eye sockets.",
+      "function": "Orbitofrontal circuits help compare outcomes and update expectations as circumstances change.",
+      "research": "Studies of orbitofrontal cortex find signals about the current situation as well as the expected value of an outcome. The exact fold pattern varies between people.",
+      "practice": "Predict the result of a familiar choice, observe what happened and note what new information would change the next choice.",
+      "refs": [
+        "orbital",
+        "valuation",
+        "practice"
+      ]
+    },
+    "orbital_gyri_frontomarginal_gyrus_and_sulcus": {
+      "name": "Frontomarginal gyrus and sulcus",
+      "ids": [
+        "orbital_gyri_frontomarginal_gyrus_and_sulcus"
+      ],
+      "anatomy": "A transverse fold at the anterior edge of the frontal lobe where orbital and frontal surfaces meet.",
+      "function": "Provides a landmark at the junction of frontopolar and orbital association cortex.",
+      "research": "Studies of orbitofrontal cortex find signals about the current situation as well as the expected value of an outcome. The exact fold pattern varies between people.",
+      "practice": "Switch between front and lower views. Use the frontal tip to locate the fold before showing its label.",
+      "refs": [
+        "orbital",
+        "valuation",
+        "practice"
+      ]
+    },
+    "orbital_sulci_h_shaped_orbital_sulci": {
+      "name": "H-shaped orbital sulci",
+      "ids": [
+        "orbital_sulci_h_shaped_orbital_sulci"
+      ],
+      "anatomy": "Two roughly lengthwise orbital sulci joined by a transverse groove on the lower frontal surface.",
+      "function": "Their branching pattern helps distinguish the medial, lateral, front and rear orbital gyri.",
+      "research": "Studies of orbitofrontal cortex find signals about the current situation as well as the expected value of an outcome. The exact fold pattern varies between people.",
+      "practice": "Sketch the pattern from below and use the sketch to find the four surrounding orbital regions.",
+      "refs": [
+        "orbital",
+        "valuation",
+        "practice"
+      ]
+    },
+    "orbital_sulci_lateral_orbital_sulcus": {
+      "name": "Lateral orbital sulcus",
+      "ids": [
+        "orbital_sulci_lateral_orbital_sulcus"
+      ],
+      "anatomy": "An outer longitudinal groove on the underside of the frontal lobe.",
+      "function": "Helps locate the lateral orbital gyrus and orient neighbouring orbital folds involved in outcome evaluation.",
+      "research": "Studies of orbitofrontal cortex find signals about the current situation as well as the expected value of an outcome. The exact fold pattern varies between people.",
+      "practice": "Find the groove from below and compare its position with the olfactory sulcus closer to the midline.",
+      "refs": [
+        "orbital",
+        "valuation",
+        "practice"
+      ]
+    },
+    "straight_gyrus_gyrus_rectus": {
+      "name": "Straight gyrus (gyrus rectus)",
+      "ids": [
+        "straight_gyrus_gyrus_rectus"
+      ],
+      "anatomy": "The narrow medial ridge of orbital frontal cortex between the hemispheric fissure and the olfactory sulcus.",
+      "function": "Forms the medial edge of orbital association cortex, near circuits that relate context to the value of a choice.",
+      "research": "Studies of orbitofrontal cortex find signals about the current situation as well as the expected value of an outcome. The exact fold pattern varies between people.",
+      "practice": "Trace the midline and find the first ridge beside it. Recall which groove runs along its outer side.",
+      "refs": [
+        "orbital",
+        "valuation",
+        "practice"
+      ]
+    },
+    "olfactory_sulcus": {
+      "name": "Olfactory sulcus",
+      "ids": [
+        "olfactory_sulcus"
+      ],
+      "anatomy": "An underside groove between the straight gyrus and medial orbital cortex.",
+      "function": "Accommodates the olfactory bulb and tract along the base of the frontal lobe. The groove itself is a landmark.",
+      "research": "Studies of orbitofrontal cortex find signals about the current situation as well as the expected value of an outcome. The exact fold pattern varies between people.",
+      "practice": "Rotate to an inferior view and predict the route of the olfactory tract using the straight gyrus as a guide.",
+      "refs": [
+        "orbital",
+        "valuation",
+        "practice",
+        "cortex"
+      ]
+    },
+    "circular_sulcus_of_insula": {
+      "name": "Circular sulcus of insula",
+      "ids": [
+        "circular_sulcus_of_insula"
+      ],
+      "anatomy": "A groove around much of the insula at the depth of the lateral fissure.",
+      "function": "Separates insular cortex from overlying frontal, parietal and temporal tissue.",
+      "research": "Human stimulation and recordings in 2026 distinguished several insular zones. Their internal divisions cannot be read from the outer circular sulcus.",
+      "practice": "Identify the three surrounding lobes before isolating the insula. Check where the groove curves around it.",
+      "refs": [
+        "folds",
+        "cortex",
+        "atlases",
+        "practice",
+        "insula"
+      ]
+    },
+    "anterior_horizontal_ramus_of_lateral_sulcus": {
+      "name": "Horizontal branch of the lateral sulcus",
+      "ids": [
+        "anterior_horizontal_ramus_of_lateral_sulcus"
+      ],
+      "anatomy": "A short forward branch near the front end of the lateral fissure.",
+      "function": "Separates the orbital and triangular parts of the inferior frontal gyrus, helping locate one border of classical Broca’s area.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Point to the triangular and orbital parts on either side, then repeat in the opposite hemisphere.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice"
+      ]
+    },
+    "anterior_ascending_ramus_of_lateral_sulcus": {
+      "name": "Ascending branch of the lateral sulcus",
+      "ids": [
+        "anterior_ascending_ramus_of_lateral_sulcus"
+      ],
+      "anatomy": "A short upward branch of the lateral fissure into the inferior frontal gyrus.",
+      "function": "Separates the triangular part in front from the opercular part behind. The two folds are conventional landmarks for Broca’s area.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Draw the two anterior branches as a fork and label the three frontal regions they separate.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice"
+      ]
+    },
+    "posterior_ramus_of_lateral_sulcus": {
+      "name": "Posterior branch of the lateral sulcus",
+      "ids": [
+        "posterior_ramus_of_lateral_sulcus"
+      ],
+      "anatomy": "The long rear branch of the fissure between temporal cortex and the frontal and parietal lobes above.",
+      "function": "Helps locate auditory cortex deep on the temporal surface and the supramarginal gyrus around its posterior end.",
+      "research": "Human recordings separated responses to predictable acoustic timing on Heschl’s gyri from responses that change during speech production on the temporal plane.",
+      "practice": "Follow the fissure backwards, then identify the gyrus that curves around its end.",
+      "refs": [
+        "timing",
+        "language",
+        "practice",
+        "folds"
+      ]
+    },
+    "postcentral_gyrus": {
+      "name": "Postcentral gyrus",
+      "ids": [
+        "postcentral_gyrus"
+      ],
+      "anatomy": "The parietal ridge immediately behind the central sulcus.",
+      "function": "Contains most of primary somatosensory cortex. It processes touch and position signals mainly from the opposite side.",
+      "research": "Imaging during touch found that a hand’s open or closed posture could be distinguished from patterns in primary sensory and superior parietal cortex.",
+      "practice": "Feel two safe everyday textures and describe the difference before looking. Locate the sensory strip next to motor cortex.",
+      "refs": [
+        "touch",
+        "cortex",
+        "practice"
+      ]
+    },
+    "postcentral_sulcus": {
+      "name": "Postcentral sulcus",
+      "ids": [
+        "postcentral_sulcus"
+      ],
+      "anatomy": "A groove along the back of the postcentral gyrus.",
+      "function": "Helps locate the transition from early sensory cortex towards parietal regions that combine touch, vision and movement information.",
+      "research": "Imaging during touch found that a hand’s open or closed posture could be distinguished from patterns in primary sensory and superior parietal cortex.",
+      "practice": "Find both grooves bordering the postcentral gyrus and identify which one separates the frontal and parietal lobes.",
+      "refs": [
+        "touch",
+        "cortex",
+        "practice",
+        "folds"
+      ]
+    },
+    "superior_parietal_lobule": {
+      "name": "Superior parietal lobule",
+      "ids": [
+        "superior_parietal_lobule"
+      ],
+      "anatomy": "A broad region behind the sensory strip and above the intraparietal sulcus.",
+      "function": "Combines vision and information about limb position to guide reaching and spatial attention.",
+      "research": "Imaging during touch found that a hand’s open or closed posture could be distinguished from patterns in primary sensory and superior parietal cortex.",
+      "practice": "Point to an object, then describe how its location changes relative to either hand as you change posture.",
+      "refs": [
+        "touch",
+        "cortex",
+        "practice",
+        "orient"
+      ]
+    },
+    "intraparietal_sulcus": {
+      "name": "Intraparietal sulcus",
+      "ids": [
+        "intraparietal_sulcus"
+      ],
+      "anatomy": "A long groove separating superior and inferior parts of parietal cortex.",
+      "function": "Regions along its banks contribute to selection of visual targets and planning hand and eye movements.",
+      "research": "A visual search study distinguished activity for a relevant target from activity for an equally rare distraction. The response depended on the task as well as the display.",
+      "practice": "Search a page for one chosen letter, then switch to a different one. Record which changes disrupted the search.",
+      "refs": [
+        "search",
+        "orient",
+        "practice",
+        "touch"
+      ]
+    },
+    "supramarginal_gyrus": {
+      "name": "Supramarginal gyrus",
+      "ids": [
+        "supramarginal_gyrus"
+      ],
+      "anatomy": "Part of the inferior parietal lobule wrapping around the rear of the lateral fissure.",
+      "function": "Contributes to keeping speech sounds available during repetition and to integrating sensory information about actions.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Listen to a short unfamiliar word, repeat it and check the order of its syllables.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice"
+      ]
+    },
+    "angular_gyrus": {
+      "name": "Angular gyrus",
+      "ids": [
+        "angular_gyrus"
+      ],
+      "anatomy": "The rear portion of the inferior parietal lobule, near the upward turn of the superior temporal sulcus.",
+      "function": "Participates in interpreting meaning and recalling events by combining information from different sources.",
+      "research": "Default mode mapping places parts of the angular gyrus in memory-related networks. Language and attention regions also occupy nearby territory.",
+      "practice": "Read a short story and identify what earlier information gives the final sentence its meaning.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice",
+        "dmn"
+      ]
+    },
+    "intermediate_sulcus_of_jensen": {
+      "name": "Intermediate sulcus of Jensen",
+      "ids": [
+        "intermediate_sulcus_of_jensen"
+      ],
+      "anatomy": "A short, variable branch that descends from the intraparietal region.",
+      "function": "Helps separate supramarginal and angular cortex when a distinct branch is present.",
+      "research": "Anatomical atlases use the pattern of neighbouring grooves to label the cortex. Functional maps can run across these boundaries or occupy only part of one fold.",
+      "practice": "Identify the two inferior parietal gyri and predict where a groove separating them would lie.",
+      "refs": [
+        "folds",
+        "cortex",
+        "atlases",
+        "practice"
+      ]
+    },
+    "precuneus": {
+      "name": "Precuneus",
+      "ids": [
+        "precuneus"
+      ],
+      "anatomy": "Medial parietal cortex behind the paracentral lobule and above the posterior cingulate region.",
+      "function": "Different sectors contribute to spatial imagery, perspective and recalling events in context.",
+      "research": "A 2026 stimulation study reported different bodily experiences from nearby sites in the precuneus and cingulate cortex. The single fold contains several functional territories.",
+      "practice": "Reconstruct a familiar walk from your own viewpoint and again from above. Compare the landmarks you remembered.",
+      "refs": [
+        "cingulate",
+        "awareness",
+        "practice",
+        "novelty"
+      ]
+    },
+    "subparietal_sulcus": {
+      "name": "Subparietal sulcus",
+      "ids": [
+        "subparietal_sulcus"
+      ],
+      "anatomy": "A medial groove between the precuneus and posterior cingulate region.",
+      "function": "Helps distinguish two neighbouring territories that can participate in memory and default mode activity.",
+      "research": "Resting MRI shows that the balance of connections with other networks changes gradually along the cingulate cortex. Named segments have overlapping roles.",
+      "practice": "Use a side view of the medial hemisphere to locate the precuneus above the groove and the cingulate below it.",
+      "refs": [
+        "cingulate",
+        "awareness",
+        "practice",
+        "folds",
+        "dmn"
+      ]
+    },
+    "parieto_occipital_sulcus": {
+      "name": "Parieto-occipital sulcus",
+      "ids": [
+        "parieto_occipital_sulcus"
+      ],
+      "anatomy": "A deep medial groove between the precuneus and cuneus.",
+      "function": "Marks much of the border between parietal and occipital cortex. It helps distinguish nearby visual and spatial association areas.",
+      "research": "A 2026 MRI study used small folds hidden inside a larger sulcus to predict some visual field map boundaries. The visible surface gives only a partial guide.",
+      "practice": "Locate the wedge of cuneus between this groove and the calcarine sulcus.",
+      "refs": [
+        "visFolds",
+        "folds",
+        "practice",
+        "cortex"
+      ]
+    },
+    "temporal_pole": {
+      "name": "Temporal pole",
+      "ids": [
+        "temporal_pole"
+      ],
+      "anatomy": "The rounded front tip of the temporal lobe below the lateral fissure.",
+      "function": "Helps relate people, objects and words to stored conceptual knowledge through connections with other temporal and frontal areas.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Choose a familiar object. Describe its appearance, use and category from memory and check the links between those descriptions.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice",
+        "recognition"
+      ]
+    },
+    "superior_temporal_gyrus_lateral_part": {
+      "name": "Superior temporal gyrus, lateral part",
+      "ids": [
+        "superior_temporal_gyrus_lateral_part"
+      ],
+      "anatomy": "The outer face of the upper temporal ridge below the lateral fissure.",
+      "function": "Processes complex sounds, including speech. Posterior regions participate in connecting speech sounds with language and articulation.",
+      "research": "Human recordings separated responses to predictable acoustic timing on Heschl’s gyri from responses that change during speech production on the temporal plane.",
+      "practice": "Compare a spoken phrase with the rhythm of its syllables. Identify what can be recovered from rhythm alone.",
+      "refs": [
+        "timing",
+        "language",
+        "practice",
+        "dual"
+      ]
+    },
+    "superior_temporal_sulcus": {
+      "name": "Superior temporal sulcus",
+      "ids": [
+        "superior_temporal_sulcus"
+      ],
+      "anatomy": "The groove between superior and middle temporal gyri.",
+      "function": "Its banks include regions responsive to speech, visual movement and social cues such as a changing face.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Watch a short familiar exchange without sound and then listen. Check which cues changed your interpretation.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice",
+        "cortex"
+      ]
+    },
+    "middle_temporal_gyrus": {
+      "name": "Middle temporal gyrus",
+      "ids": [
+        "middle_temporal_gyrus"
+      ],
+      "anatomy": "The broad lateral temporal ridge below the superior temporal sulcus.",
+      "function": "Parts of this gyrus contribute to retrieving word meaning and integrating information across a sentence.",
+      "research": "Individual language maps reveal neighbouring regions for language and other tasks. Anatomical folds help locate the territory but cannot establish a person’s language boundaries.",
+      "practice": "Use one word in two different contexts and explain which neighbouring words changed its interpretation.",
+      "refs": [
+        "folds",
+        "language",
+        "dual",
+        "practice"
+      ]
+    },
+    "inferior_temporal_sulcus": {
+      "name": "Inferior temporal sulcus",
+      "ids": [
+        "inferior_temporal_sulcus"
+      ],
+      "anatomy": "A variable groove on the outer lower temporal surface.",
+      "function": "Separates middle and inferior temporal cortex and helps locate the transition towards the ventral visual pathway.",
+      "research": "Human studies distinguish neighbouring regions that respond especially strongly to certain kinds of objects. Each region occupies only part of the visible anatomy.",
+      "practice": "Identify the middle and inferior ridges first. Predict the line of the sulcus before checking the label.",
+      "refs": [
+        "recognition",
+        "folds",
+        "practice"
+      ]
+    },
+    "inferior_temporal_gyrus": {
+      "name": "Inferior temporal gyrus",
+      "ids": [
+        "inferior_temporal_gyrus"
+      ],
+      "anatomy": "The lower lateral temporal ridge continuing onto the underside of the hemisphere.",
+      "function": "Contributes to identifying objects across changes in size, perspective or lighting.",
+      "research": "Human studies distinguish neighbouring regions that respond especially strongly to certain kinds of objects. Each region occupies only part of the visible anatomy.",
+      "practice": "Identify an everyday object from an unusual angle and verify which features allowed recognition.",
+      "refs": [
+        "recognition",
+        "folds",
+        "practice"
+      ]
+    },
+    "transverse_temporal_gyri": {
+      "name": "Transverse temporal gyri (Heschl’s gyri)",
+      "ids": [
+        "transverse_temporal_gyri"
+      ],
+      "anatomy": "Heschl’s gyri run across the superior temporal surface inside the lateral fissure.",
+      "function": "Contain much of primary auditory cortex, where sound frequency and timing are represented in ordered patterns.",
+      "research": "Human recordings separated responses to predictable acoustic timing on Heschl’s gyri from responses that change during speech production on the temporal plane.",
+      "practice": "Listen to a short rhythm, tap it from memory and check the intervals against the original.",
+      "refs": [
+        "timing",
+        "language",
+        "practice",
+        "auditory"
+      ]
+    },
+    "temporal_plane": {
+      "name": "Temporal plane (planum temporale)",
+      "ids": [
+        "temporal_plane"
+      ],
+      "anatomy": "A relatively flat upper temporal surface behind the transverse temporal gyri, also called the planum temporale.",
+      "function": "Contributes to analysing complex sounds and relating heard speech to the movements used to produce it.",
+      "research": "Human recordings separated responses to predictable acoustic timing on Heschl’s gyri from responses that change during speech production on the temporal plane.",
+      "practice": "Compare hearing a word with saying it aloud. Identify the adjacent transverse gyri and describe the difference between the two tasks.",
+      "refs": [
+        "timing",
+        "language",
+        "practice",
+        "dual"
+      ]
+    },
+    "lateral_occipitotemporal_gyrus": {
+      "name": "Lateral occipitotemporal gyrus (fusiform)",
+      "ids": [
+        "lateral_occipitotemporal_gyrus"
+      ],
+      "anatomy": "A long ventral fold often called the fusiform gyrus, between collateral and occipitotemporal sulci.",
+      "function": "Contains patches that respond preferentially to visual categories including faces and written forms.",
+      "research": "Human studies distinguish neighbouring regions that respond especially strongly to certain kinds of objects. Each region occupies only part of the visible anatomy.",
+      "practice": "Compare a familiar word in several typefaces. Identify the features that stay constant despite the change in appearance.",
+      "refs": [
+        "recognition",
+        "folds",
+        "practice"
+      ]
+    },
+    "medial_occipitotemporal_gyrus_parahippocampal": {
+      "name": "Parahippocampal gyrus",
+      "ids": [
+        "medial_occipitotemporal_gyrus_parahippocampal"
+      ],
+      "anatomy": "A fold on the medial underside of the temporal lobe bordering the hippocampal formation.",
+      "function": "Parahippocampal regions contribute to recognising scenes and linking an event to its surroundings.",
+      "research": "Modern memory models describe multiple interconnected hippocampal, thalamic and cortical routes. A single loop leaves out important pathways.",
+      "practice": "Picture a familiar room, then list the objects and where each belongs. Check your reconstruction.",
+      "refs": [
+        "limbic",
+        "memory",
+        "practice",
+        "novelty"
+      ]
+    },
+    "collateral_sulcus": {
+      "name": "Collateral sulcus",
+      "ids": [
+        "collateral_sulcus"
+      ],
+      "anatomy": "The long groove lateral to the parahippocampal and lingual gyri on the underside of the hemisphere.",
+      "function": "Provides a landmark between medial scene and memory regions and more lateral visual association cortex.",
+      "research": "Human studies distinguish neighbouring regions that respond especially strongly to certain kinds of objects. Each region occupies only part of the visible anatomy.",
+      "practice": "Trace it from the temporal to the occipital lobe and recall which two medial gyri it borders.",
+      "refs": [
+        "recognition",
+        "folds",
+        "practice",
+        "limbic"
+      ]
+    },
+    "posterior_transverse_collateral_sulcus": {
+      "name": "Posterior transverse collateral sulcus",
+      "ids": [
+        "posterior_transverse_collateral_sulcus"
+      ],
+      "anatomy": "A transverse groove near the rear of the collateral sulcus on the lower occipital surface.",
+      "function": "Helps distinguish adjacent folds of ventral visual cortex. The precise branching pattern differs between individuals.",
+      "research": "Human imaging shows that cortical maps just outside primary visual cortex vary across individuals, especially those on the upper side of the visual region.",
+      "practice": "Locate the longer collateral sulcus first, then look for the shorter groove crossing its posterior territory.",
+      "refs": [
+        "visMaps",
+        "visualPath",
+        "practice",
+        "folds"
+      ]
+    },
+    "occipitotemporal_sulcus_lateral_part": {
+      "name": "Lateral occipitotemporal sulcus",
+      "ids": [
+        "occipitotemporal_sulcus_lateral_part"
+      ],
+      "anatomy": "A lengthwise groove along the outer border of the fusiform region.",
+      "function": "Helps distinguish lateral occipitotemporal cortex from the neighbouring inferior temporal ridge.",
+      "research": "Human studies distinguish neighbouring regions that respond especially strongly to certain kinds of objects. Each region occupies only part of the visible anatomy.",
+      "practice": "From underneath, find the two grooves that flank the fusiform gyrus and name the more lateral one.",
+      "refs": [
+        "recognition",
+        "folds",
+        "practice"
+      ]
+    },
+    "calcarine_sulcus": {
+      "name": "Calcarine sulcus",
+      "ids": [
+        "calcarine_sulcus"
+      ],
+      "anatomy": "A deep groove on the medial occipital surface between the cuneus and lingual gyrus.",
+      "function": "Much of primary visual cortex lies on its banks. Nearby locations in the visual field have neighbouring cortical representations.",
+      "research": "Human imaging shows that cortical maps just outside primary visual cortex vary across individuals, especially those on the upper side of the visual region.",
+      "practice": "Draw the two banks and label the lower visual field above the sulcus and the upper field below it.",
+      "refs": [
+        "visMaps",
+        "visualPath",
+        "practice"
+      ]
+    },
+    "cuneus": {
+      "name": "Cuneus",
+      "ids": [
+        "cuneus"
+      ],
+      "anatomy": "Wedge-shaped medial occipital tissue above the calcarine sulcus.",
+      "function": "Includes the upper bank of early visual cortex representing the opposite lower visual field.",
+      "research": "Human imaging shows that cortical maps just outside primary visual cortex vary across individuals, especially those on the upper side of the visual region.",
+      "practice": "Locate the wedge in medial view and name both sulci that define its borders.",
+      "refs": [
+        "visMaps",
+        "visualPath",
+        "practice"
+      ]
+    },
+    "lingual_gyrus": {
+      "name": "Lingual gyrus",
+      "ids": [
+        "lingual_gyrus"
+      ],
+      "anatomy": "The medial occipital fold below the calcarine sulcus, extending towards the parahippocampal region.",
+      "function": "Includes early visual areas representing the opposite upper field and adjacent regions involved in visual form processing.",
+      "research": "Human imaging shows that cortical maps just outside primary visual cortex vary across individuals, especially those on the upper side of the visual region.",
+      "practice": "Find the lingual gyrus below the calcarine sulcus and compare its field representation with that of the cuneus.",
+      "refs": [
+        "visMaps",
+        "visualPath",
+        "practice"
+      ]
+    },
+    "occipital_pole": {
+      "name": "Occipital pole",
+      "ids": [
+        "occipital_pole"
+      ],
+      "anatomy": "The rearmost tip of the cerebral hemisphere.",
+      "function": "Contains visual regions with a large representation of central vision, important for resolving detail near the point of gaze.",
+      "research": "Human imaging shows that cortical maps just outside primary visual cortex vary across individuals, especially those on the upper side of the visual region.",
+      "practice": "Keep your gaze on one printed letter and compare its detail with a letter at the edge of the page.",
+      "refs": [
+        "visMaps",
+        "visualPath",
+        "practice"
+      ]
+    },
+    "superior_occipital_gyri": {
+      "name": "Superior occipital gyri",
+      "ids": [
+        "superior_occipital_gyri"
+      ],
+      "anatomy": "Folds high on the rear surface of the hemisphere near the parietal border.",
+      "function": "Contain parts of dorsal visual regions that contribute spatial information for attention and action.",
+      "research": "A 2026 MRI study used small folds hidden inside a larger sulcus to predict some visual field map boundaries. The visible surface gives only a partial guide.",
+      "practice": "Compare the route from early visual cortex towards parietal cortex with the lower route towards temporal cortex.",
+      "refs": [
+        "visFolds",
+        "folds",
+        "practice",
+        "orient"
+      ]
+    },
+    "lateral_occipital_gyrus_middle_occipital_gyrus": {
+      "name": "Middle occipital gyrus",
+      "ids": [
+        "lateral_occipital_gyrus_middle_occipital_gyrus"
+      ],
+      "anatomy": "A broad ridge on the side of the occipital lobe between upper and lower visual folds.",
+      "function": "Nearby lateral visual areas help analyse object shapes, outlines and contours.",
+      "research": "Human studies distinguish neighbouring regions that respond especially strongly to certain kinds of objects. Each region occupies only part of the visible anatomy.",
+      "practice": "Compare silhouettes of two objects and predict which missing edge would make each easier to recognise.",
+      "refs": [
+        "recognition",
+        "folds",
+        "practice"
+      ]
+    },
+    "inferior_occipital_gyrus_and_sulcus": {
+      "name": "Inferior occipital gyrus and sulcus",
+      "ids": [
+        "inferior_occipital_gyrus_and_sulcus"
+      ],
+      "anatomy": "A lower occipital ridge and adjacent groove near the transition to ventral temporal cortex.",
+      "function": "Part of a wider pathway that analyses visual features for recognising shapes and objects.",
+      "research": "Human studies distinguish neighbouring regions that respond especially strongly to certain kinds of objects. Each region occupies only part of the visible anatomy.",
+      "practice": "Trace the lower visual route towards the temporal lobe. Identify a familiar object using only part of its outline.",
+      "refs": [
+        "recognition",
+        "folds",
+        "practice"
+      ]
+    },
+    "anterior_occipital_sulcus": {
+      "name": "Anterior occipital sulcus",
+      "ids": [
+        "anterior_occipital_sulcus"
+      ],
+      "anatomy": "A groove near the front of the lateral occipital region beside the temporal lobe.",
+      "function": "Used to orient the transition between occipital visual processing and temporal visual association cortex.",
+      "research": "Anatomical atlases use the pattern of neighbouring grooves to label the cortex. Functional maps can run across these boundaries or occupy only part of one fold.",
+      "practice": "Find this groove from the side and compare its position with the occipital pole.",
+      "refs": [
+        "folds",
+        "cortex",
+        "atlases",
+        "practice",
+        "recognition"
+      ]
+    },
+    "transverse_occipital_sulcus": {
+      "name": "Transverse occipital sulcus",
+      "ids": [
+        "transverse_occipital_sulcus"
+      ],
+      "anatomy": "A transverse depression near the back of the intraparietal region.",
+      "function": "Marks part of the transition from dorsal visual cortex to parietal regions that guide attention and action.",
+      "research": "A 2026 MRI study used small folds hidden inside a larger sulcus to predict some visual field map boundaries. The visible surface gives only a partial guide.",
+      "practice": "Follow the intraparietal groove towards the occipital lobe, then recall how the transverse groove is oriented.",
+      "refs": [
+        "visFolds",
+        "folds",
+        "practice",
+        "orient"
+      ]
+    },
+    "lunate_sulcus": {
+      "name": "Lunate sulcus",
+      "ids": [
+        "lunate_sulcus"
+      ],
+      "anatomy": "A variable crescent-like sulcus on the outer occipital surface.",
+      "function": "An orientation landmark. Its presence alone cannot establish the edge of primary visual cortex in a person.",
+      "research": "Human imaging shows that cortical maps just outside primary visual cortex vary across individuals, especially those on the upper side of the visual region.",
+      "practice": "Compare this lateral groove with the medial calcarine sulcus. Recall which is the more useful guide to primary visual cortex.",
+      "refs": [
+        "visMaps",
+        "visualPath",
+        "practice",
+        "folds"
+      ]
+    },
+    "cingulate_gyrus_and_sulcus_middle_anterior_part": {
+      "name": "Anterior midcingulate region",
+      "ids": [
+        "cingulate_gyrus_and_sulcus_middle_anterior_part"
+      ],
+      "anatomy": "The front portion of midcingulate cortex along the medial wall above the corpus callosum.",
+      "function": "Participates in monitoring effort, conflict and outcomes as a person decides whether to change an action.",
+      "research": "Resting MRI shows that the balance of connections with other networks changes gradually along the cingulate cortex. Named segments have overlapping roles.",
+      "practice": "Identify a choice where greater effort might improve the outcome. Describe which feedback would make you change course.",
+      "refs": [
+        "cingulate",
+        "awareness",
+        "practice",
+        "salience"
+      ]
+    },
+    "cingulate_gyrus_and_sulcus_middle_posterior_part": {
+      "name": "Posterior midcingulate region",
+      "ids": [
+        "cingulate_gyrus_and_sulcus_middle_posterior_part"
+      ],
+      "anatomy": "The rear portion of the middle cingulate region beneath the medial movement and sensory areas.",
+      "function": "Links information about bodily state with orientation and movement selection.",
+      "research": "Resting MRI shows that the balance of connections with other networks changes gradually along the cingulate cortex. Named segments have overlapping roles.",
+      "practice": "Compare the location of this segment with the paracentral region immediately above it. Recall which one contains leg movement representations.",
+      "refs": [
+        "cingulate",
+        "awareness",
+        "practice",
+        "motor"
+      ]
+    },
+    "cingulate_gyrus_and_sulcus_posterior_dorsal_part": {
+      "name": "Dorsal posterior cingulate region",
+      "ids": [
+        "cingulate_gyrus_and_sulcus_posterior_dorsal_part"
+      ],
+      "anatomy": "Upper rear segment of the cingulate region near the posterior corpus callosum and precuneus.",
+      "function": "Interacts with attention and default mode regions during changes between internal thought and outside demands.",
+      "research": "Resting MRI shows that the balance of connections with other networks changes gradually along the cingulate cortex. Named segments have overlapping roles.",
+      "practice": "Recall an event, then scan the room for a chosen object. Describe the change of focus and identify the nearby precuneus.",
+      "refs": [
+        "cingulate",
+        "awareness",
+        "practice",
+        "dmn"
+      ]
+    },
+    "cingulate_gyrus_posteroventral_part": {
+      "name": "Ventral posterior cingulate region",
+      "ids": [
+        "cingulate_gyrus_posteroventral_part"
+      ],
+      "anatomy": "The lower posterior cingulate region curving under the back of the corpus callosum.",
+      "function": "Participates in memory and orientation through connections with nearby medial temporal and retrosplenial regions.",
+      "research": "Resting MRI shows that the balance of connections with other networks changes gradually along the cingulate cortex. Named segments have overlapping roles.",
+      "practice": "Reconstruct a short route and list the landmarks that helped place each turn.",
+      "refs": [
+        "cingulate",
+        "awareness",
+        "practice",
+        "novelty",
+        "dmn"
+      ]
+    },
+    "cingulate_sulcus_marginal_part": {
+      "name": "Marginal branch of the cingulate sulcus",
+      "ids": [
+        "cingulate_sulcus_marginal_part"
+      ],
+      "anatomy": "The upward turn of the cingulate sulcus near the upper medial edge of the hemisphere.",
+      "function": "Marks the back of the paracentral lobule and helps locate the front of the precuneus.",
+      "research": "Anatomical atlases use the pattern of neighbouring grooves to label the cortex. Functional maps can run across these boundaries or occupy only part of one fold.",
+      "practice": "Trace the medial sensory and motor region to its rear border and predict where the precuneus begins.",
+      "refs": [
+        "folds",
+        "cortex",
+        "atlases",
+        "practice"
+      ]
+    },
+    "mamillary_body": {
+      "name": "Mammillary body",
+      "ids": [
+        "mamillary_body"
+      ],
+      "anatomy": "One of two rounded projections on the underside of the hypothalamus, behind the pituitary stalk.",
+      "function": "Receives hippocampal signals through the fornix and sends information towards the anterior thalamus in a memory circuit.",
+      "research": "In a patient study, mammillary body volume was associated with event recall. Working memory and some recognition measures showed different patterns.",
+      "practice": "Trace the three landmarks from hippocampus through fornix to mammillary body and recall the next thalamic relay.",
+      "refs": [
+        "limbic",
+        "memory",
+        "practice"
+      ]
+    },
+    "septal_nuclei": {
+      "name": "Septal nuclei",
+      "ids": [
+        "septal_nuclei"
+      ],
+      "anatomy": "A cluster of forebrain nuclei below the front of the corpus callosum near the septum pellucidum.",
+      "function": "Exchange signals with the hippocampal formation and help regulate the timing of activity in memory circuits.",
+      "research": "Modern memory models describe multiple interconnected hippocampal, thalamic and cortical routes. A single loop leaves out important pathways.",
+      "practice": "Distinguish these clusters of neurons from the nearby septum pellucidum, a thin partition. Locate the fornix beside both.",
+      "refs": [
+        "limbic",
+        "memory",
+        "practice",
+        "brain"
+      ]
+    },
+    "stria_terminalis": {
+      "name": "Stria terminalis",
+      "ids": [
+        "stria_terminalis"
+      ],
+      "anatomy": "An arched fibre bundle near the junction of the thalamus and caudate nucleus.",
+      "function": "Carries signals from the amygdala towards the bed nucleus of the stria terminalis and hypothalamic regions involved in bodily responses.",
+      "research": "A 2025 human study found overlapping responses to certain and uncertain threats, with different timing across conditions. The connecting bundle alone cannot predict the response.",
+      "practice": "Follow the curve from the temporal lobe around the thalamus and identify the amygdala as one endpoint.",
+      "refs": [
+        "tracts",
+        "practice",
+        "threat"
+      ]
+    },
+    "habenula": {
+      "name": "Habenula",
+      "ids": [
+        "habenula"
+      ],
+      "anatomy": "A small paired epithalamic region near the back of the third ventricle, represented together here.",
+      "function": "Relays motivational and emotional information to midbrain systems involved in learning from outcomes.",
+      "research": "High-resolution studies examine differences in connectivity between left and right habenula. Its small size makes signals from adjacent tissue a concern.",
+      "practice": "Locate the third ventricle first, then point to the habenular region and the midbrain below it.",
+      "refs": [
+        "limbic",
+        "memory",
+        "practice",
+        "habenula"
+      ]
+    },
+    "stria_medullaris_thalami": {
+      "name": "Stria medullaris of the thalamus",
+      "ids": [
+        "stria_medullaris_thalami"
+      ],
+      "anatomy": "A slender tract running along the upper medial border of the thalamus.",
+      "function": "Carries forebrain input towards the habenula, linking limbic pathways to midbrain signalling systems.",
+      "research": "Diffusion tractography infers the path of fibre bundles. Decisions about reconstruction particularly affect estimates where bundles split, cross or meet.",
+      "practice": "Trace the tract backwards along the thalamus. Name its small target near the back of the third ventricle.",
+      "refs": [
+        "tracts",
+        "practice",
+        "habenula",
+        "thalamus"
+      ]
+    },
+    "caudate_nucleus": {
+      "name": "Caudate nucleus",
+      "ids": [
+        "caudate_nucleus"
+      ],
+      "anatomy": "A C-shaped part of the striatum following the lateral ventricle from a large anterior head towards the temporal lobe.",
+      "function": "Helps use past outcomes and current rules to select actions through loops connecting frontal cortex, basal nuclei and thalamus.",
+      "research": "Recordings from the human striatum during a choice task found dopamine signals related to both reward and punishment prediction errors, at different times.",
+      "practice": "Sort a set of items, change the rule and track which earlier choices interfere. Revisit the rule after a break.",
+      "refs": [
+        "basal",
+        "dopamine",
+        "practice",
+        "executive"
+      ]
+    },
+    "putamen": {
+      "name": "Putamen",
+      "ids": [
+        "putamen"
+      ],
+      "anatomy": "The outer portion of the lentiform nucleus, lateral to the globus pallidus.",
+      "function": "Receives cortical input as part of the striatum and contributes to learning and executing familiar movement sequences.",
+      "research": "Recordings from the human striatum during a choice task found dopamine signals related to both reward and punishment prediction errors, at different times.",
+      "practice": "Learn two short tapping sequences and practise them in varying order. Compare later accuracy with the initial attempt.",
+      "refs": [
+        "basal",
+        "dopamine",
+        "practice",
+        "skills"
+      ]
+    },
+    "globus_pallidus": {
+      "name": "Globus pallidus",
+      "ids": [
+        "globus_pallidus"
+      ],
+      "anatomy": "The inner part of the lentiform nucleus, immediately medial to the putamen.",
+      "function": "Its external segment helps regulate basal ganglia circuits. Its internal segment sends inhibitory output towards the thalamus and brainstem.",
+      "research": "Human striatal recordings show learning-related signals upstream of the pallidum. This surface combines pallidal subdivisions that occupy different positions in the circuit.",
+      "practice": "Draw a simple loop with cortex, striatum, pallidum and thalamus. Label the pallidal output before checking the route.",
+      "refs": [
+        "basal",
+        "dopamine",
+        "practice"
+      ]
+    },
+    "lentiform_nucleus": {
+      "name": "Lentiform nucleus",
+      "ids": [
+        "lentiform_nucleus"
+      ],
+      "anatomy": "A lens-shaped anatomical grouping of the putamen and globus pallidus lateral to the internal capsule.",
+      "function": "The outer putamen receives major cortical input. The inner pallidum helps regulate movement through local and outgoing pathways.",
+      "research": "Learning studies distinguish signals in the striatum, including the putamen, from downstream pathways. The lens-shaped outline groups structures with different circuit roles.",
+      "practice": "Select the putamen and pallidum in turn. Identify the outer and inner parts again from memory.",
+      "refs": [
+        "basal",
+        "dopamine",
+        "practice"
+      ]
+    },
+    "cerebral_white_matter": {
+      "name": "Cerebral white matter",
+      "ids": [
+        "cerebral_white_matter"
+      ],
+      "anatomy": "The fibre-rich tissue below the cerebral cortex, surrounding deep nuclei and ventricular spaces.",
+      "function": "Contains bundles linking different cortical areas, the two hemispheres and deeper structures.",
+      "research": "Serial MRI during motor training found changes in grey and white matter across a distributed circuit. Such measurements are indirect markers of tissue properties.",
+      "practice": "Choose one example each of a connection within a hemisphere, across the midline and towards the spinal cord.",
+      "refs": [
+        "tracts",
+        "practice",
+        "plasticity"
+      ]
+    },
+    "anterior_commissure": {
+      "name": "Anterior commissure",
+      "ids": [
+        "anterior_commissure"
+      ],
+      "anatomy": "A compact transverse bundle near the front wall of the third ventricle and the columns of the fornix.",
+      "function": "Connects regions of the two temporal lobes and portions of the olfactory system across the midline.",
+      "research": "Diffusion tractography infers the path of fibre bundles. Decisions about reconstruction particularly affect estimates where bundles split, cross or meet.",
+      "practice": "Find the anterior commissure and the much larger corpus callosum. Compare their positions relative to the third ventricle.",
+      "refs": [
+        "tracts",
+        "practice",
+        "anterior"
+      ]
+    },
+    "posterior_commissure": {
+      "name": "Posterior commissure",
+      "ids": [
+        "posterior_commissure"
+      ],
+      "anatomy": "A small crossing bundle at the back of the third ventricle above the entrance to the cerebral aqueduct.",
+      "function": "Contributes to circuits coordinating upward gaze and light responses in the pupils.",
+      "research": "The circuits for vertical and horizontal gaze use different brainstem levels. Modern imaging compares small nuclei and crossing fibres with histological sections to distinguish them.",
+      "practice": "Locate the aqueduct, then identify the small bundle above it. Contrast this position with the anterior commissure.",
+      "refs": [
+        "eye",
+        "cn",
+        "stemMR",
+        "practice"
+      ]
+    },
+    "hippocampal_commissure": {
+      "name": "Hippocampal commissure",
+      "ids": [
+        "hippocampal_commissure"
+      ],
+      "anatomy": "A thin crossing bundle between the paired limbs of the fornix beneath the rear corpus callosum.",
+      "function": "Provides a route between medial temporal regions. Its exact cortical endpoints in humans remain under study.",
+      "research": "Diffusion tractography infers the path of fibre bundles. Decisions about reconstruction particularly affect estimates where bundles split, cross or meet.",
+      "practice": "Find the two limbs of the fornix and identify where crossing fibres lie relative to the corpus callosum.",
+      "refs": [
+        "tracts",
+        "practice",
+        "limbic"
+      ]
+    },
+    "lateral_ventricles": {
+      "name": "Lateral ventricles",
+      "ids": [
+        "lateral_ventricles"
+      ],
+      "anatomy": "A pair of curved fluid cavities, one in each cerebral hemisphere, with extensions into frontal, occipital and temporal lobes.",
+      "function": "Receive cerebrospinal fluid from the choroid plexus and communicate with the third ventricle through interventricular foramina.",
+      "research": "A 2026 MRI study separated cerebrospinal fluid motion linked to heartbeat, breathing and slower fluctuations. A cavity’s outline cannot show the timing of these movements.",
+      "practice": "Name the lobes reached by the three horns and recall the next chamber along the fluid pathway.",
+      "refs": [
+        "ventricles",
+        "fluid",
+        "practice"
+      ]
+    },
+    "third_ventricle": {
+      "name": "Third ventricle",
+      "ids": [
+        "third_ventricle"
+      ],
+      "anatomy": "A narrow midline cavity between the two sides of the diencephalon.",
+      "function": "Receives fluid from both lateral ventricles and directs it towards the cerebral aqueduct.",
+      "research": "A 2026 MRI study separated cerebrospinal fluid motion linked to heartbeat, breathing and slower fluctuations. A cavity’s outline cannot show the timing of these movements.",
+      "practice": "Find the thalamus on each side, then trace the path towards the midbrain.",
+      "refs": [
+        "ventricles",
+        "fluid",
+        "practice"
+      ]
+    },
+    "aqueduct_of_midbrain": {
+      "name": "Cerebral aqueduct",
+      "ids": [
+        "aqueduct_of_midbrain"
+      ],
+      "anatomy": "A slender midline channel through the midbrain beneath its roof.",
+      "function": "Connects the third and fourth ventricles, providing a narrow route for cerebrospinal fluid.",
+      "research": "A 2026 MRI study separated cerebrospinal fluid motion linked to heartbeat, breathing and slower fluctuations. A cavity’s outline cannot show the timing of these movements.",
+      "practice": "Locate both ends of the aqueduct and name the chambers they connect.",
+      "refs": [
+        "ventricles",
+        "fluid",
+        "practice"
+      ]
+    },
+    "fourth_ventricle": {
+      "name": "Fourth ventricle",
+      "ids": [
+        "fourth_ventricle"
+      ],
+      "anatomy": "A fluid space between the cerebellum and the back of the pons and upper medulla.",
+      "function": "Its median and lateral openings allow cerebrospinal fluid to enter the space around the central nervous system.",
+      "research": "A 2026 MRI study separated cerebrospinal fluid motion linked to heartbeat, breathing and slower fluctuations. A cavity’s outline cannot show the timing of these movements.",
+      "practice": "Rotate to a side view and identify the brainstem in front of the chamber and cerebellum behind.",
+      "refs": [
+        "ventricles",
+        "fluid",
+        "practice"
+      ]
+    },
+    "central_canal_of_medulla": {
+      "name": "Central canal of medulla",
+      "ids": [
+        "central_canal_of_medulla"
+      ],
+      "anatomy": "A narrow channel within the lower medulla, continuous with the central canal of the spinal cord.",
+      "function": "Marks the transition between the central canal and the fourth ventricle. Its openness varies in adults.",
+      "research": "A 2026 MRI study separated cerebrospinal fluid motion linked to heartbeat, breathing and slower fluctuations. A cavity’s outline cannot show the timing of these movements.",
+      "practice": "Trace the midline down from the fourth ventricle and locate the transition from open cavity to narrow canal.",
+      "refs": [
+        "ventricles",
+        "fluid",
+        "practice",
+        "stem"
+      ]
+    },
+    "choroid_plexus": {
+      "name": "Choroid plexus",
+      "ids": [
+        "choroid_plexus"
+      ],
+      "anatomy": "Vascular folds covered by specialised epithelial cells that project into ventricular spaces.",
+      "function": "Produces most cerebrospinal fluid and forms an important barrier between blood and ventricular fluid.",
+      "research": "A 2026 MRI study separated cerebrospinal fluid motion linked to heartbeat, breathing and slower fluctuations. A cavity’s outline cannot show the timing of these movements.",
+      "practice": "Compare the plexus with the surrounding cavity. Name the structure that secretes fluid and the space that contains it.",
+      "refs": [
+        "ventricles",
+        "fluid",
+        "practice"
+      ]
+    },
+    "septum_pellucidum": {
+      "name": "Septum pellucidum",
+      "ids": [
+        "septum_pellucidum"
+      ],
+      "anatomy": "A thin, paired membrane between the front parts of the lateral ventricles, below the corpus callosum.",
+      "function": "Separates the right and left frontal ventricular compartments and provides a useful midline landmark.",
+      "research": "A 2026 MRI study separated cerebrospinal fluid motion linked to heartbeat, breathing and slower fluctuations. A cavity’s outline cannot show the timing of these movements.",
+      "practice": "Locate the corpus callosum above the partition and the fornix below it. Recall the neighbouring cavities.",
+      "refs": [
+        "ventricles",
+        "fluid",
+        "practice"
+      ]
+    },
+    "falx_cerebri": {
+      "name": "Falx cerebri",
+      "ids": [
+        "falx_cerebri"
+      ],
+      "anatomy": "A sickle-shaped fold of dura descending between the cerebral hemispheres.",
+      "function": "Helps support the hemispheres and contains dural venous sinuses along its edges.",
+      "research": "Human tissue studies and MRI are revealing drainage pathways in the dura around meningeal vessels. Those microscopic channels are outside this model’s resolution.",
+      "practice": "Find the vertical fold in front view, then compare its orientation with the tentorium beneath the occipital lobes.",
+      "refs": [
+        "dura",
+        "drainage",
+        "practice"
+      ]
+    },
+    "tentorium_cerebelli": {
+      "name": "Tentorium cerebelli",
+      "ids": [
+        "tentorium_cerebelli"
+      ],
+      "anatomy": "A broad shelf of dura above the cerebellum with an opening around the midbrain.",
+      "function": "Supports the posterior cerebral hemispheres and separates them from the cerebellum below.",
+      "research": "Human tissue studies and MRI are revealing drainage pathways in the dura around meningeal vessels. Those microscopic channels are outside this model’s resolution.",
+      "practice": "Use a side view to identify the structures above and below the shelf. Locate the notch around the midbrain.",
+      "refs": [
+        "dura",
+        "drainage",
+        "practice"
+      ]
+    },
+    "adenohypophysis": {
+      "name": "Anterior pituitary (adenohypophysis)",
+      "ids": [
+        "adenohypophysis"
+      ],
+      "anatomy": "The glandular anterior pituitary, linked to the hypothalamus by a specialised network of blood vessels.",
+      "function": "Produces hormones that regulate growth, thyroid and adrenal function, reproduction and lactation.",
+      "research": "High-field imaging shows distinct patterns of brain connections across hypothalamic regions. These signals cannot directly measure pituitary hormone release.",
+      "practice": "Compare the blood-borne route into the anterior lobe with the neural route into the posterior lobe.",
+      "refs": [
+        "hypothalamus",
+        "pituitary",
+        "neuralLobe",
+        "practice"
+      ]
+    },
+    "neurohypophysis": {
+      "name": "Posterior pituitary (neurohypophysis)",
+      "ids": [
+        "neurohypophysis"
+      ],
+      "anatomy": "The neural posterior pituitary, formed largely by extensions of hypothalamic nerve cells.",
+      "function": "Stores and releases vasopressin and oxytocin produced in the hypothalamus. Vasopressin helps regulate water balance.",
+      "research": "High-field imaging shows distinct patterns of brain connections across hypothalamic regions. These signals cannot directly measure pituitary hormone release.",
+      "practice": "Identify where the two hormones are made and where they enter the circulation. Repeat the route from memory.",
+      "refs": [
+        "hypothalamus",
+        "pituitary",
+        "neuralLobe",
+        "practice"
+      ]
+    },
+    "optic_chiasm": {
+      "name": "Optic chiasm",
+      "ids": [
+        "optic_chiasm"
+      ],
+      "anatomy": "An X-shaped junction of optic nerve fibres above the pituitary gland.",
+      "function": "Fibres from the nasal half of each retina cross here. Each optic tract consequently carries information from the opposite half of visual space.",
+      "research": "Human imaging shows that cortical maps just outside primary visual cortex vary across individuals, especially those on the upper side of the visual region.",
+      "practice": "Sketch the path from the right visual field through the chiasm to the left optic tract. Check which fibres cross.",
+      "refs": [
+        "visMaps",
+        "visualPath",
+        "practice"
+      ]
+    },
+    "optic_tract": {
+      "name": "Optic tract",
+      "ids": [
+        "optic_tract"
+      ],
+      "anatomy": "A paired bundle extending backwards from the optic chiasm around the sides of the midbrain.",
+      "function": "Carries information from both eyes about one half of visual space, mainly to the lateral geniculate body.",
+      "research": "Human imaging shows that cortical maps just outside primary visual cortex vary across individuals, especially those on the upper side of the visual region.",
+      "practice": "Pick one optic tract and predict the side of visual space represented. Follow it back towards its thalamic relay.",
+      "refs": [
+        "visMaps",
+        "visualPath",
+        "practice",
+        "relay"
+      ]
+    },
+    "lateral_geniculate_body": {
+      "name": "Lateral geniculate body",
+      "ids": [
+        "lateral_geniculate_body"
+      ],
+      "anatomy": "A small visual relay on the lower rear surface of the thalamus.",
+      "function": "Receives retinal input through the optic tract and sends organised signals towards primary visual cortex through the optic radiation.",
+      "research": "High-field MRI atlases estimate how often the relay occupies a given location across people. A single reference shape cannot show that variation.",
+      "practice": "Name the stations between retina and calcarine cortex. Identify the thalamic relay and compare it with its auditory neighbour.",
+      "refs": [
+        "visMaps",
+        "visualPath",
+        "practice",
+        "relay",
+        "thalamus"
+      ]
+    },
+    "medial_geniculate_body": {
+      "name": "Medial geniculate body",
+      "ids": [
+        "medial_geniculate_body"
+      ],
+      "anatomy": "An auditory relay on the lower rear thalamus, medial to the lateral geniculate body.",
+      "function": "Receives signals from the inferior colliculus and relays auditory information towards temporal cortex.",
+      "research": "Human auditory atlases combine tissue sections with high-field MRI and responses to sound to distinguish small relays along the auditory pathway.",
+      "practice": "Follow the auditory route from midbrain to thalamus to temporal cortex. Compare it with the nearby visual relay.",
+      "refs": [
+        "auditory",
+        "relay",
+        "practice",
+        "thalamus"
+      ]
+    },
+    "inferior_colliculus": {
+      "name": "Inferior colliculus",
+      "ids": [
+        "inferior_colliculus"
+      ],
+      "anatomy": "One of a pair of lower elevations on the roof of the midbrain.",
+      "function": "Combines ascending auditory signals and sends information towards the medial geniculate body, helping represent sound location and timing.",
+      "research": "Human auditory atlases combine tissue sections with high-field MRI and responses to sound to distinguish small relays along the auditory pathway.",
+      "practice": "Locate the lower pair of colliculi and recall which thalamic relay receives their output.",
+      "refs": [
+        "auditory",
+        "relay",
+        "practice",
+        "stem"
+      ]
+    },
+    "anterior_cochlear_nucleus": {
+      "name": "Anterior cochlear nucleus",
+      "ids": [
+        "anterior_cochlear_nucleus"
+      ],
+      "anatomy": "The ventral division of the cochlear nuclear complex near the junction of pons and medulla.",
+      "function": "Receives input from the auditory nerve. Different cell populations convey features such as timing and sound level to higher centres.",
+      "research": "Human auditory atlases combine tissue sections with high-field MRI and responses to sound to distinguish small relays along the auditory pathway.",
+      "practice": "Identify the first brainstem relay for sound, then name one feature that helps compare sound between the ears.",
+      "refs": [
+        "auditory",
+        "relay",
+        "practice",
+        "cn"
+      ]
+    },
+    "posterior_cochlear_nucleus": {
+      "name": "Posterior cochlear nucleus",
+      "ids": [
+        "posterior_cochlear_nucleus"
+      ],
+      "anatomy": "The dorsal division of the cochlear nuclear complex near the lateral fourth ventricle.",
+      "function": "Combines sound with other sensory information. Its processing of spectral patterns contributes to locating sounds.",
+      "research": "Human auditory atlases combine tissue sections with high-field MRI and responses to sound to distinguish small relays along the auditory pathway.",
+      "practice": "Compare the two cochlear nuclei, then trace their position relative to the fourth ventricle.",
+      "refs": [
+        "auditory",
+        "relay",
+        "practice",
+        "cn"
+      ]
+    },
+    "midbrain": {
+      "name": "Midbrain",
+      "ids": [
+        "midbrain"
+      ],
+      "anatomy": "The uppermost brainstem segment between the pons and diencephalon, surrounding the cerebral aqueduct.",
+      "function": "Coordinates gaze and orienting responses and carries descending motor pathways. Its nuclei also contribute to learning and movement.",
+      "research": "High-field imaging in 2026 found responses in the human superior colliculus before expected stimuli. Predictive signals can appear even in this early orienting system.",
+      "practice": "Locate the aqueduct and distinguish the paired colliculi behind it from the motor pathways in front.",
+      "refs": [
+        "stem",
+        "stemMR",
+        "practice",
+        "tectum"
+      ]
+    },
+    "pons": {
+      "name": "Pons",
+      "ids": [
+        "pons"
+      ],
+      "anatomy": "A rounded brainstem segment between midbrain and medulla, in front of the fourth ventricle.",
+      "function": "Relays information from cortex towards the cerebellum and contains circuits for facial movement, horizontal gaze and breathing.",
+      "research": "Comparisons between 7 T MRI and stained tissue show how much the visibility of small brainstem structures depends on contrast and resolution.",
+      "practice": "Find the cerebellum behind the pons. Recall which nearby cranial nerve nucleus helps turn both eyes to one side.",
+      "refs": [
+        "stem",
+        "stemMR",
+        "practice",
+        "eye"
+      ]
+    },
+    "medulla_oblongata": {
+      "name": "Medulla oblongata",
+      "ids": [
+        "medulla_oblongata"
+      ],
+      "anatomy": "The lowest segment of the brainstem, continuous with the spinal cord.",
+      "function": "Contains circuits essential for breathing, circulation and swallowing. Major descending motor fibres cross near its lower end.",
+      "research": "Comparisons between 7 T MRI and stained tissue show how much the visibility of small brainstem structures depends on contrast and resolution.",
+      "practice": "Identify the pyramids and olives on its front surface and trace the route towards the spinal cord.",
+      "refs": [
+        "stem",
+        "stemMR",
+        "practice",
+        "cn"
+      ]
+    },
+    "base_of_peduncle": {
+      "name": "Base of cerebral peduncle",
+      "ids": [
+        "base_of_peduncle"
+      ],
+      "anatomy": "The front of the cerebral peduncle on either side of the midbrain, also called the crus cerebri.",
+      "function": "Carries descending fibres from cortex towards the pons, cranial motor nuclei and spinal cord.",
+      "research": "Diffusion tractography infers the path of fibre bundles. Decisions about reconstruction particularly affect estimates where bundles split, cross or meet.",
+      "practice": "Follow the pathway from precentral cortex towards the pons and recall which midbrain structure it traverses.",
+      "refs": [
+        "tracts",
+        "practice",
+        "stem",
+        "plasticity"
+      ]
+    },
+    "interpeduncular_fossa": {
+      "name": "Interpeduncular fossa",
+      "ids": [
+        "interpeduncular_fossa"
+      ],
+      "anatomy": "A hollow on the underside of the brain between the paired cerebral peduncles.",
+      "function": "Helps locate the emerging oculomotor nerves and the base of the midbrain.",
+      "research": "Comparisons between 7 T MRI and stained tissue show how much the visibility of small brainstem structures depends on contrast and resolution.",
+      "practice": "From below, use the paired peduncles to identify the hollow where the third cranial nerves emerge.",
+      "refs": [
+        "stem",
+        "stemMR",
+        "practice",
+        "cn"
+      ]
+    },
+    "red_nucleus": {
+      "name": "Red nucleus",
+      "ids": [
+        "red_nucleus"
+      ],
+      "anatomy": "A paired midbrain nucleus in the tegmentum near the upper end of the cerebral peduncles.",
+      "function": "Participates in motor circuits linking cerebral cortex, cerebellum and inferior olive.",
+      "research": "Comparisons between 7 T MRI and stained tissue show how much the visibility of small brainstem structures depends on contrast and resolution.",
+      "practice": "Find the red nucleus and compare its position with the nearby schematic substantia nigra.",
+      "refs": [
+        "stem",
+        "stemMR",
+        "practice",
+        "nigra"
+      ]
+    },
+    "superior_colliculus": {
+      "name": "Superior colliculus",
+      "ids": [
+        "superior_colliculus"
+      ],
+      "anatomy": "One of the two upper elevations of the midbrain roof, above the inferior colliculi.",
+      "function": "Helps direct attention and gaze towards relevant locations by integrating sensory and movement signals.",
+      "research": "A 2026 human imaging study found activity before expected visual and touch stimuli. The responses differed with sensory modality and depth in the colliculus.",
+      "practice": "Locate the upper and lower colliculi, then recall which pair is most closely linked to orienting the eyes.",
+      "refs": [
+        "eye",
+        "cn",
+        "stemMR",
+        "practice",
+        "tectum"
+      ]
+    },
+    "olive": {
+      "name": "Medullary olive",
+      "ids": [
+        "olive"
+      ],
+      "anatomy": "An oval elevation on the side of the upper medulla, lateral to the pyramid.",
+      "function": "Overlies the inferior olivary complex. Its climbing fibres reach the cerebellum and contribute to timing and motor learning.",
+      "research": "Comparisons between 7 T MRI and stained tissue show how much the visibility of small brainstem structures depends on contrast and resolution.",
+      "practice": "Identify the olive beside the pyramid and name the destination of its climbing fibres.",
+      "refs": [
+        "stem",
+        "stemMR",
+        "practice",
+        "cb"
+      ]
+    },
+    "pyramid_of_medulla_oblongata": {
+      "name": "Medullary pyramid",
+      "ids": [
+        "pyramid_of_medulla_oblongata"
+      ],
+      "anatomy": "A long ridge on the front of the medulla beside the midline.",
+      "function": "Contains corticospinal fibres. Most cross at the lower medulla before descending towards spinal motor circuits.",
+      "research": "Diffusion tractography infers the path of fibre bundles. Decisions about reconstruction particularly affect estimates where bundles split, cross or meet.",
+      "practice": "Trace a pathway from one motor hemisphere to the opposite side of the spinal cord. Identify the level of crossing.",
+      "refs": [
+        "tracts",
+        "practice",
+        "stem",
+        "plasticity"
+      ]
+    },
+    "nucleus_of_oculomotor_nerve": {
+      "name": "Oculomotor nucleus (III)",
+      "ids": [
+        "nucleus_of_oculomotor_nerve"
+      ],
+      "anatomy": "A group of motor nuclei near the cerebral aqueduct at the level of the superior colliculi.",
+      "function": "Supplies most eye movement muscles and the muscle that raises the upper eyelid through cranial nerve III.",
+      "research": "The circuits for vertical and horizontal gaze use different brainstem levels. Modern imaging compares small nuclei and crossing fibres with histological sections to distinguish them.",
+      "practice": "Name the two extraocular muscles supplied by nerves IV and VI, then identify the nucleus for most of the remainder.",
+      "refs": [
+        "eye",
+        "cn",
+        "stemMR",
+        "practice"
+      ]
+    },
+    "accessory_nucleus_of_oculomotor_nerve": {
+      "name": "Accessory oculomotor nucleus (III)",
+      "ids": [
+        "accessory_nucleus_of_oculomotor_nerve"
+      ],
+      "anatomy": "A midbrain region adjacent to the main oculomotor nucleus. The pupil pathway is associated with its preganglionic cells.",
+      "function": "Fibres travelling with nerve III reach the ciliary ganglion to help constrict the pupil and adjust focus for near vision.",
+      "research": "The circuits for vertical and horizontal gaze use different brainstem levels. Modern imaging compares small nuclei and crossing fibres with histological sections to distinguish them.",
+      "practice": "Trace the route from this region through nerve III to the ciliary ganglion. Distinguish it from voluntary eye movement pathways.",
+      "refs": [
+        "eye",
+        "cn",
+        "stemMR",
+        "practice"
+      ]
+    },
+    "nucleus_of_trochlear_nerve": {
+      "name": "Trochlear nucleus (IV)",
+      "ids": [
+        "nucleus_of_trochlear_nerve"
+      ],
+      "anatomy": "A small midbrain nucleus near the aqueduct at the level of the inferior colliculus.",
+      "function": "Its fibres cross and emerge from the back of the brainstem as nerve IV to supply the opposite superior oblique muscle.",
+      "research": "The circuits for vertical and horizontal gaze use different brainstem levels. Modern imaging compares small nuclei and crossing fibres with histological sections to distinguish them.",
+      "practice": "Find the lower pair of colliculi and recall which nearby motor nerve emerges dorsally.",
+      "refs": [
+        "eye",
+        "cn",
+        "stemMR",
+        "practice"
+      ]
+    },
+    "nucleus_of_abducens_nerve": {
+      "name": "Abducens nucleus (VI)",
+      "ids": [
+        "nucleus_of_abducens_nerve"
+      ],
+      "anatomy": "A motor and gaze-control nucleus in the lower pons close to the floor of the fourth ventricle.",
+      "function": "Drives the same-side lateral rectus and coordinates the opposite medial rectus through connecting neurons for horizontal gaze.",
+      "research": "The circuits for vertical and horizontal gaze use different brainstem levels. Modern imaging compares small nuclei and crossing fibres with histological sections to distinguish them.",
+      "practice": "Imagine looking left. Identify which eye turns outwards and which turns inwards, then locate the left abducens nucleus.",
+      "refs": [
+        "eye",
+        "cn",
+        "stemMR",
+        "practice"
+      ]
+    },
+    "motor_nucleus_of_facial_nerve": {
+      "name": "Facial motor nucleus (VII)",
+      "ids": [
+        "motor_nucleus_of_facial_nerve"
+      ],
+      "anatomy": "A cluster of motor neurons in the lower pons. Their fibres loop near the abducens nucleus.",
+      "function": "Sends signals through nerve VII to muscles of facial expression and several other small muscles.",
+      "research": "Researchers combine high-resolution anatomy with diffusion imaging to trace fibres close to cranial nerve nuclei. The small structures remain difficult to separate on routine scans.",
+      "practice": "Recall which nerve moves the eyelids closed and compare it with the nerve that raises the upper lid.",
+      "refs": [
+        "cn",
+        "stemAtlas",
+        "practice"
+      ]
+    },
+    "superior_salivatory_nucleus": {
+      "name": "Superior salivatory nucleus (VII)",
+      "ids": [
+        "superior_salivatory_nucleus"
+      ],
+      "anatomy": "A parasympathetic nucleus in the lower pons associated with the facial nerve.",
+      "function": "Sends fibres towards tear glands and the submandibular and sublingual salivary glands through peripheral relays.",
+      "research": "Researchers combine high-resolution anatomy with diffusion imaging to trace fibres close to cranial nerve nuclei. The small structures remain difficult to separate on routine scans.",
+      "practice": "Match each of the three main paired salivary glands to nerve VII or IX. Compare the two salivatory nuclei.",
+      "refs": [
+        "cn",
+        "stemAtlas",
+        "practice"
+      ]
+    },
+    "vestibular_nuclei": {
+      "name": "Vestibular nuclei (VIII)",
+      "ids": [
+        "vestibular_nuclei"
+      ],
+      "anatomy": "A cluster of nuclei along the border of the fourth ventricle in the pons and medulla.",
+      "function": "Combine inner-ear, visual and body signals to stabilise gaze and adjust posture as the head moves.",
+      "research": "The circuits for vertical and horizontal gaze use different brainstem levels. Modern imaging compares small nuclei and crossing fibres with histological sections to distinguish them.",
+      "practice": "Trace the link from the inner ear to these nuclei, then identify the nearby flocculus that helps calibrate gaze.",
+      "refs": [
+        "eye",
+        "cn",
+        "stemMR",
+        "practice",
+        "cb"
+      ]
+    },
+    "inferior_salivatory_nucleus": {
+      "name": "Inferior salivatory nucleus (IX)",
+      "ids": [
+        "inferior_salivatory_nucleus"
+      ],
+      "anatomy": "A parasympathetic nucleus in the upper medulla associated with the glossopharyngeal nerve.",
+      "function": "Sends signals through nerve IX and the otic ganglion towards the parotid gland to stimulate saliva production.",
+      "research": "Researchers combine high-resolution anatomy with diffusion imaging to trace fibres close to cranial nerve nuclei. The small structures remain difficult to separate on routine scans.",
+      "practice": "Name the gland and peripheral ganglion served by this pathway. Contrast it with the superior salivatory nucleus.",
+      "refs": [
+        "cn",
+        "stemAtlas",
+        "practice"
+      ]
+    },
+    "nucleus_of_solitary_tract": {
+      "name": "Solitary nucleus (VII, IX, X)",
+      "ids": [
+        "nucleus_of_solitary_tract"
+      ],
+      "anatomy": "A sensory column in the medulla near the floor of the fourth ventricle.",
+      "function": "Receives taste and signals from internal organs through nerves VII, IX and X. It participates in cardiovascular and respiratory reflexes.",
+      "research": "Researchers combine high-resolution anatomy with diffusion imaging to trace fibres close to cranial nerve nuclei. The small structures remain difficult to separate on routine scans.",
+      "practice": "Compare a taste signal with a blood pressure signal and recall where each enters this sensory column.",
+      "refs": [
+        "cn",
+        "stemAtlas",
+        "practice"
+      ]
+    },
+    "nucleus_ambiguus": {
+      "name": "Nucleus ambiguus (IX, X)",
+      "ids": [
+        "nucleus_ambiguus"
+      ],
+      "anatomy": "An elongated group of neurons deep in the lateral medulla.",
+      "function": "Supplies muscles of the pharynx and larynx involved in swallowing and voice. Other cells influence heart rate through the vagus nerve.",
+      "research": "Researchers combine high-resolution anatomy with diffusion imaging to trace fibres close to cranial nerve nuclei. The small structures remain difficult to separate on routine scans.",
+      "practice": "List two actions that require coordinated pharyngeal and laryngeal movements and identify the medullary level involved.",
+      "refs": [
+        "cn",
+        "stemAtlas",
+        "practice"
+      ]
+    },
+    "posterior_nucleus_of_vagus_nerve": {
+      "name": "Dorsal motor nucleus of the vagus (X)",
+      "ids": [
+        "posterior_nucleus_of_vagus_nerve"
+      ],
+      "anatomy": "A parasympathetic motor nucleus beneath the floor of the fourth ventricle in the medulla.",
+      "function": "Sends vagal output to organs, particularly the digestive tract, influencing gut movement and secretion.",
+      "research": "Researchers combine high-resolution anatomy with diffusion imaging to trace fibres close to cranial nerve nuclei. The small structures remain difficult to separate on routine scans.",
+      "practice": "Compare outgoing vagal signals with incoming visceral signals at the neighbouring solitary nucleus.",
+      "refs": [
+        "cn",
+        "stemAtlas",
+        "practice"
+      ]
+    },
+    "nucleus_of_accessory_nerve": {
+      "name": "Accessory nucleus (XI)",
+      "ids": [
+        "nucleus_of_accessory_nerve"
+      ],
+      "anatomy": "The spinal accessory motor column lies mainly in the upper cervical spinal cord close to the lower medulla.",
+      "function": "Sends fibres to sternocleidomastoid and trapezius, contributing to head turning and shoulder elevation.",
+      "research": "Its upper extent is a transition zone. The atlas places this label near the medulla and does not delineate the full cervical motor column.",
+      "practice": "Recall the two target muscles and compare the path of this nerve with those arising directly from the brainstem.",
+      "refs": [
+        "cn",
+        "stemAtlas",
+        "practice"
+      ]
+    },
+    "nucleus_of_hypoglossal_nerve": {
+      "name": "Hypoglossal nucleus (XII)",
+      "ids": [
+        "nucleus_of_hypoglossal_nerve"
+      ],
+      "anatomy": "A motor column near the midline of the medulla beneath the fourth ventricle.",
+      "function": "Supplies most of the tongue muscles, enabling precise movement during speaking and swallowing.",
+      "research": "Researchers combine high-resolution anatomy with diffusion imaging to trace fibres close to cranial nerve nuclei. The small structures remain difficult to separate on routine scans.",
+      "practice": "Contrast the tongue movement pathway with the nearby nuclei for taste and swallowing.",
+      "refs": [
+        "cn",
+        "stemAtlas",
+        "practice"
+      ]
+    },
+    "lingula_of_cerebellum": {
+      "name": "Cerebellar lingula",
+      "ids": [
+        "lingula_of_cerebellum"
+      ],
+      "anatomy": "A thin midline tongue of cerebellar tissue at the front of the upper vermis, near the roof of the fourth ventricle.",
+      "function": "Part of anterior vermal circuitry involved in coordinating posture and body movement.",
+      "research": "Repeated movement experiments have identified several body maps in the cerebellum, including a proposed map near the vermis. No single body part occupies an entire lobule.",
+      "practice": "Identify the fourth ventricle and find this small fold above its roof. Name the adjacent central lobule.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice"
+      ]
+    },
+    "central_lobule": {
+      "name": "Central lobule",
+      "ids": [
+        "central_lobule"
+      ],
+      "anatomy": "A midline part of the anterior vermis between the lingula and culmen.",
+      "function": "Participates in anterior cerebellar circuits that compare body movement with incoming sensory feedback.",
+      "research": "Repeated movement experiments have identified several body maps in the cerebellum, including a proposed map near the vermis. No single body part occupies an entire lobule.",
+      "practice": "Trace the midline from lingula to culmen and identify which lobule lies between them.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice",
+        "plasticity"
+      ]
+    },
+    "wing_of_central_lobule": {
+      "name": "Wing of central lobule",
+      "ids": [
+        "wing_of_central_lobule"
+      ],
+      "anatomy": "A lateral extension on each side of the central lobule.",
+      "function": "Continues the anterior cerebellar region involved in coordinating movement from sensory feedback.",
+      "research": "Repeated movement experiments have identified several body maps in the cerebellum, including a proposed map near the vermis. No single body part occupies an entire lobule.",
+      "practice": "Locate the central lobule first, then follow its two wings outwards and compare the sides.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice"
+      ]
+    },
+    "culmen": {
+      "name": "Culmen",
+      "ids": [
+        "culmen"
+      ],
+      "anatomy": "The high point of the upper vermis, just in front of the primary fissure.",
+      "function": "Forms part of the anterior motor region associated with movement and postural coordination.",
+      "research": "Repeated movement experiments have identified several body maps in the cerebellum, including a proposed map near the vermis. No single body part occupies an entire lobule.",
+      "practice": "View the vermis from the side and predict where the primary fissure separates the culmen from the declive.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice"
+      ]
+    },
+    "anterior_quadrangular_lobule": {
+      "name": "Anterior quadrangular lobule",
+      "ids": [
+        "anterior_quadrangular_lobule"
+      ],
+      "anatomy": "The upper anterior part of a cerebellar hemisphere beside the culmen.",
+      "function": "Includes portions of the anterior movement map that help calibrate the timing and accuracy of limb movements.",
+      "research": "Repeated movement experiments have identified several body maps in the cerebellum, including a proposed map near the vermis. No single body part occupies an entire lobule.",
+      "practice": "Compare two tapping patterns with feedback from a steady beat, then locate this anterior motor territory beside the vermis.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice",
+        "skills"
+      ]
+    },
+    "declive": {
+      "name": "Declive",
+      "ids": [
+        "declive"
+      ],
+      "anatomy": "A sloping midline fold behind the culmen on the upper surface of the posterior cerebellar lobe.",
+      "function": "The surrounding region participates in movement coordination, including calibration of gaze shifts.",
+      "research": "Repeated movement experiments have identified several body maps in the cerebellum, including a proposed map near the vermis. No single body part occupies an entire lobule.",
+      "practice": "Use the primary fissure to distinguish this posterior fold from the culmen in front.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice",
+        "eye"
+      ]
+    },
+    "posterior_quadrangular_lobule": {
+      "name": "Posterior quadrangular lobule",
+      "ids": [
+        "posterior_quadrangular_lobule"
+      ],
+      "anatomy": "The upper hemispheric region behind the primary fissure, beside the declive.",
+      "function": "Contains territories involved in movement and other task-related processing near the transition to lateral association regions.",
+      "research": "Within-person mapping finds neighbouring regions associated with distinct cognitive tasks in the posterior cerebellum. A lobule outline can span more than one network.",
+      "practice": "Compare the anterior and posterior quadrangular lobules and name the midline region alongside each.",
+      "refs": [
+        "cb",
+        "cbCognition",
+        "practice"
+      ]
+    },
+    "folium_of_vermis": {
+      "name": "Folium of the vermis",
+      "ids": [
+        "folium_of_vermis"
+      ],
+      "anatomy": "A narrow transverse leaf at the back of the upper vermis, between the declive and tuber.",
+      "function": "A landmark in the posterior midline region involved in coordinating eye movements with visual information.",
+      "research": "Repeated movement experiments have identified several body maps in the cerebellum, including a proposed map near the vermis. No single body part occupies an entire lobule.",
+      "practice": "Identify the two folds immediately above and below this thin leaf from a posterior view.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice",
+        "eye"
+      ]
+    },
+    "superior_semilunar_lobule": {
+      "name": "Superior semilunar lobule (Crus I)",
+      "ids": [
+        "superior_semilunar_lobule"
+      ],
+      "anatomy": "A broad upper crescent of the posterior cerebellar hemisphere, commonly identified with Crus I.",
+      "function": "Contains regions linked to cerebral networks for language, planning and memory.",
+      "research": "Within-person mapping finds neighbouring regions associated with distinct cognitive tasks in the posterior cerebellum. A lobule outline can span more than one network.",
+      "practice": "Locate the upper crescent and compare it with the lower one across the horizontal fissure.",
+      "refs": [
+        "cb",
+        "cbCognition",
+        "practice"
+      ]
+    },
+    "tuber_of_vermis": {
+      "name": "Tuber of the vermis",
+      "ids": [
+        "tuber_of_vermis"
+      ],
+      "anatomy": "A posterior midline protrusion of the vermis below the folium and above the pyramis.",
+      "function": "Forms a midline landmark in the folded posterior cerebellum, where motor and association territories occupy neighbouring regions.",
+      "research": "Within-person mapping finds neighbouring regions associated with distinct cognitive tasks in the posterior cerebellum. A lobule outline can span more than one network.",
+      "practice": "Locate the tuber from behind and trace how the folds continue into the lateral hemispheres.",
+      "refs": [
+        "cb",
+        "cbCognition",
+        "practice"
+      ]
+    },
+    "inferior_semilunar_lobule": {
+      "name": "Inferior semilunar lobule (Crus II)",
+      "ids": [
+        "inferior_semilunar_lobule"
+      ],
+      "anatomy": "A crescent of the posterior cerebellar hemisphere below the horizontal fissure, broadly corresponding to Crus II.",
+      "function": "Contains portions of several networks associated with language and other higher cognitive tasks.",
+      "research": "Within-person mapping finds neighbouring regions associated with distinct cognitive tasks in the posterior cerebellum. A lobule outline can span more than one network.",
+      "practice": "Find the horizontal fissure first. Identify the lower crescent and compare it with the upper one in side view.",
+      "refs": [
+        "cb",
+        "cbCognition",
+        "practice"
+      ]
+    },
+    "gracile_lobule": {
+      "name": "Gracile lobule",
+      "ids": [
+        "gracile_lobule"
+      ],
+      "anatomy": "A narrow hemispheric fold between the inferior semilunar and biventral lobules.",
+      "function": "Helps orient the transition from posterior association territories towards another sensorimotor representation.",
+      "research": "Within-person mapping finds neighbouring regions associated with distinct cognitive tasks in the posterior cerebellum. A lobule outline can span more than one network.",
+      "practice": "Trace the lower surface from Crus II towards the biventral lobule and identify the intervening fold.",
+      "refs": [
+        "cb",
+        "cbCognition",
+        "practice",
+        "cbMaps"
+      ]
+    },
+    "pyramis_of_vermis": {
+      "name": "Pyramis of the vermis",
+      "ids": [
+        "pyramis_of_vermis"
+      ],
+      "anatomy": "A wedge on the lower vermis, between the tuber and uvula.",
+      "function": "Part of the posterior vermal region involved in coordinating movement and stabilising posture.",
+      "research": "Repeated movement experiments have identified several body maps in the cerebellum, including a proposed map near the vermis. No single body part occupies an entire lobule.",
+      "practice": "Identify its paired hemispheric neighbours and distinguish this cerebellar fold from the descending pyramids on the medulla.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice"
+      ]
+    },
+    "biventral_lobule": {
+      "name": "Biventral lobule",
+      "ids": [
+        "biventral_lobule"
+      ],
+      "anatomy": "A folded region on the lower cerebellar hemisphere beside the pyramis of the vermis.",
+      "function": "Includes part of the posterior body representation involved in coordinating limb movements.",
+      "research": "Repeated movement experiments have identified several body maps in the cerebellum, including a proposed map near the vermis. No single body part occupies an entire lobule.",
+      "practice": "Compare this lower motor region with the anterior quadrangular lobule. Recall why body maps can appear in both.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice"
+      ]
+    },
+    "uvula_of_vermis": {
+      "name": "Uvula of the vermis",
+      "ids": [
+        "uvula_of_vermis"
+      ],
+      "anatomy": "A midline projection on the underside of the vermis between the cerebellar tonsils.",
+      "function": "The nearby uvula and nodule participate in processing signals about head movement and orientation relative to gravity.",
+      "research": "The flocculus and nodule form a distinct anatomical lobe. Researchers also map the rest of the cerebellum using movement tasks, which reveal repeated body representations.",
+      "practice": "Locate the paired tonsils on either side and compare the position of the uvula with the nodule.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice"
+      ]
+    },
+    "tonsil_of_cerebellum": {
+      "name": "Cerebellar tonsil",
+      "ids": [
+        "tonsil_of_cerebellum"
+      ],
+      "anatomy": "A rounded lobule on the lower inner side of each cerebellar hemisphere near the medulla.",
+      "function": "Part of the posterior cerebellum and an important landmark for the space around the lower brainstem.",
+      "research": "Repeated movement experiments have identified several body maps in the cerebellum, including a proposed map near the vermis. No single body part occupies an entire lobule.",
+      "practice": "Look from below, identify the tonsils beside the uvula and find the medulla in front.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice"
+      ]
+    },
+    "nodule_of_vermis": {
+      "name": "Nodule of the vermis",
+      "ids": [
+        "nodule_of_vermis"
+      ],
+      "anatomy": "A small midline fold at the front of the lower vermis close to the fourth ventricle.",
+      "function": "Together with the flocculi it helps coordinate gaze and balance using inner-ear information.",
+      "research": "The flocculus and nodule form a distinct anatomical lobe. Researchers also map the rest of the cerebellum using movement tasks, which reveal repeated body representations.",
+      "practice": "Find this midline fold and then identify its paired partners on the outer sides of the brainstem.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice"
+      ]
+    },
+    "flocculus": {
+      "name": "Flocculus",
+      "ids": [
+        "flocculus"
+      ],
+      "anatomy": "A small paired lobule near the angle between the pons and cerebellum.",
+      "function": "Helps calibrate eye movements that keep a target stable on the retina when the head moves.",
+      "research": "The flocculus and nodule form a distinct anatomical lobe. Researchers also map the rest of the cerebellum using movement tasks, which reveal repeated body representations.",
+      "practice": "Trace the relationship between the flocculus and vestibular nuclei. Recall why accurate head-motion signals matter for steady vision.",
+      "refs": [
+        "cb",
+        "cbMaps",
+        "practice",
+        "eye"
+      ]
+    },
+    "peduncle_of_flocculus": {
+      "name": "Peduncle of the flocculus",
+      "ids": [
+        "peduncle_of_flocculus"
+      ],
+      "anatomy": "A narrow stalk linking the flocculus to the rest of the cerebellum near the fourth ventricle.",
+      "function": "Carries fibres supporting communication between floccular tissue and gaze and balance circuits.",
+      "research": "Diffusion tractography infers the path of fibre bundles. Decisions about reconstruction particularly affect estimates where bundles split, cross or meet.",
+      "practice": "Locate the flocculus, then follow its stalk medially. Distinguish this small connection from the larger superior cerebellar peduncle.",
+      "refs": [
+        "tracts",
+        "practice",
+        "cb"
+      ]
+    },
+    "superior_cerebellar_peduncle": {
+      "name": "Superior cerebellar peduncle",
+      "ids": [
+        "superior_cerebellar_peduncle"
+      ],
+      "anatomy": "A paired bundle ascending from the cerebellum towards the midbrain.",
+      "function": "Carries much of the output of deep cerebellar nuclei towards the red nucleus and thalamus. Many fibres cross in the midbrain.",
+      "research": "Diffusion tractography infers the path of fibre bundles. Decisions about reconstruction particularly affect estimates where bundles split, cross or meet.",
+      "practice": "Trace the output towards the midbrain. Recall which thalamic relay can return cerebellar information to motor cortex.",
+      "refs": [
+        "tracts",
+        "practice",
+        "cb",
+        "thalamus"
+      ]
+    }
+  },
+  "networks": {
+    "dmn": {
+      "name": "Default mode network",
+      "short": "DMN",
+      "color": "#77B4DE",
+      "function": "Recall an event and imagine how it could have ended. Both tasks draw on this network to combine personal memory, context and knowledge of other people.",
+      "dynamics": "During deliberate planning, parts of the default and frontoparietal networks can work together. Their relationship changes when a task calls for close attention to the environment.",
+      "research": "A 2025 study found a gradient in how the hippocampus and posterior medial cortex represented the scale of spatial novelty. Memory-related regions within this network can carry different information.",
+      "practice": "Try recalling yesterday’s route without a map, then check it. Return to it after a normal night of sleep. Sleep rhythms are linked to consolidation, the process that stabilises a memory.",
+      "refs": [
+        "dmn",
+        "novelty",
+        "executive",
+        "sleep",
+        "practice"
+      ],
+      "approximate": "The frontal folds extend beyond medial prefrontal cortex. The hippocampal formation is a memory-related subsystem in many maps.",
+      "hubs": [
+        {
+          "name": "Medial prefrontal cortex",
+          "ids": [
+            "superior_frontal_gyrus",
+            "transverse_frontopolar_gyrus_and_sulcus"
+          ]
+        },
+        {
+          "name": "Posterior cingulate cortex",
+          "ids": [
+            "cingulate_gyrus_and_sulcus_posterior_dorsal_part",
+            "cingulate_gyrus_posteroventral_part"
+          ]
+        },
+        {
+          "name": "Precuneus",
+          "ids": [
+            "precuneus"
+          ]
+        },
+        {
+          "name": "Angular gyrus",
+          "ids": [
+            "angular_gyrus"
+          ]
+        },
+        {
+          "name": "Hippocampal formation",
+          "ids": [
+            "hippocampus",
+            "medial_occipitotemporal_gyrus_parahippocampal"
+          ]
+        }
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    "sn": {
+      "name": "Salience network",
+      "short": "SN",
+      "color": "#E1A666",
+      "function": "Helps prioritise signals that matter now, from an unexpected sound to a change in heartbeat. It links awareness of the body with decisions about where to direct effort.",
+      "dynamics": "One model proposes that anterior insula and dorsal cingulate help change the balance between internal thought and executive control. Many regions participate in that transition.",
+      "research": "Repeated scans in a 2024 study found a larger frontostriatal salience network on average in people with depression. This group difference cannot diagnose depression in an individual.",
+      "practice": "Try open monitoring. Notice sounds, sensations and thoughts as they change, without choosing one to follow. Imaging findings vary by method and do not establish a way to resize a network.",
+      "refs": [
+        "salience",
+        "insula",
+        "depression",
+        "attention",
+        "meditation"
+      ],
+      "approximate": "The full insula and anterior midcingulate fold stand in for smaller regions. Subcortical membership varies across studies.",
+      "hubs": [
+        {
+          "name": "Anterior insula",
+          "ids": [
+            "insula"
+          ]
+        },
+        {
+          "name": "Dorsal anterior cingulate cortex (dACC)",
+          "ids": [
+            "cingulate_gyrus_and_sulcus_middle_anterior_part"
+          ]
+        },
+        {
+          "name": "Amygdala",
+          "ids": [
+            "amygdala"
+          ]
+        },
+        {
+          "name": "Striatal regions",
+          "ids": [
+            "caudate_nucleus",
+            "putamen"
+          ]
+        }
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "cen": {
+      "name": "Central executive / frontoparietal network",
+      "short": "CEN / FPN",
+      "color": "#79CBB2",
+      "function": "Keeps a rule in mind, compares options and adjusts a plan when the rule changes. Following a recipe while scaling ingredients is one example.",
+      "dynamics": "Some parts couple more strongly with dorsal attention areas when selecting external information. Others coordinate with default mode regions to use stored knowledge.",
+      "research": "A 2024 imaging study found that frontal and parietal control regions worked more as a unit when long-term knowledge guided behaviour. Other demands separated them into subsystems.",
+      "practice": "Practise the actual skill you need. For example, plan a short journey with a budget and revise it after a fare change. A 2025 trial found limited transfer from memory drills to other tasks.",
+      "refs": [
+        "executive",
+        "control",
+        "training",
+        "transfer"
+      ],
+      "approximate": "The middle frontal gyrus is a broad landmark for DLPFC. Neighbouring frontoparietal and attention regions can fall within the same fold.",
+      "hubs": [
+        {
+          "name": "Dorsolateral prefrontal cortex (DLPFC)",
+          "ids": [
+            "middle_frontal_gyrus"
+          ]
+        },
+        {
+          "name": "Posterior parietal cortex",
+          "ids": [
+            "superior_parietal_lobule",
+            "angular_gyrus"
+          ]
+        },
+        {
+          "name": "Intraparietal sulcus",
+          "ids": [
+            "intraparietal_sulcus"
+          ]
+        }
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "dan": {
+      "name": "Dorsal attention network",
+      "short": "DAN",
+      "color": "#B2A4DB",
+      "function": "Directs attention towards a chosen location or feature. It helps you scan a crowded shelf for a book even before your eyes move.",
+      "dynamics": "Frontal and parietal regions bias visual processing towards likely targets. Ventral attention regions can help redirect the search when something relevant appears elsewhere.",
+      "research": "An eye-tracking and imaging study found that left intraparietal activity distinguished targets from equally rare distractions. What the viewer was looking for mattered as well as rarity.",
+      "practice": "For focused attention practice, choose a quiet sound and return to it whenever attention wanders. This rehearses reorienting. Evidence for broad gains outside the task remains limited.",
+      "refs": [
+        "orient",
+        "search",
+        "attention",
+        "meditation"
+      ],
+      "approximate": "The eye fields lie near the junction of two frontal sulci. Highlighted folds extend beyond the functional region.",
+      "hubs": [
+        {
+          "name": "Frontal eye fields",
+          "ids": [
+            "precentral_sulcus_superior_part",
+            "superior_frontal_sulcus"
+          ]
+        },
+        {
+          "name": "Superior parietal lobule",
+          "ids": [
+            "superior_parietal_lobule"
+          ]
+        },
+        {
+          "name": "Intraparietal sulcus",
+          "ids": [
+            "intraparietal_sulcus"
+          ]
+        }
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "van": {
+      "name": "Ventral attention network",
+      "short": "VAN",
+      "color": "#DE8C93",
+      "function": "Helps reassess an unexpected, relevant event. Hearing a platform change while checking a timetable can prompt a shift in attention.",
+      "dynamics": "Ventral attention regions interact with dorsal search regions. Some atlases group parts of this network with salience or cingulo-opercular regions.",
+      "research": "During visual search, activity patterns at both temporoparietal junctions distinguished targets from rare distractors. These regions may help evaluate what was seen as well as redirect attention.",
+      "practice": "Try changing the target midway through a search, for example from station names to departure times. Compare missed items across trials. Improvement may be specific to the search task.",
+      "refs": [
+        "orient",
+        "search",
+        "atlases",
+        "training"
+      ],
+      "approximate": "This bilateral illustration spans whole folds around the TPJ and ventral frontal cortex. Many reorienting tasks show stronger right-sided responses.",
+      "hubs": [
+        {
+          "name": "Temporoparietal junction (TPJ)",
+          "ids": [
+            "supramarginal_gyrus",
+            "angular_gyrus"
+          ]
+        },
+        {
+          "name": "Ventral frontal cortex",
+          "ids": [
+            "opercular_part_of_inferior_frontal_gyrus",
+            "triangular_part_of_inferior_frontal_gyrus"
+          ]
+        },
+        {
+          "name": "Superior temporal contribution",
+          "ids": [
+            "superior_temporal_gyrus_lateral_part"
+          ]
+        }
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "smn": {
+      "name": "Sensorimotor network",
+      "short": "SMN",
+      "color": "#D1C079",
+      "function": "Coordinates movement with feedback from skin, muscles and joints. Picking up a paper cup needs both a reach and a rapid adjustment of grip force.",
+      "dynamics": "Motor regions exchange information with the cerebellum as movements are refined. Attention and control networks contribute when an action is new or the rules change.",
+      "research": "Detailed mapping in 2023 found zones linked to whole-body action interleaved with hand, foot and mouth regions in motor cortex. Serial MRI during skill learning also shows changes across several pathways.",
+      "practice": "Learn a short tapping pattern at a comfortable pace. Alternate it with a second pattern and test accuracy later. Varied practice has improved retention in some laboratory motor tasks.",
+      "refs": [
+        "motor",
+        "touch",
+        "plasticity",
+        "cbMaps",
+        "skills"
+      ],
+      "approximate": "The medial frontal folds and two cerebellar lobules are broad landmarks. The arcs omit intermediate relays and crossings.",
+      "hubs": [
+        {
+          "name": "Precentral gyrus",
+          "ids": [
+            "precentral_gyrus"
+          ]
+        },
+        {
+          "name": "Postcentral gyrus",
+          "ids": [
+            "postcentral_gyrus"
+          ]
+        },
+        {
+          "name": "Supplementary motor area",
+          "ids": [
+            "superior_frontal_gyrus",
+            "paracentral_gyrus_and_sulcus"
+          ]
+        },
+        {
+          "name": "Cerebellar motor regions",
+          "ids": [
+            "anterior_quadrangular_lobule",
+            "biventral_lobule"
+          ]
+        }
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "vn": {
+      "name": "Visual network",
+      "short": "VN",
+      "color": "#79C9D9",
+      "function": "Creates organised maps of the visual field and extracts features such as edges and orientation. Other visual areas use that information to recognise objects and guide movement.",
+      "dynamics": "Attention can change the priority of incoming features. Predictive processing models propose that feedback about expected input shapes the interpretation of sensory signals.",
+      "research": "A 2026 MRI study found that small folds hidden within a larger sulcus helped predict boundaries between dorsal visual maps. The borders also vary from one person to another.",
+      "practice": "Compare one anatomical structure from several angles. Hide the label, identify it by shape and then check. Retrieval with feedback helps test what you can recognise beyond a familiar view.",
+      "refs": [
+        "visualPath",
+        "visMaps",
+        "visFolds",
+        "prediction",
+        "recognition",
+        "practice"
+      ],
+      "approximate": "The banks of the calcarine sulcus contain much of primary visual cortex. These four landmarks also include adjacent visual areas.",
+      "hubs": [
+        {
+          "name": "Calcarine sulcus",
+          "ids": [
+            "calcarine_sulcus"
+          ]
+        },
+        {
+          "name": "Cuneus",
+          "ids": [
+            "cuneus"
+          ]
+        },
+        {
+          "name": "Lingual gyrus",
+          "ids": [
+            "lingual_gyrus"
+          ]
+        },
+        {
+          "name": "Occipital pole",
+          "ids": [
+            "occipital_pole"
+          ]
+        }
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    "limbic": {
+      "name": "Limbic / affective network",
+      "short": "Limbic",
+      "color": "#DC9CB9",
+      "function": "Connects the value of an outcome with memory, bodily state and choices about approach or avoidance. Different components respond to rewards as well as threats.",
+      "dynamics": "Prefrontal control regions can coordinate with these areas during a difficult choice. The amygdala also interacts with salience and memory systems.",
+      "research": "In a 2026 study of patients with implanted electrodes, low-frequency rhythms across frontal and medial temporal regions changed as people approached or avoided a goal. The finding comes from a particular task and patient group.",
+      "practice": "Choose a comfortable form of aerobic activity you can repeat, such as walking. Research supports general health and some cognitive benefits. Individual responses differ and exercise cannot selectively tune this circuit.",
+      "refs": [
+        "affect",
+        "valuation",
+        "threat",
+        "exercise",
+        "health"
+      ],
+      "approximate": "This teaching model combines orbitofrontal and temporal regions with interacting limbic structures. The available anterior midcingulate mesh approximates part of the cingulate contribution.",
+      "hubs": [
+        {
+          "name": "Orbitofrontal cortex",
+          "ids": [
+            "orbital_gyri"
+          ]
+        },
+        {
+          "name": "Temporal pole",
+          "ids": [
+            "temporal_pole"
+          ]
+        },
+        {
+          "name": "Amygdala",
+          "ids": [
+            "amygdala"
+          ]
+        },
+        {
+          "name": "Anterior cingulate region",
+          "ids": [
+            "cingulate_gyrus_and_sulcus_middle_anterior_part"
+          ]
+        },
+        {
+          "name": "Hippocampus",
+          "ids": [
+            "hippocampus"
+          ]
+        }
+      ],
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    }
+  },
+  "overviews": {
+    "all": {
+      "name": "All networks overview",
+      "short": "All",
+      "color": "#9EB5D0",
+      "function": "Compare eight commonly studied systems for memory, attention, perception, emotion and movement. A single task can recruit several systems at once.",
+      "dynamics": "Shared anatomical landmarks can contain distinct functional regions. Curves illustrate possible coordination between hubs, without measuring the strength, direction or timing of any connection.",
+      "research": "A 2025 comparison of 16 published functional atlases found broad agreement for some systems and substantial overlap among others, especially ventral attention, salience and cingulo-opercular networks.",
+      "practice": "Support the whole system through regular sleep, physical activity that suits you and continued learning. Exercise reviews report average gains on some cognitive tests, with variation across people and tasks.",
+      "refs": [
+        "taxonomy",
+        "atlases",
+        "exercise",
+        "health"
+      ],
+      "members": [
+        "dmn",
+        "sn",
+        "cen",
+        "dan",
+        "van",
+        "smn",
+        "vn",
+        "limbic"
+      ]
+    },
+    "triple": {
+      "name": "Triple-network interaction",
+      "short": "Triple",
+      "color": "#E1A666",
+      "function": "Imagine recalling a conversation when an alarm sounds. The alarm may redirect attention towards a new goal. This model links salience detection with changing demands on memory and control.",
+      "dynamics": "The switching hypothesis proposes that the anterior insula and cingulate help shift emphasis between the default mode network (DMN) and central executive network (CEN). Memory and executive regions can also cooperate.",
+      "research": "A preregistered imaging study of stress found both increases and decreases across all three systems. The direction of change varied with the response measured. A simple on/off switch misses this complexity.",
+      "practice": "Compare focused attention on a single sound with open monitoring of whatever you notice. Meditation studies report different group patterns across practices. This comparison cannot reveal which network is active in you.",
+      "refs": [
+        "salience",
+        "triple",
+        "executive",
+        "meditation",
+        "attention"
+      ],
+      "members": [
+        "sn",
+        "dmn",
+        "cen"
+      ]
+    }
+  },
+  "sources": {
+    "brain": {
+      "title": "Society for Neuroscience, Brain Facts",
+      "url": "https://www.brainfacts.org/The-Brain-Facts-Book"
+    },
+    "cortex": {
+      "title": "NCBI Bookshelf, anatomy of the cerebral cortex",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK575742/"
+    },
+    "folds": {
+      "title": "Destrieux et al., cortical gyri and sulci",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20547229/"
+    },
+    "frontal": {
+      "title": "NCBI Bookshelf, frontal cortex",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554483/"
+    },
+    "stem": {
+      "title": "NCBI Bookshelf, brainstem anatomy",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK544297/"
+    },
+    "cn": {
+      "title": "NCBI Bookshelf, cranial nerves",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470353/"
+    },
+    "stemMR": {
+      "title": "7 T MRI compared with brainstem histology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37968363/"
+    },
+    "stemAtlas": {
+      "title": "High-resolution brainstem MRI atlas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33951517/"
+    },
+    "cb": {
+      "title": "Cerebellar anatomy and lobules, 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12721976/"
+    },
+    "cbMaps": {
+      "title": "Repeated mapping of movement in the cerebellum",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36130164/"
+    },
+    "cbCognition": {
+      "title": "Individual cognitive cerebellar maps, 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39514652/"
+    },
+    "eye": {
+      "title": "Gaze and ocular oscillations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9795706/"
+    },
+    "visualPath": {
+      "title": "NCBI Bookshelf, visual pathways",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553189/"
+    },
+    "auditory": {
+      "title": "Mapping the subcortical auditory system",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31368891/"
+    },
+    "relay": {
+      "title": "High-field atlas of sensory relay nuclei",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31440122/"
+    },
+    "tectum": {
+      "title": "Prediction in the superior colliculus, 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42844426/"
+    },
+    "basal": {
+      "title": "NCBI Bookshelf, basal ganglia",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537141/"
+    },
+    "dopamine": {
+      "title": "Human striatal dopamine signals, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38039368/"
+    },
+    "accumbens": {
+      "title": "MRI anatomy of the nucleus accumbens",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9389875/"
+    },
+    "nigra": {
+      "title": "Microscopy and histology of substantia nigra",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5144755/"
+    },
+    "midbrain": {
+      "title": "NCBI Bookshelf, substantia nigra",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK536995/"
+    },
+    "thalamus": {
+      "title": "NCBI Bookshelf, thalamic nuclei",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549908/"
+    },
+    "reasoning": {
+      "title": "Thalamocortical coupling during reasoning",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39454717/"
+    },
+    "hypothalamus": {
+      "title": "Hypothalamic connectivity at 7 T, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40800920/"
+    },
+    "neuralLobe": {
+      "title": "NCBI Bookshelf, posterior pituitary",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK547746/"
+    },
+    "pituitary": {
+      "title": "NCBI Bookshelf, endocrine physiology",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK613062/"
+    },
+    "limbic": {
+      "title": "An update to the Papez circuit, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37148369/"
+    },
+    "affect": {
+      "title": "Human recordings during approach and avoidance, 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41820348/"
+    },
+    "amygdala": {
+      "title": "Imaging human amygdala subdivisions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41405479/"
+    },
+    "threat": {
+      "title": "Neural timing during threat anticipation, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40050117/"
+    },
+    "memory": {
+      "title": "Hippocampal and diencephalic memory pathways",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37939875/"
+    },
+    "novelty": {
+      "title": "Spatial novelty in the human brain, 2025",
+      "url": "https://www.nature.com/articles/s41467-025-67012-z"
+    },
+    "habenula": {
+      "title": "Human habenula connectivity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27038008/"
+    },
+    "tracts": {
+      "title": "Accuracy and limits of tractography, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40459614/"
+    },
+    "anterior": {
+      "title": "Anatomy of the anterior commissure",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33958283/"
+    },
+    "ventricles": {
+      "title": "NCBI Bookshelf, ventricular anatomy",
+      "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK532932/"
+    },
+    "fluid": {
+      "title": "MRI of pulsatile CSF motion, 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42143758/"
+    },
+    "dura": {
+      "title": "NCBI Bookshelf, tentorium and falx",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557840/"
+    },
+    "drainage": {
+      "title": "Meningeal drainage in humans, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41142129/"
+    },
+    "language": {
+      "title": "Fedorenko et al., the language network, 2024",
+      "url": "https://www.nature.com/articles/s41583-024-00802-4"
+    },
+    "dual": {
+      "title": "The dual stream model of speech and language",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35078610/"
+    },
+    "timing": {
+      "title": "Prediction in auditory cortex",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33067457/"
+    },
+    "control": {
+      "title": "Cognitive control in lateral prefrontal cortex",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39663116/"
+    },
+    "valuation": {
+      "title": "Orbitofrontal representations of state and value",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39547861/"
+    },
+    "orbital": {
+      "title": "Anatomy of orbital sulci",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10842217/"
+    },
+    "motor": {
+      "title": "Gordon et al., action networks in motor cortex, 2023",
+      "url": "https://www.nature.com/articles/s41586-023-05964-2"
+    },
+    "touch": {
+      "title": "Posture and touch at 7 T, 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38394974/"
+    },
+    "plasticity": {
+      "title": "MRI during motor skill learning, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37116765/"
+    },
+    "visMaps": {
+      "title": "Individual visual field maps, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37580963/"
+    },
+    "visFolds": {
+      "title": "Hidden folds of the visual cortex, 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42539184/"
+    },
+    "recognition": {
+      "title": "Object recognition in ventral temporal cortex",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41287420/"
+    },
+    "prediction": {
+      "title": "Predictive processing models",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37899002/"
+    },
+    "insula": {
+      "title": "Functional architecture of the human insula, 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42907497/"
+    },
+    "cingulate": {
+      "title": "Cingulate connectivity gradients, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37337086/"
+    },
+    "awareness": {
+      "title": "Cingulate and precuneus stimulation, 2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42620125/"
+    },
+    "taxonomy": {
+      "title": "Macro-scale functional network taxonomy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7325607/"
+    },
+    "atlases": {
+      "title": "Comparison across 16 functional atlases, 2025",
+      "url": "https://www.nature.com/articles/s41467-025-58176-9"
+    },
+    "dmn": {
+      "title": "Menon, default mode network review, 2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37167968/"
+    },
+    "salience": {
+      "title": "Anterior insula and executive control",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35700753/"
+    },
+    "depression": {
+      "title": "Salience network mapping in depression, 2024",
+      "url": "https://www.nature.com/articles/s41586-024-07805-2"
+    },
+    "triple": {
+      "title": "Testing the triple-network stress hypothesis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40850355/"
+    },
+    "executive": {
+      "title": "Frontoparietal flexibility, 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38527807/"
+    },
+    "search": {
+      "title": "Relevance and rarity during visual search, 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40800370/"
+    },
+    "orient": {
+      "title": "Spatial orienting and reorienting",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32798674/"
+    },
+    "exercise": {
+      "title": "Exercise and cognition, umbrella review, 2025",
+      "url": "https://bjsm.bmj.com/content/early/2025/03/06/bjsports-2024-108589"
+    },
+    "health": {
+      "title": "National Institute on Aging, cognitive health",
+      "url": "https://www.nia.nih.gov/health/brain-health/cognitive-health-and-older-adults"
+    },
+    "sleep": {
+      "title": "Sleep rhythms and memory consolidation, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41060323/"
+    },
+    "attention": {
+      "title": "Focused attention and open monitoring",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18329323/"
+    },
+    "meditation": {
+      "title": "Meditation styles, neuroimaging meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27032724/"
+    },
+    "practice": {
+      "title": "Retrieval practice and learning",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33006925/"
+    },
+    "spacing": {
+      "title": "Spaced practice in education, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40564553/"
+    },
+    "training": {
+      "title": "Working memory transfer trial, 2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40914122/"
+    },
+    "transfer": {
+      "title": "Working memory training, meta-analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27474138/"
+    },
+    "skills": {
+      "title": "Motor practice and retention, 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38987617/"
+    }
+  }
+}

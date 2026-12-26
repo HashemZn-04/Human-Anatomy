@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { validateBrain } from './validate-brain.mjs';
 
 const ROOT = fileURLToPath(new URL('../data/', import.meta.url));
 const args = process.argv.slice(2), links = args.includes('--links');
@@ -75,6 +76,16 @@ for (const [id, { f, d, catalog }] of byId) {
     for (const r of d.related ?? []) if (!byId.has(r)) E(f, id, `related "${r}" does not exist`); else if (r === id) E(f, id, 'related contains itself');
     let p = d.parent, seen = new Set([id]);
     while (p) { if (seen.has(p)) { E(f, id, 'parent cycle'); break; } seen.add(p); p = byId.get(p)?.d.parent; }
+  }
+}
+if (!files.length || files.includes('brain-research.json')) {
+  const f = 'brain-research.json';
+  try {
+    const research = JSON.parse(readFileSync(join(ROOT, f), 'utf8'));
+    const counts = validateBrain(research, byId, (key, message) => E(f, key, message));
+    if (counts) console.log('Brain research', counts);
+  } catch (error) {
+    E(f, null, error.message);
   }
 }
 const scope = files.length ? files.join(', ') : 'all files';
