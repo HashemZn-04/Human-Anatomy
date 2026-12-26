@@ -113,8 +113,8 @@ export function meshesOf(sel) {
     const nerve=DATA[sel.id].layer===5?sel.id:sel.partner;
     const muscle=nerve===sel.id?sel.partner:sel.id;
     const muscleMeshes=meshesOf({id:muscle,side:sel.side});
-    const trunk=meshesOf({id:nerve,side:sel.side}).filter(m=>m.userData.id===nerve);
-    return [...muscleMeshes,...trunk];
+    const nerves=meshesOf({id:nerve,side:sel.side}), trunk=nerves.filter(m=>m.userData.id===nerve);
+    return [...muscleMeshes,...(trunk.length?trunk:nerves)]; // a nerve that is only a group has no trunk
   }
   const members = bySelection.get(sel.id) ?? [];
   return sel.side ? members.filter(m => !m.userData.side || m.userData.side === sel.side) : members.slice();

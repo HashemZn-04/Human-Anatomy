@@ -24,31 +24,6 @@
    "Lymphatic drainage": "External and internal iliac nodes; distal urethra to superficial inguinal nodes"
   },
   "function": "The lower urinary tract, the urinary bladder and urethra, stores urine produced by the kidneys at low pressure and expels it completely at a socially appropriate time. Storage depends on a compliant detrusor and closed sphincters (sympathetic and pudendal tone, the guarding reflex), while voiding is a spinobulbospinal reflex run by the pontine micturition centre under frontal cortical permission, with parasympathetic detrusor contraction and synchronous sphincter relaxation. In men the urethra also carries semen, so the prostate, bladder neck and ejaculatory ducts are functionally linked to it.",
-  "activation": [
-   "Frequency-volume chart: record the time and volume of every void and drink for 3 days; most adults void about 4-8 times by day with typical volumes of 250-400 mL.",
-   "Uroflowmetry with post-void residual ultrasound: void a comfortable volume of at least 150 mL; a peak flow under about 10 mL/s or a residual over 100-150 mL suggests obstruction or poor emptying.",
-   "Pelvic floor muscle training: 3 sets of 8-12 maximal squeezes held 6-10 seconds daily, plus a 'knack' squeeze just before coughing or lifting.",
-   "Double voiding: after emptying, stay seated, lean forward for 20-30 seconds and try again to reduce residual urine."
-  ],
-  "pathology": {
-   "injuries": [
-    "Lower urinary tract symptoms (LUTS): storage (frequency, urgency, nocturia) or voiding (hesitancy, weak stream) symptoms from overactive bladder, prostate enlargement or urethral stricture.",
-    "Urinary tract infection: ascending colonisation by bowel organisms, especially Escherichia coli, favoured by a short urethra, incomplete emptying and catheters.",
-    "Urinary incontinence: stress (sphincter and pelvic floor weakness), urge (detrusor overactivity) or overflow (chronic retention).",
-    "Neurogenic lower urinary tract dysfunction: spinal cord injury, multiple sclerosis or diabetes causing detrusor-sphincter dyssynergia or a poorly contractile bladder."
-   ],
-   "warningSigns": [
-    "Painless visible haematuria at any age needs prompt urological assessment to exclude bladder or kidney cancer.",
-    "Inability to pass urine with lower abdominal pain is acute urinary retention: seek emergency care the same day.",
-    "New retention or incontinence with saddle numbness, back pain or leg weakness: call emergency services for possible cauda equina syndrome."
-   ],
-   "prevention": [
-    "Supervised pelvic floor muscle training for at least 3 months is first-line for stress and mixed incontinence.",
-    "Bladder training for at least 6 weeks, extending voiding intervals by 15-30 minutes at a time, for urgency.",
-    "Drink to thirst (usually 1.5-2 L/day), reduce caffeine and alcohol, avoid constipation and stop smoking.",
-    "Do not routinely strain to void; men with voiding symptoms can sit or lean forward and double void."
-   ]
-  },
   "related": [
    "urinary_bladder",
    "urethra",
@@ -85,32 +60,6 @@
    "Lymphatic drainage": "External and internal iliac lymph nodes"
   },
   "function": "The urinary bladder is a distensible muscular reservoir in the pelvis that stores urine at low pressure, typically 400-600 millilitres, and empties it under voluntary control. During storage, sympathetic (T11-L2) fibres relax the detrusor and contract the internal sphincter, while the pudendal nerve (S2-S4) keeps the external striated sphincter closed. Voiding is coordinated by the pontine micturition centre: parasympathetic pelvic splanchnic nerves (S2-S4) contract the detrusor as both sphincters relax.",
-  "activation": [
-   "Pelvic floor muscle training: squeeze as if stopping wind and urine, hold 8-10 seconds, relax fully; 3 sets of 8-12 contractions daily.",
-   "Bladder filling stretches the detrusor wall; first sensation typically arises around 150-250 millilitres and a strong desire to void near 400-500 millilitres.",
-   "Bladder training: lengthen intervals between voids by 15-30 minutes at a time, using quick pelvic floor squeezes and distraction to suppress urgency.",
-   "Adequate fluid intake, roughly 1.5-2 litres daily for most adults, produces regular filling and emptying cycles."
-  ],
-  "pathology": {
-   "injuries": [
-    "Urinary tract infection (cystitis), usually ascending bowel bacteria, more common in women because of the short urethra.",
-    "Stress urinary incontinence from pelvic floor and sphincter weakness after childbirth, menopause, prostate surgery or high-impact sport.",
-    "Overactive bladder from idiopathic detrusor overactivity, or neurogenic bladder from spinal cord injury, multiple sclerosis, stroke or diabetes disrupting neural control of the detrusor.",
-    "Bladder rupture from pelvic fracture or a blow to a full bladder, and urinary retention from prostate enlargement obstructing outflow."
-   ],
-   "warningSigns": [
-    "Visible blood in the urine, even once and painless, warrants prompt medical evaluation to exclude bladder cancer.",
-    "Inability to pass urine with a painful, distended lower abdomen is an emergency (acute urinary retention).",
-    "New retention or incontinence with saddle numbness, back pain or leg weakness: emergency care for possible cauda equina syndrome.",
-    "Urinary symptoms with fever, flank pain, rigors or confusion need urgent assessment (possible kidney infection or sepsis)."
-   ],
-   "prevention": [
-    "Supervised pelvic floor muscle training for at least 3 months, 3 sets of 8-12 maximal contractions daily, is first-line for stress incontinence.",
-    "Bladder training for at least 6 weeks, gradually extending intervals between voids toward 3-4 hours, is first-line for urgency and overactive bladder.",
-    "Moderate caffeine and alcohol, maintain a healthy weight and prevent constipation to reduce bladder irritation and pelvic floor load.",
-    "Stop smoking, the leading modifiable risk factor for bladder cancer."
-   ]
-  },
   "related": [
    "kidneys",
    "spinal_cord",
@@ -227,27 +176,6 @@
    "Sphincter": "Circular smooth muscle of the internal urethral sphincter, well developed in men"
   },
   "function": "The bladder neck is the funnel-shaped outlet where the fundus converges on the internal urethral orifice; it is the most fixed part of the bladder, anchored by the puboprostatic (men) or pubovesical (women) ligaments. Its circular smooth muscle, under sympathetic alpha-1 tone, keeps the outlet closed during filling and, in men, during ejaculation so semen passes forward rather than into the bladder. It opens and funnels at the start of voiding as the detrusor contracts.",
-  "activation": [
-   "Video-urodynamics: contrast filling with fluoroscopy shows the bladder neck staying closed during filling and coughing and funnelling open at the start of voiding.",
-   "Transperineal or transvaginal ultrasound measures bladder neck descent on coughing or straining; excessive descent indicates urethral hypermobility.",
-   "The knack: a brisk pelvic floor squeeze just before a cough lifts and supports the bladder neck; practise it 10 times a day before predictable triggers."
-  ],
-  "pathology": {
-   "injuries": [
-    "Primary bladder neck obstruction: failure of the bladder neck to open, mostly in younger men, causing a slow stream despite a normal-sized prostate.",
-    "Bladder neck contracture: scarring after transurethral resection of the prostate or radical prostatectomy, narrowing the outlet.",
-    "Urethral hypermobility in women: weakened pubocervical support lets the bladder neck descend on coughing, causing stress incontinence."
-   ],
-   "warningSigns": [
-    "A progressively weaker stream with straining, especially after prostate surgery, needs urology review.",
-    "Complete inability to void is an emergency requiring catheterisation the same day."
-   ],
-   "prevention": [
-    "Pelvic floor muscle training for at least 3 months (3 sets of 8-12 maximal contractions daily) improves bladder neck support.",
-    "Men starting an alpha-blocker should expect possible dizziness on standing and reduced or absent ejaculate, and report troublesome effects to the prescriber.",
-    "Attend follow-up flow tests after prostate surgery so that contracture is detected early."
-   ]
-  },
   "related": [
    "internal_urethral_sphincter",
    "prostate",
@@ -280,28 +208,6 @@
    "Sensitivity": "Densely innervated; contributes strongly to the sensations of filling and urgency"
   },
   "function": "The trigone is the smooth triangular area of the bladder base between the two slit-like ureteric orifices and the internal urethral orifice. Its mucosa is firmly bound to the underlying muscle, so it never forms folds, and its muscle is continuous with the terminal ureters, whose oblique intramural tunnels act as flap valves that close as bladder pressure rises and prevent reflux. It is richly innervated and contributes to the sensations of filling and urgency.",
-  "activation": [
-   "Cystoscopy identifies the trigone, interureteric ridge and both ureteric orifices; efflux of urine from each orifice confirms that the ureter is patent.",
-   "Micturating cystourethrogram in children: contrast filling shows whether urine refluxes up the ureters during voiding.",
-   "Graded bladder filling during urodynamics: first desire usually appears around 150-250 mL and strong desire about 400-500 mL."
-  ],
-  "pathology": {
-   "injuries": [
-    "Vesicoureteric reflux: a short intramural ureteric tunnel lets urine flow back towards the kidney, predisposing children to pyelonephritis and renal scarring.",
-    "Ureterocele: cystic ballooning of the distal ureter at its orifice, which can obstruct the ureter or the bladder neck.",
-    "Trigonitis and squamous metaplasia: chronic irritation of the trigonal mucosa, mainly in women, causing frequency and urgency.",
-    "Ureteric stones lodging at the vesicoureteric junction, one of the narrowest points of the ureter, causing colic radiating to the groin."
-   ],
-   "warningSigns": [
-    "Fever with flank pain in a child or adult with known reflux needs same-day medical assessment for pyelonephritis.",
-    "Loin-to-groin colic with fever, or in a person with a single kidney, is an emergency (possible infected obstructed kidney)."
-   ],
-   "prevention": [
-    "Prompt urine culture and treatment of febrile urinary infections in children, with kidney ultrasound after a proven febrile infection as local guidance advises.",
-    "Treat constipation and discourage prolonged holding of urine in children, as bladder and bowel dysfunction worsens reflux.",
-    "Stone prevention: drink enough to pass at least 2.5 L of urine daily and limit salt and animal protein."
-   ]
-  },
   "related": [
    "ureter",
    "bladder_fundus",
@@ -334,28 +240,6 @@
    "Voiding pressure": "Typically about 30-50 cmH2O in men and lower (about 20-40 cmH2O) in women"
   },
   "function": "The detrusor is the meshwork of smooth muscle bundles forming the bladder wall. During filling it relaxes and stretches (high compliance), helped by sympathetic beta-3 stimulation, so pressure barely rises; during voiding, acetylcholine from parasympathetic pelvic splanchnic nerves acts on M3 receptors to produce a sustained, coordinated contraction that empties the bladder. Drugs for overactive bladder target these receptors: antimuscarinics block contraction, while beta-3 agonists such as mirabegron enhance relaxation.",
-  "activation": [
-   "Filling cystometry: the bladder is filled with saline, typically at 20-50 mL per minute, while detrusor pressure is recorded; involuntary contractions during filling define detrusor overactivity.",
-   "Pressure-flow study: high detrusor pressure with low flow indicates outlet obstruction, whereas low pressure with low flow suggests detrusor underactivity.",
-   "Urge suppression: when urgency strikes, stand still, do 5 quick pelvic floor squeezes and breathe slowly, which reflexly inhibits detrusor contraction."
-  ],
-  "pathology": {
-   "injuries": [
-    "Detrusor overactivity: involuntary contractions during filling causing urgency and urge incontinence, idiopathic or neurogenic.",
-    "Detrusor underactivity: weak or poorly sustained contraction from ageing, diabetes, nerve injury or long-standing obstruction, leaving residual urine.",
-    "Trabeculation: thickened detrusor bundles with diverticula between them, caused by chronic outflow obstruction.",
-    "Detrusor-sphincter dyssynergia: after spinal cord injury the detrusor contracts against a closed sphincter, generating pressures that can damage the kidneys."
-   ],
-   "warningSigns": [
-    "Confusion, constipation or blurred vision soon after starting an antimuscarinic bladder drug, especially in older adults, warrants prompt review by the prescriber.",
-    "In spinal cord injury at T6 or above, a pounding headache, flushing and very high blood pressure may be autonomic dysreflexia from a full bladder: an emergency, so drain the bladder and seek urgent care."
-   ],
-   "prevention": [
-    "Bladder training for at least 6 weeks plus pelvic floor training are first-line for overactive bladder before drugs.",
-    "Limit caffeine to about 2 cups a day and avoid fizzy or artificially sweetened drinks if they trigger urgency.",
-    "People with neurogenic bladder should keep to their clean intermittent self-catheterisation schedule (typically 4-6 times daily) to keep volumes under about 400-500 mL."
-   ]
-  },
   "related": [
    "urinary_bladder",
    "internal_urethral_sphincter",
@@ -385,27 +269,6 @@
    "Pharmacology": "Alpha-1 blockers (tamsulosin, alfuzosin) relax it and improve urinary flow"
   },
   "function": "The internal urethral sphincter is an involuntary collar of smooth muscle at the bladder neck, best developed in men, where it surrounds the intramural (preprostatic) urethra. Sympathetic alpha-1 tone keeps it contracted during bladder filling and especially during emission and ejaculation, so semen is driven forward rather than back into the bladder. It relaxes reflexly at the start of voiding; it cannot be contracted at will, so voluntary continence depends on the external striated sphincter.",
-  "activation": [
-   "Not under voluntary control; its function is inferred on video-urodynamics from a closed bladder neck during filling and coughing.",
-   "Post-orgasm urine test: sperm in urine passed after orgasm confirms retrograde ejaculation from sphincter failure.",
-   "Therapeutic trial: improvement in flow on an alpha-1 blocker suggests the bladder neck and prostatic smooth muscle contribute to obstruction."
-  ],
-  "pathology": {
-   "injuries": [
-    "Retrograde ejaculation: sphincter disruption by transurethral resection of the prostate, bladder neck incision, diabetic autonomic neuropathy or retroperitoneal lymph node dissection.",
-    "Drug effects: alpha-blockers can reduce or abolish the ejaculate and cause postural dizziness.",
-    "Sympathetic nerve injury during pelvic or retroperitoneal surgery causing failure of emission (anejaculation)."
-   ],
-   "warningSigns": [
-    "A dry orgasm or cloudy urine after orgasm is not dangerous but warrants review if fertility is desired.",
-    "Fainting or falls after starting an alpha-blocker should be reported to the prescriber promptly."
-   ],
-   "prevention": [
-    "Men planning prostate surgery who wish to preserve ejaculation can ask about ejaculation-sparing techniques.",
-    "Good glycaemic control in diabetes reduces autonomic neuropathy affecting the bladder neck.",
-    "Taking the first dose of an alpha-blocker at bedtime reduces postural dizziness."
-   ]
-  },
   "related": [
    "bladder_neck",
    "intramural_urethra",
@@ -435,27 +298,6 @@
    "Distinct from": "Medial umbilical ligaments (obliterated umbilical arteries) lie lateral to it"
   },
   "function": "The median umbilical ligament is the fibrous cord left when the urachus, the fetal channel draining the bladder into the allantois, obliterates before birth. It runs from the apex of the bladder up the midline of the anterior abdominal wall, deep to the rectus sheath, towards the umbilicus, raising the median umbilical fold of peritoneum. It is a landmark in laparoscopy, and incomplete obliteration produces a spectrum of urachal anomalies.",
-  "activation": [
-   "Laparoscopy: viewed from inside the abdomen, the median umbilical fold is the midline ridge from bladder to umbilicus, flanked by the medial and lateral umbilical folds.",
-   "Ultrasound of the lower midline abdominal wall can show a persistent urachal cyst or sinus as a fluid-filled tract above the bladder.",
-   "Clinical inspection: an umbilicus in a newborn that leaks clear, urine-like fluid suggests a patent urachus."
-  ],
-  "pathology": {
-   "injuries": [
-    "Patent urachus: complete failure of obliteration, so urine leaks from the umbilicus in a newborn.",
-    "Urachal cyst or sinus: a partly patent segment that can become infected, causing a painful midline swelling or umbilical discharge.",
-    "Urachal adenocarcinoma: rare cancer at the bladder dome arising from urachal remnants, presenting with haematuria or mucus in the urine."
-   ],
-   "warningSigns": [
-    "A red, painful lump in the midline between umbilicus and pubis with fever needs prompt medical review (infected urachal cyst).",
-    "Persistent umbilical discharge in a baby or adult should be assessed by a doctor.",
-    "Mucus or blood in the urine needs urological assessment."
-   ],
-   "prevention": [
-    "Congenital anomalies cannot be prevented; keep a discharging umbilicus clean and dry and seek review rather than self-treating.",
-    "Symptomatic urachal remnants are usually excised completely to prevent recurrent infection and later malignancy."
-   ]
-  },
   "related": [
    "bladder_apex",
    "urinary_bladder",
@@ -487,29 +329,6 @@
    "Lymphatic drainage": "Internal iliac nodes proximally; superficial and deep inguinal nodes distally"
   },
   "function": "The urethra is the fibromuscular tube conveying urine from the bladder to the exterior; in men it is also the common terminal pathway for semen. Continence relies on a closed bladder neck, the tone of urethral smooth muscle, a soft mucosal seal and the voluntary striated external sphincter, reinforced by levator ani during coughing. The female urethra is short and straight, which favours ascending infection, while the long, S-curved male urethra is divided into intramural, prostatic, membranous and spongy parts.",
-  "activation": [
-   "External sphincter squeeze: tighten as if stopping the flow of urine (but do not routinely stop mid-stream), hold 5-10 seconds; 3 sets of 8-12 daily.",
-   "Uroflowmetry: a prolonged, flat, plateau-shaped flow curve is typical of a urethral stricture.",
-   "Catheterisation follows the urethral course: short and straight in women; in men the penis is held upright to straighten the first curve."
-  ],
-  "pathology": {
-   "injuries": [
-    "Urethritis: sexually transmitted gonorrhoea, chlamydia or Mycoplasma genitalium causing dysuria and discharge.",
-    "Urethral stricture: scarring from straddle injury, catheters, instrumentation, lichen sclerosus or infection, most often in the bulbar urethra.",
-    "Urethral trauma: pelvic fracture disrupting the membranous urethra, or a blunt perineal blow crushing the bulbar urethra.",
-    "Urethral diverticulum (mainly in women): an outpouching causing dribbling, pain and recurrent infection."
-   ],
-   "warningSigns": [
-    "Blood at the urethral meatus after pelvic or perineal trauma: no catheter should be attempted before emergency urological assessment.",
-    "Urethral discharge or burning on passing urine after new sexual contact warrants prompt sexual health testing, with partner notification.",
-    "A progressively thinner or spraying stream, or straining to void, needs urology review."
-   ],
-   "prevention": [
-    "Use condoms and test regularly for sexually transmitted infections with new partners.",
-    "Avoid unnecessary catheters and remove indwelling catheters as early as possible.",
-    "Wear protective equipment in activities with straddle-injury risk, such as BMX and gymnastics."
-   ]
-  },
   "related": [
    "urinary_bladder",
    "prostate",
@@ -542,29 +361,6 @@
    "Blood supply": "Inferior vesical and middle rectal arteries proximally; internal pudendal branches (artery of the bulb, urethral artery) distally"
   },
   "function": "The male urethra carries both urine and semen from the bladder neck to the external urethral orifice at the tip of the glans. It runs through the prostate, where it receives the ejaculatory and prostatic ducts, then through the deep perineal pouch as the short, thin-walled membranous part encircled by the external sphincter, and finally within the corpus spongiosum of the penis. Its two curves, the fixed subpubic curve and the mobile prepubic curve, matter when passing catheters and instruments.",
-  "activation": [
-   "Catheter insertion: hold the penis upright at about 90 degrees to straighten the prepubic curve and advance gently; resistance at the external sphincter usually yields to slow, steady pressure as the patient relaxes and breathes out.",
-   "Post-micturition dribble: after voiding, press firmly upwards behind the scrotum on the bulbar urethra and stroke forwards to clear trapped urine.",
-   "Retrograde urethrogram: contrast injected at the meatus outlines strictures or injury along the whole length."
-  ],
-  "pathology": {
-   "injuries": [
-    "Urethral stricture: scarring from straddle injury, catheter trauma, lichen sclerosus or gonorrhoea, causing a slow, spraying stream.",
-    "Posterior urethral injury: pelvic fracture shearing the membranous urethra, with blood at the meatus and inability to void.",
-    "Posterior urethral valves: congenital obstructing membranes in the prostatic urethra of boys, a cause of antenatal hydronephrosis.",
-    "Hypospadias: congenital opening of the urethra on the underside of the penis."
-   ],
-   "warningSigns": [
-    "Blood at the meatus after trauma: no blind catheterisation; emergency urological assessment.",
-    "A baby boy with a weak stream, a distended bladder or poor feeding needs prompt paediatric review.",
-    "Failure to pass a catheter should be escalated to an experienced clinician rather than forced."
-   ],
-   "prevention": [
-    "Catheterise with generous lubricant (local anaesthetic gel, allowing several minutes to act) and the smallest suitable catheter.",
-    "Practise safer sex to reduce gonococcal urethritis and later strictures.",
-    "Use protective padding for BMX, cycling and gymnastics to reduce straddle injuries."
-   ]
-  },
   "related": [
    "prostatic_urethra",
    "membranous_urethra",
@@ -627,29 +423,6 @@
    "Lining": "Urothelium"
   },
   "function": "The prostatic urethra is the widest and most dilatable part of the male urethra, running vertically through the prostate. On its posterior wall the urethral crest rises to the seminal colliculus (verumontanum), where the blind prostatic utricle, a Mullerian remnant, opens between the two ejaculatory ducts, while many prostatic ducts open into the grooves alongside. Here the urinary and seminal pathways meet, and enlargement of the surrounding transition zone compresses this segment in benign prostatic hyperplasia.",
-  "activation": [
-   "Flexible cystoscopy shows the verumontanum and prostatic lobes; lateral lobes meeting in the midline ('kissing lobes') indicate obstructive enlargement.",
-   "Transrectal ultrasound measures prostate volume and any intravesical protrusion of the gland.",
-   "Double voiding for mild obstruction: wait 20-30 seconds after the first void, then void again."
-  ],
-  "pathology": {
-   "injuries": [
-    "Benign prostatic obstruction: transition-zone hyperplasia compressing the prostatic urethra, causing hesitancy, weak stream and nocturia.",
-    "Posterior urethral valves in boys, located just distal to the verumontanum.",
-    "Prostatic utricle cyst: an enlarged Mullerian remnant that can cause infection, dribbling or infertility.",
-    "Prostatitis-related urethral symptoms: burning and frequency from inflammation draining through the prostatic ducts."
-   ],
-   "warningSigns": [
-    "Sudden inability to pass urine is an emergency needing same-day catheterisation.",
-    "Blood in the urine or semen, or a new weak stream in a man over 50, warrants a GP review for prostate assessment.",
-    "Fever with painful urination and perineal pain suggests acute bacterial prostatitis: urgent same-day assessment."
-   ],
-   "prevention": [
-    "Reduce fluids for 2 hours before bed and limit caffeine and alcohol to ease nocturia.",
-    "Avoid decongestants and sedating antihistamines, which can precipitate retention in men with prostate enlargement.",
-    "Regular physical activity (about 150 minutes a week) and weight control are associated with fewer lower urinary tract symptoms."
-   ]
-  },
   "related": [
    "prostate",
    "ejaculatory_duct",
@@ -680,26 +453,6 @@
    "Innervation": "Sphincter supplied by the pudendal nerve (S2-S4)"
   },
   "function": "The membranous (intermediate) urethra is the short, narrow segment passing through the deep perineal pouch from the prostatic apex to the bulb of the penis, encircled by the voluntary external urethral sphincter. It is the principal site of active male continence, which is why prostate resection stops at the verumontanum to preserve it. Its fixed position between the prostate, held by the puboprostatic ligaments, and the perineal membrane makes it vulnerable to shearing in pelvic fractures.",
-  "activation": [
-   "Pelvic floor training after prostatectomy: squeeze as if stopping urine and drawing the penis in and the testicles up, hold 10 seconds; 3 sets of 10 daily, ideally started before surgery.",
-   "Digital rectal examination with a voluntary squeeze assesses pelvic floor contraction around the sphincter region.",
-   "Uroflowmetry with sphincter electromyography identifies inappropriate sphincter contraction during voiding."
-  ],
-  "pathology": {
-   "injuries": [
-    "Pelvic fracture urethral injury: shearing at the junction of the membranous and bulbar urethra, presenting with blood at the meatus and retention.",
-    "Post-prostatectomy stress incontinence from shortening or damage of the sphincteric urethra.",
-    "False passage created by a catheter or instrument forced against a contracted sphincter."
-   ],
-   "warningSigns": [
-    "After a pelvic fracture, blood at the meatus or inability to void needs emergency urological assessment before any catheter is passed.",
-    "Leakage that is not improving 6-12 months after prostatectomy warrants specialist review for further treatment."
-   ],
-   "prevention": [
-    "Begin supervised pelvic floor training before radical prostatectomy and continue it for at least 3 months afterwards.",
-    "Never force a catheter against resistance; have the patient relax and breathe out, and seek specialist help if it will not pass."
-   ]
-  },
   "related": [
    "prostatic_urethra",
    "spongy_urethra",
@@ -733,29 +486,6 @@
    "Lymphatic drainage": "Deep inguinal and internal iliac nodes"
   },
   "function": "The spongy urethra is the longest part of the male urethra, running within the corpus spongiosum from the bulb of the penis to the external urethral orifice. Its bulbar part is dilated and receives the bulbourethral gland ducts, its terminal dilation in the glans is the navicular fossa, and mucous urethral glands open along its length. The surrounding corpus spongiosum stays compressible during erection so the urethra remains open for ejaculation, which is propelled by rhythmic bulbospongiosus contractions.",
-  "activation": [
-   "Milking manoeuvre after voiding: firm upward pressure behind the scrotum followed by forward stroking empties urine pooled in the bulbar urethra.",
-   "Retrograde urethrogram outlines bulbar and penile strictures, and urethroscopy visualises them directly.",
-   "A deliberate bulbospongiosus squeeze at the end of urination expels the last few millilitres in spurts."
-  ],
-  "pathology": {
-   "injuries": [
-    "Bulbar urethral stricture: the commonest site of stricture, often after a straddle injury crushes the urethra against the pubic arch.",
-    "Meatal stenosis: narrowing of the external orifice after circumcision, catheterisation or lichen sclerosus, causing a thin, deflected stream.",
-    "Hypospadias: incomplete fusion of the urethral folds so the meatus opens on the underside of the penis or the perineum.",
-    "Urethritis from sexually transmitted infections, which can scar the urethra if untreated."
-   ],
-   "warningSigns": [
-    "Perineal bruising or blood at the meatus after a fall astride an object needs emergency assessment.",
-    "Painful swelling of the penis or perineum with fever after a stricture or catheter may be periurethral infection: urgent same-day care.",
-    "A newly spraying or thinning stream warrants urology review."
-   ],
-   "prevention": [
-    "Wear protective padding for cycling, BMX, horse riding and gymnastics.",
-    "Treat urethral sexually transmitted infections promptly and use condoms.",
-    "Early treatment of genital lichen sclerosus with supervised topical steroids reduces meatal stenosis."
-   ]
-  },
   "related": [
    "corpus_spongiosum_of_penis",
    "glans_penis",
@@ -786,29 +516,6 @@
    "Lymphatic drainage": "Internal iliac and sacral nodes proximally; superficial inguinal nodes distally"
   },
   "function": "The female urethra is a short, straight, distensible tube running from the bladder neck, closely bound to the anterior vaginal wall, to the external urethral orifice in the vestibule. Continence depends on the striated urethral sphincter complex and a supporting hammock of pubocervical fascia and levator ani that compresses the urethra when abdominal pressure rises, together with an oestrogen-sensitive submucosal vascular plexus that seals the lumen. Its short length and proximity to the vagina and anus explain why urinary infection is much more common in women.",
-  "activation": [
-   "Pelvic floor muscle training: imagine stopping the flow of urine while lifting the vagina upward and inward, hold 8-10 seconds; 3 sets of 8-12 daily for at least 3 months.",
-   "The knack: a strong pelvic floor squeeze just before and during a cough, sneeze or lift.",
-   "Cough stress test: with a comfortably full bladder, leakage seen at the moment of a cough confirms stress urinary incontinence."
-  ],
-  "pathology": {
-   "injuries": [
-    "Cystitis and urethritis: ascending infection by bowel flora, favoured by intercourse, spermicides and postmenopausal oestrogen loss.",
-    "Stress urinary incontinence: urethral hypermobility and sphincter weakness after childbirth or menopause.",
-    "Urethral diverticulum: an infected paraurethral gland pouch causing dysuria, painful intercourse and post-void dribbling.",
-    "Urethral caruncle or prolapse: a benign red, fleshy lesion at the meatus in postmenopausal women or young girls."
-   ],
-   "warningSigns": [
-    "Cystitis symptoms with fever, back or flank pain or vomiting need same-day medical assessment for kidney infection.",
-    "Visible blood in the urine without infection, or a firm lump along the urethra, needs prompt specialist review.",
-    "Urinary symptoms in pregnancy should always be assessed and treated promptly."
-   ],
-   "prevention": [
-    "Supervised pelvic floor training during and after pregnancy reduces stress incontinence.",
-    "Wipe front to back, pass urine after intercourse and avoid spermicide-coated products if prone to cystitis.",
-    "Vaginal oestrogen in postmenopausal women reduces recurrent urinary infections and urogenital atrophy (discuss with a clinician)."
-   ]
-  },
   "related": [
    "pudendal_nerve",
    "levator_ani"

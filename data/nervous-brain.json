@@ -24,32 +24,6 @@
    "cord"
   ],
   "function": "The spinal cord runs from the foramen magnum to the conus medullaris at about L1-L2 in adults and gives off 31 pairs of spinal nerves; below the conus, the lumbosacral roots form the cauda equina. It carries ascending sensation (dorsal columns for fine touch, vibration and proprioception; spinothalamic tracts for pain and temperature) and descending motor commands (corticospinal tracts). It also contains reflex circuits and locomotor networks (central pattern generators), and sacral segments S2-S4 are key for bladder, bowel and sexual function.",
-  "activation": [
-   "Deep tendon reflexes (biceps C5-6, triceps C7, patellar L3-4, Achilles S1) test segmental arcs; brisk reflexes or an upgoing Babinski suggest an upper motor neuron (e.g. cord) lesion.",
-   "Balance and proprioception training (single-leg stance, Romberg progressions, unstable surfaces) challenges dorsal column input and spinal reflex integration.",
-   "Slump test and straight-leg raise tension the neural tissue in the spinal canal; gentle sliders within comfort maintain neural mobility, but not with signs of cord compression.",
-   "After incomplete injury, task-specific locomotor training (e.g. body-weight-supported treadmill) and aerobic exercise harness spinal plasticity."
-  ],
-  "pathology": {
-   "injuries": [
-    "Traumatic spinal cord injury: high-energy flexion or axial loading (diving into shallow water, head-down tackling, falls) fractures vertebrae and compresses or severs the cord.",
-    "Cervical cord neurapraxia (transient quadriparesis): hyperextension, hyperflexion or axial load in contact sport causes temporary loss of sensation or power in both arms or all limbs, especially with a narrow spinal canal.",
-    "Cauda equina syndrome: a large central lumbar disc herniation compresses the lumbosacral roots, causing saddle numbness and bladder or bowel dysfunction.",
-    "Degenerative cervical myelopathy: age-related disc and ligament changes narrow the canal and gradually compress the cord."
-   ],
-   "warningSigns": [
-    "After neck or back trauma with neck pain, numbness, tingling or limb weakness, do not move the person unless they are in danger, and call emergency services.",
-    "Saddle-area numbness, new difficulty passing urine, incontinence or sciatica in both legs (possible cauda equina syndrome): emergency.",
-    "Symptoms in both arms or both legs at once after a collision: stop play, keep the athlete still and arrange emergency spinal assessment.",
-    "Progressively clumsy hands, unsteady gait or frequent falls suggest myelopathy and need prompt review."
-   ],
-   "prevention": [
-    "Safe technique: heads-up tackling, enforced rules against spearing, and feet-first entry into water of unknown depth.",
-    "In collision sports, neck strengthening such as 4-direction isometric holds, 3x10-15 s, 2-3x/week; supportive evidence is emerging rather than definitive.",
-    "Trained on-field emergency action plans with spinal motion restriction and equipment-removal protocols for helmeted sports.",
-    "After incomplete spinal cord injury: early intensive rehabilitation with task-specific locomotor training, typically 3-5 sessions/week for months, plus skin and bladder care."
-   ]
-  },
   "related": [
    "vertebral_column",
    "brainstem",
@@ -76,33 +50,6 @@
    "m1"
   ],
   "function": "The largest cerebral lobe, lying anterior to the central sulcus and above the lateral sulcus. The primary motor cortex (precentral gyrus, Brodmann area 4) drives voluntary movement of the opposite side of the body via the corticospinal tract, while premotor and supplementary motor areas plan and sequence actions. Broca area (inferior frontal gyrus, areas 44/45, usually left) supports speech production and grammar. The prefrontal cortex underpins executive function: working memory, planning, inhibition, decision-making, emotional regulation, social behaviour and personality.",
-  "activation": [
-   "Regular aerobic exercise (150+ min/week moderate intensity) is linked to better executive function and more efficient prefrontal activation, particularly in older adults.",
-   "Skilled motor practice, such as learning an instrument or refining a sport technique, drives use-dependent plasticity in motor and premotor cortex.",
-   "Protect sleep (7-9 h for adults); a single night of sleep loss impairs prefrontal working memory, impulse control and emotional regulation.",
-   "Practise complex new skills that demand planning, such as strategy games or a new language; gains are largely specific to what is trained, not a general IQ boost.",
-   "Pausing to reappraise a situation before reacting (cognitive reappraisal, mindfulness) engages prefrontal top-down control of emotion."
-  ],
-  "pathology": {
-   "injuries": [
-    "Traumatic brain injury and contusion: in deceleration impacts the orbitofrontal surfaces and frontal poles strike the rough anterior cranial fossa floor and frontal bone, causing disinhibition, apathy and executive dysfunction.",
-    "Ischaemic stroke: middle cerebral artery occlusion weakens the opposite face and arm, anterior cerebral artery occlusion the opposite leg; left inferior frontal involvement causes Broca (expressive) aphasia.",
-    "Frontotemporal dementia: progressive neurodegeneration (tau, TDP-43 or FUS pathology) causing personality change, disinhibition, apathy and loss of empathy, typically starting between ages 45 and 65.",
-    "Frontal lobe epilepsy: abnormal cortical discharges producing brief, often nocturnal, hypermotor seizures."
-   ],
-   "warningSigns": [
-    "Sudden face drooping, arm weakness or speech difficulty (FAST): call emergency services immediately, as treatment depends on time from onset.",
-    "After a head injury: worsening headache, repeated vomiting, increasing confusion or drowsiness, or a seizure require emergency care.",
-    "Gradual personality change, new disinhibition, apathy or poor judgement over months warrants neurological assessment.",
-    "A first seizure needs urgent medical evaluation; call emergency services if a seizure lasts over 5 minutes or another follows without recovery in between."
-   ],
-   "prevention": [
-    "Control vascular risk: blood pressure below 130/80 mmHg where advised (ACC/AHA), no smoking, and screening for diabetes and atrial fibrillation.",
-    "Wear certified helmets for cycling, skiing and contact sports, and always use seat belts, to reduce frontal contusion risk.",
-    "Concussion: 24-48 h relative rest, then early light activity and graded return-to-learn and return-to-sport, at least 24 h per stage; full contact only once symptom-free and medically cleared (Amsterdam 2022).",
-    "Post-stroke aphasia: intensive speech-language therapy, e.g. at least 10 h/week for 3 weeks (FCET2EC trial), plus goal management training for executive deficits."
-   ]
-  },
   "related": [
    "parietal_lobe",
    "temporal_lobe",
@@ -129,32 +76,6 @@
    "sensory cortex"
   ],
   "function": "Lies between the central sulcus and the parieto-occipital sulcus, above the lateral sulcus. The primary somatosensory cortex (postcentral gyrus, Brodmann areas 3, 1, 2) maps touch, pressure, vibration, proprioception, pain and temperature from the opposite side of the body. The posterior parietal cortex builds spatial maps that guide attention, reaching, grasping and tool use, and the dominant (usually left) inferior parietal lobule (angular and supramarginal gyri) supports reading, writing, calculation and praxis. The right hemisphere dominates spatial attention.",
-  "activation": [
-   "Sensory discrimination training: identify textures, shapes or object orientation with eyes closed; used in stroke and chronic pain rehabilitation to refine somatosensory maps.",
-   "Visuomotor skills such as catching, juggling, climbing or playing an instrument require parietal integration of vision, proprioception and movement planning.",
-   "Map reading, route planning without GPS and mental rotation tasks engage posterior parietal spatial processing.",
-   "Mental arithmetic and numerical estimation practice recruit the intraparietal sulcus; benefits are specific to the trained skill."
-  ],
-  "pathology": {
-   "injuries": [
-    "Right parietal stroke (middle cerebral artery): hemispatial neglect, ignoring the left side of space, often with unawareness of the deficit (anosognosia).",
-    "Left parietal lesion (stroke, tumour): Gerstmann syndrome (agraphia, acalculia, finger agnosia, left-right confusion) and ideomotor apraxia.",
-    "Cortical sensory loss: lesions of somatosensory cortex impair two-point discrimination, object recognition by touch (astereognosis) and position sense despite intact peripheral nerves.",
-    "Epidural haematoma: a lateral blow fractures the thin temporoparietal skull near the pterion and tears the middle meningeal artery; the expanding clot compresses the underlying lobes."
-   ],
-   "warningSigns": [
-    "Sudden numbness or weakness of one side, or ignoring one side of the body or space: possible stroke (FAST), call emergency services immediately.",
-    "Head injury followed by a lucid interval, then headache, vomiting or falling consciousness: possible epidural haematoma, emergency care.",
-    "Progressive clumsiness, getting lost in familiar places or difficulty dressing warrants neurological assessment.",
-    "Brief episodes of tingling spreading along one side of the body warrant prompt assessment for focal sensory seizures, migraine aura or transient ischaemic attack."
-   ],
-   "prevention": [
-    "Vascular risk control: blood pressure below 130/80 mmHg where advised, no smoking and 150-300 min/week moderate activity (WHO 2020).",
-    "Certified helmets for cycling, equestrian and snow sports, and seat belts, to reduce lateral skull impact injury.",
-    "Neglect rehabilitation: visual scanning training, with prism adaptation (often twice daily for 2 weeks) as an adjunct; evidence for prisms is mixed, so therapy is guided by an occupational therapist.",
-    "Post-stroke sensory retraining: graded texture, shape and limb-position discrimination tasks with feedback, in structured sessions several times per week."
-   ]
-  },
   "related": [
    "frontal_lobe",
    "occipital_lobe",
@@ -181,33 +102,6 @@
    "mtl"
   ],
   "function": "Lies below the lateral (Sylvian) fissure in the middle cranial fossa. The primary auditory cortex (transverse temporal gyri of Heschl, Brodmann area 41, bordered by belt area 42) maps sound frequency and timing, and Wernicke area (posterior superior temporal gyrus, usually left) supports language comprehension. Ventral temporal cortex recognises objects, faces (fusiform gyrus) and word meaning, while the medial temporal lobe (hippocampus, entorhinal cortex, amygdala) forms declarative memories and attaches emotional significance to experience.",
-  "activation": [
-   "Learning a musical instrument or a new language trains auditory discrimination and comprehension networks in superior temporal cortex.",
-   "Brisk walking building up to 40 min, 3x/week for a year increased hippocampal volume by about 2% in older adults (Erickson 2011).",
-   "Stay socially and conversationally active, and correct hearing loss with hearing aids to maintain auditory input to temporal cortex.",
-   "Retrieval practice and spaced repetition engage medial temporal memory systems more effectively than rereading.",
-   "Consistent 7-9 h sleep supports transfer of memories from the medial temporal lobe to neocortex."
-  ],
-  "pathology": {
-   "injuries": [
-    "Temporal lobe epilepsy: often due to hippocampal sclerosis; focal seizures with rising epigastric sensation, deja vu, staring and lip-smacking automatisms.",
-    "Left middle cerebral artery stroke involving Wernicke area: fluent but often empty speech with word errors (paraphasias) and poor comprehension (receptive aphasia).",
-    "Alzheimer disease: tau tangles beginning in the entorhinal cortex and hippocampus, alongside widespread amyloid plaques, causing progressive episodic memory loss.",
-    "Herpes simplex encephalitis: viral predilection for medial temporal, insular and orbitofrontal cortex, causing fever, confusion, seizures and amnesia."
-   ],
-   "warningSigns": [
-    "Sudden confusion, trouble understanding speech or producing meaningful words: possible stroke, call emergency services immediately.",
-    "Fever with confusion, headache, behavioural change or seizures: possible encephalitis, needs emergency care.",
-    "Recurrent stereotyped episodes of deja vu, strange smells or tastes, or staring with lost time warrant assessment for focal seizures.",
-    "Progressive memory loss affecting daily life, such as repeating questions, warrants cognitive assessment."
-   ],
-   "prevention": [
-    "Hearing protection: keep noise exposure below 85 dBA averaged over 8 h (NIOSH), and address hearing loss early with hearing aids (Lancet Commission 2024).",
-    "Aerobic activity 150-300 min/week moderate intensity plus muscle strengthening on 2 days/week (WHO 2020).",
-    "Reduce modifiable dementia risk factors: treat hypertension and diabetes, avoid smoking, limit alcohol, stay socially active (Lancet Commission 2024).",
-    "Seizure safety: take prescribed anti-seizure treatment consistently, keep a regular sleep schedule, avoid personal triggers, swim only when supervised and follow driving regulations."
-   ]
-  },
   "related": [
    "hippocampus",
    "amygdala",
@@ -234,32 +128,6 @@
    "back of the brain"
   ],
   "function": "The most posterior lobe, behind the parieto-occipital sulcus. The primary visual cortex (striate cortex, V1, Brodmann area 17) lines the calcarine sulcus, receives the optic radiations and maps the opposite visual hemifield, with central (macular) vision over-represented at the occipital pole. Association areas (V2-V5) analyse colour, form and motion, feeding a ventral what stream to the temporal lobe for recognition and a dorsal where/how stream to the parietal lobe for visually guided action.",
-  "activation": [
-   "Early childhood vision screening and prompt treatment of squint or amblyopia (glasses, patching) during the sensitive period let visual cortex develop normal binocular vision.",
-   "Learning to juggle for 3 months transiently increased grey matter in visual motion area hMT/V5 and the intraparietal sulcus (Draganski 2004).",
-   "Action video games have produced modest gains in visual attention and contrast sensitivity in controlled studies; effects are task-specific and debated.",
-   "Correct refractive errors and cataracts promptly, and give children about 2 h/day outdoors to lower myopia risk, keeping visual input to the cortex clear."
-  ],
-  "pathology": {
-   "injuries": [
-    "Posterior cerebral artery stroke: homonymous hemianopia of the opposite visual field, often with macular sparing due to dual blood supply to the occipital pole.",
-    "Bilateral occipital infarction: cortical blindness, sometimes with denial of blindness (Anton syndrome).",
-    "Occipital trauma: a direct blow or backward fall onto the back of the head can cause occipital contusion or fracture with visual field defects; contrecoup forces mainly injure frontal and temporal lobes.",
-    "Migraine with visual aura: cortical spreading depression across occipital cortex producing a shimmering zigzag scotoma lasting 5-60 minutes."
-   ],
-   "warningSigns": [
-    "Sudden loss of vision in one or both eyes or in half the visual field: possible stroke (BE-FAST: Balance, Eyes, Face, Arm, Speech, Time), call emergency services immediately.",
-    "Visual aura lasting over 60 minutes, a first-ever aura in later life, or aura with weakness, numbness or speech change needs urgent care to exclude stroke or TIA.",
-    "Progressive difficulty recognising objects or faces, or recurrent visual hallucinations, warrants neurological assessment.",
-    "A fall onto the back of the head followed by visual disturbance, vomiting or drowsiness requires emergency care."
-   ],
-   "prevention": [
-    "Vascular risk control: blood pressure below 130/80 mmHg where advised, smoking cessation and atrial fibrillation screening to protect the posterior circulation.",
-    "Fall prevention: Otago strength and balance programme, 30 min 3x/week plus walking 2x/week; helmets for cycling and snow sports.",
-    "Hemianopia rehabilitation: compensatory saccadic scanning training into the blind field, practised daily over several weeks under an orthoptist or occupational therapist.",
-    "Eye care: regular eye examinations (commonly every 2 years for adults), childhood vision screening and at least 2 h/day outdoors for children."
-   ]
-  },
   "related": [
    "parietal_lobe",
    "temporal_lobe",
@@ -284,32 +152,6 @@
    "balance centre"
   ],
   "function": "Sits in the posterior cranial fossa beneath the tentorium cerebelli, attached to the brainstem by three pairs of cerebellar peduncles. It compares intended with actual movement to fine-tune timing, force and accuracy on the same side of the body, maintains balance and eye movements (vestibulocerebellum), regulates posture and gait (vermis, spinocerebellum) and plans skilled limb movements (cerebrocerebellum). It drives motor learning and also contributes to cognition, language and emotional regulation.",
-  "activation": [
-   "Balance training beside a sturdy support: single-leg stance, tandem walking and wobble-board drills, e.g. 3x30 s per leg daily, progressing from eyes open to eyes closed.",
-   "Learning complex coordinated skills such as dance, martial arts, juggling or racquet sports drives cerebellar error-based motor learning.",
-   "Gaze stabilisation (VORx1): keep eyes fixed on a target while turning the head side to side for 1-2 minutes, several times daily, seated if dizzy.",
-   "Tai chi 2-3x/week improves balance and reduces falls in older adults."
-  ],
-  "pathology": {
-   "injuries": [
-    "Cerebellar stroke or haemorrhage: posterior circulation event causing sudden vertigo, vomiting and ataxia; swelling can compress the brainstem and fourth ventricle.",
-    "Alcohol-related cerebellar degeneration: chronic heavy drinking and thiamine deficiency damage the anterior superior vermis, causing broad-based unsteady gait.",
-    "Concussion: impact can disrupt vestibular and cerebellar balance networks, causing dizziness and balance impairment.",
-    "Hereditary ataxias and Chiari malformation: genetic degeneration, or cerebellar tonsils descending through the foramen magnum."
-   ],
-   "warningSigns": [
-    "Sudden vertigo with inability to walk, slurred speech, double vision or severe occipital headache: possible posterior stroke, call emergency services immediately.",
-    "Progressive unsteadiness, wide-based gait, clumsy hands or slurred speech over weeks to months warrants neurological assessment.",
-    "Occipital headache triggered by coughing or straining, with balance problems, needs medical review.",
-    "In a child, morning headaches with vomiting and new unsteadiness need urgent medical assessment to exclude a posterior fossa tumour."
-   ],
-   "prevention": [
-    "Limit alcohol: UK Chief Medical Officers advise no more than 14 units/week, spread over 3 or more days.",
-    "Otago Exercise Programme: 30 min strength and balance exercises 3x/week plus walking 2x/week to prevent falls in older adults.",
-    "Vestibular rehabilitation for dizziness: gaze stabilisation 1-2 min per exercise, 3-5 times/day, progressing head speed and background complexity (APTA 2022 guideline).",
-    "Concussion: graded return to sport with balance reassessment (e.g. tandem gait), at least 24 h per stage (Amsterdam 2022)."
-   ]
-  },
   "related": [
    "brainstem",
    "spinal_cord",
@@ -335,32 +177,6 @@
    "medulla oblongata"
   ],
   "function": "Connects the cerebrum and cerebellum to the spinal cord and comprises the midbrain, pons and medulla oblongata. It carries the ascending sensory and descending motor tracts and houses most cranial nerve nuclei (III-XII), controlling eye movements, facial sensation and movement, hearing, balance, swallowing and articulation. Medullary and pontine centres regulate breathing, heart rate and blood pressure, while the reticular activating system and monoamine nuclei (raphe, locus coeruleus, substantia nigra, ventral tegmental area) govern arousal, sleep-wake cycles, movement initiation, mood and motivation.",
-  "activation": [
-   "Slow-paced breathing at about 6 breaths/min for 10-20 min acutely raises heart-rate variability via brainstem baroreflex and vagal circuits; long-term health effects are modest.",
-   "Regular aerobic training lowers resting heart rate and improves baroreflex sensitivity through brainstem autonomic control.",
-   "Consistent sleep-wake times and morning daylight exposure stabilise brainstem and hypothalamic arousal rhythms.",
-   "Eye-movement and vestibular drills (smooth pursuit, saccades, gaze stabilisation) exercise brainstem oculomotor and vestibular nuclei."
-  ],
-  "pathology": {
-   "injuries": [
-    "Vertebrobasilar stroke: crossed signs (cranial nerve palsy on one side, limb weakness on the other), vertigo and dysarthria; basilar occlusion can cause locked-in syndrome.",
-    "Vertebral artery dissection: neck trauma or abrupt rotation, or sometimes no clear trigger, tears the arterial wall, risking posterior circulation stroke.",
-    "Brain herniation: raised intracranial pressure from bleeding or swelling forces tissue downward, compressing the brainstem and threatening breathing and consciousness.",
-    "Parkinson disease: loss of dopaminergic neurons in the midbrain substantia nigra, causing tremor, rigidity and slowness."
-   ],
-   "warningSigns": [
-    "Sudden double vision, vertigo with vomiting, slurred speech, swallowing difficulty or limb weakness or numbness: call emergency services immediately.",
-    "New neck pain or headache after neck trauma followed by dizziness or neurological symptoms: emergency, possible arterial dissection.",
-    "After head injury: falling consciousness, unequal pupils or irregular breathing requires emergency care.",
-    "Persistent difficulty swallowing or choking on liquids warrants prompt medical assessment."
-   ],
-   "prevention": [
-    "Contact sport technique: head-up tackling with no spearing, and certified helmets, to reduce cervical spine and brainstem injury.",
-    "Vascular risk reduction: blood pressure below 130/80 mmHg where advised, smoking cessation and 150-300 min/week moderate activity (WHO 2020).",
-    "Dysphagia rehabilitation: Shaker head-lift, 3 sustained 60 s lifts with 60 s rest then 30 repetitions, 3x/day for 6 weeks, under speech-language therapist guidance.",
-    "After stroke: formal swallow screening within 4 h of arrival and before any food, drink or oral medication, to prevent aspiration (UK National Clinical Guideline for Stroke)."
-   ]
-  },
   "related": [
    "spinal_cord",
    "cerebellum",
@@ -387,32 +203,6 @@
    "commissure"
   ],
   "function": "The largest commissural white-matter tract, containing about 200 million axons that link mostly corresponding areas of the left and right hemispheres. From front to back it comprises the rostrum, genu (prefrontal fibres), body (motor and sensory fibres) and splenium (occipital, parietal and temporal fibres). It transfers sensory, motor and cognitive information between hemispheres, enabling bimanual coordination, unified visual perception, integration of language with spatial processing, and balanced interhemispheric inhibition.",
-  "activation": [
-   "Bimanual skills such as piano, drumming or juggling require interhemispheric transfer; musicians who began before age 7 show a larger anterior callosum (cross-sectional, Schlaug 1995).",
-   "Aerobic fitness is associated with greater white-matter integrity in older adults; aim for 150+ min/week moderate activity.",
-   "Six weeks of juggling practice changed white-matter microstructure on diffusion imaging (Scholz 2009), showing that white matter adapts to new skill learning.",
-   "Coordinated two-handed tasks such as touch typing, knitting or bimanual tool use rely on callosal coordination of the hands."
-  ],
-  "pathology": {
-   "injuries": [
-    "Diffuse axonal injury: rotational acceleration in high-speed impacts shears callosal fibres, especially the splenium, causing impaired consciousness and slowed processing.",
-    "Multiple sclerosis: inflammatory demyelination, with typical lesions at the callosal-septal interface radiating from the ventricles.",
-    "Callosal agenesis or dysgenesis: developmental failure (genetic or prenatal alcohol exposure) causing variable, sometimes mild, motor, cognitive and social difficulties.",
-    "Disconnection syndrome: callosotomy for drug-resistant epilepsy or anterior cerebral artery stroke, causing alien hand, left-hand apraxia or inability to name objects felt in the left hand."
-   ],
-   "warningSigns": [
-    "Any loss or prolonged alteration of consciousness after a high-speed impact requires emergency evaluation for diffuse axonal injury.",
-    "Painful blurring of vision in one eye, or numbness, tingling or limb weakness developing over days and lasting over 24 h, warrants prompt neurological assessment.",
-    "Sudden leg weakness or a hand acting against intention: possible anterior cerebral artery stroke, call emergency services immediately.",
-    "Delayed motor milestones, poor coordination or social communication difficulties in a child warrant paediatric assessment."
-   ],
-   "prevention": [
-    "Seat belts, airbags and certified helmets to reduce severe head injury, including rotational acceleration injury.",
-    "No alcohol during pregnancy; prenatal alcohol exposure is linked to callosal thinning and agenesis.",
-    "Smoking cessation and adequate vitamin D status are associated with lower multiple sclerosis risk.",
-    "Aerobic activity 150-300 min/week moderate intensity (WHO 2020) supports cerebrovascular and white-matter health."
-   ]
-  },
   "related": [
    "frontal_lobe",
    "parietal_lobe",
@@ -439,32 +229,6 @@
    "lgn"
   ],
   "function": "Paired egg-shaped grey-matter masses flanking the third ventricle that form the main gateway to the cerebral cortex. Specific nuclei relay vision (lateral geniculate), hearing (medial geniculate), and touch, pain and taste (ventral posterior), plus motor loops from the cerebellum and basal ganglia (ventral lateral and ventral anterior); smell largely bypasses it. Reticular and intralaminar nuclei and thalamocortical rhythms regulate arousal, attention, sleep spindles and consciousness, while anterior and mediodorsal nuclei support memory and executive function.",
-  "activation": [
-   "Consistent 7-9 h sleep: thalamocortical sleep spindles in stage N2 sleep are linked to memory consolidation and sensory gating.",
-   "Sustained-attention practice, such as focused reading or breath-focused mindfulness, relies on thalamic filtering of relevant versus irrelevant input.",
-   "Multisensory skill learning in sport and music relies on thalamic relay loops between cortex, cerebellum and basal ganglia.",
-   "Aerobic exercise 150+ min/week supports cerebral blood flow, including to deep grey matter."
-  ],
-  "pathology": {
-   "injuries": [
-    "Thalamic stroke: lacunar infarct or hypertensive haemorrhage from small penetrating artery disease, causing sensory loss on the opposite side, sometimes with ataxia or memory problems.",
-    "Central post-stroke pain (Dejerine-Roussy syndrome): ventral posterior thalamic lesion causing burning pain on the opposite side weeks to months later.",
-    "Wernicke-Korsakoff syndrome: thiamine deficiency, often alcohol-related, damaging medial thalamus and mammillary bodies, causing confusion, ataxia, abnormal eye movements and severe memory loss.",
-    "Artery of Percheron infarct: a single artery supplying both medial thalami occludes, causing sudden reduced consciousness, vertical gaze palsy and memory impairment."
-   ],
-   "warningSigns": [
-    "Sudden numbness of one side of the face and body, confusion or drowsiness: possible stroke, call emergency services immediately.",
-    "Confusion, unsteady gait and abnormal eye movements in someone with heavy alcohol use or malnutrition require emergency care.",
-    "Sudden unexplained deep sleepiness or inability to be roused requires emergency care.",
-    "New burning pain on one side of the body after a stroke warrants medical review."
-   ],
-   "prevention": [
-    "Blood pressure control below 130/80 mmHg where advised; hypertension is the main modifiable cause of thalamic haemorrhage and lacunar stroke.",
-    "Limit alcohol (UK CMO: no more than 14 units/week) and eat a balanced diet; people at risk (heavy drinking, bariatric surgery, prolonged vomiting) should ask clinicians about thiamine.",
-    "Sleep hygiene: fixed wake time, 7-9 h sleep opportunity, dim evening light and no caffeine after early afternoon.",
-    "Post-stroke sensory rehabilitation: graded sensory discrimination training under therapist guidance, practised several times per week."
-   ]
-  },
   "related": [
    "brainstem",
    "hypothalamus",
@@ -491,33 +255,6 @@
    "ca1"
   ],
   "function": "A curved, seahorse-shaped structure in the floor of the temporal horn of the lateral ventricle, comprising the dentate gyrus, cornu ammonis (CA1-CA4) and subiculum, linked to cortex via the entorhinal cortex and to the mammillary bodies via the fornix. It encodes new episodic and declarative memories, binding what, where and when, and consolidates them to neocortex during sleep. Place cells, with entorhinal grid cells, support spatial navigation, and the anterior hippocampus helps regulate the stress-hormone axis and anxiety.",
-  "activation": [
-   "Aerobic exercise: brisk walking 40 min, 3x/week for 1 year increased anterior hippocampal volume by about 2% in older adults (Erickson 2011).",
-   "Spatial navigation without GPS, such as orienteering or learning new routes; London taxi drivers show larger posterior hippocampi (Maguire 2000).",
-   "Retrieval practice and spaced repetition strengthen declarative memory more than rereading.",
-   "Prioritise 7-9 h sleep; slow-wave sleep supports hippocampal replay and memory consolidation.",
-   "Manage chronic stress through exercise, social connection and evidence-based therapy; prolonged stress-hormone exposure is linked to hippocampal atrophy."
-  ],
-  "pathology": {
-   "injuries": [
-    "Alzheimer disease: early tau tangles in the entorhinal cortex and hippocampus cause progressive episodic memory loss.",
-    "Hypoxic-ischaemic injury: CA1 neurons are highly vulnerable to cardiac arrest, near-drowning or carbon monoxide poisoning, causing anterograde amnesia.",
-    "Hippocampal sclerosis: neuronal loss and gliosis, often with a history of prolonged childhood febrile seizures, underlying drug-resistant mesial temporal lobe epilepsy.",
-    "Transient global amnesia: sudden temporary inability to form new memories, often after exertion, emotional stress or cold-water immersion; resolves within 24 h."
-   ],
-   "warningSigns": [
-    "Sudden inability to form new memories or repeated identical questions needs emergency evaluation to exclude stroke or seizure.",
-    "Fever with confusion or seizures: possible encephalitis, needs emergency care.",
-    "Progressive forgetfulness of recent events or getting lost in familiar places warrants cognitive assessment.",
-    "Memory gaps with deja vu or staring spells warrant assessment for temporal lobe seizures."
-   ],
-   "prevention": [
-    "Aerobic activity 150-300 min/week moderate intensity (WHO 2020), e.g. 40 min brisk walking 3x/week as in Erickson 2011.",
-    "Address modifiable dementia risk factors: hearing and vision loss, hypertension, diabetes, high LDL cholesterol, smoking, depression, social isolation, inactivity (Lancet Commission 2024).",
-    "Sleep 7-9 h with regular timing; seek assessment for loud snoring with witnessed pauses in breathing (obstructive sleep apnoea).",
-    "Lifelong cognitive and social engagement: education, new learning and regular social activity."
-   ]
-  },
   "related": [
    "temporal_lobe",
    "amygdala",
@@ -544,33 +281,6 @@
    "emotional brain"
   ],
   "function": "An almond-shaped cluster of nuclei in the anteromedial temporal lobe, just in front of the hippocampus. The basolateral complex appraises sensory input for emotional salience, threat and reward, and the central nucleus triggers fear responses via the hypothalamus and brainstem: freezing, raised heart rate and stress-hormone release. It strengthens memories of emotionally charged events, shapes social perception such as reading fear in faces, and is regulated top-down by the ventromedial prefrontal cortex during fear extinction.",
-  "activation": [
-   "Affect labelling: naming emotions in words reduces amygdala response and increases prefrontal activity (Lieberman 2007).",
-   "Graded exposure, approaching feared situations step by step as in CBT, drives extinction learning in prefrontal-amygdala circuits.",
-   "After an 8-week mindfulness-based stress reduction course, lower perceived stress correlated with reduced amygdala grey-matter density in a small uncontrolled study (Holzel 2010).",
-   "Protect sleep: one night of sleep deprivation increased amygdala reactivity to negative images by about 60% (Yoo 2007).",
-   "Regular aerobic exercise reduces anxiety symptoms and physiological stress reactivity."
-  ],
-  "pathology": {
-   "injuries": [
-    "Anxiety disorders and PTSD: associated with amygdala hyperreactivity and weakened prefrontal regulation after trauma or threat learning, driving fear, hypervigilance and avoidance.",
-    "Temporal lobe epilepsy involving the amygdala: focal seizures with sudden fear, rising epigastric sensation and autonomic changes.",
-    "Bilateral amygdala damage (Urbach-Wiethe disease, encephalitis, temporal surgery): impaired fear recognition and risk appraisal.",
-    "Traumatic brain injury: medial temporal contusion causing irritability and emotional dysregulation."
-   ],
-   "warningSigns": [
-    "Thoughts of self-harm or suicide: seek help immediately via emergency services or a crisis line.",
-    "Intrusive memories, nightmares, avoidance or hypervigilance persisting over 1 month after trauma warrant professional assessment.",
-    "Sudden unexplained episodes of intense fear with altered awareness warrant medical review for seizures.",
-    "First-time chest pain, breathlessness or palpitations during apparent panic need urgent medical assessment to exclude a heart or lung cause."
-   ],
-   "prevention": [
-    "Trauma-focused CBT or EMDR, typically 8-12 sessions, is first-line evidence-based treatment for PTSD (NICE).",
-    "Mindfulness-based stress reduction: 8 weekly group sessions of about 2.5 h, one day-long retreat and about 45 min daily home practice.",
-    "Aerobic activity 150-300 min/week moderate intensity (WHO 2020); even single 30-min sessions can reduce acute anxiety.",
-    "Sleep 7-9 h with consistent timing; limit caffeine and alcohol, which worsen anxiety and sleep quality."
-   ]
-  },
   "related": [
    "hippocampus",
    "temporal_lobe",
@@ -598,32 +308,6 @@
    "myelinated axons"
   ],
   "function": "Myelinated axon bundles that connect cortical and subcortical regions. Projection fibres fan through the corona radiata and converge into the internal capsule, carrying corticospinal, corticobulbar and thalamocortical traffic; commissural fibres such as the corpus callosum cross between hemispheres; association fibres such as the arcuate, superior longitudinal and uncinate fasciculi link lobes within a hemisphere. Its integrity is closely linked to processing speed, attention and executive function, and it supports language, memory and emotional regulation by enabling fast communication across distributed networks.",
-  "activation": [
-   "Regular aerobic exercise, around 150 minutes weekly at moderate intensity, is associated with better white matter integrity on diffusion imaging in older adults, though trial results are mixed.",
-   "Sustained skill learning, such as juggling, a musical instrument or a new language, has been linked to tract-specific microstructural change in small training studies.",
-   "Controlling blood pressure, glucose, lipids and smoking status addresses the strongest modifiable drivers of white matter hyperintensities.",
-   "Animal studies show sleep promotes myelin-related gene expression and oligodendrocyte precursor proliferation; in humans, chronically short or poor sleep is associated with lower white matter integrity."
-  ],
-  "pathology": {
-   "injuries": [
-    "Diffuse axonal injury: rotational acceleration in high-speed trauma shears long axons at grey-white junctions, the corpus callosum and the dorsolateral brainstem, causing coma or lasting cognitive deficits.",
-    "Lacunar (capsular) stroke: occlusion of a small penetrating artery (lenticulostriate or anterior choroidal) infarcts the posterior limb of the internal capsule, producing pure motor weakness of the opposite face, arm and leg.",
-    "Multiple sclerosis: immune-mediated demyelination creates periventricular, juxtacortical, infratentorial and spinal cord plaques that slow conduction, causing relapsing or progressive visual, sensory, motor and cognitive symptoms.",
-    "Cerebral small vessel disease: chronic hypertension damages arterioles, producing white matter hyperintensities linked to slowed thinking, gait disturbance and vascular dementia."
-   ],
-   "warningSigns": [
-    "Sudden face droop, arm or leg weakness, or slurred speech: call emergency services immediately, as stroke treatment is time-critical.",
-    "Loss of consciousness, repeated vomiting, worsening confusion or a seizure after head trauma requires emergency assessment and brain imaging.",
-    "Sudden painless loss of vision is an emergency; painful vision loss in one eye, double vision or numbness lasting over 24 hours needs same-day assessment for possible demyelination.",
-    "Progressive slowing of thinking with gait change or urinary urgency needs medical evaluation for small vessel disease or hydrocephalus."
-   ],
-   "prevention": [
-    "Blood pressure control, generally below 130/80 mmHg in at-risk adults per major guidelines; intensive control slowed white matter hyperintensity growth in the SPRINT MIND MRI substudy.",
-    "Aerobic activity of 150-300 minutes moderate or 75-150 minutes vigorous weekly plus muscle strengthening on 2 or more days, per WHO physical activity guidelines.",
-    "Helmets for cycling, skiing and contact sports; after concussion, a graded 6-step return-to-sport strategy, each step usually at least 24 hours, with full contact only after medical clearance.",
-    "Smoking cessation and glycaemic control to an individualised HbA1c target to limit small vessel damage."
-   ]
-  },
   "related": [
    "corpus_callosum",
    "thalamus",
@@ -651,32 +335,6 @@
    "scn"
   ],
   "function": "A small diencephalic region below the thalamus that integrates autonomic, endocrine and behavioural drives to maintain homeostasis. Its nuclei regulate body temperature (preoptic area), hunger and satiety (arcuate, lateral, ventromedial), water balance (lamina terminalis osmoreceptors drive thirst; supraoptic and paraventricular neurons make vasopressin), circadian rhythm (suprachiasmatic nucleus) and stress through the hypothalamic-pituitary-adrenal axis. It controls the pituitary through releasing and inhibiting hormones and direct neurosecretion, and shapes motivated behaviours such as feeding, sexual behaviour, aggression and sleep-wake transitions.",
-  "activation": [
-   "Morning outdoor daylight soon after waking entrains the suprachiasmatic nucleus via retinohypothalamic input, stabilising circadian timing of sleep, temperature and hormone release.",
-   "Regular sleep and meal timing reinforce circadian and appetite rhythms; irregular schedules and bright light late at night disrupt hypothalamic clock signalling.",
-   "Heat or cold exposure engages preoptic thermoregulatory neurons, triggering sweating and skin vasodilation, or vasoconstriction and shivering, to defend core temperature.",
-   "Slow eating and protein- and fibre-rich meals increase gut satiety hormones (GLP-1, PYY) that signal to hypothalamic and brainstem appetite circuits."
-  ],
-  "pathology": {
-   "injuries": [
-    "Hypothalamic damage from tumours (for example craniopharyngioma), surgery or radiation: disrupts temperature, appetite and hormone control, causing hypothalamic obesity or endocrine failure.",
-    "Heat stroke: thermoregulation is overwhelmed by exertion or high ambient heat, with core temperature above 40°C and central nervous system dysfunction.",
-    "Arginine vasopressin deficiency (central diabetes insipidus): injury to supraoptic or paraventricular neurons or stalk axons reduces vasopressin, causing large volumes of dilute urine and intense thirst.",
-    "Functional hypothalamic amenorrhoea: low energy availability, heavy training or stress suppresses GnRH pulses, lowering oestrogen and bone density (Relative Energy Deficiency in Sport)."
-   ],
-   "warningSigns": [
-    "Confusion, collapse or a core temperature above 40°C during exertion or heat exposure is an emergency: call emergency services and start rapid whole-body cooling, ideally cold-water immersion.",
-    "Sudden extreme thirst with passing large volumes of dilute urine, especially after head injury or brain surgery, needs urgent medical assessment.",
-    "Missed periods for 3 or more months in an athlete, or recurrent stress fractures, warrant sports-medicine evaluation for low energy availability.",
-    "Unexplained rapid weight change with headache or loss of peripheral vision needs prompt medical assessment, which may include brain imaging for a hypothalamic or pituitary lesion."
-   ],
-   "prevention": [
-    "Heat acclimatisation over 10-14 days with progressively longer exercise bouts in the heat, plus scheduled fluid intake and cooling breaks.",
-    "Energy availability of at least about 45 kcal per kg fat-free mass per day is considered optimal in training athletes to protect reproductive and bone health.",
-    "Regular sleep-wake schedule with 7-9 hours for adults and dim lighting in the 1-2 hours before bed to support circadian stability.",
-    "Structured stress-management programmes, such as 8-week mindfulness or cognitive behavioural courses, reduce perceived stress, with smaller and less consistent effects on cortisol."
-   ]
-  },
   "related": [
    "pituitary_gland",
    "thalamus",
@@ -704,32 +362,6 @@
    "posterior pituitary"
   ],
   "function": "A pea-sized gland in the sella turcica, connected to the hypothalamus by the infundibulum (pituitary stalk). The anterior lobe (adenohypophysis), controlled by hypothalamic releasing and inhibiting hormones carried in the hypophyseal portal circulation, secretes growth hormone, prolactin, ACTH, TSH, FSH and LH, governing growth, metabolism, stress response, lactation and reproduction. The posterior lobe (neurohypophysis) stores and releases vasopressin and oxytocin made by hypothalamic neurons, controlling water balance, uterine contraction during labour and milk ejection.",
-  "activation": [
-   "Deep slow-wave sleep early in the night coincides with the largest daily growth hormone pulse; consistent, adequate sleep supports normal nocturnal secretion.",
-   "High-intensity and resistance exercise acutely increase growth hormone, ACTH and prolactin release, roughly in proportion to intensity and duration.",
-   "Rising plasma osmolality, as in dehydration or after a salty meal, is sensed by hypothalamic osmoreceptors, triggering posterior pituitary vasopressin release that concentrates urine.",
-   "Suckling during breastfeeding reliably triggers oxytocin release for milk let-down, and labour contractions stimulate it; effects of touch and social contact on blood levels are smaller and inconsistent."
-  ],
-  "pathology": {
-   "injuries": [
-    "Pituitary adenoma (pituitary neuroendocrine tumour): a usually benign growth that may oversecrete prolactin, growth hormone or ACTH, or compress the optic chiasm causing loss of outer visual fields.",
-    "Pituitary apoplexy: haemorrhage or infarction into an adenoma causes sudden severe headache, visual loss, eye movement palsy and acute adrenal insufficiency.",
-    "Hypopituitarism after traumatic brain injury or subarachnoid haemorrhage: stalk shearing or vascular injury reduces one or more pituitary hormones.",
-    "Sheehan syndrome: severe postpartum haemorrhage causes ischaemic necrosis of the enlarged pituitary, leading to failed lactation and hormone deficiencies."
-   ],
-   "warningSigns": [
-    "Sudden thunderclap headache needs emergency care immediately, especially with visual loss, double vision or a drooping eyelid (possible pituitary apoplexy or brain haemorrhage).",
-    "Progressive loss of peripheral vision on both sides warrants urgent eye or neurology assessment and pituitary imaging.",
-    "Profound fatigue, low blood pressure, vomiting and confusion, especially after head injury or childbirth or with long-term steroid use, can signal adrenal crisis and needs emergency care.",
-    "Unexplained breast milk discharge, missed periods, enlarging hands or feet, or rapid weight gain with purple stretch marks warrant endocrine evaluation."
-   ],
-   "prevention": [
-    "Consensus guidance advises pituitary function screening (morning cortisol, thyroid and gonadal axes) at about 3-6 and 12 months after moderate-severe traumatic brain injury.",
-    "Graded 6-step concussion return-to-sport strategy, each step usually at least 24 hours, plus head protection in contact and wheeled sports.",
-    "Formal visual field testing and MRI at intervals set by the endocrine team for adenomas under surveillance.",
-    "People diagnosed with ACTH deficiency are issued a steroid emergency card and sick-day rules to prevent adrenal crisis."
-   ]
-  },
   "related": [
    "hypothalamus",
    "skull",
@@ -755,32 +387,6 @@
    "caudate head"
   ],
   "function": "A C-shaped nucleus whose head, body and tail follow the wall of the lateral ventricle; with the putamen it forms the dorsal striatum. It receives glutamatergic input mainly from prefrontal and association cortex and the thalamus, plus dopamine from the substantia nigra, and projects to the globus pallidus and substantia nigra. It supports goal-directed action selection, learning from feedback, cognitive flexibility, working memory and inhibitory control; it also contributes to eye movements and to the cortico-striatal loops implicated in obsessive-compulsive disorder.",
-  "activation": [
-   "Goal-directed learning with feedback, such as practising a skill with performance scores, engages caudate signals that link actions to their outcomes.",
-   "Task-switching and set-shifting exercises, such as card-sorting style tasks, recruit fronto-caudate circuits supporting cognitive flexibility.",
-   "Aerobic exercise is linked to better executive function in children and older adults; animal studies show it enhances striatal dopamine signalling, though human evidence is limited.",
-   "Receiving feedback or rewards that depend on one's own choices, such as winning points in a game, reliably activates the caudate on functional imaging."
-  ],
-  "pathology": {
-   "injuries": [
-    "Huntington disease: an autosomal dominant CAG repeat expansion in the HTT gene causes early loss of caudate medium spiny neurons, producing chorea, executive dysfunction, depression and irritability.",
-    "Caudate stroke: occlusion of the recurrent artery of Heubner or lenticulostriate branches can cause abulia, apathy, disinhibition and mild weakness.",
-    "Obsessive-compulsive disorder: hyperactivity in orbitofrontal-caudate-thalamic loops is associated with intrusive thoughts and repetitive checking behaviours.",
-    "Sydenham chorea: a post-streptococcal autoimmune reaction targeting basal ganglia neurons causes chorea, emotional lability and obsessive symptoms in children."
-   ],
-   "warningSigns": [
-    "Sudden confusion, apathy, weakness or speech change: call emergency services for possible stroke.",
-    "Progressive involuntary jerky movements with personality change or declining judgement warrant neurology referral, with genetic counselling where family history exists.",
-    "Intrusive thoughts or compulsions taking more than an hour daily or impairing function warrant assessment by a mental health professional.",
-    "Any thoughts of self-harm, which are more common in Huntington disease, need same-day crisis or emergency support."
-   ],
-   "prevention": [
-    "Exposure and response prevention therapy, typically 12-20 weekly sessions, is the first-line psychological treatment for obsessive-compulsive symptoms.",
-    "Vascular risk control (blood pressure, lipids, diabetes, smoking cessation) to reduce deep penetrating artery stroke.",
-    "Multidisciplinary exercise and physiotherapy in Huntington disease targeting gait, balance and aerobic capacity, typically 2-3 sessions weekly.",
-    "Prompt treatment of streptococcal throat infection lowers the risk of rheumatic fever and Sydenham chorea."
-   ]
-  },
   "related": [
    "putamen",
    "globus_pallidus",
@@ -807,32 +413,6 @@
    "basal ganglia"
   ],
   "function": "The lateral part of the dorsal striatum, forming with the globus pallidus the lentiform nucleus lateral to the internal capsule. It receives somatotopic input from primary motor, premotor and somatosensory cortex and dopamine from the substantia nigra pars compacta, and its direct and indirect pathways act through the globus pallidus on the motor thalamus. It helps scale movement amplitude and speed, and supports motor sequence learning and habit formation, the shift from deliberate to automatic skill.",
-  "activation": [
-   "Repetitive practice of motor sequences, such as instrument scales, dance routines or sport drills, engages the putamen as skills become automatic.",
-   "Large-amplitude, high-effort movement training (for example LSVT BIG) targets the reduced movement scaling seen in Parkinson disease.",
-   "Rhythmic auditory cueing with a metronome or music during walking supplies an external timing signal that compensates for impaired basal ganglia timing and improves gait in Parkinson disease.",
-   "Moderate to vigorous aerobic exercise is associated with slower motor decline in early Parkinson disease; whether it alters striatal dopamine function in humans is still being studied."
-  ],
-  "pathology": {
-   "injuries": [
-    "Hypertensive putaminal haemorrhage: chronic hypertension damages small lenticulostriate arteries, making the putamen the commonest site of hypertensive intracerebral haemorrhage, with contralateral weakness and sensory loss.",
-    "Parkinson disease: loss of nigral dopamine input, most marked in the dorsal putamen, causes slowness, rigidity and reduced movement amplitude.",
-    "Multiple system atrophy (parkinsonian type): putaminal neuron loss with poor or short-lived levodopa response, autonomic failure and faster progression.",
-    "Wilson disease: ATP7B mutations cause copper accumulation in the liver and brain, especially the putamen, producing tremor, dystonia, slurred speech and psychiatric change."
-   ],
-   "warningSigns": [
-    "Sudden severe headache with one-sided weakness, vomiting or reduced consciousness: call emergency services immediately for possible brain haemorrhage.",
-    "New one-sided resting tremor, slowness or progressively smaller handwriting warrant neurology assessment.",
-    "Frequent falls early in a parkinsonian illness, or fainting on standing, needs prompt specialist review.",
-    "Swallowing difficulty or choking episodes in a movement disorder require timely swallowing assessment to prevent aspiration."
-   ],
-   "prevention": [
-    "Blood pressure control generally below 130/80 mmHg to reduce deep intracerebral haemorrhage risk.",
-    "Parkinson exercise recommendations: moderate to vigorous aerobic exercise on at least 3 days and about 150 minutes weekly, plus strength, balance and flexibility work 2-3 days weekly.",
-    "LSVT BIG protocol: 16 one-hour sessions over 4 weeks (4 days weekly) of high-amplitude whole-body movements with daily home practice.",
-    "Tai chi, about 60 minutes twice weekly for 24 weeks, improved balance and reduced falls in mild-moderate Parkinson disease in a randomised trial."
-   ]
-  },
   "related": [
    "caudate_nucleus",
    "globus_pallidus",
@@ -860,32 +440,6 @@
    "lentiform nucleus"
   ],
   "function": "A pale, densely myelinated nucleus medial to the putamen, divided by the medial medullary lamina into external (GPe) and internal (GPi) segments. GPi, with substantia nigra pars reticulata, is the main GABAergic output of the basal ganglia, tonically inhibiting the motor thalamus; the striatal direct pathway releases this brake, while the indirect pathway through GPe and the subthalamic nucleus strengthens it. This gating helps select wanted movements and suppress competing ones; the adjacent ventral pallidum relays nucleus accumbens output for motivation.",
-  "activation": [
-   "Starting and stopping movements on cue, as in stop-signal or go/no-go reaction tasks, engages basal ganglia circuits in which the globus pallidus helps gate responses.",
-   "Externally cued movement, such as stepping over floor lines or to a metronome, helps compensate for impaired internally generated movement in parkinsonism.",
-   "Deep brain stimulation of GPi is an established specialist therapy for dystonia and for Parkinson disease motor fluctuations and dyskinesias.",
-   "Practising smooth, well-scaled reaching and walking tasks engages pallido-thalamocortical motor loops that refine movement selection."
-  ],
-  "pathology": {
-   "injuries": [
-    "Carbon monoxide poisoning: hypoxic-toxic injury preferentially damages the globus pallidus, causing parkinsonism, apathy and a delayed neuropsychiatric syndrome.",
-    "Dystonia: abnormal pallidal output within a wider basal ganglia-cerebellar-cortical network produces sustained or intermittent involuntary contractions, twisting postures and tremor.",
-    "Hypoxic-ischaemic injury after cardiac arrest or near-drowning: high metabolic demand makes the pallidum vulnerable, leading to rigidity and cognitive impairment.",
-    "Manganese deposition from occupational exposure or chronic liver failure accumulates in the pallidum, causing parkinsonism."
-   ],
-   "warningSigns": [
-    "Headache, dizziness and confusion in several people sharing a space with fuel-burning appliances: get to fresh air and call emergency services (carbon monoxide).",
-    "Escalating, generalised painful muscle spasms with fever or dark urine (status dystonicus) is a medical emergency: call emergency services.",
-    "Sudden neck twisting, upward eye deviation or jaw spasm soon after starting an anti-sickness or antipsychotic medicine needs urgent medical review (acute dystonic reaction).",
-    "Fever, wound redness or new neurological symptoms after deep brain stimulation surgery need urgent contact with the surgical team."
-   ],
-   "prevention": [
-    "Carbon monoxide alarms on every level of the home and near sleeping areas, tested monthly, with annual servicing of fuel-burning appliances.",
-    "Bystander CPR at 100-120 compressions per minute and 5-6 cm depth with early defibrillation limits hypoxic brain injury.",
-    "Dystonia rehabilitation: physiotherapy with sensorimotor retraining, stretching and posture practice, often combined with specialist botulinum toxin injection therapy.",
-    "Parkinson cueing training: about 3 weeks of home-based visual, auditory or tactile cue practice (9 sessions of 30 minutes in the RESCUE trial) modestly improves gait and freezing."
-   ]
-  },
   "related": [
    "putamen",
    "caudate_nucleus",
@@ -913,32 +467,6 @@
    "reward system"
   ],
   "function": "The main component of the ventral striatum, where the caudate head and putamen merge below the anterior limb of the internal capsule, lateral to the septum; it has core and shell subregions. It receives dopamine from the ventral tegmental area and glutamate from prefrontal cortex, amygdala, hippocampus and thalamus, and projects to the ventral pallidum. It helps turn motivation into action: its dopamine signals track reward prediction errors and incentive salience (wanting rather than liking), and it weighs effort against payoff. Addictive drugs boost accumbens dopamine, strengthening cue-triggered craving.",
-  "activation": [
-   "Monetary incentive delay tasks, in which people anticipate possible wins, reliably activate the nucleus accumbens on functional imaging, scaling with expected reward size.",
-   "Behavioural activation, scheduling enjoyable and mastery activities, targets reduced reward responsiveness and is an evidence-based psychological treatment for depression.",
-   "Exercise and social contact act as natural rewards; animal studies show they engage mesolimbic dopamine circuits, and in people both are linked to better mood.",
-   "In a PET study, music that gave listeners chills was linked to dopamine release in the caudate during anticipation and in the nucleus accumbens at peak moments."
-  ],
-  "pathology": {
-   "injuries": [
-    "Substance use disorder: repeated drug-induced dopamine surges cause lasting synaptic changes in accumbens circuits that, with prefrontal changes, strengthen cue-triggered craving and compulsive use despite harm.",
-    "Anhedonia in major depression: blunted ventral striatal responses to reward are associated with reduced motivation, anticipation and effort for previously enjoyed activities.",
-    "Gambling disorder: unpredictable, intermittent wins and near-misses engage reward-prediction circuitry including the ventral striatum, promoting loss chasing and compulsive play.",
-    "Apathy in Parkinson disease or after basal ganglia injury: reduced mesolimbic dopamine lowers drive and goal-directed behaviour."
-   ],
-   "warningSigns": [
-    "Suicidal thoughts, or persistent loss of interest with hopelessness, need same-day contact with a crisis line or emergency services.",
-    "Signs of overdose (unresponsiveness, slow or stopped breathing, pinpoint pupils with opioids): call emergency services immediately and give naloxone if available.",
-    "Shaking, confusion, hallucinations or seizures during alcohol or sedative withdrawal need emergency care; inability to cut down despite harm warrants professional assessment.",
-    "New compulsive gambling, shopping, eating or hypersexuality after starting dopamine-based Parkinson treatment needs prompt review by the prescribing team."
-   ],
-   "prevention": [
-    "Cognitive behavioural therapy for substance use or gambling, typically 8-16 weekly sessions, with relapse-prevention planning for high-risk cues.",
-    "Behavioural activation for depression: commonly 8-20 sessions scheduling graded rewarding activities with weekly mood and activity monitoring.",
-    "Contingency management, offering vouchers or prizes for verified abstinence, has strong trial evidence for stimulant use disorder.",
-    "Regular aerobic exercise around 150 minutes weekly as an adjunct that improves mood and has reduced craving in some trials."
-   ]
-  },
   "related": [
    "substantia_nigra",
    "frontal_lobe",
@@ -966,32 +494,6 @@
    "substantia nigra pars reticulata"
   ],
   "function": "A pigmented band in the midbrain lying between the crus cerebri and the tegmentum. The pars compacta contains neuromelanin-rich dopaminergic neurons whose nigrostriatal projection to caudate and putamen facilitates movement initiation and vigour, and supports reinforcement learning by signalling reward prediction errors. The pars reticulata is a GABAergic output nucleus, akin to the globus pallidus internus, that inhibits the thalamus and superior colliculus to gate movement, especially saccadic eye movements.",
-  "activation": [
-   "Unexpected rewards and reward-predicting cues trigger phasic dopamine firing; learning tasks with clear feedback engage this prediction-error signal.",
-   "Regular physical activity is associated with a lower risk of developing Parkinson disease in large cohort studies, though cause and effect is not proven.",
-   "Visually guided saccade and anti-saccade tasks engage pars reticulata gating of the superior colliculus.",
-   "Varied motor challenges such as dance, tai chi and treadmill training are used in Parkinson rehabilitation to improve gait, balance and movement vigour."
-  ],
-  "pathology": {
-   "injuries": [
-    "Parkinson disease: progressive loss of pars compacta dopamine neurons with alpha-synuclein Lewy bodies; motor signs appear only after substantial loss of neurons and striatal terminals.",
-    "Drug-induced parkinsonism: dopamine receptor-blocking medicines mimic nigral dopamine loss, causing usually reversible slowness and rigidity.",
-    "Toxic and environmental parkinsonism: MPTP and certain pesticides damage nigral neurons; repetitive head impacts are an associated risk factor.",
-    "Dementia with Lewy bodies: nigral and cortical alpha-synuclein pathology causes parkinsonism with fluctuating cognition, visual hallucinations and REM sleep behaviour disorder."
-   ],
-   "warningSigns": [
-    "Acting out dreams, loss of smell or chronic constipation with emerging slowness warrant neurology review for early synucleinopathy.",
-    "High fever, severe rigidity and confusion after stopping or changing Parkinson medication is an emergency (parkinsonism-hyperpyrexia syndrome): call emergency services.",
-    "Sudden inability to move, repeated falls or fainting on standing need prompt medical assessment.",
-    "New hallucinations or acute confusion in Parkinson disease warrant urgent review for infection or medication effects."
-   ],
-   "prevention": [
-    "High-intensity treadmill exercise, 3 sessions weekly at 80-85% maximum heart rate for 6 months, slowed motor score worsening in early untreated Parkinson disease in the phase 2 SPARX trial.",
-    "Minimising exposure to pesticides and solvents such as paraquat and trichloroethylene through protective equipment and workplace controls.",
-    "Multicomponent physiotherapy covering gait, balance, transfers and strength, commonly 2-3 sessions weekly for at least 8 weeks, in line with European physiotherapy guidance.",
-    "Head protection and concussion protocols to limit repetitive head impacts, which are associated with later parkinsonism."
-   ]
-  },
   "related": [
    "caudate_nucleus",
    "putamen",
@@ -1019,32 +521,6 @@
    "salience network"
   ],
   "function": "A cortical lobe hidden deep within the lateral (Sylvian) fissure, covered by the frontal, parietal and temporal opercula. The posterior insula receives interoceptive signals (heartbeat, breathing, gut, temperature, pain) via the thalamus, while the anterior insula integrates them with emotional and cognitive context, contributing to subjective feeling states, disgust, empathy and self-awareness. As a salience network hub with the anterior cingulate, it flags important events and switches attention; it also supports taste, speech-motor planning and autonomic control.",
-  "activation": [
-   "Interoceptive attention practices such as heartbeat counting or body-scan meditation engage insular cortex; cross-sectional studies report greater insular activity and grey matter in long-term meditators.",
-   "Slow breathing with deliberate attention to breath sensations recruits interoceptive insular processing.",
-   "Tasting food or drink activates primary gustatory cortex in the mid-dorsal insula and frontal operculum, and closely attending to flavour increases this response.",
-   "Observing others in pain engages the anterior insula; compassion training has been shown to change its responses to others' suffering."
-  ],
-  "pathology": {
-   "injuries": [
-    "Middle cerebral artery stroke: insular infarction causes contralateral sensory change, speech apraxia, taste disturbance, cardiac arrhythmias and blood pressure instability.",
-    "Insular epilepsy: seizures produce throat constriction, visceral sensations, hypersalivation or tingling, often mistaken for frontal or temporal lobe seizures.",
-    "Behavioural variant frontotemporal dementia: early anterior insula atrophy reduces empathy, social awareness and insight.",
-    "Panic and anxiety disorders: heightened insular reactivity amplifies bodily sensations, which are misinterpreted as threat."
-   ],
-   "warningSigns": [
-    "Sudden speech difficulty or one-sided numbness or weakness: call emergency services immediately for possible stroke.",
-    "Recurrent brief episodes of choking sensation, odd taste or rising visceral feelings with altered awareness warrant neurology assessment for seizures.",
-    "Palpitations, chest pain or fainting together with neurological symptoms needs emergency evaluation.",
-    "Progressive loss of empathy, socially inappropriate behaviour or new compulsive eating in mid-life warrant cognitive neurology assessment."
-   ],
-   "prevention": [
-    "Mindfulness-based programmes (MBSR or MBCT): 8 weekly sessions of about 2-2.5 hours with 30-45 minutes of daily home practice.",
-    "Interoceptive exposure within cognitive behavioural therapy for panic disorder, typically 10-15 sessions, deliberately provoking feared bodily sensations.",
-    "Stroke prevention through blood pressure control, opportunistic pulse checks for atrial fibrillation in adults over 65 and smoking cessation.",
-    "Regular aerobic exercise of about 150 minutes weekly, which is linked to lower anxiety sensitivity."
-   ]
-  },
   "related": [
    "frontal_lobe",
    "temporal_lobe",
@@ -1072,32 +548,6 @@
    "limbic cortex"
   ],
   "function": "An arching gyrus on the medial hemisphere wrapping the corpus callosum, with the cingulum bundle beneath. The anterior cingulate monitors conflict and errors, weighs effort against reward, regulates emotion and processes the unpleasantness of pain; the midcingulate links motivation to motor action and pain avoidance; the posterior cingulate, a core default mode network hub, supports self-referential thought, autobiographical memory and spatial orientation. Together they connect limbic emotion to prefrontal control of behaviour.",
-  "activation": [
-   "Conflict tasks such as the Stroop or flanker test reliably engage the anterior cingulate as it detects competing responses and errors.",
-   "Focused-attention meditation, noticing mind-wandering and returning to the breath, engages anterior cingulate control regions and is linked to reduced posterior cingulate default mode activity.",
-   "Cognitive reappraisal, deliberately reinterpreting an upsetting event, recruits anterior cingulate and prefrontal regulation of limbic responses.",
-   "Aerobic exercise is associated with improved anterior cingulate function and conflict-monitoring performance in older adults."
-  ],
-  "pathology": {
-   "injuries": [
-    "Anterior cerebral artery stroke: cingulate infarction causes apathy, akinetic mutism when bilateral, and leg weakness from adjacent motor cortex involvement.",
-    "Alzheimer disease: early posterior cingulate hypometabolism contributes to memory and orientation decline.",
-    "Depression and chronic pain: altered subgenual and dorsal anterior cingulate activity is linked to persistent low mood and pain-related suffering.",
-    "Subfalcine herniation: mass effect pushes the cingulate gyrus beneath the falx, compressing the anterior cerebral arteries."
-   ],
-   "warningSigns": [
-    "Sudden leg weakness, loss of speech or profound apathy: call emergency services for possible stroke.",
-    "Severe headache with drowsiness or vomiting after head injury or with a known brain tumour needs emergency care for raised intracranial pressure.",
-    "Progressive memory loss with getting lost in familiar places warrants medical evaluation for dementia.",
-    "Persistent low mood with suicidal thoughts requires same-day crisis or emergency support."
-   ],
-   "prevention": [
-    "Mindfulness-based cognitive therapy: 8 weekly group sessions reduce depression relapse in people with 3 or more prior episodes.",
-    "Cognitive behavioural therapy for chronic pain, typically 8-12 sessions, targeting catastrophising and pain-related distress.",
-    "Aerobic activity of 150-300 minutes moderate intensity weekly plus muscle strengthening on 2 or more days, per WHO guidelines, for mood and cognitive health.",
-    "Vascular risk control (blood pressure, lipids, diabetes, smoking cessation) to prevent anterior and posterior cerebral artery strokes."
-   ]
-  },
   "related": [
    "corpus_callosum",
    "frontal_lobe",
@@ -1125,32 +575,6 @@
    "choroid plexus"
   ],
   "function": "Paired C-shaped cavities within each hemisphere, with frontal horn, body, atrium, and occipital and temporal horns, opening into the third ventricle through the interventricular foramina of Monro. Choroid plexus, largest in the lateral ventricles, produces most of the roughly 500 mL of cerebrospinal fluid made daily; CSF flows through the third ventricle, cerebral aqueduct and fourth ventricle into the subarachnoid space and drains via arachnoid granulations and meningeal lymphatic and perineural routes. CSF cushions and buoys the brain, buffers intracranial pressure and helps clear metabolic waste.",
-  "activation": [
-   "Human MRI studies show large slow waves of CSF flow during deep non-REM sleep; animal evidence that sleep boosts brain waste clearance is suggestive but debated.",
-   "Breathing and cardiac pulsations drive CSF flow; deep inspiration measurably increases CSF movement on real-time MRI.",
-   "Coughing, straining and posture changes shift CSF between cranial and spinal compartments, transiently altering intracranial pressure.",
-   "Lumbar puncture opening pressure and CSF analysis, alongside brain imaging of ventricular size, are the clinical tests of CSF pressure, composition and flow."
-  ],
-  "pathology": {
-   "injuries": [
-    "Obstructive hydrocephalus: aqueductal stenosis, tumour or haemorrhage blocks CSF outflow, enlarging the ventricles and raising intracranial pressure.",
-    "Normal pressure hydrocephalus: disturbed CSF dynamics, thought to involve impaired absorption, enlarge the ventricles in older adults, causing gait disturbance, urinary urgency and cognitive slowing.",
-    "Intraventricular haemorrhage: bleeding into the ventricles, common in preterm infants or from hypertensive bleeds, can block CSF flow.",
-    "Ex vacuo ventriculomegaly: brain volume loss in dementia, alcohol use disorder or schizophrenia passively enlarges the ventricles."
-   ],
-   "warningSigns": [
-    "Worsening headache with vomiting, drowsiness or double vision needs emergency care for raised intracranial pressure.",
-    "In infants, a bulging fontanelle, rapidly enlarging head, downward-deviated eyes or poor feeding needs urgent assessment.",
-    "People with a CSF shunt who develop headache, vomiting, drowsiness or fever need emergency review for shunt failure or infection.",
-    "Magnetic gait, urinary urgency and memory decline together in an older adult warrant neurology evaluation for normal pressure hydrocephalus."
-   ],
-   "prevention": [
-    "Helmet use and fall prevention to reduce traumatic intraventricular haemorrhage and post-traumatic hydrocephalus.",
-    "Suspected normal pressure hydrocephalus is assessed with a CSF tap test (removal of about 30-50 mL) with timed gait testing before and after.",
-    "Shunt care: education on failure symptoms, scheduled neurosurgical follow-up and checking programmable valve settings after MRI.",
-    "For anticipated preterm birth, antenatal corticosteroids and delayed cord clamping reduce intraventricular haemorrhage risk."
-   ]
-  },
   "related": [
    "corpus_callosum",
    "caudate_nucleus",

@@ -25,32 +25,6 @@
    "Action": "Unilateral: ipsilateral lateral flexion and contralateral rotation; bilateral: neck flexion and accessory inspiration"
   },
   "function": "Arises by a sternal head from the manubrium and a clavicular head from the medial third of the clavicle, inserting on the mastoid process and lateral half of the superior nuchal line. It is innervated by the spinal accessory nerve (CN XI), with proprioceptive fibres from C2-C3. Acting alone it laterally flexes the neck to the same side and rotates the face to the opposite side; bilaterally it flexes the neck and, with the head fixed, elevates the sternum as an accessory muscle of inspiration.",
-  "activation": [
-   "Supine chin-tuck head lift: nod the chin first, then raise the head 2-3 cm and hold 5-10 s; cue 'nod, then lift', avoiding jaw jutting.",
-   "Isometric neck flexion and rotation against hand resistance at 30-50% effort, 5-10 s holds, keeping the head still.",
-   "Resisted head rotation with a hand or light band loads the SCM on the side opposite the turn; move slowly through a pain-free range.",
-   "Clinical test: resisted rotation of the head to the opposite side shows SCM strength and spinal accessory nerve (CN XI) function."
-  ],
-  "pathology": {
-   "injuries": [
-    "Whiplash strain: rapid acceleration-deceleration in a vehicle collision can overstretch the SCM and deep neck flexors, causing anterior neck pain and stiffness.",
-    "Congenital muscular torticollis: fibrosis or a mass in one infant SCM tilts the head toward, and turns the chin away from, the affected side.",
-    "Myofascial trigger points: sustained forward-head posture or overhead work is associated with tender points that can refer pain around the eye, ear and forehead.",
-    "Cervical dystonia (spasmodic torticollis): a neurological movement disorder in which involuntary contraction of the SCM and other neck muscles causes abnormal head turning or tilt."
-   ],
-   "warningSigns": [
-    "Neck pain after trauma with midline tenderness, numbness, weakness or altered consciousness needs emergency assessment for spinal injury.",
-    "Sudden neck pain with severe headache, visual change, slurred speech or facial droop may signal arterial dissection or stroke and needs emergency services.",
-    "Neck stiffness with fever, severe headache, a rash or light sensitivity needs emergency care to exclude meningitis.",
-    "An unexplained neck lump persisting beyond about 3 weeks, or an infant with persistent head tilt or a neck mass, warrants prompt medical assessment."
-   ],
-   "prevention": [
-    "Deep neck flexor training: supine chin-nod holds of 10 s x 10 reps daily, progressing through 22-30 mmHg stages with pressure biofeedback where available.",
-    "Posture breaks: set screens at eye level and change position every 30-45 minutes during desk work to limit forward-head loading.",
-    "Gentle SCM stretch: side-bend away from and rotate toward the stretched side with slight extension, 30 s x 2-3 reps, stopping if dizziness, visual change or tingling occurs.",
-    "Graded recovery after whiplash: early active range of motion within comfort plus progressive isometrics, rather than prolonged collar use."
-   ]
-  },
   "related": [
    "clavicle",
    "skull",
@@ -81,31 +55,6 @@
    "Action": "Move and stabilise the head and cervical spine, position the hyoid and larynx, control the voice and assist breathing"
   },
   "function": "The neck muscles are arranged in layers around the cervical spine and the visceral column of pharynx, larynx, trachea, oesophagus and thyroid: a subcutaneous platysma, the sternocleidomastoid inside the investing fascia, the suprahyoid and infrahyoid groups that move the hyoid and larynx, the lateral scalenes, the deep prevertebral flexors and the suboccipital muscles beneath the skull. Together they balance and move a head of roughly 4.5-5 kg, position the hyoid and larynx for swallowing, speech and airway protection, and act as accessory muscles of respiration. Their nerve supply mirrors their embryology: pharyngeal arch muscles are served by cranial nerves (V3, VII, X, XI), while somite-derived muscles receive cervical spinal nerves.",
-  "activation": [
-   "Craniocervical flexion test: lie supine with a pressure cuff under the neck at 20 mmHg and nod to raise it in 2 mmHg steps to 30 mmHg, holding each 10 s without SCM bracing; train 10 x 10 s daily.",
-   "Neck isometrics in four directions: press the head into the hand at 30-50% effort for flexion, extension and each side-bend, 5-10 s x 5 each, keeping the head still and breathing normally.",
-   "Supine head-lift progression: nod first, then lift the head 2-3 cm and hold 5-20 s for 3 sets; stop with pain, dizziness or tingling.",
-   "Swallowing muscles are trained separately, for example with the Shaker head-lift or chin-tuck-against-resistance (see suprahyoid muscles)."
-  ],
-  "pathology": {
-   "injuries": [
-    "Whiplash-associated disorder: acceleration-deceleration in road collisions strains superficial and deep neck muscles and is the commonest cause of acute traumatic neck pain.",
-    "Acute wry neck: sudden painful restriction after sleeping awkwardly, from facet joint locking or muscle spasm, usually settling within days to 2 weeks.",
-    "Cervical dystonia: involuntary sustained contraction of the SCM, splenius, trapezius and other muscles causes abnormal head turning or tilt.",
-    "Myofascial neck pain: sustained desk or phone posture overloads upper trapezius, levator scapulae and the suboccipitals, producing tender points and tension-type headache."
-   ],
-   "warningSigns": [
-    "Neck pain after high-energy trauma with midline tenderness, limb weakness, numbness or altered consciousness: keep the neck still and call emergency services.",
-    "Sudden severe neck pain with headache, visual disturbance, slurred speech, facial droop or a drooping eyelid may signal arterial dissection: emergency care.",
-    "Neck stiffness with fever, rash or light sensitivity, or a rapidly enlarging neck swelling with difficulty swallowing or breathing, needs emergency assessment."
-   ],
-   "prevention": [
-    "Deep neck flexor and scapular training 2-3 times a week (chin-nod holds 10 x 10 s, prone Y and T raises 2-3 x 10) reduces pain and disability in chronic non-specific neck pain and may lower the risk of recurrence.",
-    "Keep screens at eye level, hold phones nearer eye height and change posture every 30-45 minutes.",
-    "Stay active after minor neck strain with gentle range-of-motion exercise rather than prolonged collar use.",
-    "In contact sports, progressive neck strengthening (isometrics then banded resistance, 2-3 sessions a week) may help absorb head impacts."
-   ]
-  },
   "related": [
    "cervical_vertebrae",
    "hyoid_bone",
@@ -140,29 +89,6 @@
    "Action": "Tenses the skin of the neck; draws the lower lip and mouth corners down and laterally; weakly depresses the mandible"
   },
   "function": "A broad, thin sheet lying in the superficial fascia of the neck, the platysma is a muscle of facial expression derived from the second pharyngeal arch and therefore supplied by the facial nerve. It runs from the upper chest over the clavicle to the mandible and lower face, and its medial fibres often interlace below the chin. It tenses the neck skin and pulls the lower lip and mouth corners downward in expressions of horror, strain or disgust, but contributes little to jaw opening. Because it lies directly under the skin, wounds that breach it are treated as penetrating neck injuries.",
-  "activation": [
-   "Grimace test: clench the teeth and pull the mouth corners down and back; the sheet stands out as vertical ridges over the neck.",
-   "Clinical test of the cervical branch of CN VII: compare platysma contraction on each side during a forced grimace, useful after parotid or neck surgery.",
-   "Facial exercise: draw the lower lip down and out, hold 5 s and release, 10 reps; there is little evidence that this changes neck appearance."
-  ],
-  "pathology": {
-   "injuries": [
-    "Facial nerve branch injury: neck dissection, submandibular gland excision or facelift surgery can weaken the platysma and lower lip depressors, giving an asymmetric lower lip when smiling.",
-    "Platysmal banding: ageing and loss of skin elasticity let the medial borders separate into visible vertical neck bands.",
-    "Penetrating neck injury: any laceration that breaches the platysma may involve deeper vessels, airway or oesophagus.",
-    "Bell's palsy: idiopathic facial nerve palsy weakens the platysma along with the other muscles of facial expression on one side."
-   ],
-   "warningSigns": [
-    "A neck wound that goes through the platysma, especially with bleeding, expanding swelling, voice change or air bubbling, needs emergency care.",
-    "Sudden facial droop is a stroke warning sign: call emergency services, especially if the forehead is spared or there is arm weakness or speech disturbance; even suspected Bell's palsy needs same-day medical review.",
-    "New lip or neck weakness after surgery should be reported to the surgical team."
-   ],
-   "prevention": [
-    "Surgeons protect the facial nerve branches by raising flaps in the subplatysmal plane and placing incisions about two finger-breadths below the mandible.",
-    "In facial palsy rehabilitation, gentle mirror-guided expression exercises 2-3 times daily support symmetric recovery; avoid forceful mass movements that can encourage synkinesis.",
-    "Sun protection and not smoking slow the skin ageing that exaggerates platysmal bands."
-   ]
-  },
   "related": [
    "facial_nerve",
    "mandible",
@@ -194,30 +120,6 @@
    "Action": "Elevate the hyoid and larynx in swallowing; depress the mandible when the hyoid is fixed by the infrahyoids"
   },
   "function": "Four paired muscles run between the hyoid bone and the mandible or skull base, forming the floor of the mouth and outlining the submandibular and submental triangles. In swallowing they pull the hyoid and larynx upward and forward, which tucks the larynx under the tongue base, helps tip the epiglottis over the airway and pulls open the upper oesophageal sphincter. With the hyoid held by the infrahyoid muscles they help the lateral pterygoids open the jaw, and they shape the tongue base for speech.",
-  "activation": [
-   "Shaker head-lift: lie supine and raise the head to look at the toes without lifting the shoulders, three 60 s holds then 30 quick lifts, three times a day for about 6 weeks.",
-   "Chin-tuck-against-resistance: squeeze a soft ball or rolled towel between chin and chest, 10 s x 10, an easier alternative to the Shaker.",
-   "Effortful swallow: swallow hard, squeezing all the throat muscles, 10 swallows several times a day under speech and language therapy guidance.",
-   "Palpation: rest fingers under the chin and swallow to feel the floor of the mouth and hyoid rise."
-  ],
-  "pathology": {
-   "injuries": [
-    "Oropharyngeal dysphagia: weakness after stroke, head and neck radiotherapy or neuromuscular disease reduces hyolaryngeal elevation and causes aspiration.",
-    "Ludwig's angina: spreading cellulitis of the submandibular and sublingual spaces around the mylohyoid, usually from a lower molar infection, pushes the tongue up and can obstruct the airway.",
-    "Postoperative weakness: neck dissection or mandibular surgery can injure the nerve to mylohyoid or branches of the facial nerve.",
-    "Myofascial pain: bruxism and prolonged wide mouth opening can make the suprahyoids tender, referring pain to the throat."
-   ],
-   "warningSigns": [
-    "Swelling under the jaw with drooling, inability to swallow saliva, a muffled voice or noisy breathing: emergency care.",
-    "Coughing or choking with drinks, a wet voice after swallowing or recurrent chest infections warrant a swallowing assessment.",
-    "A firm, painless lump under the jaw persisting more than 3 weeks needs medical review."
-   ],
-   "prevention": [
-    "Prophylactic swallowing exercises before and during head and neck radiotherapy help preserve swallowing function.",
-    "Prompt treatment of lower molar decay and good oral hygiene reduce the risk of floor-of-mouth infection.",
-    "After stroke, screen swallowing before any oral intake and follow therapist-prescribed strategies such as the chin tuck."
-   ]
-  },
   "related": [
    "hyoid_bone",
    "mandible",
@@ -249,26 +151,6 @@
    "Action": "Elevates and steadies the hyoid; depresses and retracts the mandible when the hyoid is fixed"
   },
   "function": "The digastric has two fleshy bellies joined by an intermediate tendon that slides through a fibrous sling on the hyoid, and with the mandible it outlines the submandibular (digastric) triangle. The bellies come from different pharyngeal arches: the anterior from the first arch (trigeminal nerve) and the posterior from the second (facial nerve). It raises and steadies the hyoid in swallowing and speech and, with the hyoid fixed, depresses and retracts the mandible in wide or forceful mouth opening. The posterior belly is a key surgical landmark, because the carotid arteries, internal jugular vein and hypoglossal nerve lie deep to it.",
-  "activation": [
-   "Resisted mouth opening: place a fist under the chin and open against it at moderate effort, 5-10 s x 10, keeping the head still.",
-   "A wide yawn or opening fully against light resistance recruits both bellies strongly.",
-   "Palpation: the anterior bellies can be felt under the chin either side of the midline when opening against resistance."
-  ],
-  "pathology": {
-   "injuries": [
-    "Nerve injury: submandibular or parotid surgery can paralyse one belly, usually with little functional loss because other jaw openers compensate.",
-    "Myofascial pain: trigger points in the posterior belly can refer pain to the throat and below the ear, mimicking ear or tonsil pain.",
-    "Anatomical variants such as accessory anterior bellies can mimic a submental mass on imaging."
-   ],
-   "warningSigns": [
-    "A new lump below the angle of the jaw lasting over 3 weeks needs medical review to exclude lymph node disease.",
-    "Rapidly spreading swelling under the jaw with fever and difficulty swallowing or breathing is an emergency."
-   ],
-   "prevention": [
-    "Jaw rest-position training (tongue on the palate, teeth apart, lips together) reduces overload in bruxism.",
-    "In neck dissection, surgeons identify the posterior belly early because it guards the great vessels and hypoglossal nerve beneath it."
-   ]
-  },
   "related": [
    "hyoid_bone",
    "mandible",
@@ -388,26 +270,6 @@
    "Action": "Elevates and retracts the hyoid, lengthening the floor of the mouth"
   },
   "function": "A slender muscle lying along the upper border of the posterior belly of the digastric, the stylohyoid runs from the styloid process to the hyoid and is split near its insertion by the digastric intermediate tendon. Derived from the second pharyngeal arch, it is supplied by the facial nerve. It draws the hyoid up and back at the start of swallowing, helping to elongate the floor of the mouth and propel the bolus, and works with the other hyoid muscles to steady the hyoid.",
-  "activation": [
-   "Dry swallow: fingertips just below the angle of the jaw feel the hyoid move up and back as the stylohyoid contracts.",
-   "Suprahyoid strengthening (Shaker head-lift or chin-tuck-against-resistance, 10 s x 10) loads it together with the rest of the group.",
-   "It cannot be tested in isolation; facial nerve function is assessed through the muscles of facial expression."
-  ],
-  "pathology": {
-   "injuries": [
-    "Eagle syndrome: an elongated styloid process or calcified stylohyoid ligament irritates nearby structures, causing throat or neck pain on swallowing or turning the head.",
-    "Facial nerve trunk injury near the stylomastoid foramen (parotid surgery, trauma) weakens stylohyoid together with the posterior digastric.",
-    "Hyoid bone syndrome: tenderness at the greater horn where stylohyoid and the stylohyoid ligament insert causes throat pain referred to the ear."
-   ],
-   "warningSigns": [
-    "Neck or throat pain with sudden visual change, weakness or speech disturbance in someone with a long styloid may indicate carotid compression or dissection: emergency care.",
-    "Persistent one-sided throat pain on swallowing for over 3 weeks, especially with ear pain or weight loss, needs ENT review."
-   ],
-   "prevention": [
-    "Where styloid symptoms are provoked, avoid sustained extreme neck extension and rotation while awaiting assessment.",
-    "General swallowing fitness and posture work as for the suprahyoid group."
-   ]
-  },
   "related": [
    "temporal_bone",
    "hyoid_bone",
@@ -440,26 +302,6 @@
    "Action": "Raises the floor of the mouth, tongue and hyoid in swallowing; depresses the mandible when the hyoid is fixed"
   },
   "function": "The paired mylohyoid muscles unite in a midline raphe to form a muscular sling, the oral diaphragm, that supports the floor of the mouth and the tongue. They divide the sublingual space above from the submandibular and submental spaces below, and the submandibular gland wraps around their free posterior border. Contracting early in swallowing, they raise the floor of the mouth and press the tongue against the palate to drive the bolus backward, while elevating the hyoid. The mylohyoid line lies above the root tips of the second and third molars, which is why infection from these teeth spreads below the muscle into the neck.",
-  "activation": [
-   "Tongue press: push the tongue firmly against the palate and hold 5-10 s, 10 reps; the floor of the mouth hardens under the chin.",
-   "Effortful swallow, 10 repetitions several times a day, recruits mylohyoid strongly.",
-   "Palpation: fingers under the chin feel it tighten between the mandible and hyoid on swallowing or tongue press."
-  ],
-  "pathology": {
-   "injuries": [
-    "Ludwig's angina: infection from the lower second or third molars spreads into the spaces on both sides of mylohyoid, lifting the tongue and threatening the airway.",
-    "Mylohyoid hiatus: natural gaps in the muscle let sublingual gland tissue or a plunging ranula herniate into the neck.",
-    "Nerve to mylohyoid injury during third molar or jaw surgery can cause minor floor-of-mouth weakness."
-   ],
-   "warningSigns": [
-    "Firm swelling under the tongue and jaw on both sides, a raised tongue, drooling or difficulty breathing: call emergency services.",
-    "A soft bluish swelling in the floor of the mouth or a painless swelling below the jaw should be reviewed by a dentist or doctor."
-   ],
-   "prevention": [
-    "Regular dental check-ups and prompt treatment of lower molar decay or pericoronitis.",
-    "Daily therapist-guided swallowing exercises during head and neck radiotherapy to maintain floor-of-mouth strength."
-   ]
-  },
   "related": [
    "mandible",
    "hyoid_bone",
@@ -490,26 +332,6 @@
    "Action": "Draws the hyoid up and forward, widening the pharynx; depresses the mandible when the hyoid is fixed"
   },
   "function": "A narrow strap lying above the mylohyoid and beside its partner in the midline, the geniohyoid runs from the inferior genial tubercles of the mandible to the hyoid body, directly beneath the genioglossus. It is not a pharyngeal arch muscle: it is supplied by the C1 ventral ramus, whose fibres simply travel with the hypoglossal nerve. It pulls the hyoid forward and upward in swallowing, widening the pharynx and helping open the upper oesophageal sphincter, and helps hold the upper airway open in inspiration.",
-  "activation": [
-   "Chin-tuck-against-resistance: squeeze an inflatable ball under the chin for 60 s x 3, then 30 quick squeezes, daily for 6 weeks in dysphagia programmes.",
-   "Jaw opening against a fist under the chin recruits geniohyoid with the digastric, 5-10 s x 10.",
-   "Mendelsohn manoeuvre: hold the larynx at its highest point for 2-5 s mid-swallow, taught by a speech and language therapist."
-  ],
-  "pathology": {
-   "injuries": [
-    "Dysphagia: geniohyoid atrophy in older adults and after stroke is linked to reduced hyoid excursion and aspiration.",
-    "Obstructive sleep apnoea: loss of genioglossus and geniohyoid tone during sleep lets the tongue base and hyoid fall back and narrow the airway.",
-    "Floor of mouth cancer surgery or radiotherapy can remove or scar the muscle, reducing hyoid movement."
-   ],
-   "warningSigns": [
-    "Coughing during meals or a wet, gurgly voice after swallowing needs a swallowing assessment; sudden onset with weakness or slurred speech is an emergency.",
-    "Loud snoring with witnessed pauses in breathing and daytime sleepiness should be assessed for sleep apnoea."
-   ],
-   "prevention": [
-    "Regular suprahyoid exercise (chin-tuck-against-resistance or Shaker) for older adults with weakening swallow.",
-    "Weight management and side-sleeping can reduce tongue-base collapse in mild sleep apnoea."
-   ]
-  },
   "related": [
    "mandible",
    "hyoid_bone",
@@ -541,31 +363,6 @@
    "Action": "Depress the hyoid and larynx after swallowing and phonation; fix the hyoid so the suprahyoids can open the jaw"
   },
   "function": "Four paired ribbon-like 'strap' muscles lie below the hyoid in the muscular triangle, in a superficial layer (sternohyoid and omohyoid) and a deep layer (sternothyroid and thyrohyoid), all wrapped in the muscular part of the pretracheal fascia. They return the hyoid and larynx to rest after each swallow, anchor the hyoid as a stable base for the tongue and for suprahyoid jaw opening, and fine-tune laryngeal height, which influences vocal pitch. All except thyrohyoid are supplied by the ansa cervicalis (C1-C3), whose branches enter the lower parts of the muscles, so surgeons who must divide them to reach a large thyroid do so in their upper part.",
-  "activation": [
-   "Palpation: rest fingertips either side of the thyroid cartilage and swallow; the strap muscles pull the larynx back down as the swallow ends.",
-   "Resisted mouth opening: open against a fist under the chin at moderate effort, 5-10 s x 10; the infrahyoids contract isometrically to anchor the hyoid.",
-   "Descending pitch glides: slide from a comfortable note down to the lowest note on 'ah', 5-10 times, feeling the larynx descend.",
-   "Circumlaryngeal massage by a voice therapist relaxes overactive strap muscles in muscle tension dysphonia."
-  ],
-  "pathology": {
-   "injuries": [
-    "Muscle tension dysphonia: excessive strap and suprahyoid activity holds the larynx high and tight, causing hoarseness, throat ache and vocal fatigue.",
-    "Thyroid surgery: retraction, division or injury to the ansa cervicalis can give temporary neck tightness and subtle changes in voice and swallowing.",
-    "Extrathyroidal spread of thyroid cancer: tumour breaching the thyroid capsule invades the overlying strap muscles first, which are then removed with the gland.",
-    "Blunt anterior neck trauma (strangulation, sports impact) bruises the strap muscles and may fracture the hyoid or thyroid cartilage beneath them."
-   ],
-   "warningSigns": [
-    "Noisy breathing (stridor), difficulty breathing or rapidly increasing neck swelling, especially after neck surgery: emergency care.",
-    "Hoarseness lasting more than 3 weeks, particularly in smokers, needs urgent ENT review to exclude laryngeal cancer.",
-    "A neck lump that moves on swallowing, or any lump persisting beyond 3 weeks, needs medical assessment."
-   ],
-   "prevention": [
-    "Vocal hygiene: stay hydrated, avoid habitual throat clearing and shouting, and take a 5-10 minute voice rest each hour of heavy voice use.",
-    "Semi-occluded vocal tract exercise (phonating through a straw, 2-5 minutes several times a day) reduces excess laryngeal tension.",
-    "Surgeons divide the strap muscles high, when division is needed, to preserve their ansa cervicalis supply.",
-    "Throat protectors in sports with stick or ball impact to the front of the neck (ice hockey, lacrosse, cricket)."
-   ]
-  },
   "related": [
    "hyoid_bone",
    "thyroid_cartilage",
@@ -598,26 +395,6 @@
    "Action": "Depresses the hyoid after swallowing and speech; fixes the hyoid for suprahyoid action"
   },
   "function": "The most superficial and medial strap muscle, sternohyoid runs from the back of the manubrium and medial clavicle up to the body of the hyoid, lying under the platysma and investing fascia beside the midline. The two muscles are separated by a narrow fascial strip in the midline that surgeons open to reach the thyroid gland and trachea in thyroidectomy and tracheostomy. It depresses the hyoid when swallowing or phonation ends and steadies it so the suprahyoid muscles can open the mouth; a tendinous intersection is often present near its origin.",
-  "activation": [
-   "Palpation: fingertips just above the sternal notch, either side of the midline, feel it tense at the end of a swallow.",
-   "Resisted mouth opening against a fist under the chin, 5-10 s x 10, recruits it to anchor the hyoid.",
-   "There is no isolated bedside test; it is assessed together with the other strap muscles."
-  ],
-  "pathology": {
-   "injuries": [
-    "Surgical trauma: retraction or division along the midline during thyroid or tracheostomy surgery causes temporary neck tightness and discomfort on swallowing.",
-    "Muscle tension dysphonia: excessive strap muscle activity alters laryngeal position and contributes to hoarseness.",
-    "Thyroid cancer invasion: tumour extending through the gland capsule may require excision of the overlying sternohyoid."
-   ],
-   "warningSigns": [
-    "Increasing neck swelling, stridor or difficulty breathing after thyroid or neck surgery may be a haematoma and needs emergency care.",
-    "A midline neck lump that moves on swallowing, or hoarseness for more than 3 weeks, needs medical review."
-   ],
-   "prevention": [
-    "After thyroid surgery, gentle neck range-of-motion exercises (10 slow repetitions in each direction, 2-3 times a day, as the surgical team advises) reduce stiffness.",
-    "Laryngeal relaxation (yawn-sigh 5-10 repetitions, straw phonation 2-5 minutes) limits habitual strap muscle tension in heavy voice users."
-   ]
-  },
   "related": [
    "sternum",
    "clavicle",
@@ -650,26 +427,6 @@
    "Action": "Draws the larynx down after it has been raised in swallowing, singing or speech"
   },
   "function": "Shorter and wider than sternohyoid and lying deep to it, sternothyroid runs from the manubrium and first costal cartilage to the oblique line of the thyroid cartilage, directly over the lobes of the thyroid gland. Because it caps the gland at the thyroid cartilage, an enlarging goitre is blocked from growing upward and tends to extend down behind the sternum. It lowers the larynx after swallowing and contributes to producing low notes, and it continues upward as the thyrohyoid, the two forming an almost continuous sheet.",
-  "activation": [
-   "Descending pitch glides on 'oo' to the lowest comfortable note, 5-10 times; the larynx can be felt dropping under the fingertips.",
-   "Palpation: thumb and finger on the thyroid cartilage feel the larynx pulled back down at the end of a swallow.",
-   "Resisted mouth opening, 5-10 s x 10, activates it with the other strap muscles."
-  ],
-  "pathology": {
-   "injuries": [
-    "Retrosternal goitre: as sternothyroid prevents upward growth, an enlarging thyroid extends behind the sternum and can compress the trachea, oesophagus or great veins.",
-    "Extrathyroidal extension of thyroid cancer: sternothyroid is usually the first muscle invaded when tumour breaches the capsule.",
-    "Surgical injury: it lies directly on the gland and is retracted, and occasionally divided, during thyroidectomy."
-   ],
-   "warningSigns": [
-    "Breathlessness when lying flat, stridor, or facial swelling with a neck mass needs urgent assessment; acute stridor is an emergency.",
-    "A rapidly enlarging neck lump or hoarseness for more than 3 weeks needs urgent medical review."
-   ],
-   "prevention": [
-    "Any goitre or thyroid nodule should be assessed by a doctor; early evaluation prevents compressive complications.",
-    "Semi-occluded vocal tract exercises (straw phonation 2-5 minutes several times daily) reduce excessive laryngeal tension in voice users."
-   ]
-  },
   "related": [
    "sternum",
    "thyroid_cartilage",
@@ -702,26 +459,6 @@
    "Action": "Depresses the hyoid; with the hyoid fixed, elevates the larynx towards it"
   },
   "function": "A small quadrilateral muscle continuing upward from sternothyroid, thyrohyoid runs from the oblique line of the thyroid cartilage to the hyoid and lies on the thyrohyoid membrane, which the internal laryngeal nerve and superior laryngeal artery pierce beneath it. Unlike the other strap muscles it is supplied by C1 fibres that leave the hypoglossal nerve. It depresses the hyoid, or, when the suprahyoids fix the hyoid, pulls the larynx up against it, closing the hyoid-thyroid gap during swallowing and tucking the laryngeal inlet under the tongue base for airway protection.",
-  "activation": [
-   "Swallow with a fingertip in the gap between the hyoid and the thyroid notch: the gap closes as thyrohyoid pulls the larynx up.",
-   "Mendelsohn manoeuvre: hold the larynx at its highest point for 2-5 s mid-swallow, 5-10 swallows, taught by a speech and language therapist.",
-   "Effortful swallow: swallow hard, squeezing the throat muscles, 10 swallows several times a day."
-  ],
-  "pathology": {
-   "injuries": [
-    "Dysphagia: weakness after stroke, radiotherapy or ageing reduces hyolaryngeal approximation and leaves the airway less protected.",
-    "Nerve injury: hypoglossal nerve or C1 fibre damage in carotid endarterectomy or neck dissection can denervate thyrohyoid together with the tongue.",
-    "Blunt anterior neck trauma (strangulation, clothesline or dashboard injury) can fracture the hyoid or thyroid cartilage at its attachments."
-   ],
-   "warningSigns": [
-    "After a blow or pressure to the front of the neck, voice change, painful swallowing, coughing blood or crackling under the skin needs emergency care.",
-    "Coughing or choking with drinks, or a wet voice after swallowing, warrants a swallowing assessment."
-   ],
-   "prevention": [
-    "Therapist-prescribed swallowing exercises (Mendelsohn manoeuvre, effortful swallow) before and during head and neck radiotherapy help preserve laryngeal elevation.",
-    "Throat guards in sports with stick or ball impact to the anterior neck."
-   ]
-  },
   "related": [
    "thyroid_cartilage",
    "hyoid_bone",
@@ -754,26 +491,6 @@
    "Action": "Depresses and steadies the hyoid; tenses the lower deep cervical fascia over the internal jugular vein"
   },
   "function": "The omohyoid has two bellies joined by an intermediate tendon that is slung to the clavicle and first rib by a band of deep cervical fascia, so the muscle bends at an angle as it crosses the neck from the scapula to the hyoid. It is a key landmark: the superior belly divides the anterior triangle into carotid and muscular triangles, and the inferior belly divides the posterior triangle into occipital and supraclavicular (subclavian) triangles. Besides depressing the hyoid after swallowing, it tenses the fascia over the internal jugular vein, which may help keep the vein open during deep inspiration.",
-  "activation": [
-   "In lean people the inferior belly can be seen as a thin cord crossing above the clavicle during a strong swallow or a forceful inspiration.",
-   "Resisted mouth opening against a fist under the chin, 5-10 s x 10, recruits it with the other strap muscles.",
-   "Surgical landmark: in neck dissection the point where omohyoid crosses the internal jugular vein separates lymph node levels III and IV."
-  ],
-  "pathology": {
-   "injuries": [
-    "Omohyoid syndrome: a lax or deficient fascial sling lets the muscle bowstring during swallowing, producing a lateral neck bulge that appears with each swallow.",
-    "Rarely, a hypertrophic or anomalous inferior belly contributes to compression of the suprascapular nerve or brachial plexus near the scapula.",
-    "Neck dissection: the muscle is frequently divided or removed in cancer surgery, with little functional loss."
-   ],
-   "warningSigns": [
-    "A lump in the side of the neck that persists beyond 3 weeks, rather than appearing only on swallowing, needs medical review.",
-    "Shoulder weakness with wasting above or below the scapular spine and deep shoulder pain suggests suprascapular nerve trouble and should be assessed."
-   ],
-   "prevention": [
-    "Omohyoid syndrome is usually managed with reassurance once imaging excludes a mass; persistent symptomatic or cosmetically troubling cases may be treated by surgical division of the muscle.",
-    "Relaxed shoulder posture during desk work and scapular retraction drills (2-3 sets of 10, daily) reduce chronic shoulder elevation that loads the region."
-   ]
-  },
   "related": [
    "scapula",
    "hyoid_bone",
@@ -898,24 +615,6 @@
    "Action": "May steady or elevate the thyroid isthmus; no established functional role"
   },
   "function": "An inconstant slip of muscle or fibromuscular band that descends from the hyoid region to the pyramidal lobe or isthmus of the thyroid gland, usually just left of the midline. It is thought to be either a detached slip of thyrohyoid or tissue formed along the descent path of the thyroid (the thyroglossal tract), and its reported frequency varies widely between dissection studies. It has no known functional importance but matters to surgeons because it can be mistaken for the pyramidal lobe or a thyroglossal remnant.",
-  "activation": [
-   "It cannot be voluntarily isolated or palpated; any activity is presumed to accompany thyrohyoid and the other strap muscles during swallowing.",
-   "Identification: it is usually found only at thyroidectomy, or on high-resolution ultrasound as a thin band running from the hyoid region down to the pyramidal lobe or isthmus."
-  ],
-  "pathology": {
-   "injuries": [
-    "Surgical confusion: during thyroidectomy it may be mistaken for the pyramidal lobe or a thyroglossal tract and must be traced and divided.",
-    "It may accompany thyroglossal duct remnants, relevant when a thyroglossal cyst is excised with the central hyoid (Sistrunk procedure)."
-   ],
-   "warningSigns": [
-    "A midline neck lump that rises when the tongue is protruded or on swallowing needs medical review.",
-    "A midline neck lump that becomes red, painful or discharges suggests an infected thyroglossal cyst and needs same-day medical assessment."
-   ],
-   "prevention": [
-    "Preoperative ultrasound and careful dissection of the pyramidal lobe region help surgeons recognise variant anatomy.",
-    "Complete excision of a thyroglossal tract, including the central hyoid, lowers the risk of cyst recurrence."
-   ]
-  },
   "related": [
    "thyroid_gland",
    "hyoid_bone",
@@ -948,31 +647,6 @@
    "Action": "Elevate and fix the first two ribs in inspiration; unilaterally side-bend the neck, bilaterally assist flexion"
   },
   "function": "Named from the Greek for a ladder, the scalenes run from the cervical transverse processes down to the first and second ribs, deep to the sternocleidomastoid and covered by the prevertebral fascia in the floor of the posterior triangle. In humans they are active in every quiet inspiration, lifting and stiffening the upper rib cage against the pull of the diaphragm, and they work much harder in exercise and breathlessness. Between the anterior and middle scalenes and the first rib lies the interscalene triangle, through which the brachial plexus and subclavian artery pass, while the subclavian vein crosses in front of the anterior scalene; this crowded outlet explains thoracic outlet syndrome.",
-  "activation": [
-   "Sniff test: place fingertips just above the clavicle behind the sternocleidomastoid and take a sharp sniff; the scalenes harden immediately.",
-   "Isometric side-bend: press the side of the head into the hand at 30-50% effort, 5-10 s x 5 each side, keeping the head still.",
-   "Inspiratory muscle training with a threshold device at about 30-50% of maximal inspiratory pressure, 30 breaths twice daily, loads the scalenes with the diaphragm.",
-   "Clinical: Adson's manoeuvre (turning the head toward the tested side with a deep breath while feeling the radial pulse) is used in thoracic outlet assessment but has low specificity."
-  ],
-  "pathology": {
-   "injuries": [
-    "Thoracic outlet syndrome: the brachial plexus (neurogenic type, over 90% of cases) or subclavian vessels are compressed in the interscalene triangle or costoclavicular space; risk factors include a cervical rib, fibrous bands, scalene hypertrophy and neck trauma.",
-    "Whiplash strain: side-impact or flexion-extension injuries overload the scalenes, causing lateral neck pain with referred shoulder and arm pain.",
-    "Myofascial trigger points refer pain to the chest, medial scapula and arm, mimicking cervical radiculopathy or angina.",
-    "Respiratory overuse: chronic obstructive lung disease and upper-chest breathing patterns cause scalene hypertrophy and neck tightness."
-   ],
-   "warningSigns": [
-    "A swollen, heavy, bluish arm (possible subclavian vein thrombosis) needs same-day urgent care; a cold, pale, painful hand is an emergency.",
-    "Chest pain with breathlessness, sweating or spread to the arm or jaw must be treated as cardiac: call emergency services.",
-    "Progressive hand weakness or wasting of the small hand muscles needs prompt neurological assessment."
-   ],
-   "prevention": [
-    "Diaphragmatic breathing practice, 5-10 minutes daily, reduces habitual upper-chest breathing that overloads the scalenes.",
-    "Scalene stretch: hold the chair seat to anchor the shoulder, side-bend away and slightly extend the neck, 30 s x 3 twice daily, stopping if arm tingling appears.",
-    "Thoracic outlet rehabilitation (posture, scapular elevator strengthening and nerve gliding) is first-line for the neurogenic type and is usually continued for at least 3-6 months before surgery is considered.",
-    "Avoid carrying heavy bags on one shoulder and limit prolonged overhead work."
-   ]
-  },
   "related": [
    "brachial_plexus",
    "left_subclavian_artery",
@@ -1007,27 +681,6 @@
    "Action": "Elevates the first rib; unilaterally side-bends the neck and turns it slightly to the opposite side; bilaterally flexes the neck"
   },
   "function": "The anterior scalene is the key landmark of the root of the neck. The phrenic nerve descends across its front under the prevertebral fascia, the subclavian vein passes in front of its insertion, and the brachial plexus roots and the subclavian artery pass behind it, between it and the middle scalene; it divides the subclavian artery into its three parts. It lifts the first rib during inspiration and helps side-bend and flex the neck.",
-  "activation": [
-   "Sniff test: fingertips just above the clavicle, behind the clavicular head of the sternocleidomastoid, feel it tense with a sharp sniff.",
-   "Resisted side-bending with slight rotation away from the side, isometric at 30-50% effort, 5-10 s x 5.",
-   "Clinical landmark: ultrasound-guided interscalene brachial plexus block is placed in the groove behind it, and in most patients also blocks the phrenic nerve on its surface."
-  ],
-  "pathology": {
-   "injuries": [
-    "Scalenus anticus syndrome: a tight, hypertrophied or fibrosed anterior scalene narrows the interscalene triangle and compresses the lower brachial plexus, causing ulnar-side arm tingling and aching.",
-    "Venous thoracic outlet syndrome (Paget-Schroetter syndrome): repetitive overhead exertion compresses the subclavian vein between the clavicle, first rib, subclavius and anterior scalene, causing effort thrombosis.",
-    "Phrenic nerve palsy: interscalene block or neck surgery affects the nerve lying on the muscle, paralysing one half of the diaphragm."
-   ],
-   "warningSigns": [
-    "Sudden arm swelling, heaviness and bluish discolouration, especially after strenuous overhead activity: same-day urgent assessment for venous thrombosis.",
-    "New breathlessness when lying flat after a nerve block or neck surgery should be reported promptly; breathing difficulty at rest needs emergency care."
-   ],
-   "prevention": [
-    "Scalene stretch with the shoulder anchored: side-bend away and gently extend, 30 s x 3 twice daily, stopping if arm symptoms appear.",
-    "Overhead athletes (swimmers, throwers, volleyball players): scapular retraction and depression strengthening 2-3 times a week with sensible training load progression.",
-    "Breathing retraining toward a diaphragmatic pattern reduces scalene overuse."
-   ]
-  },
   "related": [
    "rib_1",
    "cervical_vertebrae",
@@ -1062,26 +715,6 @@
    "Action": "Elevates the first rib; side-bends the neck to the same side"
   },
   "function": "The largest and longest scalene, the middle scalene forms much of the floor of the posterior triangle and the posterior wall of the interscalene triangle; the brachial plexus and subclavian artery pass in front of it. The dorsal scapular nerve (C5) and the C5 and C6 roots of the long thoracic nerve pierce its substance. It lifts the first rib in inspiration and side-bends the neck.",
-  "activation": [
-   "Palpation: in the posterior triangle just above the clavicle and behind the plexus, it hardens with resisted side-bending or a sharp sniff.",
-   "Isometric side-bend into the hand at 30-50% effort, 5-10 s x 5 each side.",
-   "Forced inspiration (a deep breath against a threshold trainer, 30 breaths) recruits it strongly."
-  ],
-  "pathology": {
-   "injuries": [
-    "Nerve entrapment: hypertrophy or fibrous bands within the muscle can compress the dorsal scapular nerve (medial scapular pain) or long thoracic nerve (scapular winging).",
-    "Neurogenic thoracic outlet syndrome: fibrous bands from its anterior edge can kink the lower trunk of the brachial plexus.",
-    "Strain from whiplash or contact sport, with lateral neck pain and stiffness."
-   ],
-   "warningSigns": [
-    "New scapular winging or shoulder weakness needs medical assessment.",
-    "Progressive hand weakness, wasting or persistent numbness needs prompt neurological review."
-   ],
-   "prevention": [
-    "Lateral neck stretch with the shoulder anchored, 30 s x 3 twice daily, stopping with arm tingling.",
-    "Scapular stabiliser strengthening (rows and serratus punches, 3 x 10-15, 2-3 times a week) reduces compensatory neck loading."
-   ]
-  },
   "related": [
    "cervical_vertebrae",
    "rib_1",
@@ -1114,25 +747,6 @@
    "Action": "Elevates the second rib; side-bends the neck to the same side"
   },
   "function": "The smallest and deepest of the three main scalenes, the posterior scalene lies behind the middle scalene, often partly blended with it, and beneath the levator scapulae. It is the only scalene to reach the second rib, which it raises and steadies during deep inspiration, and it assists ipsilateral side-bending of the neck.",
-  "activation": [
-   "Resisted side-bending with slight extension, isometric at 30-50% effort, 5-10 s x 5 each side.",
-   "Deep inspiration against a threshold trainer, 30 breaths twice daily, recruits it with the other accessory inspiratory muscles."
-  ],
-  "pathology": {
-   "injuries": [
-    "Myofascial trigger points refer pain to the medial border of the scapula and the back of the upper arm.",
-    "Strain in whiplash or contact sport, causing deep posterolateral neck pain.",
-    "Overuse with chronic breathlessness in lung disease."
-   ],
-   "warningSigns": [
-    "Neck pain spreading into the arm with numbness or weakness in a nerve root pattern needs medical assessment; leg weakness, clumsy hands or bladder change suggests spinal cord compression and needs urgent same-day assessment.",
-    "Neck pain with fever, night pain, unexplained weight loss or a history of cancer needs prompt medical review."
-   ],
-   "prevention": [
-    "Combined side-bend and slight forward-bend stretch away from the side, 30 s x 3, with the shoulder anchored.",
-    "Regular posture breaks every 30-45 minutes and diaphragmatic breathing practice."
-   ]
-  },
   "related": [
    "rib_2",
    "cervical_vertebrae",
@@ -1165,24 +779,6 @@
    "Action": "Tenses the suprapleural membrane over the lung apex; may assist elevation of the first rib"
   },
   "function": "An inconstant small muscle lying between the anterior and middle scalenes, behind the subclavian artery and in front of the lower trunk of the brachial plexus (C8-T1); it is present in a substantial minority of people, often on one side only, with reported frequencies varying widely. Its fibres blend with the suprapleural membrane, which it tenses over the dome of the pleura. Its position means it can separate or kink the lower plexus trunk.",
-  "activation": [
-   "It cannot be palpated or isolated; it is identified on high-resolution ultrasound or at surgery.",
-   "When present it is presumed to contract with the anterior and middle scalenes in deep inspiration, for example during inspiratory muscle training (30 breaths twice daily)."
-  ],
-  "pathology": {
-   "injuries": [
-    "Neurogenic thoracic outlet syndrome: the muscle or associated fibrous bands can compress the lower trunk (C8-T1), causing ulnar-side hand symptoms.",
-    "It is sought and divided during scalenectomy and first rib resection for thoracic outlet syndrome."
-   ],
-   "warningSigns": [
-    "Ulnar-sided hand numbness with weak grip or wasting of the small hand muscles needs prompt neurological assessment.",
-    "Shoulder or arm pain with a drooping eyelid, small pupil or hand wasting in a smoker may indicate an apical lung (Pancoast) tumour and needs urgent medical review."
-   ],
-   "prevention": [
-    "Conservative thoracic outlet programmes (posture, scapular strengthening, nerve gliding), usually for at least 3-6 months before considering surgery.",
-    "Avoid prolonged overhead work and heavy shoulder-strap loads that narrow the outlet while symptoms persist."
-   ]
-  },
   "related": [
    "rib_1",
    "suprapleural_membrane",
@@ -1215,29 +811,6 @@
    "Action": "Flex the head and cervical spine, stabilise the cervical lordosis segment by segment, and side-bend the head"
   },
   "function": "These muscles lie directly on the front of the cervical vertebrae beneath the prevertebral fascia, behind the pharynx and oesophagus and the retropharyngeal space. Short and segmental, they flex the head and neck and, more importantly, stabilise each cervical segment and control the lordosis against the extending torque of the head's weight, acting as a deep corset. In chronic neck pain and after whiplash their activation and endurance fall and the superficial sternocleidomastoid and scalenes substitute, which is the basis of craniocervical flexion training.",
-  "activation": [
-   "Craniocervical flexion test: lie supine with a pressure cuff under the neck at 20 mmHg and nod gently to 22, 24, 26, 28 and 30 mmHg, holding each 10 s without sternocleidomastoid or jaw bracing; train 10 x 10 s daily.",
-   "Deep neck flexor endurance test: tuck the chin and lift the head about 2.5 cm off the bed, holding as long as the tuck is maintained; short hold times are typical in neck pain.",
-   "Seated or standing chin tuck: draw the head straight back to make a double chin with eyes level, 10 x 5 s several times a day."
-  ],
-  "pathology": {
-   "injuries": [
-    "Whiplash and chronic neck pain: impaired deep flexor activation and fatty infiltration are linked to persistent pain and recurrence.",
-    "Retropharyngeal or prevertebral abscess: infection from the throat, a vertebral infection (including tuberculosis) or a penetrating injury collects in front of the prevertebral fascia (retropharyngeal) or behind it around these muscles (prevertebral), causing painful swallowing, neck stiffness and airway risk.",
-    "Acute calcific tendinitis of the longus colli: hydroxyapatite deposits cause sudden neck pain, stiffness and painful swallowing.",
-    "Cervicogenic headache associated with deep flexor weakness and upper cervical joint dysfunction."
-   ],
-   "warningSigns": [
-    "Fever with severe sore throat, painful swallowing, drooling, neck stiffness or noisy breathing: emergency care.",
-    "Neck pain after trauma with midline tenderness, limb symptoms or reduced consciousness: keep still and call emergency services.",
-    "Neck pain with night pain, weight loss, fever or a history of cancer needs prompt medical review."
-   ],
-   "prevention": [
-    "Deep neck flexor training (10 x 10 s holds, daily at first then 2-3 times weekly) for at least 6 weeks reduces pain and disability in chronic neck pain and may lower recurrence.",
-    "Postural variety at a desk: screen at eye level and a break every 30-45 minutes.",
-    "Combine with scapular strengthening (rows, prone Y and T raises, 2-3 x 10-15) for best effect."
-   ]
-  },
   "related": [
    "cervical_vertebrae",
    "prevertebral_fascia",
@@ -1271,26 +844,6 @@
    "Action": "Flexes the cervical spine and stabilises the lordosis; superior oblique part side-bends, inferior oblique part rotates to the opposite side"
   },
   "function": "The longest prevertebral muscle, longus colli lies on the front of the vertebral bodies from the atlas to T3 in three parts: vertical, superior oblique and inferior oblique. The cervical sympathetic trunk lies on its surface behind the carotid sheath, and the vertebral artery enters the C6 transverse foramen in the gap between it and the anterior scalene. It flexes the neck and, through segmental attachments, acts as a stabilising corset that keeps the cervical lordosis from collapsing under the head's weight.",
-  "activation": [
-   "Craniocervical flexion training: supine gentle nod against a pressure cuff from 22 to 30 mmHg, 10 s holds x 10, daily for 6 weeks.",
-   "Supine chin-nod with a small head lift: nod, then lift 2-3 cm and hold 5-20 s, 3 sets, without the jaw jutting.",
-   "Ultrasound imaging shows the muscle thickening during a gentle nod and is used in research and some clinics as visual biofeedback alongside the pressure cuff."
-  ],
-  "pathology": {
-   "injuries": [
-    "Acute calcific tendinitis of the longus colli: hydroxyapatite deposits in the superior oblique fibres near C1-C2 cause sudden neck pain, stiffness, painful swallowing and mild fever; prevertebral swelling on imaging mimics an abscess, and it usually settles within 1-2 weeks with anti-inflammatory treatment.",
-    "Whiplash: hyperextension can strain or tear the muscle, and a prevertebral haematoma may cause difficulty swallowing.",
-    "Anterior cervical spine surgery: the muscle is retracted laterally, and injury to the sympathetic trunk on its surface can cause Horner syndrome."
-   ],
-   "warningSigns": [
-    "Severe neck pain with painful swallowing and fever needs same-day assessment to exclude retropharyngeal abscess; drooling or noisy breathing is an emergency.",
-    "Neck pain with a drooping eyelid and small pupil on one side may indicate carotid artery dissection: emergency care."
-   ],
-   "prevention": [
-    "Craniocervical flexion training, 10 x 10 s daily for 6 weeks, then maintenance 2-3 times a week.",
-    "Progressive neck isometrics in four directions (5-10 s x 5 each, 30-50% effort) after minor strain."
-   ]
-  },
   "related": [
    "cervical_vertebrae",
    "vertebra_c1",
@@ -1323,26 +876,6 @@
    "Action": "Flexes the head on the neck and the upper cervical spine; assists rotation of the head to the same side"
   },
   "function": "Broad and thick above and tapering below, longus capitis lies in front of and lateral to the upper longus colli, directly behind the pharynx and the retropharyngeal space. It is the prime mover of the small nodding movement of craniocervical flexion and helps stabilise the head on the upper neck. The superior cervical sympathetic ganglion lies on its surface behind the carotid sheath.",
-  "activation": [
-   "Supine gentle 'yes' nod without lifting the head, cue 'slide the back of the head up the bed', 10 s x 10.",
-   "Craniocervical flexion test with a pressure cuff, progressing 2 mmHg at a time from 22 to 30 mmHg.",
-   "It cannot be palpated through the neck; it is seen on ultrasound or MRI behind the pharynx."
-  ],
-  "pathology": {
-   "injuries": [
-    "Calcific tendinitis of the longus colli and capitis complex near C1-C2 causes acute painful neck stiffness and painful swallowing.",
-    "Retropharyngeal abscess spreads in the space directly in front of the muscle.",
-    "Nasopharyngeal carcinoma can invade the longus capitis and skull base, which affects tumour staging."
-   ],
-   "warningSigns": [
-    "Fever with neck stiffness and painful swallowing needs same-day assessment; drooling or noisy breathing is an emergency.",
-    "A persistent one-sided blocked ear, nosebleeds or a neck lump in an adult needs ENT review."
-   ],
-   "prevention": [
-    "Deep neck flexor training, 10 x 10 s holds daily for 6 weeks, for recurrent neck pain and headache.",
-    "Screen at eye level and change posture every 30-45 minutes to reduce sustained forward-head posture."
-   ]
-  },
   "related": [
    "occipital_bone",
    "cervical_vertebrae",
@@ -1374,24 +907,6 @@
    "Action": "Flexes the head at the atlanto-occipital joint and stabilises it"
   },
   "function": "A short, flat muscle lying behind the upper longus capitis, rectus capitis anterior spans only the atlanto-occipital joint, in front of the occipital condyle. It produces and controls the fine nodding movement of the skull on the atlas and, like the suboccipital muscles behind it, is rich in muscle spindles that report head position. The ventral ramus of C1 emerges between it and the rectus capitis lateralis.",
-  "activation": [
-   "Small supine nods (a few degrees of 'yes' without lifting the head), 10 x 5-10 s, emphasising smooth control.",
-   "Craniocervical flexion training with pressure biofeedback recruits it with longus capitis."
-  ],
-  "pathology": {
-   "injuries": [
-    "Upper cervical strain: whiplash or forceful flexion-extension strains the short craniovertebral muscles, contributing to upper neck pain and headache.",
-    "Grisel syndrome: after throat infection or ENT surgery in children, inflammation of the prevertebral tissues with muscle spasm and ligament laxity leads to atlantoaxial rotatory subluxation."
-   ],
-   "warningSigns": [
-    "A child with a painful, fixed head tilt after a throat infection or ENT surgery needs same-day urgent assessment.",
-    "Neck pain after significant trauma with numbness, weakness or confusion: keep still and call emergency services."
-   ],
-   "prevention": [
-    "Gentle early movement and chin-nod exercises (10 x 10 s) after minor neck strain rather than prolonged immobilisation.",
-    "Prompt treatment of throat and ear infections in children."
-   ]
-  },
   "related": [
    "vertebra_c1",
    "occipital_bone",
@@ -1422,25 +937,6 @@
    "Action": "Side-bends the head to the same side; stabilises the atlanto-occipital joint"
   },
   "function": "This short muscle passes from the transverse process of the atlas up to the jugular process of the occipital bone and is considered the equivalent of a posterior intertransverse muscle. It lies directly behind the internal jugular vein as the vein leaves the jugular foramen, making it a landmark in lateral skull-base surgery, where the lower cranial nerves run nearby. It tilts the head to the same side and steadies the atlanto-occipital joint.",
-  "activation": [
-   "Gentle side-nod: tilt the ear a few degrees toward the shoulder against light fingertip resistance at the side of the head, 5 s x 10.",
-   "It is too deep to palpate; it is seen on CT or MRI beside the jugular foramen."
-  ],
-  "pathology": {
-   "injuries": [
-    "Upper cervical strain in whiplash, with pain below the ear and at the skull base.",
-    "Jefferson (atlas burst) fracture disrupts the transverse process attachments of the short craniovertebral muscles.",
-    "Skull-base surgery near the jugular foramen risks injury to the lower cranial nerves anterior to it, causing hoarseness or swallowing difficulty."
-   ],
-   "warningSigns": [
-    "Head or neck pain after trauma with dizziness, double vision, slurred speech, unsteadiness or swallowing difficulty may signal vertebral artery injury: emergency care.",
-    "Neck pain after a fall or impact with midline tenderness, or pain on turning the head, needs emergency imaging to exclude an atlas fracture before any exercise."
-   ],
-   "prevention": [
-    "Graded upper cervical mobility (small nods and tilts, 10 repetitions twice daily) after minor strain.",
-    "Neck strengthening and correct tackling technique in contact sports."
-   ]
-  },
   "related": [
    "vertebra_c1",
    "occipital_bone",
@@ -1471,30 +967,6 @@
    "Action": "Fine extension, rotation and side-bending of the head on the atlas and axis; proprioceptive control"
   },
   "function": "Four short muscles lying deep to semispinalis capitis between the occiput, atlas and axis; three of them (rectus capitis posterior major and both obliques) bound the suboccipital triangle, which contains the vertebral artery and suboccipital nerve. They have among the highest muscle spindle densities in the body, so they act more as proprioceptive sensors for head position and gaze stabilisation than as prime movers. All are supplied by the suboccipital nerve (C1 dorsal ramus).",
-  "activation": [
-   "Chin-tuck nods (upper cervical flexion-extension): lie supine or sit tall and make small nods as if saying yes, 10 reps x 2 daily, avoiding sliding the head forward.",
-   "Gaze-stabilisation drill: fix on a target while rotating the head slowly 20-30 degrees each way, 1 min x 3.",
-   "Self-release: lie on a tennis ball or two-ball peanut at the skull base for 1-2 min with chin slightly tucked, stopping if tingling or dizziness occurs."
-  ],
-  "pathology": {
-   "injuries": [
-    "Suboccipital tension headache: sustained forward-head posture or screen work overloads the muscles and is linked with pain at the skull base.",
-    "Cervicogenic headache: upper cervical joint and muscle dysfunction refers pain from the occiput toward the forehead or eye.",
-    "Occipital (greater occipital) neuralgia: the greater occipital nerve can be irritated where it winds around obliquus capitis inferior and pierces semispinalis capitis and trapezius, causing sharp, shooting scalp pain.",
-    "Whiplash: rapid acceleration-deceleration strains these muscles, with disturbed proprioception and dizziness."
-   ],
-   "warningSigns": [
-    "Sudden severe neck pain or occipital headache after trauma or neck manipulation, especially with dizziness, double vision, slurred speech or facial droop, needs emergency care for arterial dissection or stroke.",
-    "Numbness, weakness or clumsiness of the arms or legs with neck pain needs urgent same-day assessment for cervical myelopathy or cord compression.",
-    "Persistent occipital headache with fever, neck stiffness or a rash needs emergency evaluation."
-   ],
-   "prevention": [
-    "Screen at eye level and micro-breaks every 30 minutes to limit sustained upper cervical extension.",
-    "Deep neck flexor and craniocervical flexion training: 10 x 10 s holds daily with low effort.",
-    "Upper cervical mobility: gentle rotation and nod, 10 reps twice daily within comfort.",
-    "Sleep with a pillow keeping the neck near neutral."
-   ]
-  },
   "related": [
    "rectus_capitis_posterior_major",
    "rectus_capitis_posterior_minor",
@@ -1527,29 +999,6 @@
    "Action": "Extends and rotates the head to the same side"
   },
   "function": "A triangular muscle running from the axis spinous process up to the lateral inferior nuchal line, forming the superomedial border of the suboccipital triangle. It extends the head and rotates it to the same side and is rich in muscle spindles. Studies have described a connective tissue bridge from its deep surface to the spinal dura (myodural bridge) that may influence dural tension.",
-  "activation": [
-   "Upper cervical extension nod: sit tall and make a small chin-poke-then-tuck movement, 10 reps, keeping the movement under 10-15 degrees.",
-   "Isometric head rotation to the same side against light hand pressure, 5 s x 5.",
-   "Clinical test: palpate lateral to the C2 spinous process while the patient gently extends the head."
-  ],
-  "pathology": {
-   "injuries": [
-    "Myofascial trigger points: prolonged head-forward posture is associated with tender points and occipital headache.",
-    "Fatty infiltration and atrophy are reported in chronic neck pain and after whiplash.",
-    "Greater occipital nerve irritation near its fascial passage causes sharp occipital pain."
-   ],
-   "warningSigns": [
-    "Sudden severe neck pain or occipital headache after trauma or neck manipulation, especially with dizziness, double vision, slurred speech or facial droop, needs emergency care for arterial dissection or stroke.",
-    "Numbness, weakness or clumsiness of the arms or legs with neck pain needs urgent same-day assessment for cervical myelopathy or cord compression.",
-    "Persistent occipital headache with fever, neck stiffness or a rash needs emergency evaluation."
-   ],
-   "prevention": [
-    "Upper cervical mobility drills (small nods and rotations) 10 reps twice daily.",
-    "Posture breaks and screen at eye level every 30 minutes.",
-    "Craniocervical flexion training, 10 x 10 s holds daily.",
-    "Avoid sustained end-range extension or forceful manipulation when dizzy or after trauma."
-   ]
-  },
   "related": [
    "vertebra_c2",
    "occipital_bone",
@@ -1581,29 +1030,6 @@
    "Action": "Extends the head at the atlanto-occipital joint"
   },
   "function": "A small flat triangular muscle from the posterior tubercle of the atlas to the medial inferior nuchal line, lying medial to rectus capitis posterior major. It extends the head at the atlanto-occipital joint and has a myodural bridge connecting it with the dura mater at the atlanto-occipital interspace. Its spindle density supports fine head-position sensing.",
-  "activation": [
-   "Gentle upper cervical nod into extension: sit tall and tilt the face up a few degrees without jutting the chin, 10 reps.",
-   "Isometric extension nod against fingertip pressure at the skull base, 5 s x 5 at low effort.",
-   "Clinical test: palpate just lateral to the midline at the skull base during small head extensions."
-  ],
-  "pathology": {
-   "injuries": [
-    "Cervicogenic headache: suboccipital tightness and reduced upper cervical mobility are associated with occipital and temple pain.",
-    "Fatty atrophy is reported in chronic neck pain.",
-    "Myodural bridge tension is proposed to contribute to some cervicogenic headaches, though evidence is limited."
-   ],
-   "warningSigns": [
-    "Sudden severe neck pain or occipital headache after trauma or neck manipulation, especially with dizziness, double vision, slurred speech or facial droop, needs emergency care for arterial dissection or stroke.",
-    "Numbness, weakness or clumsiness of the arms or legs with neck pain needs urgent same-day assessment for cervical myelopathy or cord compression.",
-    "Persistent occipital headache with fever, neck stiffness or a rash needs emergency evaluation."
-   ],
-   "prevention": [
-    "Upper cervical mobility drills (small nods and rotations) 10 reps twice daily.",
-    "Posture breaks and screen at eye level every 30 minutes.",
-    "Craniocervical flexion training, 10 x 10 s holds daily.",
-    "Avoid sustained end-range extension or forceful manipulation when dizzy or after trauma."
-   ]
-  },
   "related": [
    "vertebra_c1",
    "occipital_bone",
@@ -1634,29 +1060,6 @@
    "Action": "Extends the head and bends it to the same side"
   },
   "function": "A short muscle rising from the atlas transverse process to the occipital bone, forming the superolateral border of the suboccipital triangle. It extends the head at the atlanto-occipital joint and tilts it to the same side. Its proprioceptive input contributes to head-eye coordination.",
-  "activation": [
-   "Same-side head tilt with a small nod: seated, tilt the head 10 degrees to one side while nodding up, 10 reps each side.",
-   "Isometric same-side head tilt into the hand, 5 s x 5 at low effort.",
-   "Clinical test: palpate between the mastoid and C1 transverse process while the head is gently tilted."
-  ],
-  "pathology": {
-   "injuries": [
-    "Strain from sustained postures or whiplash causing suboccipital pain.",
-    "Myofascial trigger points referring pain across the occiput.",
-    "Occipital headache from chronic upper cervical overload."
-   ],
-   "warningSigns": [
-    "Sudden severe neck pain or occipital headache after trauma or neck manipulation, especially with dizziness, double vision, slurred speech or facial droop, needs emergency care for arterial dissection or stroke.",
-    "Numbness, weakness or clumsiness of the arms or legs with neck pain needs urgent same-day assessment for cervical myelopathy or cord compression.",
-    "Persistent occipital headache with fever, neck stiffness or a rash needs emergency evaluation."
-   ],
-   "prevention": [
-    "Upper cervical mobility drills (small nods and rotations) 10 reps twice daily.",
-    "Posture breaks and screen at eye level every 30 minutes.",
-    "Craniocervical flexion training, 10 x 10 s holds daily.",
-    "Avoid sustained end-range extension or forceful manipulation when dizzy or after trauma."
-   ]
-  },
   "related": [
    "vertebra_c1",
    "occipital_bone",
@@ -1688,29 +1091,6 @@
    "Action": "Rotates the atlas, and so the head, to the same side"
   },
   "function": "The only capital muscle not attaching to the skull: it passes from the axis spinous process to the atlas transverse process and rotates the atlas on the axis, which accounts for about half of cervical rotation. It forms the inferior border of the suboccipital triangle, and the greater occipital nerve winds around its lower edge.",
-  "activation": [
-   "Seated upper-cervical rotation: with chin slightly tucked, turn the head to one side as far as comfortable without moving the shoulders, 10 reps each side.",
-   "Flexion-rotation test: with the neck fully flexed, rotation of about 40-45 degrees each way is expected, reduced in C1-C2 dysfunction.",
-   "Isometric rotation into the hand, 5 s x 5 at low effort."
-  ],
-  "pathology": {
-   "injuries": [
-    "C1-C2 dysfunction and cervicogenic headache: restricted rotation with suboccipital pain.",
-    "Greater occipital nerve irritation as it passes around the muscle's lower edge.",
-    "Strain after whiplash or sustained rotated postures."
-   ],
-   "warningSigns": [
-    "Sudden severe neck pain or occipital headache after trauma or neck manipulation, especially with dizziness, double vision, slurred speech or facial droop, needs emergency care for arterial dissection or stroke.",
-    "Numbness, weakness or clumsiness of the arms or legs with neck pain needs urgent same-day assessment for cervical myelopathy or cord compression.",
-    "Persistent occipital headache with fever, neck stiffness or a rash needs emergency evaluation."
-   ],
-   "prevention": [
-    "Upper cervical mobility drills (small nods and rotations) 10 reps twice daily.",
-    "Posture breaks and screen at eye level every 30 minutes.",
-    "Craniocervical flexion training, 10 x 10 s holds daily.",
-    "Avoid sustained end-range extension or forceful manipulation when dizzy or after trauma."
-   ]
-  },
   "related": [
    "vertebra_c1",
    "vertebra_c2",
@@ -1742,30 +1122,6 @@
    "Action": "Open, close and tension the vocal folds and adjust the laryngeal inlet"
   },
   "function": "The intrinsic muscles move the laryngeal cartilages relative to one another to open and close the glottis, tension or relax the vocal folds and narrow the laryngeal inlet. The posterior cricoarytenoid is the only muscle that abducts the vocal folds; the others adduct, tense or shorten them. They are vagal muscles of the fourth and sixth pharyngeal arches, supplied by the recurrent laryngeal nerve apart from cricothyroid.",
-  "activation": [
-   "Humming and straw phonation: hum or phonate through a straw into water for 2-5 min a day to engage the folds with low impact.",
-   "Pitch glides: slide from low to high pitch on an \"ng\" sound, 5 reps, to train cricothyroid-driven pitch change.",
-   "Clinical assessment: ask the patient to say \"eee\", cough and sniff; laryngoscopy shows vocal fold motion."
-  ],
-  "pathology": {
-   "injuries": [
-    "Recurrent laryngeal nerve palsy: injury at thyroid surgery, or from mediastinal tumour or aortic pathology, causes vocal fold paralysis and hoarseness.",
-    "Muscle tension dysphonia: excessive laryngeal muscle effort causes a strained voice without structural disease.",
-    "Vocal fold nodules: repeated vocal overuse thickens the fold edge.",
-    "Laryngospasm: reflex adductor spasm can obstruct the airway."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers, needs prompt assessment, often with laryngoscopy.",
-    "Stridor, difficulty breathing or inability to swallow saliva needs emergency care.",
-    "Sudden voice loss or a weak breathy voice after neck or thyroid surgery warrants urgent specialist review for vocal cord paralysis."
-   ],
-   "prevention": [
-    "Hydrate and avoid chronic throat clearing or shouting.",
-    "Vocal hygiene: rest periods and a warm-up before heavy voice use.",
-    "Stop smoking to reduce laryngeal cancer and chronic laryngitis risk.",
-    "Speech-language therapy (for example resonant voice therapy) 1-2 sessions weekly for dysphonia."
-   ]
-  },
   "related": [
    "larynx",
    "vagus_nerve",
@@ -1798,29 +1154,6 @@
    "Action": "Tilts the thyroid cartilage forward, lengthening and tensing the vocal folds to raise pitch"
   },
   "function": "The only intrinsic laryngeal muscle on the outer surface of the laryngeal framework, it lies on the front of the cricoid in a straight and an oblique part, and is the only one not supplied by the recurrent laryngeal nerve. Contraction narrows the gap between the cricoid arch and thyroid cartilage, tilting the thyroid forward and tensing the vocal folds, which raises pitch. Its nerve, the external branch of the superior laryngeal, runs near the superior thyroid artery.",
-  "activation": [
-   "Pitch glides: slide from a low to a high note on a siren sound, 5 reps, to engage the muscle.",
-   "Falsetto or head-voice exercise: sustained high \"ee\" for 5-10 s, 5 reps, easy effort.",
-   "Clinical test: assess ability to reach high pitch; laryngoscopy shows bowing of the folds if weak."
-  ],
-  "pathology": {
-   "injuries": [
-    "External branch of superior laryngeal nerve injury during thyroidectomy causes loss of high pitch and vocal fatigue.",
-    "Vocal fold bowing from cricothyroid weakness giving a breathy, low-pitched voice.",
-    "Post-viral vagal neuropathy affecting the superior laryngeal nerve."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers, needs prompt assessment, often with laryngoscopy.",
-    "Stridor, difficulty breathing or inability to swallow saliva needs emergency care.",
-    "Sudden voice loss or a weak breathy voice after neck or thyroid surgery warrants urgent specialist review for vocal cord paralysis."
-   ],
-   "prevention": [
-    "Gentle voice warm-up before heavy use.",
-    "Surgeons identify and preserve the external laryngeal nerve during thyroid surgery.",
-    "Voice therapy with pitch exercises 1-2 times a week after injury.",
-    "Hydration and rest after vocal overuse."
-   ]
-  },
   "related": [
    "thyroid_cartilage",
    "cricoid_cartilage",
@@ -1852,29 +1185,6 @@
    "Action": "Rotates the arytenoid laterally, abducting the vocal folds and opening the glottis"
   },
   "function": "A fan-shaped muscle on the back of the cricoid lamina converging on the arytenoid muscular process. It is the only abductor of the vocal folds, opening the glottis for breathing, so bilateral paralysis can cause life-threatening airway obstruction. It is supplied by the recurrent laryngeal nerve.",
-  "activation": [
-   "Sniff and inspiration: quick nasal sniffs abduct the folds; use as a clinical cue during laryngoscopy.",
-   "Voiceless consonants (such as \"s\" and \"f\") briefly abduct the folds; repeat 10 times to check symmetry.",
-   "Clinical test: laryngoscopy during quiet breathing shows symmetric abduction."
-  ],
-  "pathology": {
-   "injuries": [
-    "Bilateral recurrent laryngeal nerve palsy: both folds stay near the midline, causing stridor and respiratory distress.",
-    "Unilateral paralysis after thyroid surgery or aortic arch disease causing hoarseness.",
-    "Cricoarytenoid joint fixation after intubation or rheumatoid arthritis."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers, needs prompt assessment, often with laryngoscopy.",
-    "Stridor, difficulty breathing or inability to swallow saliva needs emergency care.",
-    "Sudden voice loss or a weak breathy voice after neck or thyroid surgery warrants urgent specialist review for vocal cord paralysis."
-   ],
-   "prevention": [
-    "Vocal hygiene: hydration and avoiding chronic throat clearing.",
-    "Warm up the voice before prolonged speaking or singing.",
-    "Stop smoking and manage reflux, which irritates the larynx.",
-    "Voice therapy for persistent dysphonia."
-   ]
-  },
   "related": [
    "cricoid_cartilage",
    "arytenoid_cartilages",
@@ -1906,29 +1216,6 @@
    "Action": "Rotates the arytenoid medially, adducting the vocal folds (closing the ligamentous part of the glottis)"
   },
   "function": "A small muscle passing obliquely back and up from the cricoid arch to the arytenoid muscular process. It rotates the arytenoids inward, adducting the vocal processes and closing the ligamentous glottis; it is an antagonist of posterior cricoarytenoid. The recurrent laryngeal nerve supplies it.",
-  "activation": [
-   "Glottal closure drill: a firm \"uh-oh\" onset repeated 10 times at gentle effort.",
-   "Hold a sustained \"ah\" for 10-15 s, 5 reps, as a closure and breath-support check.",
-   "Clinical test: maximum phonation time and laryngoscopy of vocal fold closure."
-  ],
-  "pathology": {
-   "injuries": [
-    "Recurrent laryngeal nerve injury leading to incomplete closure and a breathy voice.",
-    "Vocal fold paralysis with aspiration risk.",
-    "Muscle tension dysphonia from overactive adduction."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers, needs prompt assessment, often with laryngoscopy.",
-    "Stridor, difficulty breathing or inability to swallow saliva needs emergency care.",
-    "Sudden voice loss or a weak breathy voice after neck or thyroid surgery warrants urgent specialist review for vocal cord paralysis."
-   ],
-   "prevention": [
-    "Vocal hygiene: hydration and avoiding chronic throat clearing.",
-    "Warm up the voice before prolonged speaking or singing.",
-    "Stop smoking and manage reflux, which irritates the larynx.",
-    "Voice therapy for persistent dysphonia."
-   ]
-  },
   "related": [
    "arytenoid_cartilages",
    "cricoid_cartilage",
@@ -1960,29 +1247,6 @@
    "Action": "Draws the arytenoids together, closing the cartilaginous (posterior) glottis"
   },
   "function": "The only unpaired intrinsic laryngeal muscle, stretching across the back of both arytenoids. It approximates the arytenoid cartilages and closes the posterior glottis, preventing a posterior chink during phonation and protecting the airway during swallowing. It receives bilateral innervation from the recurrent laryngeal nerves.",
-  "activation": [
-   "Strong glottal closure during an effortful breath hold, 3-5 s, demonstrates the action.",
-   "Sustained phonation \"ee\" for 10 s, 5 reps, to check for a posterior glottal gap.",
-   "Clinical test: laryngoscopy (for example, a posterior chink in phonation)."
-  ],
-  "pathology": {
-   "injuries": [
-    "Interarytenoid pachyderma and posterior glottal gap in reflux laryngitis.",
-    "Hoarseness from incomplete posterior closure.",
-    "Weakness after intubation injury."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers, needs prompt assessment, often with laryngoscopy.",
-    "Stridor, difficulty breathing or inability to swallow saliva needs emergency care.",
-    "Sudden voice loss or a weak breathy voice after neck or thyroid surgery warrants urgent specialist review for vocal cord paralysis."
-   ],
-   "prevention": [
-    "Vocal hygiene: hydration and avoiding chronic throat clearing.",
-    "Warm up the voice before prolonged speaking or singing.",
-    "Stop smoking and manage reflux, which irritates the larynx.",
-    "Voice therapy for persistent dysphonia."
-   ]
-  },
   "related": [
    "arytenoid_cartilages",
    "oblique_arytenoid",
@@ -2013,29 +1277,6 @@
    "Action": "Narrows the laryngeal inlet by drawing arytenoids and aryepiglottic folds together"
   },
   "function": "Paired slips lying superficial to transverse arytenoid and crossing each other like an X. They continue into the aryepiglottic folds, closing the laryngeal inlet during swallowing as a sphincter. Innervation is by the recurrent laryngeal nerve.",
-  "activation": [
-   "Effortful swallow: swallow hard with the tongue pressed to the palate, 5-10 reps in speech therapy, to engage inlet closure.",
-   "Supraglottic swallow: hold breath, swallow, cough, repeat 5 times under therapist guidance.",
-   "Clinical assessment: swallowing evaluation or fibre-optic endoscopy."
-  ],
-  "pathology": {
-   "injuries": [
-    "Aspiration after stroke from poor inlet closure.",
-    "Laryngeal inlet injury after intubation or surgery.",
-    "Vagus nerve injury impairing swallow protection."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers, needs prompt assessment, often with laryngoscopy.",
-    "Stridor, difficulty breathing or inability to swallow saliva needs emergency care.",
-    "Sudden voice loss or a weak breathy voice after neck or thyroid surgery warrants urgent specialist review for vocal cord paralysis."
-   ],
-   "prevention": [
-    "Swallow therapy with a speech-language pathologist.",
-    "Upright posture and small bites when eating after a stroke.",
-    "Chin-tuck swallow technique where advised.",
-    "Treat reflux to protect the laryngeal inlet."
-   ]
-  },
   "related": [
    "transverse_arytenoid",
    "aryepiglottic",
@@ -2068,29 +1309,6 @@
    "Action": "Narrows the laryngeal inlet and draws the epiglottis down"
   },
   "function": "The continuation of the oblique arytenoid fibres into the aryepiglottic fold, ending on the lateral epiglottic margin. It acts as a weak sphincter to close the laryngeal inlet during swallowing. Some atlases describe it as the aryepiglottic part of the oblique arytenoid.",
-  "activation": [
-   "Effortful swallow: swallow hard with the tongue pressed to the palate, 5-10 reps.",
-   "Mendelsohn manoeuvre under speech therapy guidance: hold the larynx elevated mid-swallow for 2-3 s.",
-   "Clinical assessment by endoscopic swallow evaluation."
-  ],
-  "pathology": {
-   "injuries": [
-    "Aspiration due to weak inlet closure after stroke.",
-    "Laryngomalacia in infants, in which inlet folds collapse on inspiration.",
-    "Supraglottic swelling in epiglottitis or angioedema."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers, needs prompt assessment, often with laryngoscopy.",
-    "Stridor, difficulty breathing or inability to swallow saliva needs emergency care.",
-    "Sudden voice loss or a weak breathy voice after neck or thyroid surgery warrants urgent specialist review for vocal cord paralysis."
-   ],
-   "prevention": [
-    "Safe-swallow strategies from a speech therapist.",
-    "Treat reflux and avoid smoking.",
-    "Keep upright for meals and for 30 minutes after.",
-    "Hib vaccination has greatly reduced epiglottitis risk in children."
-   ]
-  },
   "related": [
    "oblique_arytenoid",
    "epiglottis",
@@ -2123,29 +1341,6 @@
    "Action": "Widens the laryngeal inlet by drawing the epiglottis forward and up"
   },
   "function": "A thin slip of the thyroarytenoid that passes up into the aryepiglottic fold and epiglottis. It helps widen the laryngeal inlet, in contrast to the sphincteric aryepiglottic fibres. It is innervated by the recurrent laryngeal nerve.",
-  "activation": [
-   "Deep nasal inspiration at rest demonstrates inlet opening.",
-   "Controlled breathing, 5 slow breaths of 4-6 s each, relaxes the larynx.",
-   "Clinical assessment by laryngoscopy of the inlet."
-  ],
-  "pathology": {
-   "injuries": [
-    "Supraglottic stenosis after intubation or radiation.",
-    "Epiglottic collapse in laryngomalacia.",
-    "Laryngeal oedema from reflux or allergy."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers, needs prompt assessment, often with laryngoscopy.",
-    "Stridor, difficulty breathing or inability to swallow saliva needs emergency care.",
-    "Sudden voice loss or a weak breathy voice after neck or thyroid surgery warrants urgent specialist review for vocal cord paralysis."
-   ],
-   "prevention": [
-    "Vocal hygiene: hydration and avoiding chronic throat clearing.",
-    "Warm up the voice before prolonged speaking or singing.",
-    "Stop smoking and manage reflux, which irritates the larynx.",
-    "Voice therapy for persistent dysphonia."
-   ]
-  },
   "related": [
    "thyroarytenoid",
    "aryepiglottic",
@@ -2177,29 +1372,6 @@
    "Action": "Shortens and relaxes the vocal folds, lowering pitch, and adducts them"
   },
   "function": "A broad sheet forming the body of the vocal fold, lateral to the vocal ligament. It shortens and thickens the fold, lowers pitch, and adducts the folds. Its deepest medial fibres form vocalis. The recurrent laryngeal nerve supplies it.",
-  "activation": [
-   "Low-pitch phonation: sustained chest-voice \"ah\" at comfortable low pitch for 10 s x 5.",
-   "Gentle vocal fry on a low note for 5 s x 5, as directed by a voice therapist.",
-   "Clinical test: laryngoscopy and stroboscopy of fold closure and vibration."
-  ],
-  "pathology": {
-   "injuries": [
-    "Vocal fold atrophy (presbylarynx) with age causes a weak breathy voice.",
-    "Vocal fold paralysis from recurrent laryngeal nerve injury.",
-    "Vocal fold haemorrhage or nodules from voice overuse."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers, needs prompt assessment, often with laryngoscopy.",
-    "Stridor, difficulty breathing or inability to swallow saliva needs emergency care.",
-    "Sudden voice loss or a weak breathy voice after neck or thyroid surgery warrants urgent specialist review for vocal cord paralysis."
-   ],
-   "prevention": [
-    "Vocal hygiene: hydration and avoiding chronic throat clearing.",
-    "Warm up the voice before prolonged speaking or singing.",
-    "Stop smoking and manage reflux, which irritates the larynx.",
-    "Voice therapy for persistent dysphonia."
-   ]
-  },
   "related": [
    "vocalis",
    "cricothyroid",
@@ -2231,29 +1403,6 @@
    "Action": "Stiffens and shortens the vibrating body of the vocal fold, fine-tuning tension, pitch and register"
   },
   "function": "The medial part of thyroarytenoid lying alongside the vocal ligament, it forms the muscular 'body' beneath the layered mucosal 'cover' in the body-cover model of vocal fold vibration. By shortening, thickening or isometrically stiffening the fold it adjusts the vibrating mass and edge tension, allowing fine pitch control and the shift between chest and head register. It is supplied by the recurrent laryngeal nerve.",
-  "activation": [
-   "Messa di voce: sustain an \"ah\" growing louder then softer over 10 s, 3-5 reps, for fine fold control.",
-   "Gentle vowel glides across pitch for 2-3 min as a vocal warm-up.",
-   "Clinical test: stroboscopy of vibration and closure by an ENT specialist."
-  ],
-  "pathology": {
-   "injuries": [
-    "Vocal fold scarring after surgery or repeated trauma.",
-    "Sulcus vocalis causing a breathy voice.",
-    "Vocal fold paresis causing reduced vocal stamina."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers, needs prompt assessment, often with laryngoscopy.",
-    "Stridor, difficulty breathing or inability to swallow saliva needs emergency care.",
-    "Sudden voice loss or a weak breathy voice after neck or thyroid surgery warrants urgent specialist review for vocal cord paralysis."
-   ],
-   "prevention": [
-    "Vocal hygiene: hydration and avoiding chronic throat clearing.",
-    "Warm up the voice before prolonged speaking or singing.",
-    "Stop smoking and manage reflux, which irritates the larynx.",
-    "Voice therapy for persistent dysphonia."
-   ]
-  },
   "related": [
    "thyroarytenoid",
    "vocal_folds",
@@ -2281,33 +1430,9 @@
   "facts": {
    "Attachments": "External occipital protuberance and crest above; posterior tubercle of C1 and spinous processes of C2-C7; continuous with the supraspinous ligament",
    "Function": "Midline septum for muscle attachment; in humans only modestly limits flexion and supports the head",
-   "Clinical test": "Its lower end is palpable at the C7 (vertebra prominens) spinous process during full neck flexion"
+   "Clinical test (for clinicians)": "Its lower end is palpable at the C7 (vertebra prominens) spinous process during full neck flexion"
   },
   "function": "A median fibroelastic sheet in the posterior neck, the cervical extension of the supraspinous ligament. Its anterior border attaches to the C1 posterior tubercle and C2 to C7 spinous processes, and its free posterior border runs from the external occipital protuberance to C7 beneath the trapezius aponeurosis. It acts as a midline septum separating right and left posterior neck muscles, giving attachment to trapezius, rhomboid minor, splenius capitis and serratus posterior superior; in humans it is far less elastic than in grazing mammals and contributes only modestly to holding the head up.",
-  "activation": [
-   "Chin-tuck retraction: sit tall and draw the chin straight back, hold 5 s x 10, to unload the posterior neck.",
-   "Gentle neck flexion stretch: hands behind head, lower the chin toward the chest, hold 20-30 s x 3 without force.",
-   "Palpate at the C7 spinous process while flexing the neck; the ligament tightens in full flexion."
-  ],
-  "pathology": {
-   "injuries": [
-    "Whiplash or flexion injury strain or sprain of the ligament and posterior neck.",
-    "Calcification or ossification of the nuchal ligament: often an incidental X-ray finding associated with cervical spondylosis and chronic posterior neck loading, sometimes with stiffness.",
-    "Clay-shoveler's fracture: forceful flexion against contracting trapezius and rhomboids, or a direct blow, avulses the C7 (or C6 or T1) spinous process where the ligament attaches; it is usually stable.",
-    "Chronic forward-head posture: sustained loading is associated with pain around the C7 spinous process."
-   ],
-   "warningSigns": [
-    "Neck pain after trauma with midline tenderness, numbness, weakness or altered consciousness needs emergency assessment for spinal injury.",
-    "Progressive arm or leg weakness, clumsiness or bowel and bladder change needs urgent specialist assessment.",
-    "Persistent neck pain with fever or unexplained weight loss needs prompt medical review."
-   ],
-   "prevention": [
-    "Raise screens to eye level and take movement breaks every 30 minutes.",
-    "Deep neck flexor and scapular strengthening 2-3 times a week, 2 x 10-15 reps.",
-    "Sleep with a pillow keeping the neck neutral.",
-    "Use seat belts and correct headrest position to reduce whiplash risk."
-   ]
-  },
   "related": [
    "occipital_bone",
    "vertebra_c7",
@@ -2337,29 +1462,6 @@
    "Function": "Encloses trapezius and sternocleidomastoid and the parotid and submandibular glands, forming a collar around the neck"
   },
   "function": "The outermost layer of deep cervical fascia encircling the neck like a collar and splitting to enclose trapezius, sternocleidomastoid, the parotid and submandibular glands, and forming the suprasternal space of Burns above the manubrium. It limits spread of infection and forms the roof of the posterior triangle.",
-  "activation": [
-   "Gentle SCM and upper trapezius stretching: tilt and rotate the head, hold 30 s x 2-3, to mobilise the region.",
-   "Diaphragmatic breathing with relaxed neck, 5 min daily, reduces tension.",
-   "Clinical examination: palpate the SCM border and the suprasternal notch."
-  ],
-  "pathology": {
-   "injuries": [
-    "Deep neck space infection: dental or tonsillar infection can collect in the submandibular, parotid or suprasternal spaces formed by this layer.",
-    "Painful parotid swelling: in mumps or parotitis the gland swells inside the tight, unyielding parotid capsule formed by this fascia, which is why it hurts.",
-    "Fascial adhesions or fibrosis after neck dissection or radiotherapy restrict neck movement."
-   ],
-   "warningSigns": [
-    "Fever, painful neck swelling with difficulty swallowing, drooling or trismus needs emergency care for a deep neck infection.",
-    "Rapidly expanding neck swelling after trauma or surgery needs emergency assessment for a haematoma compromising the airway.",
-    "A neck lump persisting beyond 3 weeks needs prompt medical assessment."
-   ],
-   "prevention": [
-    "Treat dental and throat infections promptly.",
-    "Post-surgical or radiotherapy neck mobility exercises 5-10 minutes daily.",
-    "Regular gentle neck and shoulder stretching.",
-    "Wear protective gear to avoid neck trauma."
-   ]
-  },
   "related": [
    "sternocleidomastoid",
    "trapezius",
@@ -2386,32 +1488,9 @@
   "facts": {
    "Attachments": "Hyoid bone and thyroid cartilage superiorly; continues into the fibrous pericardium inferiorly; encloses the infrahyoid muscles and the thyroid gland, trachea and oesophagus",
    "Function": "Encloses the visceral compartment of the neck; allows the larynx to move on swallowing",
-   "Clinical test": "Thyroid and laryngeal masses move up on swallowing because of this fascia"
+   "Clinical test (for clinicians)": "Thyroid and laryngeal masses move up on swallowing because of this fascia"
   },
   "function": "The middle layer of deep cervical fascia has a muscular part enclosing the infrahyoid muscles and a visceral part surrounding the thyroid gland, larynx, trachea and oesophagus. It is continuous posteriorly with the buccopharyngeal fascia and inferiorly with the fibrous pericardium, so infection can track from the neck into the mediastinum. It anchors the thyroid to the larynx, so a thyroid mass moves with swallowing.",
-  "activation": [
-   "Swallow test: ask the patient to swallow while palpating a neck swelling; thyroid and laryngeal masses move up.",
-   "Slow, gentle swallows with head neutral, 5-10 reps, to feel visceral mobility.",
-   "Diaphragmatic breathing, 5 min daily, keeps neck tension low."
-  ],
-  "pathology": {
-   "injuries": [
-    "Infection of the visceral space (for example pretracheal abscess) can spread into the mediastinum.",
-    "Thyroid enlargement is restricted by the fascia, compressing the trachea.",
-    "Surgical or traumatic haematoma confined within the visceral space."
-   ],
-   "warningSigns": [
-    "Difficulty breathing, stridor or a rapidly enlarging neck swelling needs emergency care.",
-    "Fever with painful neck swelling and chest pain after a throat infection needs emergency care for descending mediastinitis.",
-    "A thyroid lump that grows steadily or causes voice change needs prompt assessment."
-   ],
-   "prevention": [
-    "Prompt treatment of throat and dental infections.",
-    "Seek early care for goitre symptoms.",
-    "Wear protective equipment to avoid neck trauma.",
-    "Regular thyroid check-ups where recommended."
-   ]
-  },
   "related": [
    "thyroid_gland",
    "trachea",
@@ -2438,32 +1517,9 @@
   "facts": {
    "Attachments": "Skull base, transverse processes and vertebral bodies of the cervical spine; blends with the anterior longitudinal ligament near T3; extends as the axillary sheath over the brachial plexus and subclavian artery",
    "Function": "Encloses the prevertebral muscles, scalenes and cervical vertebrae, forming the floor of the posterior triangle",
-   "Clinical test": "Retropharyngeal swelling on lateral cervical radiograph indicates retropharyngeal pathology"
+   "Clinical test (for clinicians)": "Retropharyngeal swelling on lateral cervical radiograph indicates retropharyngeal pathology"
   },
   "function": "A cylindrical sleeve of deep cervical fascia behind the pharynx, covering the vertebral column and its muscles (prevertebral, scalene, levator scapulae and deep back muscles). It extends laterally over the brachial plexus and subclavian artery as the axillary sheath and forms the floor of the posterior triangle. The retropharyngeal space lies in front of it; infection can pass between the alar and prevertebral layers and down into the mediastinum.",
-  "activation": [
-   "Cervical retraction (chin tuck), 10 reps x 2 daily, within comfort.",
-   "Scalene and neck stretching: side-bend away, 30 s x 2.",
-   "Deep neck flexor activation: supine chin nod, 10 x 10 s."
-  ],
-  "pathology": {
-   "injuries": [
-    "Retropharyngeal or prevertebral abscess: infection tracks within the fascia.",
-    "Hemidiaphragm paralysis after interscalene block: local anaesthetic spreads beneath this layer to the phrenic nerve on the anterior scalene.",
-    "Cervical spine trauma: haematoma from an occult fracture or ligament tear widens the prevertebral soft tissues on a lateral X-ray (in adults roughly more than 7 mm at C2 or 22 mm at C6)."
-   ],
-   "warningSigns": [
-    "Fever, severe sore throat, neck stiffness, drooling or difficulty swallowing needs emergency care for retropharyngeal infection.",
-    "Neck pain after trauma with swelling or neurological signs needs emergency care.",
-    "Progressive arm weakness with neck pain needs urgent assessment."
-   ],
-   "prevention": [
-    "Treat throat infections early.",
-    "Posture breaks and neck strengthening 2-3 times a week.",
-    "Helmet and seat-belt use to reduce cervical trauma.",
-    "Keep vaccinations current to limit throat infections."
-   ]
-  },
   "related": [
    "longus_colli",
    "longus_capitis",
@@ -2494,29 +1550,6 @@
    "Function": "Wraps the muscles, viscera and neurovascular bundles of the neck in separate compartments that glide during swallowing and head movement"
   },
   "function": "Beneath the superficial fascia and platysma, the deep cervical fascia forms three concentric layers plus the carotid sheath: the investing layer encircles the whole neck and splits around sternocleidomastoid and trapezius, the pretracheal layer wraps the infrahyoid muscles and the visceral column (thyroid, larynx, trachea, pharynx and oesophagus), and the prevertebral layer sheaths the vertebral column and its muscles. Between them lie potential spaces such as the retropharyngeal space and, behind the alar fascia, the 'danger space', both running from the skull base into the mediastinum. The compartments let structures slide on one another, but they also channel the spread of infection, blood and air, so they dictate where neck abscesses and haematomas travel and where surgeons dissect.",
-  "activation": [
-   "Swallow-and-palpate: fingertips on the thyroid cartilage feel the visceral column glide upward inside the pretracheal compartment over 5 swallows; a mass within this layer moves with it.",
-   "Gentle active range of motion (nod, turn and side-bend, 10 slow repetitions each, twice daily) keeps the fascial planes gliding, especially after neck surgery or radiotherapy.",
-   "Clinical: lateral neck X-ray, CT or MRI is used to look for swelling or gas in the fascial spaces when deep neck infection is suspected."
-  ],
-  "pathology": {
-   "injuries": [
-    "Deep neck space infection: dental, tonsillar or pharyngeal infection spreads along fascial planes to form submandibular, parapharyngeal or retropharyngeal abscesses.",
-    "Descending necrotising mediastinitis: neck infection tracks down the retropharyngeal, danger or pretracheal spaces into the chest, a life-threatening complication.",
-    "Neck haematoma after thyroid or carotid surgery: bleeding confined beneath the fascial layers can compress the airway within hours.",
-    "Post-radiotherapy fibrosis: radiation tethers the fascial planes, causing neck stiffness and tightness."
-   ],
-   "warningSigns": [
-    "Fever with neck swelling, painful swallowing, drooling, trismus, a muffled voice or noisy breathing: emergency care for a deep neck infection.",
-    "Rapidly increasing neck swelling or breathing difficulty after neck surgery is an emergency, as an expanding haematoma can obstruct the airway.",
-    "Chest pain or breathlessness developing after a throat or dental infection needs emergency assessment for spread into the mediastinum."
-   ],
-   "prevention": [
-    "Prompt treatment of dental decay and pericoronitis, and medical review of a severe or one-sided sore throat, limits the infections that seed the fascial spaces.",
-    "After neck surgery or radiotherapy, daily range-of-motion exercise (10 slow repetitions in each direction, twice daily, as the treating team advises) reduces fibrosis and stiffness.",
-    "Good glucose control in diabetes lowers the risk of severe deep neck infection."
-   ]
-  },
   "related": [
    "investing_cervical_fascia",
    "pretracheal_fascia",
@@ -2544,32 +1577,9 @@
   "facts": {
    "Attachments": "Skull base around the carotid canal and jugular foramen above; blends with the connective tissue around the aortic arch and great vessels below",
    "Function": "Encloses the common and internal carotid arteries, internal jugular vein, vagus nerve and deep cervical lymph nodes",
-   "Clinical test": "Carotid pulse felt at the anterior border of sternocleidomastoid at the level of the upper thyroid cartilage"
+   "Clinical test (for clinicians)": "Carotid pulse felt at the anterior border of sternocleidomastoid at the level of the upper thyroid cartilage"
   },
   "function": "A tubular condensation of deep cervical fascia, receiving contributions from the investing, pretracheal and prevertebral layers, that runs from the skull base to the root of the neck under cover of sternocleidomastoid. It contains the common and then internal carotid artery medially, the internal jugular vein laterally and the vagus nerve between and behind them, with deep cervical lymph nodes along the vein; the ansa cervicalis lies on or in its anterior wall and the cervical sympathetic trunk behind it. Thin over the vein so that it can distend, the sheath keeps the neurovascular bundle together as the neck moves and provides the surgical plane for carotid endarterectomy.",
-  "activation": [
-   "Carotid pulse check: press two fingers gently at the anterior border of sternocleidomastoid beside the larynx, one side at a time, never massaging.",
-   "Jugular venous pressure: with the patient reclined at 45 degrees and the head turned slightly away, the internal jugular pulsation is looked for between the two heads of sternocleidomastoid.",
-   "Ultrasound: carotid duplex scanning shows the artery and internal jugular vein within the sheath, for stenosis, thrombosis or guiding a central line."
-  ],
-  "pathology": {
-   "injuries": [
-    "Carotid artery dissection: a tear in the internal carotid wall after neck trauma, sudden neck movement or spontaneously causes neck or face pain, Horner syndrome and a risk of stroke.",
-    "Lemierre syndrome: an oropharyngeal infection, usually Fusobacterium necrophorum, spreads to cause septic thrombophlebitis of the internal jugular vein within the sheath.",
-    "Carotid endarterectomy: the sheath is opened to remove plaque, putting the vagus, hypoglossal nerve and ansa cervicalis nearby at risk.",
-    "Penetrating neck injury: wounds deep to platysma can injure the carotid artery, internal jugular vein and vagus together."
-   ],
-   "warningSigns": [
-    "Sudden one-sided weakness or numbness, facial droop, speech disturbance or loss of vision in one eye: call emergency services for possible stroke or TIA.",
-    "New one-sided neck or face pain with a drooping eyelid or small pupil needs emergency assessment for carotid dissection.",
-    "A sore throat followed by high fever, rigors and tender swelling along sternocleidomastoid needs emergency care for possible Lemierre syndrome."
-   ],
-   "prevention": [
-    "Controlling blood pressure, cholesterol and diabetes and not smoking reduce carotid atherosclerosis.",
-    "Seek medical advice before high-velocity neck manipulation if there is new, severe neck pain or an unusual headache.",
-    "For a bleeding neck wound apply firm direct pressure and call emergency services; never remove an impaled object."
-   ]
-  },
   "related": [
    "left_common_carotid_artery",
    "right_common_carotid_artery",
@@ -2598,28 +1608,9 @@
   "facts": {
    "Attachments": "Tip of the styloid process of the temporal bone to the lesser horn of the hyoid",
    "Function": "Suspends the hyoid from the skull base; gives origin to the lowest fibres of the middle pharyngeal constrictor and part of styloglossus",
-   "Clinical test": "In Eagle syndrome, palpating an elongated styloid through the tonsillar fossa reproduces the pain"
+   "Clinical test (for clinicians)": "In Eagle syndrome, palpating an elongated styloid through the tonsillar fossa reproduces the pain"
   },
   "function": "A fibrous cord running from the tip of the styloid process to the lesser horn of the hyoid along the lateral wall of the oropharynx, deep to the stylohyoid muscle. It is the remnant of the second pharyngeal arch (Reichert's) cartilage, which also forms the styloid process and lesser horn, so it can partly or completely ossify to give an elongated styloid-stylohyoid complex. It suspends the hyoid and gives origin to the lowest fibres of the middle pharyngeal constrictor; the internal carotid artery passes medial and the external carotid lateral to the styloid process above it.",
-  "activation": [
-   "It has no contractile activity; it is tensioned passively when the hyoid is drawn forward and down, as in wide mouth opening.",
-   "Clinical: tonsillar fossa palpation can reveal an elongated, calcified styloid, confirmed on a panoramic dental X-ray or CT."
-  ],
-  "pathology": {
-   "injuries": [
-    "Classic Eagle syndrome: an elongated styloid or calcified ligament, often noticed after tonsillectomy, causes throat pain, a foreign-body sensation and pain on swallowing or turning the head.",
-    "Vascular (stylocarotid) Eagle syndrome: the elongated process presses on the internal carotid artery during head rotation, causing pain, transient neurological symptoms or dissection.",
-    "Fracture of a calcified ligament after neck trauma causes sharp pain on swallowing."
-   ],
-   "warningSigns": [
-    "Throat or neck pain with sudden weakness, speech disturbance, visual loss or fainting on turning the head: call emergency services for possible stroke or carotid dissection.",
-    "One-sided throat pain on swallowing lasting more than 3 weeks, especially with ear pain, weight loss or a neck lump, needs prompt ENT review."
-   ],
-   "prevention": [
-    "Ossification cannot be prevented; symptomatic cases are managed with analgesia, local injection or surgical shortening of the styloid (styloidectomy).",
-    "While awaiting assessment, avoid sustained end-range neck rotation and extension that provoke symptoms."
-   ]
-  },
   "related": [
    "temporal_bone",
    "hyoid_bone",
@@ -2650,25 +1641,6 @@
    "Function": "Roofs the thoracic inlet over the cervical pleura, stopping the lung apex and root-of-neck tissues bulging or being drawn in with breathing; scalenus minimus inserts into it"
   },
   "function": "A dense fascial sheet that caps the dome of the cervical pleura at the thoracic inlet, stretching from the C7 transverse process to the inner border of the first rib. Often regarded as the flattened tendon of scalenus minimus or a thickening of the endothoracic fascia, it stiffens the apex of the pleural cavity so that the root of the neck is not sucked in or blown out with each breath. The subclavian vessels arch over it, and the lower trunk of the brachial plexus and the stellate ganglion lie close to it, which explains why apical lung disease can affect them.",
-  "activation": [
-   "It cannot be palpated or contracted voluntarily; any tension comes passively from scalenus minimus and from pleural pressure changes during breathing.",
-   "Examination: the lung apex beneath it rises 2-3 cm above the medial third of the clavicle and is assessed by percussion and auscultation there."
-  ],
-  "pathology": {
-   "injuries": [
-    "Iatrogenic pneumothorax: needles for central venous lines, supraclavicular nerve blocks or acupuncture at the root of the neck can pierce the membrane and pleural dome.",
-    "Pancoast (superior sulcus) tumour: an apical lung cancer breaches the membrane to invade the lower brachial plexus and sympathetic chain, causing shoulder and arm pain, hand weakness and Horner syndrome.",
-    "Penetrating injury above the clavicle can reach the pleura through this thin roof, causing pneumothorax or haemothorax."
-   ],
-   "warningSigns": [
-    "Sudden breathlessness or one-sided chest pain after a procedure or injury at the base of the neck needs emergency care for possible pneumothorax.",
-    "Persistent shoulder or arm pain with hand weakness, a drooping eyelid or a small pupil, particularly in a smoker, needs urgent medical review."
-   ],
-   "prevention": [
-    "Ultrasound guidance for central venous access and supraclavicular blocks reduces the risk of pleural puncture.",
-    "Not smoking is the most effective way to reduce the risk of apical lung cancer."
-   ]
-  },
   "related": [
    "scalenus_minimus",
    "rib_1",

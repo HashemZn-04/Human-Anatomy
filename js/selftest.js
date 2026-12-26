@@ -2,7 +2,7 @@
 // pick filtering drift apart. Missing meshes are reported, not failed: the procedural body may cover a subset.
 import { connections } from './connections.js';
 import * as THREE from 'three';
-import { DATA, inherited } from './data.js';
+import { DATA } from './data.js';
 import { brain, LAYERS, state, clip, meshes, model, pickables, refresh, updateClip, clipPlane, clippedAway, pointer, presentIdSet } from './app.js';
 import { parseName, resolveByKnowledge, guessLayer } from './adapter.js';
 
@@ -17,9 +17,6 @@ export function selfTest() {
     }
     for (const k of ['name', 'latin', 'system', 'region', 'function']) ok(d[k], `${id}.${k} missing`);
     ok(LAYERS[d.layer], `${id}.layer invalid`);
-    ok(inherited(id, 'activation')?.value?.length, `${id}.activation empty`);
-    const p = inherited(id, 'pathology')?.value;
-    for (const k of ['injuries', 'warningSigns', 'prevention']) ok(p?.[k]?.length, `${id}.pathology.${k} empty`);
     ok((d.related || []).every(r => DATA[r]), `${id}.related has an unknown id`);
     ok(!d.parent || DATA[d.parent], `${id}.parent unknown`);
   }

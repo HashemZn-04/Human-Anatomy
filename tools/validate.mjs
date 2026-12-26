@@ -91,12 +91,9 @@ for (const [id, { f, d, catalog }] of byId) {
   if (d.depth !== undefined && ![1, 2, 3].includes(d.depth)) E(f, id, 'depth must be 1, 2 or 3');
   const isGroup = children.has(id);
   if (d.layer === 2 && !isGroup && d.depth === undefined) E(f, id, 'layer-2 leaf needs depth 1|2|3');
-  const inherits = !!d.parent;
-  if (!(inherits && d.activation === undefined) && !strArr(d.activation)) E(f, id, 'activation must be a non-empty string array (may be omitted only when the entry has a parent)');
-  if (!(inherits && d.pathology === undefined)) for (const k of ['injuries', 'warningSigns', 'prevention']) if (!strArr(d.pathology?.[k])) E(f, id, `pathology.${k} must be a non-empty string array (pathology may be omitted only when the entry has a parent)`);
   if (d.related !== undefined && !Array.isArray(d.related)) E(f, id, 'related must be an array');
   checkGuidance(f,id,d);
-  const extra = Object.keys(d).filter(k => !['id', 'name', 'latin', 'layer', 'system', 'region', 'parent', 'sided', 'sex', 'depth', 'aliases', 'facts', 'function', 'activation', 'pathology', 'related', 'summary', ...arrays].includes(k));
+  const extra = Object.keys(d).filter(k => !['id', 'name', 'latin', 'layer', 'system', 'region', 'parent', 'sided', 'sex', 'depth', 'aliases', 'facts', 'function', 'related', 'summary', ...arrays].includes(k));
   if (extra.length) E(f, id, `unknown keys: ${extra.join(', ')}`);
   if (links) {
     if (d.parent && !byId.has(d.parent)) E(f, id, `parent "${d.parent}" does not exist`);

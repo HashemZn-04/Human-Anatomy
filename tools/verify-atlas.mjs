@@ -82,7 +82,25 @@ for(const [id,links] of connections){
     assert.deepEqual([db.get(id).layer,db.get(other).layer].sort(),[2,5],id);
   }
 }
-console.log('Motor relationships:',[...connections.values()].flat().length/2);
+// Each pair must agree with the muscle's written innervation. These nerves go by another name there.
+const spoken={
+  anterior_division_of_mandibular_nerve:/anterior trunk of the mandibular/, mandibular_nerve:/CN V3/, vagus_nerve:/CN X\b/,
+  external_branch_of_superior_laryngeal_nerve:/External branch of the superior laryngeal/, deep_branch_of_radial_nerve:/radial/,
+  superior_subscapular_nerve:/Upper .*subscapular/, inferior_subscapular_nerve:/lower subscapular/i,
+  lateral_pectoral_nerve:/lateral .*pectoral nerve/, medial_pectoral_nerve:/medial .*pectoral nerve/,
+};
+let written=0;
+const disagree=[];
+for(const [nerve,muscles] of connections)if(db.get(nerve).layer===5)for(const id of muscles){
+  let d=db.get(id);
+  while(d&&!d.facts?.Innervation&&!/nerve/.test(d.function??''))d=db.get(d.parent);
+  if(!d)continue;
+  written++;
+  const text=d.facts?.Innervation??d.function, name=db.get(nerve).name.replace(/ \(.*| nerves?( \d+| of forearm)?$/g,'');
+  if(!((spoken[nerve]??(/^intercostal/.test(nerve)?/intercostal|thoracoabdominal/i:undefined))?.test(text)??text.toLowerCase().includes(name.toLowerCase())))disagree.push(id+' does not mention '+name+': '+text);
+}
+assert.deepEqual(disagree,[],'Motor links and written innervation disagree');
+console.log('Motor relationships:',[...connections.values()].flat().length/2,'of which',written,'match a written innervation');
 if(skin){
   console.log('Vertices checked:',checked,'Surfaces with points over 1.5 mm outside skin:',over.length,over.sort((a,b)=>b.mm-a.mm).slice(0,25));
   assert.equal(over.length,0,'Skin containment failed');

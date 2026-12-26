@@ -1,6 +1,6 @@
 // DOM: control panel (layers, peel, sex, browser, cross-section, views, model), inspector drawer, search, input.
-import { connections } from './connections.js';
-import { DATA, ancestors, resolveGuidance } from './data.js';
+import { connections, linkNote } from './connections.js';
+import { DATA, ancestors, descendants, resolveGuidance } from './data.js';
 import { PARTS } from './rig/index.js';
 import {
   brain, setMode, setBrainView, setNetwork, refitBrain, refitBody, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
@@ -316,16 +316,32 @@ const hasBoth = parts => ['L','R'].every(side => parts.some(m => m.userData.side
 
 function motorSupply(d, sel, types) {
   if (!types.some(t => t === 'nerve' || t === 'muscle')) return '';
-  const id = d.layer === 5 ? d.id : [d.id, ...ancestors(d.id)].find(k => connections.has(k));
-  const links = (connections.get(id) || []).filter(k => presentIdSet().has(k));
-  if (!links.length) return '';
+  const title = d.layer === 2 ? 'Motor supply' : 'Innervated muscles', up = [d.id, ...ancestors(d.id)];
+  const linked = id => (connections.get(id) || []).filter(k => presentIdSet().has(k));
+  // A part of a muscle uses its muscle's nerves. A group, muscle or nerve, collects its members' links.
+  const within = id => [...new Set([id, ...descendants(id)].flatMap(linked))];
+  let links = linked(d.layer === 2 ? up.find(k => connections.has(k)) : d.id), from = '';
+  if (!links.length) links = within(d.id);
+  // Only a branch that carries motor fibres may borrow its parent's muscles.
+  if (!links.length && /muscular_branch|branch_of_(obturator|recurrent)|motor_root/.test(d.id)) {
+    const parent = up.slice(1).find(k => within(k).length);
+    if (parent) {
+      links = within(parent);
+      from = 'These are the links of ' + DATA[parent].name + '. This branch supplies only some of them. ';
+    }
+  }
+  if (!links.length) {
+    const fact = d.layer === 2 && up.map(k => DATA[k].facts?.Innervation).find(Boolean);
+    return fact ? section(title, `<p>${esc(fact)}</p><p class="note">The atlas has no separate mesh for this nerve supply.</p>`) : '';
+  }
+  if (links.length > 14) return section(title, `<p>${links.length} ${d.layer === 2 ? 'nerves' : 'muscles'} are linked to this group. Choose a member to see its own.</p>`);
   const buttons = links.map(k => {
-    const active = sel.partner === k;
+    const active = sel.partner === k, note = active ? 'Active pair (click to exit)' : linkNote(d.id, k);
     return `<button data-pair="${k}" aria-pressed="${active}"><span>${esc(DATA[k].name)}
-      ${active ? '<small>Active pair (click to exit)</small>' : ''}</span></button>`;
+      ${note ? `<small>${note}</small>` : ''}</span></button>`;
   }).join('');
-  return section(d.layer === 2 ? 'Motor supply' : 'Innervated muscles',
-    `<div class="pair-list">${buttons}</div><p class="note">${sel.partner
+  return section(title,
+    `<div class="pair-list">${buttons}</div><p class="note">${from}${sel.partner
       ? 'The nerve is gold. The muscle is translucent.'
       : 'Select a link to isolate the pair. Only selected motor links are shown.'}</p>`);
 }

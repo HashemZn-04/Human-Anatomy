@@ -394,5 +394,26 @@
   },
   "vermiform_appendix": {
     "summary": "A narrow pouch attached to the caecum contains lymphoid tissue that contributes to intestinal immunity."
+  },
+  "medial_patellar_retinaculum": {
+    "summary": "This fibrous sheet runs from the vastus medialis tendon along the inner side of the kneecap. It helps keep the kneecap centred and resists it shifting outwards."
+  },
+  "lateral_patellar_retinaculum": {
+    "summary": "This fibrous sheet links vastus lateralis and the iliotibial tract with the outer side of the kneecap. It supports the kneecap as the knee bends and straightens."
+  },
+  "hepatic_portal_vein": {
+    "summary": "The portal vein carries blood from the stomach, intestines, pancreas and spleen to the liver. The liver processes absorbed nutrients before the blood returns to the heart."
+  },
+  "common_palmar_digital_branches_of_median_nerve": {
+    "summary": "These branches carry sensation from the palm side of the thumb, index and middle fingers and the near side of the ring finger. They usually also supply the first and second lumbricals, small muscles that help coordinate the fingers."
+  },
+  "common_palmar_digital_branches_of_ulnar_nerve": {
+    "summary": "This branch carries sensation from the palm side of the ring and little fingers where they face each other."
+  },
+  "common_plantar_digital_branches_of_medial_plantar_nerve": {
+    "summary": "These branches carry sensation from the neighbouring sides of the first four toes. The first of them usually also supplies the first lumbrical muscle of the foot."
+  },
+  "common_plantar_digital_branches_of_lateral_plantar_nerve": {
+    "summary": "This branch carries sensation from the neighbouring sides of the fourth and fifth toes."
   }
 }

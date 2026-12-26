@@ -27,32 +27,6 @@
    "plexus"
   ],
   "function": "A nerve network formed by the anterior rami of C5-T1. It passes between the anterior and middle scalenes, behind the clavicle and into the axilla, organised into roots, upper/middle/lower trunks, divisions, and lateral/posterior/medial cords. Its five terminal branches (musculocutaneous, axillary, radial, median and ulnar nerves) provide nearly all motor and sensory supply to the upper limb, and earlier branches include the dorsal scapular, long thoracic and suprascapular nerves.",
-  "activation": [
-   "Upper limb neurodynamic test 1: shoulder depression, abduction and external rotation, forearm supination, wrist and finger extension, elbow extension, then neck side-bend away.",
-   "Sliders: straighten the elbow while side-bending the neck toward the arm, then reverse; 10-15 slow reps within comfort.",
-   "Myotome screen: shoulder abduction (C5), elbow flexion (C5-C6), wrist extension (C6), elbow extension (C7), finger flexion (C8) and finger abduction (T1).",
-   "Serratus anterior wall slides and rows, 3x12, train scapular control and test the long thoracic nerve (watch for scapular winging)."
-  ],
-  "pathology": {
-   "injuries": [
-    "Stinger/burner: in tackling, shoulder depression with the neck bent away (traction) or neck extension toward the same side (compression) causes brief burning arm pain and weakness.",
-    "Traction avulsion: high-energy falls (e.g. motorcycle) force head and shoulder apart and tear the upper roots; forced arm abduction overhead injures the lower roots (Klumpke).",
-    "Neurogenic thoracic outlet syndrome: the lower trunk is compressed between the scalenes, first rib and clavicle or under pectoralis minor, aggravated by overhead activity.",
-    "Neuralgic amyotrophy (Parsonage-Turner syndrome): sudden severe shoulder pain followed by patchy weakness, often after infection, surgery or vaccination."
-   ],
-   "warningSigns": [
-    "Symptoms in both arms, any leg symptoms, or neck pain with limited motion after a hit suggest spinal cord injury: immobilise and call emergency services.",
-    "Arm weakness or numbness lasting beyond a few minutes after a stinger, or repeated stingers: remove from play for evaluation.",
-    "Swelling, colour change or coolness of the hand with arm use may indicate vascular thoracic outlet compression: prompt review.",
-    "A flail or paralysed arm after high-energy trauma needs urgent specialist referral, because the timing of surgery affects outcome."
-   ],
-   "prevention": [
-    "Return to play after a stinger only when pain-free, with full neck motion and strength equal to the other side; often the same day to a few days.",
-    "Neck and shoulder strengthening (shrugs, isometrics, rows) 2-3x/week, with properly fitted shoulder pads and neck rolls in collision sports.",
-    "Coach correct tackling technique: head up, with contact made by the shoulder rather than with the neck flexed sideways.",
-    "Thoracic outlet syndrome: posture and scapular retraining, pectoralis minor and scalene stretches 3x30 s daily, and nerve gliding for at least 3 months before considering surgery."
-   ]
-  },
   "related": [
    "spinal_cord",
    "median_nerve",
@@ -88,32 +62,6 @@
    "pronator syndrome"
   ],
   "function": "Formed from the lateral and medial cords (C6-T1, often with C5), it runs beside the brachial artery, passes between the heads of pronator teres and enters the hand through the carpal tunnel. It supplies all anterior forearm muscles except flexor carpi ulnaris and medial FDP (the deep ones via the anterior interosseous branch), plus most thenar muscles and the lateral two lumbricals. Its sensory area covers the palmar thumb, index, middle and radial half of the ring finger, their nail beds and the lateral palm.",
-  "activation": [
-   "Median nerve glides (Totten and Hunter): fist; fingers and thumb straight; wrist extended; thumb extended; forearm supinated; gentle thumb stretch; 5-10 reps, 3-5x/day.",
-   "OK sign: a tip-to-tip pinch of thumb and index finger (flexor pollicis longus and index FDP) tests the anterior interosseous branch.",
-   "Resisted thumb abduction (abductor pollicis brevis) and opposition test the recurrent motor branch to the thenar muscles.",
-   "Phalen's test (full wrist flexion for 60 s), carpal compression and Tinel's tap at the wrist reproduce tingling when the nerve is irritated."
-  ],
-  "pathology": {
-   "injuries": [
-    "Carpal tunnel syndrome: compression in the carpal tunnel linked to forceful repetitive hand use, vibration, pregnancy, diabetes or hypothyroidism; causes night-time tingling in the thumb, index, middle and half the ring finger.",
-    "Supracondylar humerus fracture (in children) or elbow dislocation stretches or traps the nerve, often its anterior interosseous branch.",
-    "Pronator syndrome: compression by the lacertus fibrosus, between the pronator teres heads or under the FDS arch from repetitive pronation with gripping.",
-    "Wrist lacerations (e.g. glass injuries) can cut the nerve where it lies just beneath the skin and tendons at the front of the wrist."
-   ],
-   "warningSigns": [
-    "Constant numbness or visible wasting of the thenar muscles indicates advanced compression and needs prompt review.",
-    "Rapidly worsening numbness and severe pain after a wrist fracture or crush injury (possible acute carpal tunnel syndrome): emergency.",
-    "Loss of sensation or thumb movement after a cut to the wrist or forearm needs same-day assessment for nerve repair.",
-    "Tingling beyond the median territory, or with neck pain, leg symptoms, unsteady gait or bladder change, suggests a cervical or central cause: prompt review."
-   ],
-   "prevention": [
-    "A neutral-wrist night splint worn for at least 4-6 weeks is first-line conservative care for mild to moderate carpal tunnel syndrome.",
-    "Ergonomics: keep the wrist neutral at the keyboard, take micro-breaks every 30-60 minutes, and reduce vibration and forceful pinching.",
-    "Add nerve and tendon gliding, 5-10 reps 3-5x/day, alongside splinting as an adjunct; evidence for gliding alone is limited.",
-    "Have contributing conditions such as diabetes, thyroid disease and excess weight managed with a clinician; persistent symptoms or thenar weakness warrant referral for injection or surgical release."
-   ]
-  },
   "related": [
    "brachial_plexus",
    "forearm_flexors",
@@ -150,32 +98,6 @@
    "claw hand"
   ],
   "function": "The terminal branch of the medial cord (C8-T1, often C7), it runs down the medial arm, behind the medial epicondyle through the cubital tunnel, between the heads of flexor carpi ulnaris, and into the hand through Guyon's canal. It supplies flexor carpi ulnaris, the medial half of FDP and most intrinsic hand muscles (interossei, hypothenar muscles, medial two lumbricals, adductor pollicis), for fine finger control and grip. Its sensory area is the little finger, the ulnar half of the ring finger and the ulnar side of the hand.",
-  "activation": [
-   "Ulnar nerve glide ('mask' exercise): make an OK sign, turn it over the eye like a mask while flexing the elbow and lifting the arm; 5-10 gentle reps.",
-   "Froment's sign: pinch paper between thumb and index finger; if the thumb tip flexes to compensate, adductor pollicis is weak.",
-   "Resisted finger spreading and squeezing (card test) and crossing the middle finger over the index finger test the interossei.",
-   "Elbow flexion test: hold full elbow flexion with the wrist extended for 60 s; tingling suggests cubital tunnel irritation."
-  ],
-  "pathology": {
-   "injuries": [
-    "Cubital tunnel syndrome: compression and traction behind the elbow from prolonged elbow flexion (phone use, sleeping with arms bent) or leaning on the elbows.",
-    "Ulnar neuritis in throwers: repeated valgus stress and the nerve slipping over the medial epicondyle irritate it during throwing.",
-    "Guyon's canal (handlebar) palsy: prolonged pressure on the heel of the hand from cycling or tools compresses the nerve at the wrist.",
-    "Medial epicondyle fracture, elbow dislocation or direct blows to the 'funny bone' bruise the exposed nerve."
-   ],
-   "warningSigns": [
-    "Weak grip, clumsy fine movements or wasting of the web space between thumb and index finger: prompt review.",
-    "Clawing of the ring and little fingers indicates significant motor involvement and needs prompt specialist assessment.",
-    "Persistent numbness after an elbow fracture or dislocation, or after a cut at the elbow or wrist: same-day assessment.",
-    "Symptoms with neck pain, in both hands or with leg involvement suggest a cervical cause (C8 radiculopathy or myelopathy)."
-   ],
-   "prevention": [
-    "Limit prolonged elbow flexion: use hands-free devices and a night splint or towel wrap keeping the elbow at about 45 degrees, for about 3 months.",
-    "Avoid leaning on the elbows and pad workstation armrests.",
-    "Cyclists: padded gloves, change hand position every few minutes, and a bike fit that takes weight off the hands.",
-    "Throwers: pitch counts, rest days, interval throwing programmes on return, and flexor-pronator strengthening (e.g. wrist curls 3x15)."
-   ]
-  },
   "related": [
    "brachial_plexus",
    "forearm_flexors",
@@ -211,32 +133,6 @@
    "spiral groove"
   ],
   "function": "The largest branch of the posterior cord (C5-T1), it supplies triceps, mostly before winding around the humerus in the spiral groove, then brachioradialis and extensor carpi radialis longus, and gives sensation to the back of the arm and forearm. In front of the lateral epicondyle it splits into a superficial sensory branch to the thumb side of the dorsal hand and a deep branch. The deep branch passes through supinator under the arcade of Frohse as the posterior interosseous nerve, supplying the finger, thumb and ulnar wrist extensors.",
-  "activation": [
-   "Radial nerve glide: shoulder depression and internal rotation, elbow extension, forearm pronation, wrist and finger flexion with ulnar deviation, head tilted away; 5-10 slow reps.",
-   "Resisted wrist extension tests ECRL and ECRB; extending the fingers at the knuckles with the wrist neutral tests the posterior interosseous nerve.",
-   "Thumb extension ('hitchhiker', extensor pollicis longus) and triceps elbow extension test function below and above the spiral groove.",
-   "Reverse wrist curls and band-resisted finger extensions, 3x15, strengthen the radial-innervated extensors."
-  ],
-  "pathology": {
-   "injuries": [
-    "Mid-shaft humerus fracture: the nerve is tethered in the spiral groove and is injured in roughly 10-12% of these fractures, causing wrist drop.",
-    "Saturday night palsy: prolonged pressure on the upper arm against a chair back or another person during deep sleep or intoxication.",
-    "Radial tunnel and posterior interosseous syndromes: compression at the arcade of Frohse from repetitive forceful supination and wrist extension.",
-    "Wartenberg's syndrome: tight watchbands, handcuffs or casts compress the superficial branch at the wrist."
-   ],
-   "warningSigns": [
-    "Wrist drop or inability to straighten the fingers after a humerus fracture or prolonged arm compression: urgent assessment.",
-    "Finger drop with preserved, radially deviated wrist extension suggests posterior interosseous nerve palsy and needs prompt evaluation.",
-    "Sudden hand or wrist weakness without injury or compression, especially with facial droop or slurred speech, may be a stroke: call emergency services.",
-    "Numbness over the back of the thumb after a cut, cast or tight strap: loosen the strap and seek prompt review."
-   ],
-   "prevention": [
-    "Avoid sleeping with the arm draped over hard edges, especially after alcohol or sedating substances.",
-    "Loosen tight watchbands, wrist braces and casts, and reduce repetitive forceful supination.",
-    "After a radial nerve palsy, a wrist cock-up or dynamic extension splint preserves function and prevents contracture; recovery is often monitored for 3-6 months before surgery is considered.",
-    "Graded forearm extensor strengthening (e.g. eccentric wrist extension 3x15 daily) with ergonomic changes to grip and tools."
-   ]
-  },
   "related": [
    "brachial_plexus",
    "triceps_brachii",
@@ -272,32 +168,6 @@
    "regimental badge"
   ],
   "function": "The axillary nerve arises from the posterior cord of the brachial plexus (C5-C6) and passes posteriorly through the quadrangular space with the posterior circumflex humeral artery, winding around the surgical neck of the humerus. It innervates deltoid, producing shoulder abduction, flexion and extension, and teres minor, which externally rotates and stabilises the humeral head. Its superior lateral brachial cutaneous branch supplies the regimental badge area of skin over the lower deltoid.",
-  "activation": [
-   "Lateral raises and overhead pressing load deltoid; for lateral raises cue 'lead with the elbow, thumbs neutral, stop at shoulder height'.",
-   "Side-lying or band external rotation at 0 degrees abduction trains teres minor; keep a towel roll under the elbow.",
-   "Resisted abduction at 30-90 degrees plus light touch over the lateral upper arm test axillary motor and sensory function.",
-   "After shoulder injury, submaximal isometric abduction against a wall and active-assisted elevation maintain deltoid activation, progressing to light active raises as healing allows."
-  ],
-  "pathology": {
-   "injuries": [
-    "Traction injury with anterior glenohumeral dislocation or its reduction, the most common cause, producing deltoid weakness and lateral arm numbness.",
-    "Fracture of the surgical neck of the humerus damaging the nerve where it winds around the bone.",
-    "Quadrangular space syndrome: compression by fibrous bands or hypertrophied muscle in overhead athletes, causing posterior shoulder pain and teres minor atrophy.",
-    "Iatrogenic injury during shoulder surgery or deltoid-splitting approaches, or from intramuscular injections placed too low on the deltoid."
-   ],
-   "warningSigns": [
-    "Numbness over the lateral upper arm or inability to lift the arm after a shoulder dislocation or fracture needs urgent assessment.",
-    "Visible deltoid wasting or squaring of the shoulder contour over weeks warrants prompt orthopaedic or neurological review.",
-    "A cold, pale or pulseless arm or fingertip discolouration after trauma or in an overhead athlete: emergency care for possible vascular injury or thrombosis.",
-    "Weakness spreading to other arm muscles or both arms requires urgent neurological evaluation."
-   ],
-   "prevention": [
-    "Prompt, gentle reduction of shoulder dislocations by trained clinicians, with documented neurovascular checks before and after reduction.",
-    "Rotator cuff and scapular strengthening, such as band external rotation and rows, 3 sets of 12-15 three times per week, to reduce instability.",
-    "Posterior shoulder mobility with cross-body or sleeper stretches held 30 seconds x 3, daily in overhead athletes.",
-    "Overhead load management, such as pitch counts and gradual volume increases, to limit quadrangular space compression."
-   ]
-  },
   "related": [
    "deltoid",
    "brachial_plexus",
@@ -329,32 +199,6 @@
    "mcn"
   ],
   "function": "The musculocutaneous nerve arises from the lateral cord of the brachial plexus (C5-C7), pierces coracobrachialis and descends between biceps brachii and brachialis. It supplies coracobrachialis (shoulder flexion and adduction), biceps brachii (elbow flexion and forearm supination) and most of brachialis (elbow flexion). Lateral to the distal biceps tendon it emerges as the lateral antebrachial cutaneous nerve, supplying skin of the lateral forearm, and it carries the biceps reflex (C5-C6).",
-  "activation": [
-   "Supinated curls load biceps and brachialis; reverse-grip curls shift work to brachialis and the radial-innervated brachioradialis; cue 'pin the elbows, turn the palm up as you lift'.",
-   "Resisted elbow flexion with the forearm supinated and resisted supination test motor function; the biceps reflex checks C5-C6 integrity.",
-   "Light-touch and pin-prick testing over the lateral forearm assess the lateral antebrachial cutaneous territory.",
-   "General upper-limb neural slider, shoulder abducted: alternately extend the elbow with the neck side-bent toward the arm, then flex the elbow with the neck side-bent away; 10 gentle reps."
-  ],
-  "pathology": {
-   "injuries": [
-    "Compression within coracobrachialis from heavy repetitive weight training or carrying, causing painless biceps weakness and lateral forearm numbness.",
-    "Iatrogenic injury during anterior shoulder surgery such as coracoid transfer (Latarjet) procedures or from retraction.",
-    "Traction injury with anterior shoulder dislocation or upper brachial plexus (Erb) injury.",
-    "Lateral antebrachial cutaneous nerve entrapment by the biceps aponeurosis or injury during venepuncture, causing lateral forearm burning or numbness."
-   ],
-   "warningSigns": [
-    "Sudden inability to bend the elbow or turn the palm up after trauma, surgery or heavy lifting needs prompt medical assessment.",
-    "Arm weakness with neck pain and spreading numbness, or weakness involving several nerves, warrants urgent neurological evaluation.",
-    "A pop at the elbow with bruising and a retracted biceps bulge suggests distal tendon rupture: seek orthopaedic review within days.",
-    "Sudden arm weakness with facial droop or speech difficulty is an emergency: call emergency services (possible stroke)."
-   ],
-   "prevention": [
-    "Progress training load and volume gradually and vary grips and exercises to limit repetitive compression of the nerve within coracobrachialis.",
-    "Upper-limb neural sliders, 2-3 sets of 10 reps daily, kept symptom-free, during recovery from irritation.",
-    "Elbow flexor strengthening after injury, about 3 sets of 8-12 curls 2-3 times per week, increasing load only as strength returns.",
-    "Careful venepuncture technique in the antecubital fossa and protective positioning and retraction near the coracoid during surgery."
-   ]
-  },
   "related": [
    "biceps_brachii",
    "brachialis",
@@ -396,32 +240,6 @@
    "diaphragm paralysis"
   ],
   "function": "The phrenic nerve arises mainly from C4 with contributions from C3 and C5, descends on the anterior surface of anterior scalene, and passes through the thorax anterior to the lung root, between the mediastinal pleura and pericardium. It is the sole motor supply to its hemidiaphragm, whose contraction drives inspiration by enlarging the thoracic cavity. Its sensory fibres supply the central diaphragm, pericardium and mediastinal pleura, so diaphragmatic irritation is referred to the shoulder tip (C4 dermatome).",
-  "activation": [
-   "Diaphragmatic breathing: one hand on chest, one on abdomen; inhale slowly through the nose so the abdomen rises first; 5-10 minutes daily.",
-   "Inspiratory muscle training with a threshold device, commonly 30 breaths twice daily, starting near 30% and progressing toward 50% of maximal inspiratory pressure.",
-   "Fluoroscopic or ultrasound sniff tests and supine versus upright vital capacity show phrenic and diaphragm function clinically.",
-   "Aerobic exercise raises ventilatory demand and phrenic motor output; slow nasal inhalation cues coordinate full diaphragm descent."
-  ],
-  "pathology": {
-   "injuries": [
-    "Iatrogenic injury from cardiac surgery (cold cardioplegia, internal thoracic artery harvest), thoracic or neck surgery, or interscalene brachial plexus block.",
-    "High cervical spinal cord injury (C3 or above) cuts descending drive to the phrenic motor neurons, paralysing the diaphragm and causing ventilator dependence; C4-C5 injuries may weaken it partially.",
-    "Compression or invasion by lung cancer, mediastinal tumours or enlarged lymph nodes, causing a raised hemidiaphragm.",
-    "Neuralgic amyotrophy (Parsonage-Turner syndrome) or post-viral neuritis causing isolated hemidiaphragm weakness."
-   ],
-   "warningSigns": [
-    "Sudden breathlessness after neck or chest trauma or surgery, especially with blue lips or confusion: call emergency services.",
-    "Breathlessness that worsens markedly when lying flat or in chest-deep water suggests bilateral diaphragm weakness and needs urgent assessment.",
-    "Hiccups persisting more than 48 hours warrant medical evaluation for irritation of the phrenic nerve or diaphragm.",
-    "Shoulder-tip pain with abdominal pain, fever or after abdominal surgery may signal diaphragmatic irritation and needs prompt review."
-   ],
-   "prevention": [
-    "Ultrasound-guided, low-volume or diaphragm-sparing regional blocks reduce phrenic involvement during shoulder surgery anaesthesia.",
-    "Inspiratory muscle training, 30 breaths twice daily 5-7 days per week for at least 6-8 weeks, to strengthen the diaphragm in rehabilitation.",
-    "Diaphragmatic breathing practice 5-10 minutes daily with upright posture to maintain diaphragm excursion.",
-    "Cervical spine protection: no diving into shallow water, safe tackling technique, and keeping the neck still while awaiting emergency services after suspected spinal trauma."
-   ]
-  },
   "related": [
    "diaphragm",
    "spinal_cord",

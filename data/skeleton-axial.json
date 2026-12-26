@@ -38,31 +38,6 @@
    "Ligaments": "Anterior and posterior longitudinal ligaments, ligamenta flava, interspinous, supraspinous, intertransverse and nuchal ligaments"
   },
   "function": "The vertebral column of 33 vertebrae (7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral, usually 4 coccygeal) and 23 intervertebral discs supports the head and trunk, transmits load to the pelvis, and protects the spinal cord and nerve roots. Its cervical and lumbar lordoses and thoracic and sacral kyphoses distribute load and absorb shock. Discs, a nucleus pulposus within an annulus fibrosus, spread compressive load, while facet joints guide flexion, extension, lateral flexion and rotation.",
-  "activation": [
-   "Brisk walking or easy running, about 30 min most days: cyclic axial loading is associated with healthier lumbar disc hydration and composition.",
-   "Supervised high-intensity resistance training with a neutral spine (LIFTMOR protocol: deadlifts, back squats and overhead press, 5x5 at about 80-85% of 1RM, twice weekly) increased lumbar spine bone density in postmenopausal women with low bone mass.",
-   "Prone back extensor strengthening: lift the chest a few centimetres with the neck neutral, 2-3x10 with 3-s holds; a back extensor programme has been associated with fewer vertebral fractures in women with osteoporosis.",
-   "Segmental mobility: cat-camel, 5-8 slow cycles, and thoracic rotations maintain motion without loaded end-range flexion."
-  ],
-  "pathology": {
-   "injuries": [
-    "Lumbar disc herniation: repeated flexion under load tears the posterolateral annulus, allowing nucleus to compress and inflame a nerve root (sciatica).",
-    "Spondylolysis: pars interarticularis stress fracture from repetitive hyperextension and rotation in gymnasts, divers and fast bowlers.",
-    "Vertebral compression fracture: osteoporotic bone fails under minor flexion load, or healthy bone under high-energy axial impact.",
-    "Whiplash-associated disorder: rapid acceleration-deceleration of the cervical spine, typically in rear-end collisions."
-   ],
-   "warningSigns": [
-    "Saddle numbness, new bladder or bowel dysfunction, or progressive weakness in both legs suggests cauda equina syndrome: emergency.",
-    "Back pain with fever, unexplained weight loss, a history of cancer, immunosuppression or constant night pain, or sudden pain after a minor strain or fall in someone with osteoporosis or long-term steroid use (possible fracture): urgent assessment.",
-    "Neck pain after trauma with midline tenderness, numbness or limb weakness: keep still and seek emergency care."
-   ],
-   "prevention": [
-    "McGill Big Three daily: curl-up, side plank and bird dog in descending sets of 10-s holds (e.g., 6-4-2 reps per side).",
-    "Lifting: keep the load close, brace, hinge at the hips and progress loads gradually; avoid repeated loaded end-range flexion and twisting, especially soon after waking.",
-    "Stay active during acute low back pain with short, frequent walks as tolerated rather than bed rest, in line with clinical guidelines.",
-    "Deep neck flexor training: chin-tuck holds 10x10 s, progressing to craniocervical flexion with pressure biofeedback (22-30 mmHg)."
-   ]
-  },
   "related": [
    "spinal_cord",
    "skull",
@@ -98,31 +73,6 @@
    "Movements": "Pump-handle motion of the upper ribs raises the sternum forward; bucket-handle motion of the lower ribs widens the chest; ribs 11-12 move like calipers"
   },
   "function": "The thoracic cage of 12 rib pairs, the sternum (manubrium, body, xiphoid process) and costal cartilages encloses the heart, lungs and great vessels and partly shields the liver, spleen and kidneys. Ribs 1-7 (true ribs) reach the sternum through their own costal cartilages; of the false ribs, 8-10 join the cartilage above and 11-12 float free. Pump-handle and bucket-handle rib motion, driven by the diaphragm, intercostals and scalenes, enlarges thoracic volume for breathing, and the cage anchors upper-limb, abdominal and back muscles.",
-  "activation": [
-   "Diaphragmatic and lateral costal breathing, 5-10 min daily: hands on lower ribs, expand sideways without shrugging the shoulders.",
-   "Inspiratory muscle training with a threshold device, e.g., 30 breaths twice daily at about 50% of maximal inspiratory pressure; avoid after recent rib fracture or pneumothorax.",
-   "Push-ups and bench press, 3x8-12, load the sternum and ribs through pectoralis major and serratus anterior pull; rows add latissimus pull on the lower ribs.",
-   "Thoracic mobility: open-book rotations, 2x10 per side, maintain costovertebral and costotransverse joint motion."
-  ],
-  "pathology": {
-   "injuries": [
-    "Rib fracture: direct blunt trauma from falls, contact sport or vehicle crashes; multiple segmental fractures can cause flail chest.",
-    "Rib stress fracture: repetitive muscular pull, classically in rowers (mainly ribs 5-9) and golfers (lead-side ribs 4-6).",
-    "Costochondritis: painful irritation of the costochondral or costosternal junctions (usually ribs 2-5), producing sharp, reproducible anterior chest wall pain.",
-    "Slipping rib syndrome: hypermobile costal cartilages of ribs 8-10 subluxing and irritating intercostal nerves."
-   ],
-   "warningSigns": [
-    "Shortness of breath, coughing blood or paradoxical chest wall movement after trauma suggests pneumothorax or flail chest: emergency.",
-    "Exertional chest pain spreading to the arm, jaw or back, with sweating or nausea, must be treated as cardiac: call emergency services.",
-    "Lower rib injury with abdominal pain, dizziness or shoulder-tip pain may indicate splenic (left) or liver (right) injury: emergency."
-   ],
-   "prevention": [
-    "Rowers and golfers: avoid sudden jumps in training volume and strengthen serratus anterior and scapular stabilizers.",
-    "After rib fracture: deep breathing or incentive spirometry, about 10 breaths every hour while awake, with adequate pain control, to prevent pneumonia.",
-    "Contact sports: wear properly fitted chest and rib protection (e.g., lacrosse, ice hockey, American football).",
-    "Thoracic mobility routine: open books, foam-roller extensions and cat-camel, 2x10 each, 3-5x/week."
-   ]
-  },
   "related": [
    "lungs",
    "heart",
@@ -167,31 +117,6 @@
    "Motion": "About half of cervical rotation occurs at C1-C2 and most nodding at C0-C1; subaxial flexion-extension is greatest at C5-C6"
   },
   "function": "The seven cervical vertebrae form the most mobile region of the spine, carrying the head (about 4.5-5 kg) and protecting the cervical spinal cord and the vertebral arteries, which ascend through the foramina transversaria of C6 to C1. Small, wide bodies with raised uncinate processes, large triangular vertebral foramina and articular pillars whose facets slope about 45 degrees allow flexion-extension, lateral flexion and rotation while guiding coupled motion. The specialised craniovertebral junction (C0-C1-C2) provides most nodding and rotation, and the cervical lordosis balances the head over the trunk.",
-  "activation": [
-   "Craniocervical flexion (chin tuck) lying supine, 10 reps of 10-s holds: nod gently as if saying 'yes' without lifting the head, to train longus colli and longus capitis.",
-   "Neck isometrics in four directions against the hand, 5-10 holds of 5-10 s at about 50% effort, progressing to resistance-band neck work, 2-3x15.",
-   "Active range check: rotation about 70-90 degrees each way, chin to chest in flexion, looking at the ceiling in extension; note asymmetry or reproduced arm symptoms.",
-   "Spurling test (clinician only): extension and side-bending toward the painful side with gentle axial pressure; reproduction of arm pain suggests cervical radiculopathy."
-  ],
-  "pathology": {
-   "injuries": [
-    "Whiplash-associated disorder: acceleration-deceleration in rear-end collisions strains facet joints, discs and muscles; most people recover within weeks to months.",
-    "Cervical spondylosis: age-related disc degeneration with uncovertebral and facet osteophytes narrowing the foramina (radiculopathy) or canal (myelopathy), most often at C5-C6 and C6-C7.",
-    "Cervical fractures and dislocations: diving into shallow water, rugby scrums and tackles, falls in older adults and vehicle crashes; C2 and C5-C7 are the commonest levels.",
-    "Atlantoaxial instability: ligament laxity or erosion in rheumatoid arthritis and Down syndrome lets C1 slip on C2, risking cord compression."
-   ],
-   "warningSigns": [
-    "After trauma: midline neck tenderness, numbness, tingling or weakness, age over 65 or a dangerous mechanism (Canadian C-spine rule) means immobilise and seek emergency care.",
-    "Clumsy hands, dropping objects, unsteady gait or electric shocks down the spine on neck flexion suggest cervical myelopathy: urgent specialist referral.",
-    "Sudden severe neck pain or headache with dizziness, double vision, slurred speech or facial numbness, especially after neck trauma or manipulation, may be arterial dissection: call emergency services."
-   ],
-   "prevention": [
-    "Deep neck flexor and scapular training 3x/week (chin tucks 10x10 s, prone Y and T raises 2x10) is associated with fewer recurrences of neck pain.",
-    "Workstation set-up: top of the screen at eye level, keyboard at elbow height, and a posture break every 30-45 min.",
-    "Adjust the car head restraint so its top is level with the top of the head and close to the back of the head, to reduce whiplash injury.",
-    "Never dive into shallow or unknown water; use correct tackle and scrum technique and neck strengthening in contact sports."
-   ]
-  },
   "related": [
    "vertebra_c1",
    "vertebra_c2",
@@ -227,30 +152,6 @@
    "Surface landmark": "Transverse process palpable deep between the mastoid process and the angle of the mandible"
   },
   "function": "The atlas is a bony ring that cradles the skull: its concave superior facets receive the occipital condyles at the atlanto-occipital joints, which provide the nodding component of head flexion-extension (the 'yes' nod, roughly 20-25 degrees). Lacking a body, it pivots around the dens of C2, held against the back of its anterior arch by the transverse ligament, so the atlantoaxial joints deliver about half of all cervical rotation (the 'no' movement, about 40 degrees each way). Its wide transverse processes act as levers for the small suboccipital and prevertebral muscles, and the vertebral artery loops across the groove on its posterior arch before entering the skull through the foramen magnum.",
-  "activation": [
-   "Suboccipital nodding: small chin-tuck nods of 10-15 degrees, 10 slow reps, to isolate atlanto-occipital flexion-extension without whole-neck movement.",
-   "Cervical flexion-rotation test (clinician): with the neck fully flexed, rotation is normally about 40-45 degrees each way; less than about 32 degrees suggests C1-C2 dysfunction, as in cervicogenic headache.",
-   "Suboccipital release: lie supine with the base of the skull resting on two fingertips or a soft ball for 1-2 min while breathing slowly.",
-   "Rotation range check in neutral: about 70-90 degrees each way overall, of which roughly half comes from C1-C2."
-  ],
-  "pathology": {
-   "injuries": [
-    "Jefferson fracture: an axial blow to the vertex (diving into shallow water, head striking a car roof) drives the occipital condyles into the ring, bursting the anterior and posterior arches; stability depends on the transverse ligament.",
-    "Isolated posterior arch fracture: hyperextension crushes the arch between the occiput and C2; usually stable.",
-    "Atlantoaxial instability: transverse ligament laxity or erosion in rheumatoid arthritis, Down syndrome or after trauma widens the atlantodental interval (normally under 3 mm in adults, under 5 mm in children).",
-    "Atlantoaxial rotatory subluxation (Grisel syndrome): in children, inflammation after throat infection or ear, nose and throat surgery locks C1 rotated on C2, causing acute torticollis."
-   ],
-   "warningSigns": [
-    "Neck pain after a blow to the top of the head or a diving accident, even without limb symptoms: immobilise and seek emergency care.",
-    "New neck pain with arm or leg tingling, weakness, unsteadiness or occipital headache in rheumatoid arthritis or Down syndrome: urgent assessment for atlantoaxial instability.",
-    "A child with an acutely twisted neck (cock-robin posture) after a throat infection that does not settle within a few days: prompt medical review."
-   ],
-   "prevention": [
-    "Enter unfamiliar water feet first and check the depth before diving.",
-    "People with rheumatoid arthritis or Down syndrome who have neck symptoms need specialist review, with imaging where indicated, before anaesthesia or contact sport.",
-    "Cervicogenic headache: rotation and suboccipital mobility combined with deep neck flexor training (chin tucks 10x10 s daily)."
-   ]
-  },
   "related": [
    "vertebra_c2",
    "occipital_bone",
@@ -284,30 +185,6 @@
    "Attachments": "Alar and apical ligaments (dens), tectorial membrane (back of the body), longus colli (front of the body), rectus capitis posterior major and obliquus capitis inferior (spinous process), semispinalis cervicis, multifidus, nuchal ligament"
   },
   "function": "The axis provides the pivot for head rotation: its dens projects up into the ring of the atlas, held against the anterior arch by the transverse ligament, so the atlas and skull rotate around it at the median and lateral atlantoaxial joints. Alar ligaments from the sides of the dens to the occipital condyles check excessive rotation, and the tectorial membrane continues the posterior longitudinal ligament up to the skull. Its heavy bifid spinous process anchors suboccipital and deep neck extensors, making C2 the first easily palpable spinous process below the skull and the key load-transfer point from the craniovertebral junction to the lower cervical spine.",
-  "activation": [
-   "Palpation landmark: in the midline just below the occiput, the first firm bony point is the C2 spinous process, which shifts under the fingers during head rotation.",
-   "Rotational mobility: slow, pain-free head turns, 2x10 to each side with the chin level, mainly use C1-C2 rotation around the dens.",
-   "Deep neck flexor and rotator strength: chin-tuck holds 10x10 s and gentle isometric rotation against the hand, 5x10 s each way.",
-   "After trauma the axis is assessed with CT rather than manual testing; manual upper cervical stability tests are reserved for clinicians and used cautiously."
-  ],
-  "pathology": {
-   "injuries": [
-    "Odontoid (dens) fracture: Anderson-D'Alonzo type I (tip avulsion), II (base, commonest and prone to nonunion) or III (into the body); in people over 65 often caused by a ground-level fall onto the face or head.",
-    "Hangman's fracture (traumatic spondylolisthesis of the axis): bilateral pars interarticularis fractures from hyperextension with axial load in crashes or diving; the wide canal here often spares the cord.",
-    "Os odontoideum: a separate ossicle in place of the upper dens, probably after an unrecognised childhood fracture, which can cause atlantoaxial instability.",
-    "Rheumatoid involvement: pannus erodes the dens and transverse ligament, causing atlantoaxial subluxation or upward settling of the dens into the foramen magnum (basilar invagination)."
-   ],
-   "warningSigns": [
-    "Neck pain after a fall onto the face or head in an older adult, even a minor one: seek emergency assessment, as odontoid fractures are often subtle.",
-    "High neck pain with numbness, weakness, breathing difficulty or loss of balance after trauma: do not move the neck; call emergency services.",
-    "Persistent upper neck pain with arm or leg tingling in rheumatoid arthritis: urgent specialist review."
-   ],
-   "prevention": [
-    "Falls prevention in older adults: balance training (e.g., tai chi or Otago exercises 2-3x/week), removal of home hazards and medication review.",
-    "Car occupants: correct head restraint height and seat-belt use reduce hyperextension injuries.",
-    "Type II odontoid fractures need specialist care (collar, halo or surgery); follow immobilisation advice exactly, as early unsupervised movement risks nonunion."
-   ]
-  },
   "related": [
    "vertebra_c1",
    "vertebra_c3",
@@ -403,26 +280,6 @@
    "Nerve relations": "C5 root exits above it at C4-C5; C6 root exits below it at C5-C6"
   },
   "function": "C5 is a typical cervical vertebra at the centre of the cervical lordosis, behind the thyroid cartilage. With C6 it forms the C5-C6 motion segment, which has the greatest flexion-extension range of the lower cervical spine and is therefore the commonest site of disc degeneration, uncovertebral osteophytes and spondylotic narrowing. The C5 root, exiting above it, supplies the deltoid and biceps (shoulder abduction and elbow flexion), contributes to the biceps reflex and serves the skin over the lateral upper arm.",
-  "activation": [
-   "C5 myotome test: resisted shoulder abduction at 90 degrees (deltoid) and resisted elbow flexion with the forearm supinated (biceps), compared side to side.",
-   "Biceps reflex (C5-C6): tap the examiner's thumb placed over the biceps tendon with the elbow relaxed at 90 degrees.",
-   "Mid-cervical mobility: controlled flexion-extension through range, 2x10, keeping the movement pain-free and without arm symptoms."
-  ],
-  "pathology": {
-   "injuries": [
-    "Flexion teardrop fracture: diving into shallow water or high-energy flexion with axial load shears off the anterior-inferior corner of C5 and pushes the body back, often causing anterior cord syndrome.",
-    "C5-C6 spondylosis and disc herniation: degeneration at the most mobile segment compresses the C6 root (thumb and index numbness, weak wrist extension) or the cord.",
-    "C5 palsy: deltoid and biceps weakness developing after cervical decompression surgery in about 5% of patients, usually recovering over months."
-   ],
-   "warningSigns": [
-    "Inability to move or feel the limbs after a diving or tackle injury: do not move the person; call emergency services.",
-    "Progressive weakness of shoulder abduction or elbow flexion, or numbness in both hands: urgent assessment."
-   ],
-   "prevention": [
-    "Feet-first water entry, and heads-up tackling technique with neck strengthening in contact sports.",
-    "Cervical radiculopathy usually improves over 6-12 weeks with activity modification, neck mobility and graded strengthening; seek review if weakness develops."
-   ]
-  },
   "related": [
    "vertebra_c4",
    "vertebra_c6",
@@ -456,26 +313,6 @@
    "Surface landmark": "Level of the cricoid cartilage, where the larynx becomes the trachea and the pharynx the oesophagus"
   },
   "function": "C6 lies at the level of the cricoid cartilage, where the larynx becomes the trachea and the pharynx becomes the oesophagus, and in about 90% of people the vertebral artery enters its foramen transversarium on the way up to the skull. The large anterior tubercle of its transverse process, the carotid (Chassaignac) tubercle, is the bony point against which the common carotid artery can be compressed and the landmark for stellate ganglion and interscalene brachial plexus blocks. The C6 root, exiting above it at C5-C6, supplies wrist extension and thumb sensation, and the C6-C7 segment below is one of the commonest sites of cervical disc herniation.",
-  "activation": [
-   "C6 myotome test: resisted wrist extension and elbow flexion with the forearm in mid-position (brachioradialis), compared side to side.",
-   "Brachioradialis reflex (C6): tap the radial side of the forearm about 5 cm above the wrist with the forearm resting in mid-position.",
-   "Upper limb neurodynamic test 1 (clinician): shoulder depression and abduction, wrist and finger extension, supination and elbow extension; arm symptoms that change with neck side-bending suggest root irritation."
-  ],
-  "pathology": {
-   "injuries": [
-    "C6-C7 disc herniation: posterolateral prolapse compresses the C7 root, the commonest cervical radiculopathy, causing middle finger numbness, triceps weakness and a reduced triceps reflex.",
-    "C5-C6 herniation compressing the C6 root: radiating arm pain with thumb and index numbness, weak wrist extension and a reduced brachioradialis reflex.",
-    "Facet dislocation at C5-C6 or C6-C7: flexion-distraction in crashes or falls; bilateral dislocation often causes complete spinal cord injury."
-   ],
-   "warningSigns": [
-    "Arm pain with rapidly progressive weakness or muscle wasting: urgent specialist assessment.",
-    "Neck trauma with tingling or weakness in both arms: immobilise and seek emergency care."
-   ],
-   "prevention": [
-    "Break up sustained neck flexion from phone and laptop use every 30-45 min and raise screens to eye level.",
-    "Graded deep neck flexor, scapular and rotator cuff strengthening 2-3x/week once radicular pain settles."
-   ]
-  },
   "related": [
    "vertebra_c5",
    "vertebra_c7",
@@ -512,30 +349,6 @@
    "Surface landmark": "Usually the most prominent spinous process at the base of the neck; on neck extension C6 slides forward under the finger while C7 stays palpable"
   },
   "function": "C7, the vertebra prominens, forms the transition from the mobile cervical spine to the rigid thoracic spine. Its long, nearly horizontal, non-bifid spinous process is usually the most visible bump at the base of the neck and anchors the nuchal ligament, trapezius, rhomboid minor, serratus posterior superior and splenius capitis. Its foramina transversaria are small because the vertebral artery normally enters at C6; the C8 nerve root exits below it at C7-T1, and a persistent costal element can form a cervical rib that narrows the thoracic outlet.",
-  "activation": [
-   "Counting landmark: flex the neck and find the most prominent spinous process, then extend; C6 slides away under the finger while C7 remains.",
-   "Cervicothoracic extension: seated chin tuck followed by gentle upper-back extension over the chair back, 10 slow reps, counteracts the forward-head posture that loads this junction.",
-   "Prone Y and T raises, 2x10 with 2-s holds, strengthen the lower trapezius and rhomboids anchored around C7-T1.",
-   "Neurological screen: resisted elbow extension tests the C7 root and resisted finger flexion the C8 root, which exits below this vertebra."
-  ],
-  "pathology": {
-   "injuries": [
-    "Clay-shoveler's fracture: avulsion of the C7 (or C6, T1) spinous process from sudden forceful flexion against contracted neck and back muscles, or a direct blow; stable and usually managed conservatively.",
-    "Cervical rib and neurogenic thoracic outlet syndrome: a rib or fibrous band from C7 compresses the lower trunk of the brachial plexus (C8-T1) or the subclavian artery, causing hand pain, numbness, wasting or arterial symptoms.",
-    "Missed cervicothoracic junction injury: the shoulders obscure C7-T1 on plain radiographs, so CT is often needed after trauma.",
-    "Dowager's hump: a rounded prominence at the cervicothoracic junction from thoracic hyperkyphosis, often with osteoporotic wedge fractures; a soft fat pad here ('buffalo hump') can instead reflect Cushing syndrome or long-term steroid use."
-   ],
-   "warningSigns": [
-    "After neck trauma, pain at the base of the neck with any limb symptoms: emergency assessment with imaging that clearly shows C7-T1.",
-    "A cold, pale or painful hand on arm elevation needs urgent assessment for arterial thoracic outlet compression; a suddenly swollen, heavy, blue arm suggests venous thrombosis: emergency.",
-    "Progressive hand weakness or wasting of the small hand muscles: prompt neurological assessment."
-   ],
-   "prevention": [
-    "Forward-head posture: raise screens, take regular breaks, and train the deep neck flexors (chin tucks 10x10 s) with scapular retraction.",
-    "Neurogenic thoracic outlet symptoms: posture correction, scalene and pectoralis minor stretching (3x30 s) and scapular strengthening, usually for several months before surgery is considered; vascular forms need prompt specialist referral.",
-    "Brace the trunk when lifting and avoid explosive flexion against resistance when the back muscles are fatigued."
-   ]
-  },
   "related": [
    "vertebra_c6",
    "vertebra_t1",
@@ -572,31 +385,6 @@
    "Innervation": "Outer third of the annulus via sinuvertebral (recurrent meningeal) nerves and branches of the grey rami communicantes"
   },
   "function": "Each intervertebral disc binds adjacent vertebral bodies into a symphysis that both transmits load and permits motion. The hydrated nucleus pulposus (about 70-90% water in youth, rich in proteoglycan and type II collagen) converts compression into hoop tension in the surrounding annulus fibrosus, whose collagen lamellae run at alternating angles of about 30 degrees to resist torsion, shear and bulging. Discs lose height under load through the day, making people about 1-2 cm shorter by evening, and regain it lying down; with age they dehydrate and fissure, a near-universal process that is often painless.",
-  "activation": [
-   "Walking or easy running, about 30 min most days: cyclic axial loading is associated with better lumbar disc hydration and height on MRI.",
-   "Spinal unloading: lie supine with hips and knees bent to 90 degrees over a chair (90-90 position) for 5-10 min after prolonged standing or sitting.",
-   "Neutral-spine hip hinge: practise with a dowel touching the head, upper back and sacrum, 3x10, so the hips rather than the discs take the bending load.",
-   "Avoid repeated end-range flexion in the first hour after waking, when discs are most hydrated and stiff; walk and mobilise gently first."
-  ],
-  "pathology": {
-   "injuries": [
-    "Disc herniation: nucleus pulposus escapes through an annular fissure, usually posterolaterally where the posterior longitudinal ligament is narrowest, compressing and inflaming a nerve root.",
-    "Degenerative disc disease: dehydration, height loss, fissures and endplate changes that may cause axial pain, instability or stenosis; strongly influenced by genetics.",
-    "Schmorl node: the nucleus herniates vertically through a weakened endplate into the vertebral body, common in the thoracolumbar spine and in Scheuermann disease.",
-    "Discitis: bacterial infection of the disc and adjacent endplates in young children, after spinal procedures, with bloodstream infection or with injection drug use."
-   ],
-   "warningSigns": [
-    "Back or neck pain with fever, night sweats or recent infection, injection drug use or a spinal procedure: urgent assessment for discitis or epidural abscess.",
-    "Limb pain with progressive weakness, or saddle numbness with bladder or bowel changes: emergency assessment.",
-    "Severe radicular pain not controlled by simple analgesia, or not improving after 6-12 weeks: medical review."
-   ],
-   "prevention": [
-    "Stay physically active and avoid smoking, which is linked to faster disc degeneration.",
-    "Break up prolonged sitting every 30-45 min with a short walk or a few standing back extensions.",
-    "Trunk endurance training (McGill curl-up, side plank and bird dog in descending sets of 10-s holds) 3-5x/week to share load across the spine.",
-    "Progress lifting and training loads gradually (around 10% per week) and keep loads close to the body."
-   ]
-  },
   "related": [
    "cervical_intervertebral_discs",
    "thoracic_intervertebral_discs",
@@ -632,30 +420,6 @@
    "Innervation": "Sinuvertebral nerves and branches of the vertebral nerve plexus"
   },
   "function": "The six cervical discs, from C2-C3 to C7-T1, are small but tall relative to their vertebral bodies (ratio about 2:5), which gives the neck its large range of motion. Their annulus is crescent-shaped, thick and strong anteriorly but thin posterolaterally, where clefts appear in childhood and develop into the uncovertebral joints, and the nucleus largely turns to fibrocartilage by middle age. They are thicker in front than behind, forming much of the cervical lordosis, and lie directly in front of the exiting nerve roots and the cord, so bulging or osteophytes here readily cause radiculopathy or myelopathy.",
-  "activation": [
-   "Chin tucks (cervical retraction), 10 reps hourly during desk work, ease disc-related neck and arm pain in some people; stop if arm symptoms spread further.",
-   "Neurological screen for the commonly affected roots: C6 (wrist extension, brachioradialis reflex, thumb sensation) and C7 (elbow extension, triceps reflex, middle finger sensation).",
-   "Shoulder abduction relief sign: resting the affected hand on top of the head that eases arm pain suggests cervical root compression.",
-   "Graded cervical isometrics in all directions, 5x10 s at moderate effort, once acute pain settles."
-  ],
-  "pathology": {
-   "injuries": [
-    "Cervical disc herniation: posterolateral prolapse at C5-C6 (C6 root) or C6-C7 (C7 root) causing radiating arm pain, numbness and weakness, typically at 30-50 years of age.",
-    "Cervical spondylosis: disc degeneration with osteophytes narrowing the foramina and canal, producing neck pain, radiculopathy or degenerative cervical myelopathy.",
-    "Traumatic disc disruption: hyperextension (e.g., a fall onto the face in an older adult) can tear the anterior annulus and cause central cord syndrome in a narrowed canal.",
-    "Adjacent segment degeneration: accelerated wear of the discs above or below a cervical fusion."
-   ],
-   "warningSigns": [
-    "Hand clumsiness, difficulty with buttons or handwriting, unsteady gait or bladder urgency suggest myelopathy: urgent specialist referral.",
-    "Arm pain with progressive weakness, or symptoms in both arms: prompt medical assessment.",
-    "Neck pain with fever or a history of injection drug use: urgent assessment for discitis or abscess."
-   ],
-   "prevention": [
-    "Limit sustained neck flexion: hold the phone at eye level and set the top of the screen at eye height.",
-    "Deep neck flexor and scapular strengthening 3x/week (chin-tuck holds 10x10 s, rows 3x12).",
-    "Most cervical radiculopathy improves within 6-12 weeks with conservative care; a soft collar, if used at all, should be used only briefly."
-   ]
-  },
   "related": [
    "intervertebral_discs",
    "vertebra_c5",
@@ -690,31 +454,6 @@
    "Ossification": "Typical vertebral pattern: three primary centres from fetal weeks 7-8, five secondary centres at puberty fused by about 25"
   },
   "function": "The twelve thoracic vertebrae form the posterior pillar of the thoracic cage. Each carries costal facets on the body and, for T1-T10, on the transverse process, where the heads and tubercles of the ribs form the costovertebral and costotransverse joints. The coronally oriented facets favour rotation and lateral flexion over flexion-extension, but the ribs and sternum stiffen the region, so most trunk rotation comes from the thoracic spine while most flexion and extension come from the cervical and lumbar spine. The thoracic segments protect the spinal cord, lungs and heart and form the kyphotic curve of the back.",
-  "activation": [
-   "Open-book rotation in side-lying, 2x10 per side, with the eyes following the top hand to mobilise the thoracic facets.",
-   "Thoracic extension over a foam roller at T4-T9, 8-10 slow reps with arms crossed, to counter flexed desk postures.",
-   "Seated or standing cat-camel and thread-the-needle, 8-10 reps, to train segmental rotation without lumbar compensation.",
-   "Prone Y-T-W raises, 2x8 each with 2-s holds, to train mid-back extensors and scapular stabilisers."
-  ],
-  "pathology": {
-   "injuries": [
-    "Scheuermann kyphosis: anterior wedging of three or more adjacent vertebrae of at least 5 degrees each in adolescents, giving a rigid hyperkyphosis.",
-    "Osteoporotic wedge fracture: the commonest vertebral fragility fracture, typically at T7-T8 and T11-L2, often with little trauma and progressive kyphosis.",
-    "Thoracic disc herniation: uncommon but can compress the cord because of the narrow canal and limited cord reserve, causing myelopathy or band-like pain.",
-    "Costovertebral joint dysfunction: pain around the rib-vertebra joints on breathing and rotation, sometimes mimicking visceral pain."
-   ],
-   "warningSigns": [
-    "Mid-back pain with leg weakness, numbness, unsteady gait or bladder or bowel changes: emergency.",
-    "Thoracic back pain with fever, weight loss, a cancer history or severe pain at night: urgent assessment for infection or metastasis.",
-    "Chest or back pain with breathlessness, sweating or radiation to the arm or jaw: call emergency services as it may be cardiac."
-   ],
-   "prevention": [
-    "Break up sitting every 30-45 min and use thoracic extension and rotation drills 3-5x/week.",
-    "Strength training for mid-back extensors and scapular muscles, 2-3x/week (rows, prone Y-T-W).",
-    "Adolescents with a rounded back that does not correct on extension should be assessed for Scheuermann disease.",
-    "Bone health: calcium 1000-1200 mg/day, vitamin D, weight-bearing exercise and no smoking."
-   ]
-  },
   "related": [
    "vertebral_column",
    "rib_cage",
@@ -748,31 +487,6 @@
    "Ossification": "Typical pattern with additional mammillary centres; secondary centres fuse by about 25"
   },
   "function": "The five lumbar vertebrae are the largest mobile vertebrae and carry the weight of the head, trunk and upper limbs. Their sagittally oriented facet joints allow flexion and extension but resist rotation, and the broad bodies, thick discs and strong ligaments handle compressive loads that can exceed several times body weight in lifting. The vertebral canal is triangular and houses the conus medullaris (ending at about L1-L2) and the cauda equina (the lumbar enlargement of the cord lies higher, behind T9-T12), and the lumbar lordosis balances the trunk over the pelvis.",
-  "activation": [
-   "McGill curl-up, 3 sets in descending holds of 10 s with one knee bent and hands under the lumbar curve, to train anterior trunk endurance without lumbar flexion.",
-   "Side plank, 3x20-30 s per side, to train quadratus lumborum and the lateral trunk.",
-   "Bird dog, 3x6 per side with 8-10 s holds, to train extensor and multifidus control.",
-   "Hip hinge (Romanian deadlift pattern), 3x8-10 with a neutral spine and the load kept close to the legs."
-  ],
-  "pathology": {
-   "injuries": [
-    "Lumbar disc herniation: posterolateral annular tear at L4-L5 or L5-S1 compresses the L5 or S1 root, causing sciatica.",
-    "Spondylolysis and spondylolisthesis: pars interarticularis stress fracture, most often at L5, from repetitive extension in young athletes.",
-    "Lumbar spinal stenosis: degenerative narrowing of the canal causing neurogenic claudication mostly in people over 60.",
-    "Facet joint arthropathy: age-related facet degeneration with extension-provoked axial back pain."
-   ],
-   "warningSigns": [
-    "Saddle numbness, new bladder or bowel dysfunction, or bilateral leg weakness: emergency (cauda equina syndrome).",
-    "Back pain with fever, unexplained weight loss, a history of cancer or constant night pain: urgent assessment.",
-    "Back pain after significant trauma or in an older person with osteoporosis after a minor fall: seek medical assessment for fracture."
-   ],
-   "prevention": [
-    "Trunk endurance training (McGill Big Three) 3-5x/week.",
-    "Hip hinge lifting, loads close to the body, bracing before the lift and avoiding repeated loaded flexion.",
-    "Walking 20-30 min on most days and breaking up prolonged sitting every 30-45 min.",
-    "Hip mobility and gluteal strength (hip flexor stretch 3x30 s, glute bridges 3x12) so the hips rather than the lumbar spine take bending and twisting load."
-   ]
-  },
   "related": [
    "vertebral_column",
    "sacrum",
@@ -808,31 +522,6 @@
    "Variants": "Cervical rib in about 0.5-1% of people, lumbar rib, bifid or fused ribs"
   },
   "function": "The twelve pairs of ribs form the lateral and posterior walls of the thoracic cage. Each typical rib has a head that articulates with two vertebral bodies (and the disc between them), a neck, a tubercle that articulates with the transverse process, an angle, and a shaft with a costal groove on its inferior border carrying the intercostal vein, artery and nerve. The ribs are mobile levers: the upper ribs swing like pump handles to move the sternum forward and up, the lower ribs like bucket handles to widen the thorax, so rib movement drives breathing while also protecting the thoracic and upper abdominal organs.",
-  "activation": [
-   "Lateral costal breathing: hands on the lower ribs, 5-10 slow breaths expanding sideways, 2-3x/day.",
-   "Side-lying thoracic rotation (open book), 2x10 per side, mobilising the costovertebral joints.",
-   "Rib springing (clinician): gentle posterior-anterior springing over each rib shaft assesses stiffness and reproduces pain from a costovertebral dysfunction or fracture.",
-   "Inspiratory muscle training, about 30 breaths twice daily at around 50% of maximal inspiratory pressure, once any fracture has healed."
-  ],
-  "pathology": {
-   "injuries": [
-    "Rib fracture: direct blow or crush; ribs 4-9 most often, with ribs 1-3 requiring high energy and ribs 10-12 being associated with liver, spleen or kidney injury.",
-    "Flail chest: three or more adjacent ribs broken in two places, producing paradoxical chest movement and respiratory failure.",
-    "Rib stress fracture: repetitive muscular loading in rowers (mainly ribs 5-9), golfers (lead-side ribs 4-6) and throwers.",
-    "Slipping rib syndrome: hypermobile anterior ends of ribs 8-10 that subluxate and irritate intercostal nerves."
-   ],
-   "warningSigns": [
-    "Shortness of breath, coughing blood or paradoxical chest wall movement after trauma: emergency.",
-    "Severe pain after trauma with dizziness, abdominal pain or shoulder-tip pain: emergency (spleen or liver injury).",
-    "Rib pain increasing over weeks in an athlete, or pain with no injury plus weight loss or cancer history: medical assessment."
-   ],
-   "prevention": [
-    "Progress training volume in rowing or throwing by no more than about 10% per week and strengthen serratus anterior.",
-    "After rib fracture: about 10 deep breaths or incentive spirometry every hour while awake, to avoid pneumonia.",
-    "Wear properly fitted chest protection in contact sports.",
-    "Falls prevention in older adults: strength and balance training 3x/week and home hazard checks."
-   ]
-  },
   "related": [
    "rib_cage",
    "costal_cartilages",
@@ -865,30 +554,6 @@
    "Content": "Red bone marrow throughout life, used for marrow aspiration"
   },
   "function": "The sternum is the flat midline bone of the anterior chest wall, composed of the manubrium, body and xiphoid process. It receives the costal cartilages of ribs 1-7, articulates with the clavicles, and gives attachment to pectoralis major, sternocleidomastoid, sternohyoid, sternothyroid, rectus abdominis and diaphragm. It protects the heart and great vessels, serves as a pivot for the pump-handle movement of the upper ribs, and its marrow is a site for haematological sampling.",
-  "activation": [
-   "Wall or incline push-ups, 3x10, load the sternum through the pectoral and serratus muscles.",
-   "Sternal precautions after cardiac surgery, as directed by the surgical team: traditionally no lifting, pushing or pulling over about 2-5 kg for 6-8 weeks (many centres now use less restrictive 'keep your move in the tube' guidance), and hug a pillow when coughing.",
-   "Thoracic extension and doorway pec stretch, 3x30 s, to decompress the anterior chest wall.",
-   "Deep diaphragmatic breathing with a hand on the sternum, 5-10 min daily, to feel the sternum rise with the upper ribs."
-  ],
-  "pathology": {
-   "injuries": [
-    "Sternal fracture: direct deceleration blow (seat belt, steering wheel) typically at the manubriosternal junction or body, with possible cardiac contusion.",
-    "Sternoclavicular dislocation: posterior displacement of the clavicle may compress the trachea or great vessels.",
-    "Pectus excavatum and carinatum: a sunken or protruding sternum associated with abnormal costal cartilage growth.",
-    "Sternal wound infection or dehiscence after median sternotomy, particularly in diabetes and obesity."
-   ],
-   "warningSigns": [
-    "Chest pain with breathlessness, sweating or radiation to the arm or jaw: call emergency services.",
-    "Difficulty breathing or swallowing after a blow to the upper chest or a collarbone injury: emergency.",
-    "Fever, redness or discharge, or a clicking sternum after cardiac surgery: contact the surgical team urgently."
-   ],
-   "prevention": [
-    "Always use a seat belt correctly positioned over the chest and pelvis.",
-    "Follow sternal precautions and cardiac rehabilitation exercise protocols after sternotomy.",
-    "Contact sports: use properly fitted chest protectors and avoid ramming head-on tackles."
-   ]
-  },
   "related": [
    "rib_cage",
    "manubrium",
@@ -921,30 +586,6 @@
    "Costal margin": "Formed by cartilages 7-10 with the ends of ribs 11-12 below"
   },
   "function": "The costal cartilages are bars of hyaline cartilage that extend each rib anteriorly towards the sternum, giving the thorax its elasticity and permitting the rib movements of breathing. Cartilages 1-7 reach the sternum directly, 8-10 join the cartilage above to form the costal margin, and 11-12 end in the abdominal wall. They lengthen progressively from ribs 1 to 7, store elastic energy during inspiration and are the usual site of costochondritis, Tietze syndrome and slipping rib syndrome. They are also harvested as graft material in reconstructive surgery.",
-  "activation": [
-   "Hooking manoeuvre (clinician): hooking the fingers under the costal margin and pulling forward reproduces pain and a click in slipping rib syndrome.",
-   "Seated side flexion and breathing, 8-10 slow reps per side, to stretch and mobilise the costal margin.",
-   "Costal cartilage palpation: tenderness at several adjacent costochondral junctions suggests costochondritis, whereas swelling at one junction suggests Tietze syndrome.",
-   "Diaphragmatic breathing, 5-10 min, with hands on the lower ribs to feel the cartilages move."
-  ],
-  "pathology": {
-   "injuries": [
-    "Costochondritis: inflammation of the costochondral or sternocostal junctions, usually ribs 2-5, with sharp reproducible chest wall pain.",
-    "Tietze syndrome: painful swelling of one costal cartilage, usually the second or third, usually in young adults.",
-    "Slipping rib syndrome: hypermobile anterior ends of cartilages 8-10 slip under the rib above, irritating the intercostal nerve.",
-    "Costal cartilage fracture: often missed on plain radiographs after chest trauma or vigorous CPR."
-   ],
-   "warningSigns": [
-    "Chest pain with exertion, breathlessness, sweating or radiation to the arm or jaw: treat as cardiac and call emergency services.",
-    "Chest wall pain with fever, redness and a warm swelling: urgent assessment for infection.",
-    "Persistent pain beyond 6 weeks despite conservative care: medical review."
-   ],
-   "prevention": [
-    "Gentle thoracic mobility 3-5x/week: open-book rotations 2x10 per side and a doorway pectoral stretch 3x30 s, staying within comfort.",
-    "Avoid heavy bench pressing or repetitive twisting while symptomatic; return gradually when pain-free.",
-    "Posture breaks during prolonged desk work and avoid tight lower-rib compression from belts and corsets."
-   ]
-  },
   "related": [
    "ribs",
    "sternum",
@@ -978,29 +619,6 @@
    "Innervation": "Sinuvertebral nerves and rami from the sympathetic trunk"
   },
   "function": "The twelve thoracic discs, from T1-T2 to the thoracolumbar T12-L1 disc, are the thinnest in the column relative to their vertebral bodies, which, with the rib cage, makes the thoracic spine the stiffest region. They are nearly uniform in thickness, the kyphosis coming mainly from vertebral bodies that are deeper behind, and from T1-T2 to T8-T9 the heads of ribs 2-9 articulate across them, with the intra-articular and radiate ligaments of the costovertebral joints attaching to the annulus. They transmit compression and torsion between the thoracic vertebrae and, because the thoracic canal is narrow and the cord has little spare room, a herniation here can cause myelopathy.",
-  "activation": [
-   "Thoracic rotation in quadruped (thread the needle), 2x8 per side, to share motion across the stiff segments.",
-   "Foam-roller thoracic extension, 8-10 slow reps at each level between T4 and T9.",
-   "Seated thoracic extension over a chair back, 10 breaths, to relieve sustained flexion load on the posterior annulus."
-  ],
-  "pathology": {
-   "injuries": [
-    "Thoracic disc herniation: rare, most often T8-T12, causing band-like chest or abdominal pain, myelopathy or radicular pain.",
-    "Schmorl node: nucleus herniates through the endplate, common in the thoracolumbar region and in Scheuermann disease.",
-    "Degenerative disc disease with calcification: calcified thoracic discs are frequently incidental, and calcified herniations can compress the cord.",
-    "Discitis: bacterial infection of the disc and endplates, causing fever and severe night pain."
-   ],
-   "warningSigns": [
-    "Leg weakness, unsteady gait, or bladder or bowel changes with thoracic back pain: emergency.",
-    "Band-like trunk pain with fever, weight loss or a cancer history: urgent assessment.",
-    "Chest pain with breathlessness, sweating or arm pain: emergency, as it may be cardiac."
-   ],
-   "prevention": [
-    "Break up long periods of sitting every 30-45 min and use thoracic extension mobility.",
-    "Strengthen mid-back extensors with rows and prone Y-T-W, 2-3x/week.",
-    "Progress heavy lifting loads gradually and keep a braced, neutral spine."
-   ]
-  },
   "related": [
    "intervertebral_discs",
    "thoracic_vertebrae",
@@ -1037,31 +655,6 @@
    "Innervation": "Outer third of the annulus by sinuvertebral nerves and grey rami communicantes"
   },
   "function": "The five lumbar discs are the thickest and bear the highest compressive loads in the column, with the nucleus pulposus converting axial load into annular hoop stress. They are taller in front, especially at L4-L5 and L5-S1, which creates the lumbar lordosis. Lumbar discs are most prone to degeneration and herniation, typically through a posterolateral annular fissure where the posterior longitudinal ligament is thinnest, compressing the traversing nerve root (L5 at L4-L5, S1 at L5-S1), and because of this are the principal structural source of sciatica.",
-  "activation": [
-   "McKenzie extension in lying, 10 reps every 2-3 h, can centralise leg symptoms in some people with a posterior disc derangement; stop if symptoms spread further down the leg.",
-   "Bird dog, 3x6 per side with 8-10 s holds, and side plank 3x20-30 s per side build spinal stability without shear.",
-   "Walking, 20-30 min daily: cyclic loading is associated with better lumbar disc hydration on MRI.",
-   "Slump test and straight leg raise (clinician): reproduction of leg pain on stretch of the sciatic nerve suggests lumbosacral nerve root irritation."
-  ],
-  "pathology": {
-   "injuries": [
-    "Lumbar disc herniation (prolapse, extrusion, sequestration): nucleus escapes through an annular tear, compressing and inflaming the nerve root, usually L4-L5 or L5-S1 in adults aged 30-50.",
-    "Degenerative disc disease: dehydration, loss of height and endplate change that can cause axial pain, instability or foraminal stenosis.",
-    "Annular tear: painful fissure in the outer annulus where the sinuvertebral nerve fibres proliferate, causing deep, aching pain worse with sitting and flexion.",
-    "Modic endplate changes: inflammatory or fatty marrow changes adjacent to a degenerate disc, associated with chronic low back pain."
-   ],
-   "warningSigns": [
-    "Saddle numbness, new bladder or bowel dysfunction, or bilateral leg weakness: emergency (cauda equina syndrome).",
-    "Progressive foot drop or leg weakness: urgent specialist referral.",
-    "Sciatica not improving after 6-12 weeks, or severe pain not controlled by simple analgesia: medical review."
-   ],
-   "prevention": [
-    "Trunk endurance training (McGill Big Three) 3-5x/week.",
-    "Hip hinge lifting, loads kept close, and avoidance of repeated loaded flexion, especially within an hour of waking.",
-    "Stay active during acute episodes with short frequent walks rather than bed rest.",
-    "Stop smoking, keep a healthy weight and break up sitting every 30-45 min."
-   ]
-  },
   "related": [
    "intervertebral_discs",
    "lumbar_vertebrae",
@@ -1102,29 +695,7 @@
    "thoracic_intervertebral_discs",
    "brachial_plexus",
    "spinal_cord"
-  ],
-  "activation": [
-   "Thoracic extension over a foam roller or towel at T1-T4, 8-10 slow reps, to restore the stiff cervicothoracic junction.",
-   "Wall angels or prone Y-raises, 3x10 with a gentle chin tuck, recruit lower trapezius and extensors that unload the junction.",
-   "Ulnar-biased upper limb neurodynamic test (ULNT3, clinician): shoulder depression and abduction, wrist and finger extension, forearm pronation and elbow flexion; reproduction of medial forearm and hand symptoms suggests C8-T1 or lower trunk irritation."
-  ],
-  "pathology": {
-   "injuries": [
-    "Thoracic outlet syndrome: first rib, a cervical rib or the scalene triangle compresses the lower trunk or subclavian vessels, giving ulnar-side hand pain and weakness.",
-    "Pancoast (superior sulcus) tumour: apical lung cancer invades the T1 root, sympathetic chain and first rib, causing shoulder pain, hand wasting and Horner syndrome.",
-    "Cervicothoracic junction fracture-dislocation: high-energy flexion injury in falls or road collisions, easily missed on plain films."
-   ],
-   "warningSigns": [
-    "Progressive hand weakness or wasting with shoulder-arm pain and a drooping eyelid or small pupil: urgent assessment for an apical lung tumour.",
-    "Cold, pale or swollen arm, or an arm that becomes painful and discoloured when raised: prompt medical review for thoracic outlet syndrome, emergency if sudden.",
-    "Neck or upper back pain after major trauma: immobilise and seek emergency care."
-   ],
-   "prevention": [
-    "Break up desk work every 30 min with doorway pec stretches (3x30 s) and thoracic extensions.",
-    "Strengthen lower trapezius and serratus anterior (prone Y-raise, wall slide) 3x12, 3x/week.",
-    "Avoid smoking to reduce apical lung cancer risk, and spread carried loads rather than hanging them from one shoulder strap."
-   ]
-  }
+  ]
  },
  {
   "layer": 6,
@@ -1487,30 +1058,7 @@
    "thoracic_intervertebral_discs",
    "diaphragm",
    "quadratus_lumborum"
-  ],
-  "activation": [
-   "Thoracolumbar mobility: cat-camel, 8-10 slow cycles, focusing on spreading flexion across T10-L2 rather than only the lumbar spine.",
-   "Bird dog, 3x6 per side with 5-10 s holds, to train segmental extensor control across the thoracolumbar hinge.",
-   "Clinical palpation: gentle fist percussion over the T12-L1 spinous processes that reproduces focal pain suggests a fracture or infection and warrants imaging."
-  ],
-  "pathology": {
-   "injuries": [
-    "Thoracolumbar burst fracture: axial compression with flexion (fall from height, road crash) bursts the vertebral body, risking retropulsion into the canal.",
-    "Chance (flexion-distraction) fracture: a lap-belt injury in a head-on collision splits the posterior elements and body horizontally, often with abdominal injury.",
-    "Osteoporotic wedge compression fracture: a common site of fragility fracture because of load concentration at the thoracolumbar junction.",
-    "Scheuermann kyphosis: wedging of three or more adjacent vertebrae in adolescence, with a rigid kyphosis that can extend to the thoracolumbar region."
-   ],
-   "warningSigns": [
-    "Back pain after a fall or crash with leg weakness, numbness, or loss of bladder or bowel control: emergency.",
-    "New abdominal pain after a lap-belt injury: emergency assessment for associated bowel or pancreatic injury.",
-    "Sudden mid-back pain in an older person or someone on long-term steroids: seek medical assessment for vertebral fracture."
-   ],
-   "prevention": [
-    "Wear a properly fitted three-point seat belt with the lap belt low across the pelvis.",
-    "Bone health: weight-bearing and resistance exercise 3x/week, adequate calcium (1000-1200 mg/day) and vitamin D, and fracture-risk assessment (e.g., FRAX) after 50 when risk factors are present; bone density testing is commonly advised for women from 65 and men from 70.",
-    "Avoid loaded end-range flexion and twisting, and progress lifting loads by no more than about 10% per week."
-   ]
-  }
+  ]
  },
  {
   "layer": 6,
@@ -1543,29 +1091,7 @@
    "spinal_cord",
    "diaphragm",
    "psoas_major"
-  ],
-  "activation": [
-   "Dead bug, 3x8 per side with 3-s lowers, keeping the lumbar spine neutral to train deep trunk stabilisers that protect the thoracolumbar junction.",
-   "Side plank from the knees or feet, 3x20-30 s per side, to train quadratus lumborum and the obliques.",
-   "Clinical landmarking: the transpyloric plane (midway between jugular notch and pubic symphysis) locates L1 and the structures at that level."
-  ],
-  "pathology": {
-   "injuries": [
-    "Burst fracture: axial load on a flexed thoracolumbar junction (fall onto the feet, road crash) fractures the body and can retropulse fragments into the canal.",
-    "Conus medullaris syndrome: a lesion (disc, fracture, tumour) at about T12-L1 damages the cord end, with saddle sensory loss, early bladder and bowel failure and mixed upper and lower motor signs.",
-    "Osteoporotic compression fracture: wedge or crush fracture of a weakened body with minor trauma or none at all."
-   ],
-   "warningSigns": [
-    "New bladder or bowel dysfunction, saddle numbness or rapidly progressive leg weakness: emergency.",
-    "Severe back pain after a fall or crash: immobilise and call emergency services.",
-    "Unexplained night pain with weight loss or a cancer history: urgent medical assessment."
-   ],
-   "prevention": [
-    "Land with bent knees in fall-prone activities (climbing, trampolining) and use appropriate harnessing.",
-    "Weight-bearing exercise plus adequate calcium and vitamin D to maintain vertebral bone density.",
-    "Brace before lifting, keep loads close, and avoid training with loaded spinal flexion at end range."
-   ]
-  }
+  ]
  },
  {
   "layer": 6,
@@ -1664,29 +1190,7 @@
    "abdominal_aorta",
    "cauda_equina",
    "ilium"
-  ],
-  "activation": [
-   "Bird dog, 3x6 per side with 8-10 s holds, to train lumbar multifidus and erector control at the most mobile segments.",
-   "Hip hinge with a dowel along the spine, 3x10, so L4-L5 motion is limited and the hips take the bending load.",
-   "Straight leg raise (clinician): passive raise of 30-70 degrees reproducing sciatic leg pain suggests L5 or S1 root tension, and a positive crossed test is highly specific for disc herniation."
-  ],
-  "pathology": {
-   "injuries": [
-    "L4-L5 disc herniation: posterolateral prolapse compresses the traversing L5 root (foot drop, great toe extension weakness, dorsal foot numbness) or the exiting L4 root if far lateral.",
-    "Degenerative spondylolisthesis: facet and disc degeneration allow L4 to slip forward on L5, most often in women over 50, causing neurogenic claudication.",
-    "Lumbar spinal stenosis: facet and ligamentum flavum hypertrophy narrows the canal, causing leg pain on standing or walking that eases with sitting."
-   ],
-   "warningSigns": [
-    "Saddle numbness, new loss of bladder or bowel control, or bilateral leg weakness: emergency (cauda equina syndrome).",
-    "Foot drop or progressive leg weakness: urgent medical assessment.",
-    "Leg pain on walking that eases with sitting or leaning forward, lasting weeks: medical review."
-   ],
-   "prevention": [
-    "Hip hinge technique when lifting, loads kept close, bracing before the lift.",
-    "Walking 20-30 min most days and trunk endurance training (McGill Big Three) 3-5x/week.",
-    "Avoid smoking and maintain a healthy weight to slow disc degeneration."
-   ]
-  }
+  ]
  },
  {
   "layer": 6,
@@ -1719,29 +1223,7 @@
    "psoas_major",
    "sciatic_nerve",
    "iliolumbar_ligament"
-  ],
-  "activation": [
-   "Glute bridge with a posterior pelvic tilt, 3x12 with 2-s holds, to train gluteus maximus with controlled lumbopelvic position.",
-   "Dead bug and pelvic tilts, 3x10, to practise neutral lumbosacral control before loaded lifting.",
-   "Heel and toe walking (clinical screen, 10 steps each): difficulty heel walking suggests ankle dorsiflexor weakness (L4-L5 roots), difficulty toe walking suggests plantar flexor weakness (S1)."
-  ],
-  "pathology": {
-   "injuries": [
-    "Isthmic spondylolisthesis: a pars interarticularis defect lets L5 slip forward on S1, typical in gymnasts, divers, fast bowlers and other young athletes who extend repeatedly.",
-    "L5-S1 disc herniation: compresses the S1 root (ankle reflex loss, calf weakness, lateral foot numbness), or the L5 root if far lateral.",
-    "Lumbosacral transitional vertebra (sacralisation or lumbarisation): a common variant (reported in roughly 4-30% of people depending on definition); an enlarged L5 transverse process articulating with the sacrum is associated with low back pain and degeneration of the disc above (Bertolotti syndrome)."
-   ],
-   "warningSigns": [
-    "Bladder or bowel changes, saddle numbness or both legs weakening: emergency.",
-    "Back pain in a young athlete that stays extension-provoked beyond 2-3 weeks: medical assessment for a pars stress fracture.",
-    "Progressive foot drop or weak plantar flexion: urgent assessment."
-   ],
-   "prevention": [
-    "Gradual training progression and technique coaching in gymnastics, diving and cricket, with load limits for fast bowlers and rest when pain recurs.",
-    "Gluteal, trunk and hip mobility programmes: bridges, side planks (3x20-30 s) and hip flexor stretches (3x30 s).",
-    "Correct hip-hinge lifting technique and avoidance of repeated loaded flexion."
-   ]
-  }
+  ]
  },
  {
   "layer": 6,
@@ -1769,30 +1251,6 @@
    "Sex differences": "Broader, shorter and less curved in females, giving a wider pelvic inlet and outlet"
   },
   "function": "The sacrum is the triangular keystone that links the spine to the pelvis. Its wide base articulates with L5 at the lumbosacral angle, and its large auricular surfaces form the sacroiliac joints with the ilia, which transmit trunk weight to the lower limbs and are locked by strong ligaments. The four pairs of anterior sacral foramina transmit the ventral rami of S1-S4 to the sacral and coccygeal plexuses, the sacral canal contains the cauda equina and filum terminale to about S2 (dural sac ending), and the hiatus is the entry for caudal epidural injection. Its female form is broader, shorter and less curved, favouring childbirth.",
-  "activation": [
-   "Hip bridges, 3x12 with a 2-s hold, load gluteus maximus and stabilise the sacroiliac joints.",
-   "Sacroiliac provocation cluster (clinician): distraction, compression, thigh thrust, sacral thrust and Gaenslen tests; 3 or more of 5 reproducing familiar pain suggests a sacroiliac source.",
-   "Pelvic floor and deep core co-activation, 10 reps with 5-10 s holds, to support sacroiliac force closure.",
-   "Sacral nutation and counternutation: rocking on all fours, 10 slow pelvic tilts, mobilise the lumbosacral joint gently."
-  ],
-  "pathology": {
-   "injuries": [
-    "Sacral insufficiency fracture: low-energy fracture of osteoporotic or radiated bone, producing buttock or groin pain on weight bearing, with an H-shaped (Honda) pattern on bone scan.",
-    "Sacroiliac joint dysfunction: pain over the posterior superior iliac spine and buttock, aggravated by stairs, turning in bed and single leg stance; common in pregnancy.",
-    "Sacroiliitis in axial spondyloarthritis (ankylosing spondylitis): inflammatory back pain with morning stiffness, improving with movement.",
-    "Sacral fracture in pelvic ring injury: high-energy impact with possible sacral nerve root damage (sphincter dysfunction), classified by Denis zones."
-   ],
-   "warningSigns": [
-    "Saddle numbness, new bladder or bowel dysfunction or sexual dysfunction after a fall or fracture: emergency.",
-    "Buttock pain on weight bearing in an elderly or osteoporotic person after a minor fall: medical review for insufficiency fracture.",
-    "Inflammatory back pain (morning stiffness over 30 min, improving with exercise, onset before age 45) lasting over 3 months: rheumatology review."
-   ],
-   "prevention": [
-    "Bone health: weight-bearing exercise, adequate calcium and vitamin D, and osteoporosis review.",
-    "Glute and deep core strength 3x/week to improve load transfer across the sacroiliac joints.",
-    "During pregnancy: avoid asymmetric single-leg loads, use a pelvic support belt if recommended and keep the knees together when turning in bed."
-   ]
-  },
   "related": [
    "vertebra_l5",
    "coccyx",
@@ -1825,30 +1283,6 @@
    "Attachments": "Gluteus maximus (lateral margin), levator ani and coccygeus (pelvic surface), anococcygeal body, sacrotuberous and sacrospinous ligaments, external anal sphincter (tip)"
   },
   "function": "The coccyx is the vestigial tail of the vertebral column, made of three to five small fused segments. It forms the lowest point of the vertebral column and a tripod with the ischial tuberosities when sitting leaning back. It provides attachment for the pelvic floor muscles (levator ani, coccygeus), the gluteus maximus, and the anococcygeal ligament, supporting the pelvic viscera. In females the coccyx can move backward during childbirth, enlarging the pelvic outlet.",
-  "activation": [
-   "Sitting technique: lean slightly forward so weight rests on the ischial tuberosities rather than the coccyx, and stand up every 20-30 min.",
-   "Pelvic floor relaxation training (reverse Kegel) with diaphragmatic breathing, 5-10 min daily, for tailbone pain with hypertonic pelvic floor.",
-   "Gluteal and piriformis stretches, 3x30 s per side, may ease the muscle tension that often accompanies tailbone pain.",
-   "Clinical test: coccygeal tenderness and movement on rectal examination, with the coccyx moved between thumb and finger, suggests hypermobility or fracture; sitting and standing dynamic radiographs confirm instability."
-  ],
-  "pathology": {
-   "injuries": [
-    "Coccydynia: persistent tailbone pain worse sitting, usually after a fall onto the buttocks, childbirth or from prolonged sitting on hard surfaces.",
-    "Coccygeal fracture or dislocation: from a direct fall in a seated position, with pain on sitting and defecation.",
-    "Pilonidal sinus: hair-containing sinus near the natal cleft, sometimes confused with coccygeal pain.",
-    "Chordoma: rare slow-growing tumour of the sacrum or coccyx arising from notochord remnants."
-   ],
-   "warningSigns": [
-    "Tailbone pain with fever, swelling or discharge at the natal cleft: urgent assessment for infection or abscess.",
-    "Persistent tailbone pain beyond 6-8 weeks, or pain with weight loss and a lump: medical review.",
-    "Numbness around the genitals or anus, or loss of bladder or bowel control: emergency."
-   ],
-   "prevention": [
-    "Use a wedge or ring cushion (a coccyx-relief cushion) on hard surfaces and avoid prolonged sitting without breaks.",
-    "Lean forward when sitting on slippery surfaces and take care on ice or stairs.",
-    "Pelvic floor relaxation and gentle strengthening (e.g., 10 slow contract-and-fully-release cycles), 3x/week, ideally guided by a pelvic health physiotherapist."
-   ]
-  },
   "related": [
    "sacrum",
    "levator_ani",
@@ -1882,29 +1316,6 @@
    "Attachments": "Sternocleidomastoid (sternal head), sternohyoid, sternothyroid, pectoralis major (sternocostal head), interclavicular ligament, costal cartilages 1-2"
   },
   "function": "The manubrium is the upper, broadest part of the sternum, bearing the jugular notch between its two clavicular notches. It articulates with the clavicles and the first two costal cartilages, and its junction with the body forms the manubriosternal joint, a slightly movable symphysis marked by the palpable sternal angle (of Louis) at T4-T5. This angle marks rib 2, the tracheal bifurcation, the beginning and end of the aortic arch, and the junction between the superior and inferior mediastina. Behind the manubrium lie the great vessels, left brachiocephalic vein, trachea and thymic remnant.",
-  "activation": [
-   "Palpate the jugular notch and slide the fingers 4-5 cm down to find the sternal angle: this locates the second rib and second intercostal space for counting ribs.",
-   "Doorway pectoral stretch, 3x30 s, and scapular retraction, 3x12, to reduce tension on the sternoclavicular joints.",
-   "Sternoclavicular mobilisation: shoulder shrug and circle, 10 reps each, to move the joint without loading."
-  ],
-  "pathology": {
-   "injuries": [
-    "Manubriosternal joint dislocation or fracture: after a seat belt or steering wheel injury; may be associated with upper thoracic spine fracture.",
-    "Sternoclavicular joint dislocation: posterior dislocation can compress the trachea, oesophagus or great vessels.",
-    "Manubriosternal joint arthritis: painful, tender sternal angle, seen in rheumatoid arthritis and ankylosing spondylitis.",
-    "Sternal tumours: primary chondrosarcoma or metastasis can present as a mass over the manubrium."
-   ],
-   "warningSigns": [
-    "Difficulty breathing or swallowing, or neck vein engorgement after a blow to the upper chest or a sternoclavicular injury: emergency.",
-    "Painful lump over the sternum with weight loss or a cancer history: urgent assessment.",
-    "Chest pain with exertion, sweating or arm radiation: emergency, treat as cardiac."
-   ],
-   "prevention": [
-    "Wear a correctly fitted seat belt and avoid tackles with direct sternal contact.",
-    "Shoulder girdle strengthening (rows, face pulls) 3x/week to share load through the clavicle.",
-    "Follow sternal precautions after cardiac surgery."
-   ]
-  },
   "related": [
    "sternum",
    "sternal_body",
@@ -1937,29 +1348,6 @@
    "Attachments": "Pectoralis major (anterior surface), transversus thoracis (lower posterior surface), sternopericardial ligaments, costal cartilages 2-7"
   },
   "function": "The body of the sternum is the long central part, formed by four fused sternebrae marked by transverse ridges. Its lateral borders bear costal notches for the cartilages of ribs 2-7, and its posterior surface is separated from the pericardium and heart only by the pleural recesses and loose tissue, so the body lies directly over the heart and is the site of chest compressions. Pectoralis major attaches to its anterior surface and transversus thoracis to its posterior surface.",
-  "activation": [
-   "CPR hand position: heel of the hand on the lower half of the sternal body, 5-6 cm depth at 100-120 compressions per minute (adult).",
-   "Push-up plus, 3x10, trains serratus anterior and pectoralis major, which anchor the sternal body.",
-   "Intercostal stretch with deep breathing, 5-10 slow breaths with a hand on the sternum."
-  ],
-  "pathology": {
-   "injuries": [
-    "Sternal body fracture: transverse fracture with a seat belt or steering wheel impact; may accompany blunt cardiac injury.",
-    "CPR-related fracture: sternal or rib fractures can occur in a large proportion of chest compression recipients; compressions must not be withheld because of that risk.",
-    "Pectus excavatum or carinatum: a sunken or protruding body associated with abnormal costal cartilage growth.",
-    "Sternal wound infection (mediastinitis) after sternotomy."
-   ],
-   "warningSigns": [
-    "Chest pain with shortness of breath, an irregular pulse or collapse after blunt chest trauma: emergency (cardiac contusion).",
-    "Fever, wound discharge or a clicking, unstable sternum after cardiac surgery: contact the surgical team urgently.",
-    "Difficulty breathing with a visibly sunken chest in a child or adult: medical review."
-   ],
-   "prevention": [
-    "Wear a seat belt with the airbag fitted and adjust the seat to keep 25 cm from the steering wheel.",
-    "Follow sternal precautions after sternotomy for 6-8 weeks and attend cardiac rehabilitation.",
-    "Learn CPR and use hands-only technique correctly."
-   ]
-  },
   "related": [
    "sternum",
    "manubrium",
@@ -1994,29 +1382,6 @@
    "Attachments": "Rectus abdominis, transversus abdominis aponeurosis (linea alba), diaphragm (sternal part), external oblique aponeurosis, transversus thoracis"
   },
   "function": "The xiphoid process is the small, variably shaped lower tip of the sternum, largely cartilaginous in youth and ossifying gradually through adulthood. The xiphisternal joint, at T9, is the landmark for the upper surface of the liver and the lower border of the heart, and of the central tendon of the diaphragm. Its tip gives attachment to the linea alba, the rectus abdominis, and parts of the diaphragm, and the angle between the xiphoid and the costal margins (the infrasternal angle) is a landmark for chest shape.",
-  "activation": [
-   "Locate the xiphoid: feel the lower end of the sternum with two fingers; the tip is palpable and may move.",
-   "Diaphragmatic breathing, 5-10 slow breaths with a hand on the epigastrium, to move the xiphoid and lower ribs.",
-   "Core bracing exercises such as curl-ups and dead bugs, 3x8-10, load rectus abdominis at the xiphoid."
-  ],
-  "pathology": {
-   "injuries": [
-    "Xiphoidalgia (xiphodynia): pain and tenderness at the tip, aggravated by bending, lifting or eating, often after sternal trauma or heavy exercise.",
-    "Xiphoid process fracture: from a direct blow or chest compression; a displaced tip can injure the liver in CPR.",
-    "Prominent, bifid or angulated xiphoid: a normal variant that may be noticed as a hard epigastric lump and usually needs only reassurance after clinical assessment.",
-    "Cartilage tumours: rare benign or malignant tumours."
-   ],
-   "warningSigns": [
-    "Epigastric pain with sweating, nausea or breathlessness: treat as cardiac or upper gastrointestinal emergency.",
-    "Pain with a painful, growing, firm lump at the tip: medical assessment.",
-    "Pain after a chest compression or abdominal blow with dizziness or rigid abdomen: emergency."
-   ],
-   "prevention": [
-    "Use correct CPR hand placement above the xiphoid, on the lower half of the sternum.",
-    "Avoid pressure on the xiphoid from tight belts or weight lifting harnesses when tender.",
-    "Warm up and progress core exercises gradually and keep the neck neutral during crunches."
-   ]
-  },
   "related": [
    "sternum",
    "sternal_body",
@@ -2057,30 +1422,7 @@
    "costal_cartilages",
    "ribs",
    "external_intercostal"
-  ],
-  "activation": [
-   "Scalene and first-rib mobilisation: seated, gentle side-bending away from the side, 5 slow breaths, then deep inhalation with the shoulder relaxed (self-mobilisation).",
-   "Roos elevated arm stress test (EAST, clinician): arms in the 90-degree abduction and external rotation 'stick-up' position, opening and closing the hands for up to 3 min; reproduction of arm symptoms suggests thoracic outlet involvement.",
-   "Scapular upward rotation and elevation training (wall slides finishing with a gentle shrug, 3x10) to stop the shoulder girdle sagging and narrowing the costoclavicular space over the first rib.",
-   "Diaphragmatic breathing, 5-10 min daily, may reduce the accessory scalene work that elevates rib 1."
-  ],
-  "pathology": {
-   "injuries": [
-    "First-rib fracture: a high-energy event (fall from height, road crash) or stress fracture in throwers and weightlifters from scalene pull; risk of subclavian vessel or brachial plexus injury.",
-    "Neurogenic thoracic outlet syndrome: the lower trunk or C8-T1 roots are compressed by a cervical rib or fibrous band against the first rib, causing hand wasting and ulnar-sided symptoms.",
-    "Venous thoracic outlet syndrome (Paget-Schroetter): effort thrombosis of the subclavian vein at the costoclavicular space in young athletes performing repetitive overhead work."
-   ],
-   "warningSigns": [
-    "Sudden swelling, heaviness and blue discoloration of an arm after overhead exertion: emergency (venous thrombosis).",
-    "Cold, pale or pulseless hand, or arm pain with a pulsatile lump above the clavicle: emergency (arterial involvement).",
-    "Progressive hand weakness or wasting with numbness along the ulnar side: urgent assessment."
-   ],
-   "prevention": [
-    "Avoid carrying heavy loads over one shoulder and vary overhead work with rest breaks every 30-45 min.",
-    "Scapular strengthening (rows, wall slides, lower trapezius raises) 3x12, 3x/week and pectoral stretch 3x30 s.",
-    "Competitive throwers and weightlifters: progress volume by no more than about 10% per week."
-   ]
-  }
+  ]
  },
  {
   "layer": 6,
@@ -2112,29 +1454,7 @@
    "costal_cartilages",
    "ribs",
    "external_intercostal"
-  ],
-  "activation": [
-   "Palpation: find the sternal angle, then move laterally to the second rib and the second intercostal space, the start for counting ribs (clinician and first-aid use).",
-   "Serratus anterior activation: push-up plus, 3x10, protracting the scapula against the wall, with the rib 2 digitation pulling on the thorax.",
-   "Posterior scalene stretch: side-bending away with the hand on the clavicle, 3x30 s, to ease the upper-rib pull."
-  ],
-  "pathology": {
-   "injuries": [
-    "Rib 2 fracture: uncommon and usually from high-energy trauma, so it should prompt a search for great vessel, brachial plexus or upper thoracic spine injury.",
-    "Tietze syndrome: painful, non-suppurative swelling of the second (or third) costal cartilage, typically in adults under 40; usually self-limiting.",
-    "Upper rib stress fracture: rare, in throwers or after heavy repetitive upper-body work, attributed to scalene and serratus anterior pull."
-   ],
-   "warningSigns": [
-    "Chest or upper back pain after major trauma: emergency (aortic or great vessel injury).",
-    "Arm swelling or discoloration: urgent assessment for subclavian vein or artery compromise.",
-    "Pain with a firm, growing, non-tender swelling: medical review."
-   ],
-   "prevention": [
-    "Wear a seat belt correctly and keep airbags enabled.",
-    "Serratus anterior and scapular stabiliser training 3x/week (push-up plus, wall slides, 3x10).",
-    "Postural breaks every 30-45 min to reduce sustained scalene tension."
-   ]
-  }
+  ]
  },
  {
   "layer": 6,
@@ -2456,29 +1776,6 @@
    "costal_cartilages",
    "ribs",
    "diaphragm"
-  ],
-  "activation": [
-   "Quadratus lumborum activation: side plank from the knees, 3x20-30 s per side, which pulls on the 12th rib.",
-   "Side-lying 'banana' stretch and seated lateral flexion, 3x30 s, to ease tension through the rib 12 attachments.",
-   "Costovertebral springing and thoracolumbar rotation, 8-10 slow reps, to mobilise T12-L1 and the floating rib joint."
-  ],
-  "pathology": {
-   "injuries": [
-    "Rib 12 fracture: flank blow in contact sport or a fall; may accompany kidney, liver or spleen injury.",
-    "Twelfth rib syndrome (floating rib pain): contested diagnosis of flank pain from rib tip irritation of the iliohypogastric or subcostal nerve, typically after trauma.",
-    "Pleural injury in flank incisions: the 12th rib marks where the pleura descends, so a subcostal or flank incision close to the rib can cause pneumothorax.",
-    "Hypoplastic or absent rib 12: a relatively common variant that alters level counting at surgery and on imaging."
-   ],
-   "warningSigns": [
-    "Flank pain after a blow with blood in the urine, dizziness or abdominal rigidity: emergency (kidney, spleen or liver injury).",
-    "Shortness of breath after flank trauma or surgery: emergency (pneumothorax).",
-    "Persistent flank pain with fever or urinary symptoms: urgent assessment for kidney infection or stones."
-   ],
-   "prevention": [
-    "Wear flank and rib protection in contact sports.",
-    "Core and lateral trunk strengthening 3x/week (side planks, 3x20-30 s).",
-    "Avoid heavy flank loading from belts or harnesses when tender."
-   ]
-  }
+  ]
  }
 ]

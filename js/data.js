@@ -45,11 +45,6 @@ export function descendants(id) {
   }
   return descCache.get(id);
 }
-// A field from the entry, or from its nearest ancestor that has it: { value, from } | null.
-export function inherited(id, key) {
-  for (const k of [id, ...ancestors(id)]) if (DATA[k]?.[key] !== undefined) return { value: DATA[k][key], from: k };
-  return null;
-}
 
 // Group-only selections can have several tissues. Match the structure's
 // region before inferring a type from the first visible descendant.
@@ -116,8 +111,10 @@ function profileKey(d, types) {
       if (/intercostal|subcostal/.test(id)) return 'intercostal';
       if (/brachial_plexus/.test(id)) return 'plexus';
       if (id === 'phrenic_nerve') return 'lungs';
-      return part === 'nervous-spinal-lower' ? 'legNerve' : 'nerve';
+      if (/sciatic|tibial|fibular|sural|saphenous|plantar|nerve_of_foot/.test(id)) return 'legNerve';
+      return part === 'nervous-spinal-lower' ? 'pelvicNerve' : 'nerve';
     case 'muscles-head':
+      if (/auricular/.test(id)) return 'face'; // before the eye's oblique muscles
       if (/rectus|tars|oblique|oculi|palpebra|orbit|eyeball|extraocular|tendinous_ring/.test(id)) return 'vision';
       if (/tympani|middle_ear|stapedius/.test(id)) return 'hearing';
       if (/mandibular|masseter|mastication|temporalis|pterygoid/.test(id)) return 'jaw';
@@ -178,6 +175,7 @@ function feature(d, type, profile) {
   if (/posterior_root_of_spinal/.test(id)) return name + ' conveys sensory signals into the spinal cord.';
   if (/anterior_root_of_spinal/.test(id)) return name + ' carries outgoing signals from the spinal cord to the spinal nerve.';
   if (/spinal_ganglion/.test(id)) return name + ' contains the cell bodies of sensory neurons beside the spinal cord.';
+  if (/node/.test(id) && type === 'lymph') return name + ' filters lymph from nearby drainage territories and brings immune cells into contact with foreign material.';
   if (/nucleus_pulposus/.test(id)) return name + ' is the gel-like core of this spinal disc. It distributes pressure as the spine bears weight.';
   if (/intervertebral_disc/.test(id)) return name + ' cushions adjacent vertebrae and permits small movements between them.';
   if (/costal_cartilage/.test(id)) return name + ' gives the front of the rib cage flexibility during a breath.';
@@ -213,7 +211,6 @@ function feature(d, type, profile) {
   if (/taenia/.test(id)) return name + ' is a longitudinal band of smooth muscle along the colon that helps move its contents.';
   if (/segmental_bronchus|lobar_bronchus/.test(id)) return name + ' conducts air between a larger airway and a particular region of the lung.';
   if (/leaflet/.test(id)) return name + ' moves with pressure changes to help keep blood flowing in one direction through the heart.';
-  if (/node/.test(id) && type === 'lymph') return name + ' filters lymph from nearby drainage territories and brings immune cells into contact with foreign material.';
   if (/cutaneous|digital_branch/.test(id) && type === 'nerve') return name + ' conveys sensory information from the skin to a larger nerve pathway.';
   if (/muscular_branch/.test(id) && type === 'nerve') return name + ' carries signals between the parent nerve and muscles in its territory.';
   if (/brachial_plexus/.test(id)) return name + ' redistributes fibres between the cervical spinal nerves and the peripheral nerves of the upper limb.';
@@ -223,8 +220,7 @@ function feature(d, type, profile) {
   return profiles[profile].summary;
 }
 
-// Older activation and pathology lists include clinical tests and prescriptions.
-// Preserve the originals for the knowledge base but only present curated advice.
+// A short explanation: the written summary, or the first sentence of the anatomy.
 function brief(d) {
   if (d.summary) return d.summary;
   const first = d.function?.split(/(?<=\.)\s+(?=[A-Z])/)[0];

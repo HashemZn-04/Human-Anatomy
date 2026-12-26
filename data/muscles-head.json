@@ -21,31 +21,6 @@
    "Blood supply": "Branches of the external carotid (facial, maxillary, lingual, superficial temporal, occipital) and ophthalmic arteries"
   },
   "function": "The head contains several functionally distinct muscle groups that are best understood by their embryological origin and cranial nerve supply: first-arch muscles of mastication (mandibular nerve), second-arch muscles of facial expression (facial nerve), extraocular muscles (oculomotor, trochlear and abducens nerves), tongue muscles from the occipital somites (hypoglossal nerve), and palatal and pharyngeal muscles from the caudal arches (vagus and glossopharyngeal nerves). Together they move the jaw, face, eyes, tongue, palate and pharynx for chewing, swallowing, speech, vision, expression and protection of the airway and ear. Unlike most skeletal muscles, many facial muscles insert into skin rather than bone, and several act on tiny or soft structures such as the ossicles, eyelids and soft palate.",
-  "activation": [
-   "Cranial nerve motor screen: raise the eyebrows, squeeze the eyes shut, smile and puff the cheeks (VII); clench while the examiner palpates masseter and temporalis (V3); follow a finger in an H pattern (III, IV, VI); protrude the tongue (XII); say 'ahh' and watch the uvula rise (X).",
-   "Effortful swallow: swallow hard, squeezing all the throat muscles, 5-10 repetitions three times daily, a standard dysphagia exercise used under speech and language therapist guidance.",
-   "Facial mobility routine in a mirror: 10 slow repetitions each of brow raise, frown, eye closure, nose wrinkle, smile, pucker and lower-lip depression, holding 3-5 s.",
-   "Controlled jaw opening: open slowly with the tongue tip on the palate behind the upper incisors, 10 repetitions, keeping the chin moving in a straight line."
-  ],
-  "pathology": {
-   "injuries": [
-    "Facial nerve palsy (e.g. Bell's palsy): lower motor neurone weakness of all the facial expression muscles on one side, including the forehead.",
-    "Temporomandibular disorders: myofascial pain of the masticatory muscles from bruxism, clenching or overload, with jaw clicking or limited opening.",
-    "Oropharyngeal dysphagia: stroke, motor neurone disease or myasthenia gravis weakening the tongue, palatal and pharyngeal muscles, with aspiration risk.",
-    "Ocular motor palsies: double vision from oculomotor, trochlear or abducens nerve lesions or from thyroid eye disease."
-   ],
-   "warningSigns": [
-    "Sudden facial droop with arm weakness or speech disturbance: call emergency services immediately (possible stroke; the forehead is usually spared in central lesions).",
-    "Sudden double vision with a drooping eyelid, enlarged pupil or severe headache: emergency assessment for an aneurysm or other intracranial cause.",
-    "Choking or coughing with drinks, a wet voice after swallowing or recurrent chest infections: prompt swallowing assessment."
-   ],
-   "prevention": [
-    "A dentist-fitted occlusal splint (night guard) for confirmed nocturnal bruxism reduces masticatory muscle overload and tooth wear.",
-    "Jaw-rest posture checks several times a day: lips together, teeth apart, tongue resting on the palate.",
-    "Control vascular risk factors (blood pressure, smoking, diabetes, cholesterol) to lower the risk of stroke-related facial and swallowing weakness.",
-    "Wear eye protection and helmets in contact, stick and racquet sports to prevent orbital and facial trauma."
-   ]
-  },
   "related": [
    "skull",
    "facial_nerve",
@@ -78,29 +53,6 @@
    "Key feature": "Most insert into skin and lie within the SMAS rather than under a deep fascia"
   },
   "function": "The muscles of facial expression (mimetic muscles) lie in the subcutaneous tissue of the scalp, face and ear, mostly arising from bone or fascia and inserting into skin, so their contraction moves the skin to create expressions. They act as sphincters and dilators around the orbits, nose and mouth, protecting the eyes, controlling airflow and sealing the lips for eating, drinking and speech. All derive from the second pharyngeal arch and are supplied by the facial nerve, whose terminal branches fan out from within the parotid gland.",
-  "activation": [
-   "Clinical test of CN VII: ask the person to raise the eyebrows, close the eyes tightly against resistance, show the teeth, puff out the cheeks and purse the lips; compare the two sides.",
-   "Mirror-guided neuromuscular retraining after facial palsy: slow, small, symmetrical movements, 10-20 repetitions of each expression once or twice daily, avoiding forceful mass movements that encourage synkinesis.",
-   "Isolated movement practice: hold each expression (smile, pucker, nose wrinkle) gently for 5 s while keeping the eye region relaxed."
-  ],
-  "pathology": {
-   "injuries": [
-    "Bell's palsy: idiopathic, probably viral, inflammation of the facial nerve in its bony canal causing acute one-sided weakness of the whole face.",
-    "Facial nerve trauma: parotid surgery, facial lacerations, temporal bone fractures or forceps delivery can damage branches and paralyse specific muscle groups.",
-    "Synkinesis: aberrant nerve regeneration after palsy causes unwanted linked movements, such as eye closure when smiling.",
-    "Ramsay Hunt syndrome: varicella-zoster reactivation in the geniculate ganglion causing facial palsy with vesicles in the ear."
-   ],
-   "warningSigns": [
-    "Facial weakness with limb weakness, speech or vision problems: call emergency services immediately.",
-    "Facial palsy with a painful blistering rash in or around the ear, hearing loss or vertigo: same-day assessment, as antiviral treatment is time-sensitive.",
-    "Facial weakness progressing slowly over weeks, a parotid lump or palsy of a single branch: prompt medical review to exclude a tumour."
-   ],
-   "prevention": [
-    "Seek medical assessment within 72 hours of Bell's palsy onset, when corticosteroids are most effective.",
-    "Protect an eye that will not close: lubricating drops by day and ointment with taping at night, as directed by a clinician.",
-    "Facial retraining with a specialist physiotherapist emphasises small, symmetrical daily movements rather than strong exercises, which can worsen synkinesis."
-   ]
-  },
   "related": [
    "facial_nerve",
    "parotid_gland",
@@ -131,28 +83,6 @@
    "Scalp layers": "Skin, Connective tissue, Aponeurosis, Loose areolar tissue, Pericranium (SCALP)"
   },
   "function": "The epicranius is the musculofibrous layer of the scalp formed by occipitofrontalis and temporoparietalis, linked by the epicranial aponeurosis (galea aponeurotica). It forms the third layer of the scalp, bound firmly to the skin by dense connective tissue but sliding over the skull on the loose areolar layer, so skin, connective tissue and aponeurosis move together as one unit. Its contraction raises the eyebrows, wrinkles the forehead and moves the scalp forwards and backwards.",
-  "activation": [
-   "Scalp glide test: alternately raise and relax the eyebrows with a palm resting on the vertex to feel the galea slide; 10 slow repetitions.",
-   "Brow raise against light fingertip resistance just above the eyebrows, 5 s holds x 10, to assess and train frontalis during facial palsy recovery.",
-   "Scalp massage: gentle circular pressure over the galea for 2-3 minutes, sometimes used for symptomatic relief of tension-type headache."
-  ],
-  "pathology": {
-   "injuries": [
-    "Scalp lacerations: wounds through the galea gape widely because the frontal and occipital bellies pull the edges apart, and the vascular dense layer bleeds profusely.",
-    "Subgaleal haemorrhage: bleeding into the loose areolar layer beneath the galea, classically after vacuum-assisted delivery, can be large enough to cause shock in newborns.",
-    "Tension-type headache: sustained scalp and pericranial muscle tension is associated with band-like headache."
-   ],
-   "warningSigns": [
-    "A boggy, expanding scalp swelling in a newborn that crosses suture lines, with pallor or a fast heart rate: emergency care (subgaleal haemorrhage).",
-    "Head injury followed by vomiting, drowsiness, confusion, seizure or clear fluid from the nose or ear: emergency department.",
-    "A scalp wound that keeps bleeding despite 10 minutes of firm pressure, or that exposes the white galea or bone: urgent wound closure."
-   ],
-   "prevention": [
-    "Helmets for cycling, climbing, equestrian and contact sports reduce scalp lacerations and skull injuries.",
-    "Manage headache triggers: screen breaks every 30-45 minutes, regular sleep and about 150 minutes of aerobic exercise weekly.",
-    "Layered closure of the galea after deep lacerations or scalp surgery reduces wound gaping and bleeding."
-   ]
-  },
   "related": [
    "occipitofrontalis",
    "temporoparietalis",
@@ -184,27 +114,6 @@
    "Action": "Raises the eyebrows, wrinkles the forehead and moves the scalp forwards and backwards"
   },
   "function": "Occipitofrontalis is a digastric muscle with frontal and occipital bellies joined by the galea aponeurotica. The frontal bellies have no bony attachment and raise the eyebrows and forehead skin, producing horizontal forehead lines in surprise or attention and compensating for drooping eyelids; the occipital bellies anchor and retract the galea, giving the frontal bellies a stable base. The two bellies are supplied by different facial nerve branches, and because the forehead receives bilateral cortical input, frontalis function is a key sign for distinguishing peripheral from central facial palsy.",
-  "activation": [
-   "Clinical test: ask the person to look up and raise the eyebrows; absent forehead wrinkling on one side indicates a lower motor neurone facial palsy.",
-   "Eyebrow lift holds: raise both brows maximally, hold 5 s, relax 5 s, 10 repetitions, feeling the scalp glide backwards as the occipital bellies co-contract.",
-   "Forehead relaxation drill: alternate a gentle brow raise with full release, 10 repetitions, to reduce habitual frontalis overactivity."
-  ],
-  "pathology": {
-   "injuries": [
-    "Frontalis paralysis: damage to the temporal (frontal) branch of the facial nerve, which crosses the zygomatic arch superficially, causes brow droop on that side.",
-    "Compensatory frontalis overactivity: chronic brow raising to lift heavy or ptotic eyelids causes deep forehead lines and brow ache.",
-    "Occipital tension: sustained contraction is associated with occipital and tension-type headache."
-   ],
-   "warningSigns": [
-    "Inability to raise one eyebrow with the rest of that side of the face drooping, appearing over hours: same-day medical assessment.",
-    "One-sided facial weakness that spares the forehead, with arm weakness or speech change: emergency services (possible stroke)."
-   ],
-   "prevention": [
-    "Surgeons protect the temporal branch along Pitanguy's line (from 0.5 cm below the tragus to 1.5 cm above the lateral end of the eyebrow) during facial and temple procedures.",
-    "Have drooping upper eyelids assessed; correcting ptosis removes the need for constant compensatory brow raising.",
-    "Regular posture and stress-management breaks reduce sustained scalp muscle tension."
-   ]
-  },
   "related": [
    "frontalis",
    "occipitalis",
@@ -238,26 +147,6 @@
    "Action": "Elevates the eyebrows and wrinkles the forehead horizontally"
   },
   "function": "The frontal belly is a broad, thin quadrilateral sheet over the forehead that blends with the brow muscles below and the galea above. Pulling against the galea, which is anchored by the occipital belly, it raises the eyebrows and upper eyelid skin, widening the upper visual field and expressing surprise, attention or fear. Its medial fibres are continuous with procerus, and its tone is the main cause of horizontal forehead lines.",
-  "activation": [
-   "Brow raise holds: raise the eyebrows as high as possible without opening the mouth, hold 5 s, 10 repetitions.",
-   "Resisted brow raise: fingertips just above the brows press gently down while lifting, 5 x 5 s, to grade strength during palsy recovery.",
-   "Clinical test: forehead wrinkling on upward gaze; forehead sparing in a facial palsy points to an upper motor neurone (central) lesion because the upper face has bilateral cortical supply."
-  ],
-  "pathology": {
-   "injuries": [
-    "Temporal branch injury: lacerations or surgery over the zygomatic arch and temple cause permanent brow ptosis if the nerve is cut.",
-    "Age-related brow ptosis: frontalis weakening and soft-tissue descent narrow the upper visual field.",
-    "Botulinum toxin side effect: excessive frontalis weakening can drop the brows and give a heavy-eyed appearance."
-   ],
-   "warningSigns": [
-    "Sudden inability to raise the brow on one side with facial droop: same-day assessment; with limb or speech symptoms, emergency services.",
-    "Brow droop with upper visual field loss affecting driving: refer for ophthalmic or oculoplastic assessment."
-   ],
-   "prevention": [
-    "Cosmetic toxin should be given by an appropriately qualified practitioner, keeping injection points well above the brow to reduce brow ptosis.",
-    "Early facial physiotherapy after branch injury maintains soft-tissue mobility while the nerve recovers."
-   ]
-  },
   "related": [
    "occipitofrontalis",
    "procerus",
@@ -289,26 +178,6 @@
    "Action": "Retracts the scalp and anchors the galea for frontalis"
   },
   "function": "The occipital belly is a thin quadrilateral muscle on the back of the skull, separated from its partner by a midline extension of the galea that attaches to the external occipital protuberance. It pulls the galea backwards, fixing it so that the frontal belly can raise the eyebrows effectively. The greater occipital nerve and occipital artery ascend close to its medial border, which is relevant to occipital headache and nerve blocks.",
-  "activation": [
-   "Alternating scalp glide: raise and lower the eyebrows while feeling the back of the scalp move under the palm, 10 slow repetitions.",
-   "Palpation: fingertips just above the superior nuchal line feel occipitalis tense as the brows are raised.",
-   "Clinical: specialist occipital nerve blocks for occipital neuralgia are placed using landmarks along the superior nuchal line."
-  ],
-  "pathology": {
-   "injuries": [
-    "Myofascial trigger points: tenderness above the nuchal line can refer aching over the back of the head and behind the eye.",
-    "Occipital neuralgia: irritation of the greater or lesser occipital nerves near the muscle causes shooting pain from the occiput over the scalp.",
-    "Scalp lacerations at the back of the head gape as the occipital belly retracts the wound edge."
-   ],
-   "warningSigns": [
-    "Sudden severe 'worst ever' headache at the back of the head: emergency services (possible subarachnoid haemorrhage).",
-    "Occipital headache with fever and neck stiffness: emergency care to exclude meningitis."
-   ],
-   "prevention": [
-    "Set screens at eye level and take posture breaks every 30-45 minutes to reduce sustained suboccipital and scalp tension.",
-    "Gentle self-massage over the occiput for 1-2 minutes and chin-tuck exercises (10 x 5 s) can ease tension-type symptoms."
-   ]
-  },
   "related": [
    "occipitofrontalis",
    "galea_aponeurotica",
@@ -340,24 +209,6 @@
    "Action": "Tightens the scalp and weakly elevates the auricle"
   },
   "function": "Temporoparietalis is a thin, variable sheet of muscle within the temporoparietal (superficial temporal) fascia, lying between the frontal belly of occipitofrontalis and auricularis superior. It tightens the scalp and draws the skin of the temple backwards, assisting brow and scalp movements, and is functionally minor in humans. The well-vascularised temporoparietal fascia in which it lies is a workhorse flap for ear and facial reconstruction.",
-  "activation": [
-   "Ear and scalp tightening: try to draw the ears and temples upward and backward, holding 3 s, 10 repetitions; many people cannot activate it voluntarily.",
-   "Palpation just above and in front of the ear while raising the eyebrows forcefully reveals faint tension."
-  ],
-  "pathology": {
-   "injuries": [
-    "Iatrogenic injury: raising temporoparietal fascia flaps or temporal incisions can damage the overlying frontal branch of the facial nerve.",
-    "Temple lacerations may divide the superficial temporal vessels within this layer, causing brisk bleeding."
-   ],
-   "warningSigns": [
-    "New temple headache with scalp tenderness, jaw pain on chewing or visual disturbance in someone over 50: same-day medical assessment for giant cell arteritis; any visual loss or double vision is an emergency.",
-    "Pulsating temple swelling after trauma: urgent review for a superficial temporal artery pseudoaneurysm."
-   ],
-   "prevention": [
-    "Surgical planning that respects the frontal branch course along Pitanguy's line minimises nerve injury.",
-    "Protective headgear in sport reduces temple trauma."
-   ]
-  },
   "related": [
    "epicranius",
    "galea_aponeurotica",
@@ -390,27 +241,6 @@
    "Clinical sign": "A gaping scalp laceration implies the galea has been breached"
   },
   "function": "The galea aponeurotica is a tough, flat fibrous sheet covering the vault of the skull and acting as the intermediate tendon of occipitofrontalis. It is tethered firmly to the skin above by dense connective tissue but separated from the pericranium below by loose areolar tissue, letting the scalp glide and making this subgaleal plane the natural plane for scalp avulsion and surgical flaps. When divided its tension pulls wound edges apart, and blood or pus in the space beneath it spreads freely across the vault.",
-  "activation": [
-   "Scalp glide check: place the palm on the vertex and raise and lower the eyebrows; the scalp should slide about 1-2 cm freely over the skull.",
-   "Gentle scalp mobilisation: lift and move the scalp in small circles with the fingertips for 1-2 minutes, which some find soothing in tension-type headache."
-  ],
-  "pathology": {
-   "injuries": [
-    "Gaping scalp lacerations: transverse division of the galea lets the occipitofrontalis bellies pull the edges apart.",
-    "Scalp avulsion: hair caught in machinery tears the scalp off through the loose areolar layer beneath the galea.",
-    "Subgaleal haematoma: bleeding beneath the galea, especially in newborns after vacuum extraction, may spread across the whole vault."
-   ],
-   "warningSigns": [
-    "Rapidly enlarging fluctuant scalp swelling in a newborn, with pallor or lethargy: emergency care.",
-    "Scalp wound with exposed bone, embedded material or spreading redness: urgent review, as infection in the subgaleal 'danger space' can reach the cranial cavity via emissary veins.",
-    "Head injury with confusion, vomiting or drowsiness: emergency department."
-   ],
-   "prevention": [
-    "Tie back long hair and use guards around rotating machinery to prevent scalp avulsion.",
-    "Surgeons close the galea as a separate layer in scalp wounds for haemostasis and wound strength.",
-    "Helmet use in cycling, equestrian and contact sports."
-   ]
-  },
   "related": [
    "occipitofrontalis",
    "frontalis",
@@ -443,25 +273,6 @@
    "Clinical use": "Key surgical plane in SMAS facelift techniques; facial nerve branches lie deep to it"
   },
   "function": "The SMAS is a continuous fibromuscular layer of the face, deep to the subcutaneous fat and superficial to the parotid and masseteric fascia, that envelops and interconnects the muscles of facial expression. Retaining ligaments (such as the zygomatic and mandibular ligaments) anchor it to bone, and fibrous septa link it to the dermis, so muscle contraction is distributed across the skin as coordinated expressions. Facial nerve branches lie deep to it over the cheek, a key surgical safety principle, and laxity of the SMAS and its ligaments contributes to jowls and deepening nasolabial folds with age.",
-  "activation": [
-   "Whole-face expression sequence: broad smile, then pucker, then wide-eyed brow raise, 10 slow cycles, to feel the face move as one sheet.",
-   "Clinical: lifting the cheek skin over the parotid while the person tenses the neck shows the SMAS moving in continuity with platysma."
-  ],
-  "pathology": {
-   "injuries": [
-    "Facelift complications: sub-SMAS dissection risks facial nerve injury; buccal branch injuries are commonest but usually recover through cross-connections, whereas frontal and marginal mandibular branch injuries more often leave lasting weakness.",
-    "Age-related laxity: attenuation of the SMAS and retaining ligaments leads to midface descent, jowls and marionette lines.",
-    "Deep cheek lacerations through the SMAS can transect facial nerve branches and the parotid duct."
-   ],
-   "warningSigns": [
-    "Facial weakness after a facial laceration or surgery: prompt surgical assessment, as nerve repair results are best when done early (ideally within about 72 hours).",
-    "Clear fluid leaking from a cheek wound (possible parotid duct injury): urgent surgical review."
-   ],
-   "prevention": [
-    "Daily broad-spectrum sunscreen (SPF 30+) and not smoking slow skin and soft-tissue ageing over the SMAS.",
-    "Choose surgeons with recognised facial-surgery training; correct plane selection protects facial nerve branches."
-   ]
-  },
   "related": [
    "facial_expression_muscles",
    "platysma",
@@ -493,29 +304,6 @@
    "Role": "Eyelid closure, blinking, tear drainage and brow position"
   },
   "function": "This group surrounds the orbital opening and controls the eyelids and eyebrows. Orbicularis oculi is the sphincter of the eyelids, producing blinking, gentle closure and forced squeezing and pumping tears towards the lacrimal sac, while corrugator and depressor supercilii pull the brows medially and down to shade the eyes and express concern or anger. Their actions protect the cornea, spread the tear film and oppose the eyelid and brow elevators (levator palpebrae superioris and frontalis).",
-  "activation": [
-   "Clinical test: ask the person to close the eyes tightly while the examiner tries gently to open them; the eyelashes should be buried symmetrically.",
-   "Blink training for screen users: 10 slow complete blinks (close fully, squeeze gently for 2 s, open) every 20 minutes.",
-   "Frown and release: draw the brows together and down for 3 s, then relax fully, 10 repetitions, to feel corrugator and procerus."
-  ],
-  "pathology": {
-   "injuries": [
-    "Lagophthalmos (incomplete eye closure) in facial palsy: exposes the cornea to drying, ulceration and infection.",
-    "Benign essential blepharospasm: a focal dystonia with involuntary forceful eyelid closure, often treated with botulinum toxin.",
-    "Hemifacial spasm: vascular compression of the facial nerve at the brainstem, typically starting as twitching around one eye.",
-    "Eyelid myokymia: harmless fine eyelid twitching associated with fatigue, caffeine or stress."
-   ],
-   "warningSigns": [
-    "An eye that cannot close, with pain, redness or blurred vision: same-day eye assessment (exposure keratopathy).",
-    "Eyelid twitching that spreads to other parts of the face, or a new drooping eyelid: medical review.",
-    "Swollen, red, painful eyelids with fever, reduced vision or painful eye movements: emergency assessment for orbital cellulitis."
-   ],
-   "prevention": [
-    "20-20-20 rule for screen work: every 20 minutes look 20 feet (6 m) away for 20 seconds and blink fully.",
-    "Cutting caffeine and improving sleep often settles troublesome eyelid myokymia.",
-    "In facial palsy, use lubricants, moisture chambers or night taping to protect the cornea as advised by an eye specialist."
-   ]
-  },
   "related": [
    "orbicularis_oculi",
    "corrugator_supercilii",
@@ -550,29 +338,6 @@
    "Parts": "Orbital, palpebral (pretarsal and preseptal) and lacrimal (Horner's muscle)"
   },
   "function": "Orbicularis oculi is a broad elliptical sphincter encircling the orbit and filling the eyelids. Its thin palpebral part closes the lids gently and involuntarily during blinking and sleep, its thick orbital part closes them forcibly and draws the surrounding skin towards the medial canthus to protect the eye, and its deep lacrimal part, attached behind the lacrimal sac, compresses and dilates the sac to pump tears from the puncta into the nasolacrimal duct. Repeated contraction of the orbital part creates crow's feet lines at the lateral canthus.",
-  "activation": [
-   "Corneal (blink) reflex: touching the cornea with a wisp of cotton triggers bilateral blinking (afferent trigeminal, efferent facial nerve); performed by clinicians.",
-   "Gentle-then-tight eye closure: close lightly for 3 s, then squeeze firmly for 3 s, relax, 10 repetitions; useful in palsy retraining while keeping the mouth relaxed.",
-   "Complete blink drill: 10 slow full blinks every 20 minutes during screen work to engage the palpebral part and spread the tear film."
-  ],
-  "pathology": {
-   "injuries": [
-    "Lagophthalmos: facial palsy prevents eyelid closure; Bell's phenomenon (upward rolling of the eye) only partly protects the cornea.",
-    "Ectropion: weakened orbicularis and lid laxity in older people or after facial palsy cause the lower lid to turn out, with watering.",
-    "Blepharospasm: focal dystonia with involuntary spasms of eyelid closure that can cause functional blindness.",
-    "Epiphora: a weak lacrimal pump causes watering eyes even when the drainage ducts are open."
-   ],
-   "warningSigns": [
-    "An eye that will not close, with pain, redness or reduced vision: same-day eye assessment.",
-    "Twitching or spasm spreading to the cheek and mouth on one side: medical review for hemifacial spasm.",
-    "Painful red swelling at the inner corner of the eye over the lacrimal sac with fever: urgent review (dacryocystitis)."
-   ],
-   "prevention": [
-    "Lubricating drops by day and ointment with taping at night protect the cornea in incomplete closure, as directed by an eye specialist.",
-    "Botulinum toxin injections every 3-4 months by a specialist control blepharospasm.",
-    "Blink exercises and the 20-20-20 screen rule reduce evaporative dry eye."
-   ]
-  },
   "related": [
    "circumorbital_muscles",
    "medial_palpebral_ligament",
@@ -605,27 +370,6 @@
    "Action": "Draws the eyebrows medially and downwards, producing vertical glabellar frown lines"
   },
   "function": "Corrugator supercilii is a small, narrow pyramidal muscle lying deep to frontalis and orbicularis oculi at the medial end of the eyebrow. It pulls the brow medially and down, creating the vertical frown lines ('11 lines') between the eyebrows, shading the eyes from bright light and expressing concentration, worry or displeasure. The supratrochlear and supraorbital nerves pass through or around it, so its contraction may compress them, the rationale for corrugator resection in some migraine surgery.",
-  "activation": [
-   "Frown hold: draw the brows together and down as if concentrating hard, hold 3 s, relax completely, 10 repetitions.",
-   "Palpation: fingertips just above the medial end of the eyebrow feel the muscle tighten during a frown.",
-   "Clinical: glabellar lines are graded at maximum frown before cosmetic toxin treatment."
-  ],
-  "pathology": {
-   "injuries": [
-    "Glabellar frown lines: repeated contraction over years etches vertical creases between the brows.",
-    "Supraorbital and supratrochlear nerve compression: a proposed trigger site for frontal migraine headache.",
-    "Toxin diffusion from glabellar injection can weaken levator palpebrae superioris and cause temporary eyelid ptosis."
-   ],
-   "warningSigns": [
-    "Eyelid drooping after cosmetic injection: prompt review by the practitioner; double vision or difficulty swallowing or breathing: emergency services (possible spread of toxin).",
-    "Severe frontal headache with fever, forehead swelling or eyelid swelling: urgent review for complications of frontal sinusitis."
-   ],
-   "prevention": [
-    "Wear sunglasses in bright light to reduce habitual squinting and frowning.",
-    "Keep glasses prescriptions up to date; uncorrected refractive error encourages frowning.",
-    "Glabellar toxin should be injected at least about 1 cm above the bony orbital rim by a trained practitioner to lower ptosis risk."
-   ]
-  },
   "related": [
    "circumorbital_muscles",
    "procerus",
@@ -656,24 +400,6 @@
    "Action": "Depresses the medial eyebrow"
   },
   "function": "Depressor supercilii is a small vertical slip at the medial orbital rim, often regarded as part of the orbital part of orbicularis oculi but distinct in fibre direction and action. It pulls the head of the eyebrow down, working with corrugator supercilii and procerus in frowning and squinting against glare. It contributes to oblique glabellar lines and is commonly treated together with corrugator and procerus in glabellar toxin injection.",
-  "activation": [
-   "Glare squint: lower the inner ends of the eyebrows without wrinkling the forehead, hold 3 s, 10 repetitions.",
-   "Palpation at the medial orbital rim during a forced frown."
-  ],
-  "pathology": {
-   "injuries": [
-    "Oblique glabellar lines: chronic medial brow depression contributes to wrinkles at the root of the nose.",
-    "Medial brow ptosis: overaction with age lowers the inner brow, giving a tired or stern look."
-   ],
-   "warningSigns": [
-    "Drooping of an eyebrow or eyelid with facial weakness developing over hours: same-day assessment.",
-    "Eyelid ptosis after glabellar injection that worsens or comes with double vision: prompt medical review."
-   ],
-   "prevention": [
-    "Sunglasses in bright conditions reduce habitual brow depression.",
-    "Up-to-date glasses reduce squinting."
-   ]
-  },
   "related": [
    "circumorbital_muscles",
    "orbicularis_oculi",
@@ -702,28 +428,9 @@
    "Attachments": "Medial ends of the superior and inferior tarsi to the frontal process of the maxilla at the anterior lacrimal crest (anterior limb) and to the posterior lacrimal crest (posterior limb)",
    "Function": "Anchors the tarsal plates and orbicularis oculi medially and supports the lacrimal pump",
    "Relations": "Its limbs enclose the lacrimal sac; landmark for dacryocystorhinostomy",
-   "Clinical test": "Lateral distraction of the lower lid; excessive punctal shift indicates laxity"
+   "Clinical test (for clinicians)": "Lateral distraction of the lower lid; excessive punctal shift indicates laxity"
   },
   "function": "The medial palpebral ligament is a tough fibrous band, about 4 mm wide, that fixes the medial ends of both tarsal plates to the medial orbital wall. Its anterior limb attaches to the anterior lacrimal crest in front of the lacrimal sac and its posterior limb to the posterior lacrimal crest behind it, so the sac sits between them, and orbicularis oculi including its lacrimal part arises from it. It keeps the medial canthus tightly applied to the globe, maintains the normal intercanthal distance and helps the lacrimal pump draw tears into the canaliculi.",
-  "activation": [
-   "Clinical: in the lateral distraction test the lower lid is pulled laterally; marked displacement of the punctum indicates medial canthal tendon laxity.",
-   "Gentle eye closure with a light squeeze, 10 x 3 s, tensions the ligament through orbicularis oculi during lacrimal pump retraining."
-  ],
-  "pathology": {
-   "injuries": [
-    "Traumatic telecanthus: naso-orbito-ethmoid fractures or lacerations avulse the ligament, widening the distance between the inner canthi.",
-    "Age-related medial canthal laxity contributes to ectropion and watering eyes.",
-    "Canalicular laceration: injuries to the medial eyelid often tear the ligament and the tear drainage canaliculi together."
-   ],
-   "warningSigns": [
-    "Facial trauma with widened inner eye corners, a flattened nasal bridge or clear fluid from the nose: urgent maxillofacial and neurosurgical assessment.",
-    "Laceration near the inner corner of the eyelid: same-day specialist repair to preserve tear drainage."
-   ],
-   "prevention": [
-    "Eye and face protection in ball, stick and racquet sports.",
-    "Seatbelt and airbag use reduce midfacial impact injuries."
-   ]
-  },
   "related": [
    "orbicularis_oculi",
    "lateral_palpebral_ligament",
@@ -751,29 +458,9 @@
    "Attachments": "Lateral ends of the superior and inferior tarsi to the lateral orbital (Whitnall's) tubercle of the zygomatic bone, just inside the orbital rim",
    "Function": "Anchors the lateral canthus against the globe and shapes the palpebral fissure",
    "Relations": "Deep to the lateral palpebral raphe of orbicularis oculi and to the orbital septum",
-   "Clinical test": "Snap-back test of lower lid tone"
+   "Clinical test (for clinicians)": "Snap-back test of lower lid tone"
   },
   "function": "The lateral palpebral ligament fixes the lateral ends of the tarsal plates to Whitnall's tubercle just inside the lateral orbital rim, holding the eyelids against the curvature of the globe. It lies deep to the lateral palpebral raphe, where fibres of the palpebral part of orbicularis oculi interlace. Together with the medial palpebral ligament it forms a sling that sets the shape of the palpebral fissure and keeps the lids in contact with the eye.",
-  "activation": [
-   "Snap-back test: the clinician pulls the lower lid down and releases it; a lid that does not return promptly before the next blink indicates lateral canthal laxity.",
-   "Lid distraction test: a lower lid that can be pulled more than about 6-8 mm from the globe suggests horizontal laxity."
-  ],
-  "pathology": {
-   "injuries": [
-    "Involutional ectropion and entropion: age-related stretching lets the lower lid sag outwards or roll inwards.",
-    "Orbital compartment syndrome: in retrobulbar haemorrhage, emergency lateral canthotomy and inferior cantholysis (cutting this ligament) relieves pressure on the optic nerve.",
-    "Zygomatic fractures may displace Whitnall's tubercle, producing a downward slant of the lateral canthus."
-   ],
-   "warningSigns": [
-    "After facial trauma or surgery, a tense, bulging, painful eye with falling vision: emergency care immediately (orbital compartment syndrome; permanent sight loss can follow within about 90-120 minutes).",
-    "Lower lid turning in with lashes rubbing the eye and redness: prompt eye review."
-   ],
-   "prevention": [
-    "Lateral tarsal strip surgery tightens a lax lid to prevent recurrent ectropion.",
-    "Avoid habitual eye rubbing and pulling of the lids, which stretches the canthal tendons.",
-    "Protective eyewear in high-impact sports."
-   ]
-  },
   "related": [
    "orbicularis_oculi",
    "medial_palpebral_ligament",
@@ -801,26 +488,6 @@
    "Role": "Control nostril size, external nasal valve patency and nasal expressions"
   },
   "function": "The nasal muscles are small mimetic muscles that move the skin and cartilages of the external nose. Nasalis and depressor septi nasi narrow or flare the nostrils, influencing airflow through the external nasal valve, while procerus wrinkles the skin over the nasal bridge. They express emotions such as disgust and effort, and flaring of the nostrils (alar flaring) is a visible sign of respiratory distress.",
-  "activation": [
-   "Nostril flare: breathe in sharply through the nose while flaring the nostrils, hold 3 s, 10 repetitions.",
-   "Nose wrinkle: wrinkle the nose as if smelling something unpleasant, hold 3 s, 10 repetitions (procerus and levator labii superioris alaeque nasi).",
-   "Clinical: alar flaring in a child is part of assessing respiratory effort."
-  ],
-  "pathology": {
-   "injuries": [
-    "External nasal valve collapse: weak alar support and nasalis weakness (for example after facial palsy) let the nostril collapse on inspiration.",
-    "Nasal fractures and septal injury disrupt the muscles and the cartilages they act on.",
-    "Facial palsy abolishes nostril flaring on the affected side, reducing nasal airflow."
-   ],
-   "warningSigns": [
-    "Nostril flaring with fast breathing, chest indrawing or blue lips, especially in a child: emergency services.",
-    "Nasal injury with a soft swelling of the septum or both-sided blockage: same-day review for septal haematoma to prevent cartilage loss."
-   ],
-   "prevention": [
-    "Nasal dilator strips or internal dilators may help symptomatic valve collapse during sleep or exercise.",
-    "Face protection in contact sports prevents nasal fractures."
-   ]
-  },
   "related": [
    "procerus",
    "nasalis",
@@ -852,24 +519,6 @@
    "Action": "Draws the medial eyebrows down, producing transverse wrinkles over the bridge of the nose"
   },
   "function": "Procerus is a small pyramidal muscle over the bridge of the nose, continuous above with the medial fibres of frontalis. It pulls the skin between the eyebrows downward, creating horizontal lines across the root of the nose in frowning, aggression, concentration and reaction to bright light or unpleasant smells. It is an antagonist of frontalis and works with corrugator and depressor supercilii in glabellar movements.",
-  "activation": [
-   "Nose-bridge scrunch: pull the skin between the eyebrows down towards the nose, hold 3 s, 10 repetitions.",
-   "Palpation over the nasal root during a disgust expression."
-  ],
-  "pathology": {
-   "injuries": [
-    "Horizontal lines over the nasal root from repeated contraction.",
-    "Overactivity contributes to brow depression and a stern look and is often treated with glabellar toxin."
-   ],
-   "warningSigns": [
-    "Swelling and redness over the nasal bridge with eyelid swelling, headache or fever: urgent review, as veins here communicate with the cavernous sinus.",
-    "Drooping eyelid or double vision after injection in this area: prompt medical review."
-   ],
-   "prevention": [
-    "Sunglasses and correct glasses reduce habitual squinting.",
-    "Avoid squeezing spots in the area around the nose and eyes, from which infection can spread intracranially."
-   ]
-  },
   "related": [
    "nasal_muscles",
    "frontalis",
@@ -903,25 +552,6 @@
    "Parts": "Transverse (compressor naris) and alar (dilator naris)"
   },
   "function": "Nasalis is the main intrinsic muscle of the external nose, arising in two parts from the maxilla near the canine and lateral incisor roots. The transverse part (compressor naris) sweeps up over the nasal cartilages to meet its partner on the dorsum and narrows the nostril, while the alar part (dilator naris) attaches to the alar cartilage and pulls the ala down and laterally to widen it. Tone in the alar part stiffens the lateral nasal wall and helps keep the external nasal valve open during forceful inspiration.",
-  "activation": [
-   "Alternate flare and compress: flare the nostrils for 3 s, then narrow them without using the fingers for 3 s, 10 cycles.",
-   "During hard exercise, nostril flaring on inspiration reflects alar nasalis activity."
-  ],
-  "pathology": {
-   "injuries": [
-    "External nasal valve collapse: weak alar nasalis and floppy lateral crura let the nostril collapse on deep inspiration.",
-    "Nasal fracture or rhinoplasty can alter its attachments and nostril dynamics.",
-    "Facial palsy abolishes nostril flare on one side, narrowing the airway."
-   ],
-   "warningSigns": [
-    "Breathing difficulty with persistent nostril flaring at rest, especially in children: urgent medical assessment.",
-    "One-sided nasal blockage with bleeding or facial numbness: prompt ENT review."
-   ],
-   "prevention": [
-    "Nasal dilator strips during sleep or sport may help valve collapse.",
-    "Face protection in contact sports."
-   ]
-  },
   "related": [
    "nasal_muscles",
    "depressor_septi_nasi",
@@ -953,24 +583,6 @@
    "Action": "Pulls the nasal tip and septum down and narrows the nostrils"
   },
   "function": "Depressor septi nasi is a small muscle under the upper lip, deep to orbicularis oris, running from the maxilla above the central incisor up into the columella and septum. It pulls the nasal tip downward and narrows the nostrils, assisting the alar part of nasalis during deep breathing. In some people it is strong enough to droop the nasal tip and shorten the upper lip on smiling, a consideration in rhinoplasty.",
-  "activation": [
-   "Smile test: smile broadly while watching in a mirror; visible nasal tip depression indicates an active depressor septi nasi.",
-   "Upper-lip press: press the upper lip gently down over the teeth for 3 s, 10 repetitions."
-  ],
-  "pathology": {
-   "injuries": [
-    "Plunging nasal tip on smiling: a hyperactive muscle is sometimes treated by surgical release or toxin.",
-    "Upper lip injuries may disrupt it together with orbicularis oris."
-   ],
-   "warningSigns": [
-    "Swelling of the upper lip or columella with spreading redness or fever: urgent review, as infections here can spread to the venous sinuses.",
-    "Nasal injury with a soft septal swelling or both-sided blockage: same-day review for septal haematoma."
-   ],
-   "prevention": [
-    "Avoid picking or squeezing lesions around the nose and upper lip.",
-    "Face protection in contact sports reduces nasal and upper lip injuries."
-   ]
-  },
   "related": [
    "nasal_muscles",
    "nasalis",
@@ -1001,29 +613,6 @@
    "Role": "Lip seal, smiling and other expressions, speech articulation, bolus control in chewing, sucking and blowing"
   },
   "function": "The buccolabial muscles surround the mouth and form the cheeks, arranged as a sphincter (orbicularis oris) with radiating dilators that elevate, retract and depress the lips and mouth corners. Many converge on the modiolus beside the angle of the mouth, so the position of the mouth corner reflects the balance between them, producing smiles, frowns and the lip shapes of speech. Buccinator and orbicularis oris hold food between the teeth, seal the lips for drinking and swallowing, and generate pressure for blowing and sucking.",
-  "activation": [
-   "Clinical test: ask the person to show the teeth, smile, puff out the cheeks against closed lips while the examiner presses to test the seal, and whistle; air escape or an asymmetric smile indicates weakness.",
-   "Lip seal holds: press the lips together firmly for 5 s, 10 repetitions; progress to holding a flat wooden spatula between the lips for 10 s.",
-   "Smile ladder: small smile, closed-lip big smile, full open smile, holding each 3 s, 10 cycles in a mirror while keeping the eyes relaxed."
-  ],
-  "pathology": {
-   "injuries": [
-    "Facial palsy: drooping mouth corner, drooling, food pocketing in the cheek and slurred bilabial sounds.",
-    "Marginal mandibular nerve injury: after submandibular or neck surgery the lower lip cannot be depressed on that side, giving an asymmetric smile.",
-    "Lip lacerations: injuries crossing the vermilion border must be aligned precisely to avoid a visible step.",
-    "Perioral dystonia and tardive dyskinesia: involuntary mouth movements, often drug-induced."
-   ],
-   "warningSigns": [
-    "Sudden drooping of one corner of the mouth, especially with arm weakness or speech change: emergency services.",
-    "Drooling with inability to swallow saliva, a muffled voice and fever: emergency assessment (deep neck infection or epiglottitis).",
-    "A lip ulcer or lump persisting beyond 3 weeks: prompt medical or dental review to exclude cancer."
-   ],
-   "prevention": [
-    "Start specialist facial rehabilitation early after palsy; take small mouthfuls on the stronger side and clear food from the cheek after meals.",
-    "Lip sunscreen (SPF 30+) for outdoor work reduces actinic damage and lip cancer risk.",
-    "Mouthguards in contact sports protect lips and teeth."
-   ]
-  },
   "related": [
    "orbicularis_oris",
    "buccinator",
@@ -1056,25 +645,6 @@
    "Action": "Elevates and everts the upper lip; deepens the nasolabial fold"
   },
   "function": "Levator labii superioris is a flat quadrilateral muscle arising from the infraorbital margin, partly covered at its origin by orbicularis oculi, and descending into the upper lip between levator labii superioris alaeque nasi medially and zygomaticus minor laterally. It raises and everts the upper lip to show the upper teeth, as in sneering, sadness and a full smile, and deepens the upper nasolabial fold. The infraorbital nerve and vessels emerge deep to it, between it and levator anguli oris.",
-  "activation": [
-   "Upper-lip lift: raise the upper lip to show the upper teeth without moving the mouth corners, hold 3 s, 10 repetitions.",
-   "Clinical: asking the person to show the upper teeth tests the zygomatic and buccal branches."
-  ],
-  "pathology": {
-   "injuries": [
-    "Gummy smile: overactivity of this muscle and levator labii superioris alaeque nasi exposes excess gum on smiling and is sometimes treated with toxin.",
-    "Midface fractures may injure it together with the infraorbital nerve, causing cheek and lip numbness.",
-    "Facial palsy flattens the nasolabial fold on the affected side."
-   ],
-   "warningSigns": [
-    "Numbness of the cheek, side of the nose and upper lip after facial trauma: prompt assessment for an orbital floor or zygomatic fracture.",
-    "Sudden flattening of one nasolabial fold with facial droop: same-day assessment, or emergency services with limb or speech symptoms."
-   ],
-   "prevention": [
-    "Face protection in contact sports reduces midface fractures.",
-    "Early specialist review for facial palsy allows eye protection and rehabilitation to start promptly."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "levator_labii_superioris_alaeque_nasi",
@@ -1107,24 +677,6 @@
    "Action": "Dilates the nostril and elevates and everts the upper lip"
   },
   "function": "Levator labii superioris alaeque nasi, the muscle with the longest name in the body, runs down beside the nose from the frontal process of the maxilla and splits into a medial slip to the nasal ala and a lateral slip to the upper lip. It flares the nostril and lifts the upper lip, producing the snarl or sneer and assisting airflow during forced nasal breathing. With levator labii superioris and zygomaticus minor it deepens the upper nasolabial fold.",
-  "activation": [
-   "Snarl: lift one side of the upper lip and flare that nostril, hold 3 s, 10 repetitions each side.",
-   "Forced nasal sniff while watching the nostril flare in a mirror."
-  ],
-  "pathology": {
-   "injuries": [
-    "Gummy smile: a major contributor to excess gum show and a common toxin target.",
-    "Facial palsy reduces nostril flaring and upper lip elevation, contributing to nasal valve collapse."
-   ],
-   "warningSigns": [
-    "Sudden inability to lift one side of the upper lip with facial droop: urgent assessment, emergency services if with limb or speech symptoms.",
-    "Red, painful swelling beside the nose or upper lip with fever or eyelid swelling: urgent same-day care, as infection here can spread to the cavernous sinus."
-   ],
-   "prevention": [
-    "Early facial physiotherapy after palsy preserves soft-tissue length and symmetry.",
-    "Avoid squeezing spots beside the nose and upper lip (the facial danger area)."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "levator_labii_superioris",
@@ -1157,26 +709,6 @@
    "Action": "Draws the angle of the mouth upwards and laterally (smiling)"
   },
   "function": "Zygomaticus major is a strap-like muscle running obliquely from the zygomatic bone to the modiolus and is the principal muscle of smiling and laughing. It lifts the mouth corner up and back, and together with the orbital part of orbicularis oculi, which raises the cheeks and creates crow's feet, it produces the genuine (Duchenne) smile. A bifid zygomaticus major is a proposed cause of cheek dimples.",
-  "activation": [
-   "Closed-lip smile: pull the corners of the mouth up and back towards the cheekbones, hold 5 s, 10 repetitions.",
-   "Clinical: an asymmetric smile on request indicates zygomatic or buccal branch weakness.",
-   "After smile reanimation surgery (e.g. free gracilis transfer), rehearse smiling with the trained trigger (often a bite) several times daily as guided by the surgical team."
-  ],
-  "pathology": {
-   "injuries": [
-    "Facial palsy: loss of smile on one side, often the most socially distressing feature of facial paralysis.",
-    "Cheek lacerations may divide the zygomatic and buccal branches running deep to it.",
-    "Moebius syndrome: congenital bilateral facial palsy with absent smiling from birth."
-   ],
-   "warningSigns": [
-    "Sudden lopsided smile: emergency services if with arm weakness or speech change; otherwise same-day assessment.",
-    "Cheek laceration followed by weakness of the smile on that side: prompt surgical review for nerve repair."
-   ],
-   "prevention": [
-    "Early specialist care for facial palsy; long-standing paralysis may still be helped by smile reanimation surgery.",
-    "Daily mirror-based symmetrical smile practice during recovery."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "zygomaticus_minor",
@@ -1208,23 +740,6 @@
    "Action": "Elevates the upper lip and deepens the nasolabial furrow"
   },
   "function": "Zygomaticus minor is a slender slip running from the zygomatic bone, medial to zygomaticus major, into the upper lip. It lifts the upper lip and exposes the upper teeth, contributing to smiling and to expressions of sadness or contempt, and deepens the nasolabial furrow. It works with the two levators of the upper lip as the upper-lip elevator complex.",
-  "activation": [
-   "Upper-lip lift with slight outward pull: show the upper canine teeth, hold 3 s, 10 repetitions."
-  ],
-  "pathology": {
-   "injuries": [
-    "Facial palsy and cheek lacerations weaken it, flattening the nasolabial fold.",
-    "Contributes to gummy smile when overactive."
-   ],
-   "warningSigns": [
-    "Sudden flattening of the nasolabial fold with facial droop: same-day assessment; emergency services if with limb weakness or speech change.",
-    "A cheek laceration followed by a weaker upper-lip lift on that side: prompt surgical review for facial nerve branch repair."
-   ],
-   "prevention": [
-    "Daily symmetrical expression practice during facial palsy recovery.",
-    "Face protection in contact sports reduces cheek lacerations and zygomatic fractures."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "zygomaticus_major",
@@ -1256,24 +771,6 @@
    "Action": "Elevates the angle of the mouth and deepens the nasolabial fold"
   },
   "function": "Levator anguli oris lies deep to levator labii superioris and the zygomatic muscles, arising from the canine fossa below the infraorbital foramen and descending to the modiolus. It raises the mouth corner more vertically than zygomaticus major, contributing to smiling and to the upper end of the nasolabial fold. The infraorbital nerve and vessels emerge between it and levator labii superioris, a landmark for infraorbital nerve block.",
-  "activation": [
-   "Vertical mouth-corner lift: raise the corners of the mouth straight up as if showing the canines, hold 3 s, 10 repetitions.",
-   "Clinical: in an infraorbital nerve block the needle is aimed at the infraorbital foramen, just above this muscle's origin, where the nerve emerges between it and levator labii superioris."
-  ],
-  "pathology": {
-   "injuries": [
-    "Facial palsy: drooping of the mouth corner and drooling.",
-    "Canine space infection: an abscess of an upper canine root spreading above the muscle's origin causes cheek and lower eyelid swelling."
-   ],
-   "warningSigns": [
-    "Facial swelling from an upper tooth spreading towards the eye, with fever: urgent dental or medical care, as infection here can reach the cavernous sinus.",
-    "Sudden drooping of one mouth corner: emergency services if with arm weakness or speech change; otherwise same-day assessment."
-   ],
-   "prevention": [
-    "Regular dental check-ups and prompt treatment of tooth decay prevent canine space infection.",
-    "Keep facial palsy exercises gentle and symmetrical, avoiding forceful mass movements that encourage synkinesis."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "modiolus",
@@ -1305,23 +802,6 @@
    "Action": "Retracts the angle of the mouth laterally (grimace, tense smile)"
   },
   "function": "Risorius is a thin, highly variable band, often absent or fused with platysma, running horizontally from the fascia over the parotid and masseter to the modiolus. It pulls the mouth corner straight back, producing a grimace or tense closed-lip smile and contributing to expressions of fear. It has no bony attachment, consistent with its origin as a superficial slip of the platysma sheet.",
-  "activation": [
-   "Horizontal lip stretch: pull the mouth corners straight back as when saying 'eee', hold 3 s, 10 repetitions."
-  ],
-  "pathology": {
-   "injuries": [
-    "Risus sardonicus: tetanus toxin causes spasm of the facial muscles, producing a fixed grin with raised brows.",
-    "Facial palsy weakens lateral retraction of the mouth corner."
-   ],
-   "warningSigns": [
-    "Jaw stiffness (trismus) with a fixed grimace and muscle spasms after a wound: emergency care (possible tetanus).",
-    "Sudden one-sided loss of mouth-corner movement: same-day assessment; emergency services with limb or speech symptoms."
-   ],
-   "prevention": [
-    "Keep tetanus vaccination up to date as nationally advised and clean wounds thoroughly.",
-    "Seek same-day care for deep, dirty or puncture wounds, which may need a tetanus booster or immunoglobulin."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "modiolus",
@@ -1355,25 +835,6 @@
    "Action": "Depresses the angle of the mouth (frowning, sadness)"
   },
   "function": "Depressor anguli oris is a triangular muscle arising broadly from the oblique line of the mandible and converging upward on the modiolus, superficial to depressor labii inferioris. It pulls the mouth corner down and laterally to express sadness or disapproval and opposes the elevators of the angle. Overactivity with ageing deepens the marionette lines, and congenital hypoplasia causes an asymmetric crying face in infants.",
-  "activation": [
-   "Mouth-corner frown: pull the corners of the mouth downward while keeping the lower lip relaxed, hold 3 s, 10 repetitions.",
-   "Clinical: an asymmetric grimace on crying in a newborn suggests congenital hypoplasia of depressor anguli oris."
-  ],
-  "pathology": {
-   "injuries": [
-    "Marginal mandibular nerve injury: the nerve can loop below the lower border of the mandible behind the facial artery and is vulnerable in submandibular gland and neck surgery.",
-    "Marionette lines: chronic overactivity and soft-tissue descent with age, sometimes treated with toxin.",
-    "Asymmetric crying facies: congenital hypoplasia, occasionally associated with heart and other anomalies."
-   ],
-   "warningSigns": [
-    "New weakness of one mouth corner after neck or jaw surgery: surgical review.",
-    "Sudden mouth-corner droop with arm or speech symptoms: emergency services."
-   ],
-   "prevention": [
-    "Surgeons place upper neck incisions about two finger-breadths below the mandible to protect the marginal mandibular nerve.",
-    "Newborns with an asymmetric crying face are usually examined for associated anomalies."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "modiolus",
@@ -1406,24 +867,6 @@
    "Action": "Depresses and everts the lower lip"
   },
   "function": "Depressor labii inferioris is a quadrilateral muscle partly covered by depressor anguli oris, arising from the mandible and passing up and medially into the lower lip. It draws the lower lip down and slightly laterally and everts it, showing the lower teeth in expressions of irony, sorrow or disgust and in speech. Loss of its action after marginal mandibular nerve injury produces the classic asymmetric smile in which the lower lip on the affected side stays high.",
-  "activation": [
-   "Lower-lip depression: pull the lower lip down to show the lower teeth, hold 3 s, 10 repetitions.",
-   "Clinical: asking the person to show the lower teeth or say 'eee' tests the marginal mandibular branch."
-  ],
-  "pathology": {
-   "injuries": [
-    "Marginal mandibular nerve palsy: asymmetric lower lip during smiling and speech.",
-    "Lower lip lacerations from falls or dental trauma may divide it."
-   ],
-   "warningSigns": [
-    "Lower lip and chin numbness with jaw pain or a lump: prompt dental or medical review, as mental nerve involvement can signal infection or tumour.",
-    "New lower-lip asymmetry after neck, submandibular or jaw surgery: inform the surgical team promptly."
-   ],
-   "prevention": [
-    "Careful neck incision placement and nerve monitoring in submandibular surgery.",
-    "Mouthguards in contact sports."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "depressor_anguli_oris",
@@ -1456,25 +899,6 @@
    "Action": "Elevates and protrudes the lower lip and wrinkles the chin skin (pouting)"
   },
   "function": "Mentalis is a small conical muscle arising from the incisive fossa of the mandible and descending into the skin of the chin, deep to depressor labii inferioris. It is the only elevator of the lower lip and chin soft tissues, raising and protruding the lip in pouting, doubt and drinking from a cup, and wrinkling the chin into a dimpled 'peach-stone' pattern. It strains visibly in people with incompetent lips who must work to close the mouth.",
-  "activation": [
-   "Pout hold: push the lower lip up and out, wrinkling the chin, hold 3 s, 10 repetitions.",
-   "Lip competence check: a visibly straining, dimpled chin when closing the lips suggests lip incompetence."
-  ],
-  "pathology": {
-   "injuries": [
-    "Mentalis strain: lip incompetence from protruding incisors or a long lower face causes constant contraction and chin dimpling.",
-    "Hereditary geniospasm: a rare inherited disorder causing episodic trembling of the chin.",
-    "Chin ptosis ('witch's chin'): detachment of mentalis after chin or lower jaw surgery, or with ageing, lets the chin pad sag."
-   ],
-   "warningSigns": [
-    "Numbness of the chin and lower lip without a dental cause (numb chin syndrome): prompt medical assessment, as it can signal infection or cancer.",
-    "Sudden asymmetry of the lower lip or chin with other facial weakness: same-day assessment; emergency services with limb or speech symptoms."
-   ],
-   "prevention": [
-    "Orthodontic assessment for children with lip incompetence.",
-    "Careful mentalis reattachment in chin and lower jaw surgery."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "depressor_labii_inferioris",
@@ -1540,29 +964,6 @@
    "Parts": "Marginal (vermilion) and labial (peripheral) parts"
   },
   "function": "Orbicularis oris is the complex sphincter of the mouth, built from its own marginal and labial parts and from the many dilator muscles that converge on the lips, especially buccinator. It closes and seals the lips for eating, drinking and swallowing, purses and protrudes them for kissing, whistling and playing wind instruments, and shapes bilabial and rounded speech sounds such as /p/, /b/, /m/ and /w/. Fibres from each side cross in the midline to form the philtral columns of the upper lip, which is why muscle continuity is meticulously restored in cleft lip repair.",
-  "activation": [
-   "Lip-seal strength: hold a flat wooden spatula horizontally between the lips for 10 s, 5 repetitions, without biting.",
-   "Pucker-and-spread: alternate an exaggerated 'oo' and 'ee', 10 slow cycles.",
-   "Clinical: air leaking from one side when the cheeks are puffed and gently pressed indicates facial nerve weakness."
-  ],
-  "pathology": {
-   "injuries": [
-    "Facial palsy: lip seal fails on one side, causing drooling and difficulty with drinks.",
-    "Cleft lip: congenital failure of the orbicularis oris ring to unite; surgical repair restores muscle continuity.",
-    "Embouchure dystonia and overuse in brass and woodwind players: task-specific loss of lip control.",
-    "Lip lacerations through the muscle need layered repair to restore function and an even vermilion border."
-   ],
-   "warningSigns": [
-    "Sudden drooling or inability to close the lips on one side: same-day assessment, or emergency services with limb or speech symptoms.",
-    "Rapid swelling of the lips and tongue with breathing difficulty: emergency services (angioedema or anaphylaxis).",
-    "A lip ulcer, crust or lump not healing within 3 weeks: prompt medical review."
-   ],
-   "prevention": [
-    "Lip sunscreen for outdoor work and not smoking reduce lip cancer risk.",
-    "Wind players: rest breaks of about 5-10 minutes every 30-45 minutes and graded increases in practice time reduce embouchure overuse.",
-    "Mouthguards in contact sports."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "buccinator",
@@ -1594,27 +995,6 @@
    "Action": "Compresses the cheek against the teeth; expels air from the distended cheek"
   },
   "function": "Buccinator is the thin quadrilateral muscle forming the lateral wall of the oral cavity, lying deep to the other facial muscles and lined internally by the buccal mucosa. During chewing it presses the cheek against the teeth so that food is returned from the vestibule to the occlusal surfaces, and it forcibly expels air in blowing, giving the muscle its name (Latin buccina, trumpet). Posteriorly it shares the pterygomandibular raphe with the superior pharyngeal constrictor, forming a continuous muscular wall from mouth to pharynx, and the parotid duct pierces it opposite the upper second molar.",
-  "activation": [
-   "Cheek puff and squeeze: puff both cheeks with the lips sealed, then squeeze the air out slowly through pursed lips, 10 repetitions.",
-   "Straw work: sip a thick drink through a straw or blow steadily through a narrow straw into water for 30-60 s, 3 rounds, to build cheek and lip-seal endurance.",
-   "Clinical: food pocketing in the cheek after meals indicates buccinator weakness."
-  ],
-  "pathology": {
-   "injuries": [
-    "Facial palsy: food collects between the cheek and gums on the weak side, and cheek biting is common.",
-    "Cheek biting and linea alba: chronic friction of the buccal mucosa over buccinator along the biting line.",
-    "Buccal space infection: dental infection spreading lateral to buccinator causes marked cheek swelling."
-   ],
-   "warningSigns": [
-    "Rapidly enlarging cheek swelling with fever or restricted mouth opening after toothache: urgent dental or medical care.",
-    "A white or red patch on the inner cheek lasting more than 3 weeks: dental or medical review to exclude oral cancer."
-   ],
-   "prevention": [
-    "Regular dental check-ups and smoothing of sharp teeth or restorations reduce cheek biting.",
-    "In facial palsy, chew on the stronger side and clear the cheek with the tongue after meals.",
-    "Avoid tobacco and limit alcohol to reduce oral cancer risk."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "orbicularis_oris",
@@ -1643,27 +1023,9 @@
    "Attachments": "Convergence of orbicularis oris, buccinator, levator and depressor anguli oris, zygomaticus major, risorius and slips of platysma",
    "Location": "About 1-1.5 cm lateral to the angle of the mouth, opposite the upper premolars",
    "Function": "Fibromuscular node that integrates the pull of the perioral muscles and positions the mouth corner",
-   "Clinical test": "Palpable as a firm knot when the mouth corner is pinched during teeth clenching"
+   "Clinical test (for clinicians)": "Palpable as a firm knot when the mouth corner is pinched during teeth clenching"
   },
   "function": "The modiolus is a dense, mobile fibromuscular knot just lateral to each angle of the mouth where at least seven or eight facial muscles interlace. Fixed by balanced contraction of these muscles, it becomes a stable anchor against which buccinator and orbicularis oris act during chewing and speech, and its displacement up, down or laterally defines smiling, frowning and grimacing. It is a key structure in facial reanimation surgery, where transferred muscles or tendons are sutured to it to recreate a smile.",
-  "activation": [
-   "Palpation drill: pinch the tissue just lateral to the mouth corner, then clench the teeth and smile to feel it tighten, 10 repetitions.",
-   "Mouth-corner control: move the corners up, back and down in turn, holding 3 s each, 10 cycles in a mirror."
-  ],
-  "pathology": {
-   "injuries": [
-    "Facial palsy: loss of modiolar control lets the mouth corner droop, causing drooling.",
-    "Perioral lacerations involving the modiolus distort the mouth corner unless repaired anatomically."
-   ],
-   "warningSigns": [
-    "Sudden drooping of a mouth corner: emergency services if with other stroke features; otherwise same-day assessment.",
-    "A deep laceration at the corner of the mouth: same-day repair to realign the muscles and vermilion."
-   ],
-   "prevention": [
-    "Facial reanimation surgery anchors new muscle to the modiolus to restore smiling in long-standing palsy.",
-    "Early specialist facial rehabilitation after palsy helps preserve mouth-corner symmetry."
-   ]
-  },
   "related": [
    "buccolabial_muscles",
    "orbicularis_oris",
@@ -1694,26 +1056,6 @@
    "Role": "Vestigial ear movement; the postauricular reflex is used in audiology"
   },
   "function": "The auricular muscles are vestigial remnants of the large ear-moving muscles of other mammals. The three extrinsic muscles connect the auricle to the scalp and skull and move the ear slightly forwards, upwards or backwards in people who can wiggle their ears, while six tiny intrinsic muscles run between parts of the auricular cartilage. Although weak, they still respond reflexively: the posterior auricular muscle contracts within milliseconds of a sudden loud sound, and the auricularis muscles activate faintly when attention is directed towards a sound.",
-  "activation": [
-   "Ear wiggle practice: try to draw the ears up and back by tightening the scalp, 10 attempts while watching in a mirror; isolating the movement often takes weeks of practice.",
-   "Clinical: the postauricular muscle reflex is recorded with surface electrodes behind the ear in response to clicks as an objective hearing measure."
-  ],
-  "pathology": {
-   "injuries": [
-    "Auricular haematoma ('cauliflower ear'): blunt trauma shears the perichondrium from the cartilage; untreated, the clot fibroses and deforms the ear.",
-    "Prominent ears: caused by an underdeveloped antihelical fold or excess concha rather than muscle weakness; otoplasty reshapes the cartilage.",
-    "Facial palsy abolishes the minor ear movements and the postauricular reflex on that side."
-   ],
-   "warningSigns": [
-    "A swollen, tense, painful ear after a blow: same-day drainage to prevent cauliflower ear.",
-    "A red, hot, painful auricle with fever, especially after cartilage piercing: urgent review for perichondritis.",
-    "Painful ear blisters with facial weakness: same-day assessment for Ramsay Hunt syndrome."
-   ],
-   "prevention": [
-    "Protective headgear in wrestling, rugby and combat sports.",
-    "Prefer earlobe over high cartilage piercing and keep piercings clean to reduce perichondritis."
-   ]
-  },
   "related": [
    "auricularis_anterior",
    "auricularis_superior",
@@ -1744,9 +1086,6 @@
    "Action": "Draws the auricle forwards and upwards"
   },
   "function": "Auricularis anterior is the smallest and thinnest extrinsic ear muscle, a fan of pale fibres in front of the auricle converging on the spine of the helix. It pulls the ear slightly forwards and upwards. It lies superficial to the superficial temporal vessels, which ascend just in front of the ear.",
-  "activation": [
-   "Ear-forward attempt: try to move the ear forwards while slightly raising the eyebrows, 10 attempts, palpating just in front of the helix for a twitch."
-  ],
   "related": [
    "auricular_muscles",
    "auricularis_superior",
@@ -1777,9 +1116,6 @@
    "Action": "Elevates the auricle"
   },
   "function": "Auricularis superior is the largest extrinsic ear muscle, a thin fan above the ear converging from the galea onto the upper cranial surface of the auricle. It raises the ear slightly and is the muscle most people use when they learn to wiggle their ears. Surface recordings show it activates subtly when a person strains to listen to a sound source.",
-  "activation": [
-   "Ear lift: raise the ears by tightening the scalp above them, hold 2 s, 10 attempts, palpating above the ear to feel the contraction."
-  ],
   "related": [
    "auricular_muscles",
    "auricularis_anterior",
@@ -1811,10 +1147,6 @@
    "Action": "Draws the auricle backwards"
   },
   "function": "Auricularis posterior consists of two or three fleshy slips running from the mastoid process to the back of the concha. It retracts the ear and generates the postauricular muscle reflex, a brisk contraction roughly 10-15 ms after a sudden sound that is used as an objective electrophysiological measure of auditory pathway function. Its nerve, the posterior auricular branch of the facial nerve, leaves the main trunk just after it exits the stylomastoid foramen.",
-  "activation": [
-   "Ear-back attempt: try to pull the ears backwards while smiling broadly, 10 attempts.",
-   "Clinical: the postauricular muscle reflex is recorded with electrodes over the muscle while clicks are played."
-  ],
   "related": [
    "auricular_muscles",
    "temporal_bone",
@@ -1843,24 +1175,6 @@
    "Role": "Vestigial; may slightly alter the shape of the auricle"
   },
   "function": "The intrinsic auricular muscles are six tiny bundles of striated muscle connecting different parts of the auricular cartilage. Four lie on the lateral surface (helicis major and minor, tragicus, antitragicus) and two on the cranial surface (transverse and oblique auricular muscles), with small inconstant slips such as the pyramidal muscle of the auricle also described. In humans they are functionally negligible but may help maintain the auricle's curvature and are encountered during ear reconstruction.",
-  "activation": [
-   "Most people cannot contract the intrinsic muscles voluntarily; surface EMG shows only minimal activity during attempted ear movement.",
-   "Clinical: they are identified and preserved where possible during otoplasty and ear reconstruction."
-  ],
-  "pathology": {
-   "injuries": [
-    "Auricular trauma and haematoma: shearing injuries of the auricle disrupt the perichondrium and these muscles, leading to fibrosis.",
-    "Surgical division during otoplasty or tumour excision is usually functionally silent."
-   ],
-   "warningSigns": [
-    "A rapidly swelling, painful auricle after injury: same-day review for drainage.",
-    "A scaly, crusted or ulcerated lesion on the rim of the ear that does not heal: prompt review for skin cancer, which is common on the sun-exposed helix."
-   ],
-   "prevention": [
-    "Sun protection for the ears (broad-brimmed hat, sunscreen) reduces helical skin cancer.",
-    "Headgear in contact and combat sports."
-   ]
-  },
   "related": [
    "auricular_muscles",
    "auricularis_posterior",
@@ -2058,31 +1372,6 @@
    "Action": "Masseter, temporalis and medial pterygoid elevate the mandible; lateral pterygoid protrudes it and opens the mouth"
   },
   "function": "The four muscles of mastication move the mandible at the temporomandibular joints. Masseter, temporalis and medial pterygoid close the jaw and generate bite forces of several hundred newtons at the molars, while lateral pterygoid protrudes the mandible and starts opening by pulling the condyle and disc forwards onto the articular eminence, helped by gravity and the suprahyoid muscles. Alternating action of the pterygoids of the two sides produces the side-to-side grinding stroke. All arise from first-arch mesoderm and are supplied by V3, which also supplies mylohyoid, the anterior belly of digastric, tensor veli palatini and tensor tympani.",
-  "activation": [
-   "Clinical test of CN V3: clench the teeth while the examiner palpates masseter and temporalis on both sides, then open against resistance, watching for deviation of the jaw towards a weak side.",
-   "Jaw-jerk reflex: tap a finger placed on the chin with the mouth slightly open; a brisk jerk suggests an upper motor neurone lesion above the pons.",
-   "Rocabado 6x6 programme for temporomandibular disorders: six exercises (tongue rest position, controlled hinge opening, rhythmic stabilisation, stabilised head flexion, chin tuck and shoulder-blade retraction), each 6 times, 6 times a day.",
-   "Measure maximal mouth opening: a normal interincisal opening is about 40-50 mm, roughly three of the person's own fingers stacked vertically."
-  ],
-  "pathology": {
-   "injuries": [
-    "Myofascial temporomandibular disorder: aching and tender trigger points in masseter and temporalis from clenching, bruxism or stress.",
-    "Trismus: spasm or fibrosis of the elevators after lower third molar infection, an inferior alveolar nerve block, radiotherapy or, rarely, tetanus.",
-    "Benign masseteric hypertrophy: enlargement from habitual clenching or gum chewing giving a square jaw.",
-    "Jaw claudication: ischaemic aching of the masticatory muscles on chewing in giant cell arteritis."
-   ],
-   "warningSigns": [
-    "Jaw pain on chewing with a new temple headache or scalp tenderness in someone over 50: same-day medical assessment for giant cell arteritis; any visual disturbance makes it an emergency, as it can cause sudden blindness.",
-    "Rapidly worsening inability to open the mouth with fever, facial or neck swelling or difficulty swallowing: emergency care for a deep neck space infection.",
-    "Jaw or arm discomfort brought on by exertion, with sweating or breathlessness: call emergency services (possible cardiac pain)."
-   ],
-   "prevention": [
-    "Teeth-apart habit: lips together, teeth apart, tongue resting on the palate, checked several times a day.",
-    "A dentist-fitted hard acrylic stabilisation splint worn at night for confirmed bruxism.",
-    "During a flare, choose soft foods cut into small pieces, avoid gum and tough meat, and support the chin when yawning.",
-    "Self-massage of masseter and temporalis with slow circular fingertip pressure for 1-2 minutes after a 10-minute warm compress."
-   ]
-  },
   "related": [
    "masseter",
    "temporalis",
@@ -2115,29 +1404,6 @@
    "Action": "Elevates the mandible; superficial part assists protrusion, deep part assists retrusion and stabilises the condyle"
   },
   "function": "Masseter is a thick quadrilateral muscle covering the lateral surface of the mandibular ramus, easily felt bulging above the angle of the jaw when the teeth are clenched. Relative to its weight it is one of the strongest muscles in the body, providing much of the crushing force between the molars, and it is the muscle that enlarges in habitual clenchers. The parotid duct crosses its superficial surface about a finger's breadth below the zygomatic arch and turns medially around its anterior border to pierce buccinator, while the parotid gland overlaps its posterior part and the facial nerve branches fan out across it.",
-  "activation": [
-   "Clinical test: ask the person to clench and palpate both masseters just above the angle of the mandible; reduced bulk or contraction on one side suggests a V3 lesion.",
-   "Masseter self-massage: with the jaw relaxed and slightly open, press two fingertips into the muscle below the cheekbone and make slow circles for 60-90 s, 2-3 times a day.",
-   "Rhythmic stabilisation: with the mouth slightly open, rest two fingers on the lower front teeth and gently resist closing at about 20-30% effort for 5 s, 5-10 repetitions, staying pain-free."
-  ],
-  "pathology": {
-   "injuries": [
-    "Benign masseteric hypertrophy: one- or two-sided enlargement from bruxism or clenching, sometimes treated with botulinum toxin injection.",
-    "Myofascial pain: masseter trigger points refer pain to the molars, ear, cheek and above the eye.",
-    "Masseteric space infection: spread from a lower third molar causing marked trismus and swelling over the ramus.",
-    "Penetrating cheek injuries over the anterior masseter can divide the parotid duct and buccal branches of the facial nerve."
-   ],
-   "warningSigns": [
-    "A firm, enlarging or fixed lump over the angle of the jaw: prompt medical review to exclude a parotid or other tumour.",
-    "Severe trismus with fever and facial swelling after toothache: same-day dental or emergency assessment.",
-    "A deep cheek laceration with clear fluid leakage or facial weakness: emergency repair."
-   ],
-   "prevention": [
-    "A night guard for confirmed sleep bruxism; cutting down late caffeine, alcohol and smoking, which are associated with more bruxism.",
-    "Avoid prolonged gum chewing and nail, pen or ice biting.",
-    "Daytime clench-awareness reminders and stress management."
-   ]
-  },
   "related": [
    "mastication_muscles",
    "mandible",
@@ -2169,29 +1435,6 @@
    "Action": "Elevates the mandible; posterior near-horizontal fibres retract it; maintains the resting jaw position"
   },
   "function": "Temporalis is a broad fan-shaped muscle filling the temporal fossa on the side of the skull, its fibres converging beneath the zygomatic arch onto a strong tendon attached to the coronoid process. Anterior vertical fibres elevate the mandible, while posterior almost horizontal fibres pull it backwards, making temporalis the main retractor of the jaw and the chief muscle holding the mandible at rest against gravity. It is covered by the dense temporal fascia, can be felt contracting in the temple during clenching, and is a frequent source of tension-type headache and temporomandibular pain.",
-  "activation": [
-   "Clinical test: palpate both temples while the person clenches and relaxes; compare bulk and contraction on each side.",
-   "Temple massage: slow circular pressure with two fingertips moving from the front to the back of the temple for 60-90 s, with the mouth slightly open.",
-   "Jaw retraction control: tongue tip on the palate, glide the jaw gently backwards without biting, hold 3 s, 10 repetitions."
-  ],
-  "pathology": {
-   "injuries": [
-    "Tension-type headache and temporomandibular disorder: tender temporalis trigger points refer pain to the temple, eyebrow and upper teeth.",
-    "Temporal wasting: hollowing of the temple in V3 lesions, motor neurone disease, myotonic dystrophy or severe weight loss.",
-    "A depressed zygomatic arch fracture or coronoid hyperplasia can impinge on the coronoid process and block mouth opening.",
-    "Donor-site hollowing after temporalis muscle transfer for facial reanimation or orbital reconstruction."
-   ],
-   "warningSigns": [
-    "New temple pain with jaw claudication or scalp tenderness over the age of 50: same-day assessment for giant cell arteritis; emergency care if vision is affected.",
-    "A sudden severe 'thunderclap' headache: call emergency services.",
-    "Progressive one-sided temple wasting with numbness of the chin or cheek: prompt neurological review."
-   ],
-   "prevention": [
-    "Regular breaks from screen and desk work with jaw and neck relaxation, keeping the teeth apart.",
-    "Night guard for bruxism, which commonly overloads temporalis.",
-    "Warm compress to the temples for 10-15 minutes during flares, followed by gentle controlled opening."
-   ]
-  },
   "related": [
    "mastication_muscles",
    "temporal_fascia",
@@ -2223,29 +1466,6 @@
    "Action": "Bilaterally protrudes the mandible and opens the mouth; unilaterally swings the chin to the opposite side"
   },
   "function": "Lateral pterygoid is a short, thick, two-headed muscle running almost horizontally backwards from the sphenoid to the neck of the mandibular condyle. It is the only muscle of mastication that actively opens the jaw: the inferior head draws the condyle forwards and down the articular eminence during opening and protrusion, while the superior head is active mainly during closing and clenching, steadying the condyle and disc against the eminence. Acting on one side it moves the chin towards the opposite side, so the two lateral pterygoids alternate during grinding. The maxillary artery passes superficial or deep to it and the branches of V3 emerge around its borders.",
-  "activation": [
-   "Clinical test: ask the person to open against resistance or push the jaw sideways against the examiner's hand; with one-sided weakness the opening jaw deviates towards the weak side.",
-   "Controlled opening: tongue tip on the palate, open slowly in front of a mirror keeping the chin in the midline, 10 repetitions 3 times a day.",
-   "Lateral glides: with the teeth slightly apart, slide the jaw gently to each side, 10 repetitions each way, staying pain-free."
-  ],
-  "pathology": {
-   "injuries": [
-    "Anterior disc displacement: incoordination of the two heads is implicated in TMJ clicking and locking.",
-    "Condylar neck fracture: the muscle pulls the condylar fragment forwards and medially.",
-    "TMJ dislocation: excessive forward translation (wide yawn, dental work) leaves the condyle locked in front of the articular eminence.",
-    "Myofascial pain: deep pain felt in front of the ear and in the maxillary sinus region, hard to palpate externally."
-   ],
-   "warningSigns": [
-    "Jaw locked open and unable to close after a yawn or blow: emergency department for reduction.",
-    "Bite that suddenly no longer meets properly after a fall on the chin: urgent imaging for a condylar fracture.",
-    "Persistent deep facial pain with numbness of the lower lip, chin or tongue: prompt review to exclude an infratemporal fossa mass."
-   ],
-   "prevention": [
-    "Support the chin with a fist when yawning if prone to locking or dislocation.",
-    "Avoid habitual jaw jutting and chewing with the jaw pushed forwards.",
-    "In disc displacement, short controlled opening exercises rather than forced stretching."
-   ]
-  },
   "related": [
    "mastication_muscles",
    "mandible",
@@ -2277,26 +1497,6 @@
    "Action": "Elevates and helps protrude the mandible; unilaterally moves the chin to the opposite side in grinding"
   },
   "function": "Medial pterygoid is a thick quadrilateral muscle on the inner side of the mandibular ramus, forming with masseter on the outer side a muscular sling that suspends the angle of the mandible. Its two heads embrace the inferior head of lateral pterygoid and run downwards, backwards and laterally to the angle. It assists elevation and protrusion and, working with the lateral pterygoid of the same side, produces the grinding movement. The lingual and inferior alveolar nerves descend on its lateral surface in the pterygomandibular space, where the inferior alveolar nerve block is given.",
-  "activation": [
-   "Palpation by a clinician: intraorally along the medial ramus behind the last molar while the person clenches, or externally at the inner angle of the jaw.",
-   "Graded opening stretch for trismus: stack wooden tongue depressors between the front teeth, adding one as tolerated, hold 30 s, 5 repetitions several times a day.",
-   "Side-to-side jaw glides, 10 each way, to restore lateral excursion after a temporomandibular flare."
-  ],
-  "pathology": {
-   "injuries": [
-    "Post-injection trismus: needle trauma or haematoma in medial pterygoid after an inferior alveolar nerve block causes painful limited opening.",
-    "Pterygomandibular space infection: spread from lower molars into the space between medial pterygoid and the ramus.",
-    "Radiation fibrosis: head and neck radiotherapy can fibrose the pterygoids and permanently restrict opening."
-   ],
-   "warningSigns": [
-    "Limited mouth opening with fever, sore throat, drooling, or difficulty breathing or swallowing: emergency care for a deep neck or peritonsillar abscess.",
-    "Progressive painless trismus with ear fullness, nosebleeds or facial numbness: prompt specialist review to exclude a nasopharyngeal or infratemporal tumour."
-   ],
-   "prevention": [
-    "Daily jaw-stretching exercises (stacked tongue depressors or a jaw-stretching device) during and after head and neck radiotherapy, as prescribed.",
-    "Report swelling or limited opening after dental injections early so infection or haematoma can be treated."
-   ]
-  },
   "related": [
    "mastication_muscles",
    "mandible",
@@ -2327,20 +1527,6 @@
    "Clinical use": "Standard graft material for tympanic membrane repair (myringoplasty)"
   },
   "function": "The temporal fascia is a dense aponeurotic sheet covering temporalis, attached above to the superior temporal line and splitting below into two layers that attach to the outer and inner margins of the zygomatic arch, with a pad of fat between them. It gives origin to superficial fibres of temporalis and, by pulling upwards on the arch, balances the downward pull of masseter. Because it is thin, strong and easily harvested through a hidden incision above the ear, it is the usual graft for repairing perforated eardrums. It lies deep to the temporoparietal fascia, the scalp extension of the SMAS that carries the superficial temporal vessels and the temporal branches of the facial nerve.",
-  "pathology": {
-   "injuries": [
-    "Depressed zygomatic arch fracture: in the Gillies approach an elevator is passed beneath the temporal fascia through a temporal incision to lift the arch back into place.",
-    "Temporal space infection or haematoma: collections beneath the fascia cause tense swelling of the temple and painful limited opening."
-   ],
-   "warningSigns": [
-    "Rapidly enlarging, tense temple swelling after a blow with eye swelling or visual change: emergency assessment.",
-    "Hot, painful temple swelling with fever and restricted mouth opening after dental infection: same-day review."
-   ],
-   "prevention": [
-    "Helmets and face protection in cycling, motor and contact sports reduce zygomatic and temporal injuries.",
-    "Prompt treatment of dental infections prevents spread into the temporal spaces."
-   ]
-  },
   "related": [
    "temporalis",
    "mastication_muscles",
@@ -2372,20 +1558,6 @@
    "Relations": "Over masseter the facial nerve branches, transverse facial vessels and parotid duct run beneath it, and the SMAS lies superficial to it"
   },
   "function": "The masseteric fascia is the upward continuation of the investing layer of deep cervical fascia over masseter, attached to the zygomatic arch and to the lower and anterior borders of the ramus. Behind, it is continuous with the dense parotid fascia, so the two are often described together as the parotideomasseteric fascia. Over the muscle the facial nerve branches and parotid duct lie beneath this layer, so facial surgeons dissect superficial to it, in the sub-SMAS plane, to protect them.",
-  "pathology": {
-   "injuries": [
-    "Masseteric space infection: pus from a lower third molar collects between masseter and the ramus beneath this fascia, causing marked trismus and swelling over the angle of the jaw.",
-    "Painful parotid swelling (mumps or bacterial parotitis): the unyielding parotideomasseteric fascia makes glandular swelling very painful, especially on chewing."
-   ],
-   "warningSigns": [
-    "Swelling over the angle of the jaw with fever and inability to open the mouth: same-day dental or emergency assessment.",
-    "A painful swollen parotid with pus from the duct opening inside the cheek or spreading redness: urgent same-day medical review."
-   ],
-   "prevention": [
-    "MMR vaccination prevents mumps parotitis.",
-    "Good oral hygiene, hydration and prompt treatment of wisdom tooth infection reduce deep facial space infections."
-   ]
-  },
   "related": [
    "masseter",
    "superficial_musculoaponeurotic_system",
@@ -2417,29 +1589,6 @@
    "Function": "Guide hinge rotation in early opening and forward translation of condyle and disc in full opening; limit posterior and excessive movement"
   },
   "function": "The temporomandibular joint links the mandibular condyle to the mandibular fossa and articular eminence of the temporal bone, with a fibrocartilaginous disc between them. Its capsule is loose above the disc and tight below it, and its only true capsular reinforcement is the lateral (temporomandibular) ligament, which limits backward and downward displacement of the condyle. The sphenomandibular and stylomandibular ligaments are accessory ligaments lying away from the joint that act as check bands and are partly embryological remnants. Together they allow hinge rotation for roughly the first 20-25 mm of opening and then require forward gliding of the condyle and disc onto the eminence for full opening.",
-  "activation": [
-   "Opening assessment: measure interincisal opening (normally about 40-50 mm), watch for deviation and palpate just in front of the tragus for clicks or crepitus.",
-   "Controlled hinge opening: tongue tip held on the palate, open only as far as the tongue stays in place (rotation without translation), 6 repetitions 6 times a day.",
-   "Lateral excursion check: normal side-to-side movement of the lower incisors is about 8-12 mm each way."
-  ],
-  "pathology": {
-   "injuries": [
-    "TMJ sprain: a blow to the chin or forced wide opening during dental work or intubation strains the capsule and lateral ligament.",
-    "Anterior dislocation: the condyle passes in front of the articular eminence and locks there, usually after a yawn, laugh or vomiting.",
-    "Internal derangement: lax attachments let the disc slip forwards, causing clicking and, if the disc no longer reduces, a closed lock with limited opening.",
-    "TMJ arthritis: osteoarthritis, rheumatoid or juvenile idiopathic arthritis causing pain, crepitus and stiffness."
-   ],
-   "warningSigns": [
-    "Jaw stuck open or teeth unable to meet: emergency department.",
-    "A swollen, hot, painful jaw joint with fever: same-day assessment for septic arthritis.",
-    "Bleeding from the ear canal or a changed bite after a blow to the chin: emergency department (possible condylar or tympanic plate fracture)."
-   ],
-   "prevention": [
-    "Avoid extreme opening: cut food into small pieces and support the chin when yawning.",
-    "Ask for rest breaks and a bite block during long dental procedures.",
-    "Clicking without pain rarely needs treatment; for painful joints, conservative care (education, soft diet in flares, splint and exercise) settles most cases without surgery."
-   ]
-  },
   "related": [
    "temporomandibular_disc",
    "lateral_temporomandibular_ligament",
@@ -2467,27 +1616,9 @@
   "facts": {
    "Attachments": "Lateral surface of the articular tubercle and root of the zygomatic arch to the lateral and posterior neck of the mandibular condyle",
    "Stabilises": "Outer oblique band limits pure hinge opening and forces forward translation; inner horizontal band limits backward displacement of condyle and disc",
-   "Clinical test": "Tenderness just in front of the tragus on palpation and on opening suggests capsulitis or ligament strain"
+   "Clinical test (for clinicians)": "Tenderness just in front of the tragus on palpation and on opening suggests capsulitis or ligament strain"
   },
   "function": "The lateral ligament is a triangular thickening of the lateral TMJ capsule running downwards and backwards from the articular tubercle to the condylar neck. Its outer oblique portion stops pure rotation at roughly 20-25 mm of opening, so further opening requires the condyle to slide forwards onto the eminence; its inner horizontal portion prevents the condyle and disc being driven backwards against the tympanic plate and the sensitive retrodiscal tissue. It is the strongest capsular ligament of the joint; the medial side is reinforced only by a much weaker medial ligament.",
-  "activation": [
-   "Hinge-only opening: tongue on the palate, open slowly until the tongue starts to lift, 6 repetitions 6 times a day, to train rotation within the ligament's range.",
-   "Palpation: place a fingertip just in front of the tragus and feel the condyle move forwards as the mouth opens wide."
-  ],
-  "pathology": {
-   "injuries": [
-    "Sprain from a blow to the chin, which drives the condyle backwards and stretches the ligament.",
-    "Laxity after recurrent dislocation or prolonged wide opening, predisposing to further dislocation and disc displacement."
-   ],
-   "warningSigns": [
-    "Pain in front of the ear with a changed bite or bleeding from the ear after trauma: emergency department for imaging (possible condylar fracture).",
-    "Jaw stuck open: emergency department."
-   ],
-   "prevention": [
-    "Mouthguards and chin protection in contact and combat sports.",
-    "Avoid wide-mouth habits (biting very large foods) during recovery from a sprain."
-   ]
-  },
   "related": [
    "temporomandibular_joint_ligaments",
    "temporomandibular_disc",
@@ -2514,23 +1645,9 @@
   "facts": {
    "Attachments": "Margins of the mandibular fossa and articular tubercle above; neck of the mandibular condyle below; fused around its circumference with the articular disc",
    "Function": "Encloses the upper and lower synovial compartments; loose above the disc for gliding, taut below it for hinge rotation",
-   "Clinical test": "Pain on palpation in front of the tragus and on biting with a joint effusion suggests capsulitis or synovitis"
+   "Clinical test (for clinicians)": "Pain on palpation in front of the tragus and on biting with a joint effusion suggests capsulitis or synovitis"
   },
   "function": "The TMJ capsule is a thin, loose fibrous sleeve enclosing the joint, attached above around the articular surface of the temporal bone and below to the condylar neck. Its inner surface is fused to the edge of the articular disc, dividing the joint into an upper compartment where the disc glides on the eminence and a lower compartment where the condyle rotates beneath the disc. Posteriorly it blends with the vascular, richly innervated retrodiscal tissue (bilaminar zone), which fills as the condyle moves forwards and is a common pain generator.",
-  "pathology": {
-   "injuries": [
-    "Capsulitis and synovitis: inflammation after trauma, overuse or arthritis, causing pain in front of the ear on opening and chewing.",
-    "Retrodiscal inflammation: compression of the bilaminar zone when the disc is displaced forwards."
-   ],
-   "warningSigns": [
-    "A hot, swollen jaw joint with fever or after a recent infection: same-day assessment for septic arthritis.",
-    "Jaw joint pain with other swollen joints and morning stiffness: medical review for inflammatory arthritis."
-   ],
-   "prevention": [
-    "Soft diet, warm compresses and avoidance of wide opening during flares of joint pain.",
-    "Early management of bruxism, which loads the joint and its capsule."
-   ]
-  },
   "related": [
    "temporomandibular_joint_ligaments",
    "temporomandibular_disc",
@@ -2672,31 +1789,6 @@
    "Key feature": "Very small motor units (around 10 fibres per motor neurone) and fatigue-resistant fibres for precise, sustained eye positioning"
   },
   "function": "The seven extraocular muscles rotate the eyeball and raise the upper eyelid. The four recti arise from the common tendinous ring at the orbital apex and insert into the sclera in front of the equator, while the two obliques approach the globe from the front and medial side and insert behind the equator, so that each muscle has primary, secondary and tertiary actions that change with the direction of gaze. Yoked muscles of the two eyes are driven together by brainstem gaze centres to keep the eyes aligned for single binocular vision during saccades, smooth pursuit, convergence and the vestibulo-ocular reflex. Each rectus has an outer orbital layer inserting into connective-tissue pulleys that steer its line of pull and an inner global layer that moves the eye.",
-  "activation": [
-   "H-test of eye movements: follow a target through an H pattern at about 50 cm, pausing at each corner; ask about double vision and watch for lag or nystagmus.",
-   "Cover-uncover test: cover one eye then the other while the person fixates a target; a refixation movement reveals a squint.",
-   "Convergence (pencil push-up) exercise for convergence insufficiency: bring a pencil tip slowly towards the nose keeping it single, 3 sets of 10-20 daily, as prescribed by an orthoptist.",
-   "Saccade drills: switch gaze quickly between two targets about 30 cm apart, 20 repetitions, used in vestibular and concussion rehabilitation."
-  ],
-  "pathology": {
-   "injuries": [
-    "Cranial nerve palsies: III (eye down and out with ptosis, sometimes a dilated pupil), IV (vertical double vision worse looking down, head tilt) and VI (failure of abduction).",
-    "Thyroid eye disease: inflammation and enlargement of the muscles, especially inferior and medial recti, causing bulging eyes and restricted movement.",
-    "Orbital floor (blowout) fracture: entrapment of inferior rectus or its surrounding tissue limits upgaze and causes double vision.",
-    "Ocular myasthenia gravis: fatigable ptosis and variable double vision, often the first sign of the disease."
-   ],
-   "warningSigns": [
-    "Sudden double vision with a drooping eyelid, dilated pupil or severe headache: emergency assessment for an intracranial aneurysm.",
-    "Double vision with other stroke signs (weakness, slurred speech, imbalance): call emergency services.",
-    "Restricted upgaze with nausea, vomiting or a slow pulse after facial trauma in a child: emergency care for a trapdoor fracture with muscle entrapment."
-   ],
-   "prevention": [
-    "Polycarbonate eye protection in squash, racquetball, hockey, paintball and DIY work.",
-    "Early orthoptic assessment of any child with a squint to prevent amblyopia (lazy eye), which is most treatable before about age 7.",
-    "Stopping smoking substantially lowers the risk and severity of thyroid eye disease.",
-    "During sustained near work, follow the 20-20-20 rule: every 20 minutes look 20 feet (6 m) away for 20 seconds."
-   ]
-  },
   "related": [
    "eye",
    "oculomotor_nerve",
@@ -2729,25 +1821,6 @@
    "Action": "Elevation (greatest in abduction); intorsion and adduction"
   },
   "function": "Superior rectus runs forwards and laterally from the orbital apex at about 23 degrees to the visual axis and inserts on the upper sclera, the furthest of the rectus insertions from the limbus. Because of this angle it is a pure elevator when the eye is abducted, which is how it is tested, while in the primary position it also intorts and adducts the eye. Its fascial sheath is linked to levator palpebrae superioris, so the upper lid rises with upgaze. Its motor neurones lie in the opposite oculomotor subnucleus, the only crossed supply of CN III.",
-  "activation": [
-   "Clinical test: ask the person to look out to the side and then up; elevation in abduction isolates superior rectus.",
-   "Slow pursuit up and out following a pen tip, 10 sweeps, during orthoptic eye-movement exercises."
-  ],
-  "pathology": {
-   "injuries": [
-    "Superior division oculomotor palsy: weak elevation with ptosis.",
-    "Thyroid eye disease: superior rectus and levator involvement contribute to restricted upgaze and lid retraction.",
-    "Monocular elevation deficit: congenital inability to elevate one eye, sometimes with ptosis."
-   ],
-   "warningSigns": [
-    "New vertical double vision with a drooping lid, enlarged pupil or headache: emergency assessment (possible third nerve compression by an aneurysm).",
-    "Double vision with eye bulging, redness or lid retraction in someone with thyroid disease: prompt eye clinic review; emergency if vision dims or colours fade."
-   ],
-   "prevention": [
-    "Prompt treatment of thyroid disease and stopping smoking.",
-    "Eye protection in ball and racquet sports."
-   ]
-  },
   "related": [
    "extraocular_muscles",
    "levator_palpebrae_superioris",
@@ -2780,25 +1853,6 @@
    "Action": "Depression (greatest in abduction); extorsion and adduction"
   },
   "function": "Inferior rectus runs forwards and laterally along the orbital floor at about 23 degrees to the visual axis to insert on the lower sclera. It is a pure depressor in abduction and also extorts and adducts in the primary position. Its sheath fuses with that of inferior oblique to form the suspensory ligament of the eyeball and sends the capsulopalpebral fascia to the lower lid, so the lower lid moves down with downgaze. Lying directly on the thin orbital floor, it is the muscle trapped in blowout fractures and the one most often enlarged in thyroid eye disease.",
-  "activation": [
-   "Clinical test: ask the person to look out to the side and then down.",
-   "Forced duction test: under topical anaesthesia a clinician grasps the conjunctiva and rotates the eye upwards; resistance indicates inferior rectus restriction rather than weakness of the elevators."
-  ],
-  "pathology": {
-   "injuries": [
-    "Thyroid eye disease: the inferior rectus is the most commonly enlarged muscle; fibrosis tethers the eye and restricts upgaze.",
-    "Orbital floor blowout fracture: entrapment of inferior rectus or its fascia causes vertical double vision and painful, limited upgaze.",
-    "Lower lid retraction after surgical recession of the inferior rectus, via its attachment to the lower lid."
-   ],
-   "warningSigns": [
-    "After a blow to the eye: double vision looking up, numbness of the cheek and upper lip, or nausea and fainting: urgent eye or maxillofacial assessment, an emergency in children.",
-    "Rapidly increasing eye bulging with reduced or faded colour vision in thyroid eye disease: emergency (optic nerve compression)."
-   ],
-   "prevention": [
-    "Eye protection in high-risk sports and work.",
-    "After an orbital fracture, avoid nose blowing until cleared by the treating team, as it can force air into the orbit."
-   ]
-  },
   "related": [
    "extraocular_muscles",
    "oculomotor_nerve",
@@ -2832,25 +1886,6 @@
    "Action": "Adduction (a pure horizontal rotator)"
   },
   "function": "Medial rectus is the largest and strongest extraocular muscle, running straight forwards along the thin medial orbital wall to insert closest to the cornea. It adducts the eye, acting with the lateral rectus of the other eye for conjugate horizontal gaze through the medial longitudinal fasciculus, and with its partner in the other eye for convergence when looking at near objects. Its insertions form the start of the spiral of Tillaux, the progressively more distant insertions of the medial, inferior, lateral and superior recti that guide strabismus surgery.",
-  "activation": [
-   "Clinical test: ask the person to look towards the nose; then test convergence on a target brought towards the bridge of the nose (normal near point under about 6-10 cm).",
-   "Pencil push-ups for convergence insufficiency, 3 sets of 10-20 daily as prescribed by an orthoptist."
-  ],
-  "pathology": {
-   "injuries": [
-    "Internuclear ophthalmoplegia: a lesion of the medial longitudinal fasciculus (multiple sclerosis in young adults, stroke in older people) causes failure of adduction on side gaze with nystagmus of the abducting eye.",
-    "Convergence insufficiency: eye strain, blurring and double vision during reading.",
-    "Thyroid eye disease: the second most commonly enlarged muscle; crowding at the orbital apex can compress the optic nerve."
-   ],
-   "warningSigns": [
-    "Double vision with numbness, weakness or imbalance in a young adult: prompt neurological review; if sudden with stroke signs, call emergency services.",
-    "Reduced vision or colour desaturation in thyroid eye disease: emergency eye assessment."
-   ],
-   "prevention": [
-    "Orthoptic convergence exercises for symptomatic convergence insufficiency.",
-    "Regular breaks from close work and screens."
-   ]
-  },
   "related": [
    "extraocular_muscles",
    "lateral_rectus",
@@ -2884,25 +1919,6 @@
    "Action": "Abduction (a pure horizontal rotator)"
   },
   "function": "Lateral rectus runs forwards along the lateral orbital wall from the common tendinous ring, where it bridges the superior orbital fissure, to insert on the lateral sclera. It abducts the eye and is the only muscle supplied by the abducens nerve, whose long intracranial course over the petrous apex makes it vulnerable to raised intracranial pressure, so a sixth nerve palsy can be a 'false localising sign'. Weakness causes the eye to turn inwards, with horizontal double vision worse at distance and when looking towards the affected side.",
-  "activation": [
-   "Clinical test: ask the person to look out to the side; watch for incomplete abduction and ask about double vision.",
-   "Sustained lateral gaze for 30-60 s: increasing double vision or lid droop suggests fatigable weakness such as myasthenia."
-  ],
-  "pathology": {
-   "injuries": [
-    "Abducens palsy: raised intracranial pressure, microvascular ischaemia (diabetes, hypertension), trauma or tumours.",
-    "Duane retraction syndrome: congenital absence of the abducens nucleus with aberrant oculomotor supply, causing limited abduction and globe retraction on adduction.",
-    "Sixth nerve palsy after lumbar puncture or spinal anaesthesia, from low cerebrospinal fluid pressure."
-   ],
-   "warningSigns": [
-    "New horizontal double vision with headache, vomiting or blurred vision, especially worse lying down: same-day emergency assessment for raised intracranial pressure.",
-    "A child who develops a new inward-turning eye: urgent review."
-   ],
-   "prevention": [
-    "Control of diabetes and blood pressure, the causes of most microvascular sixth nerve palsies in older adults, which usually recover within about 3 months.",
-    "Temporary patching or prism glasses fitted by an orthoptist relieve double vision while recovery occurs."
-   ]
-  },
   "related": [
    "extraocular_muscles",
    "abducens_nerve",
@@ -2935,26 +1951,6 @@
    "Action": "Intorsion (main); depression (greatest in adduction) and abduction"
   },
   "function": "Superior oblique is the longest and thinnest extraocular muscle, running forwards along the upper medial orbit to a tendon that hooks through the trochlea, a fibrocartilaginous pulley attached to the frontal bone, before turning back to insert behind the equator. Because it pulls from in front, it depresses the eye most when the eye is adducted, as in looking down while reading or descending stairs, and its main action in primary position is intorsion. Its nerve, the trochlear, is the only cranial nerve to leave the back of the brainstem and to cross completely, and has the longest intracranial course.",
-  "activation": [
-   "Clinical test: ask the person to look in towards the nose and then down.",
-   "Bielschowsky head-tilt test: in superior oblique weakness the higher eye rises further when the head is tilted towards the affected side."
-  ],
-  "pathology": {
-   "injuries": [
-    "Trochlear nerve palsy: congenital or after head trauma (the commonest acquired cause), giving vertical or tilted double vision worse looking down and a compensatory head tilt away from the affected side.",
-    "Brown syndrome: restricted gliding of the tendon through the trochlea limits elevation in adduction, sometimes with a click.",
-    "Superior oblique myokymia: brief episodes of shimmering or tilting vision in one eye from involuntary twitching.",
-    "Trochleitis: inflammation at the pulley causing pain at the upper inner orbit, worse on looking up and in."
-   ],
-   "warningSigns": [
-    "Vertical or tilted double vision after a head injury: prompt medical assessment.",
-    "Double vision with headache, pain or other neurological symptoms: same-day urgent assessment."
-   ],
-   "prevention": [
-    "Head protection in cycling, motor and contact sports.",
-    "Prism glasses or surgery planned by an orthoptist and ophthalmologist for persistent symptoms."
-   ]
-  },
   "related": [
    "extraocular_muscles",
    "trochlear_nerve",
@@ -2984,28 +1980,9 @@
    "Attachments": "Trochlear fovea (sometimes a trochlear spine) of the orbital part of the frontal bone, a few millimetres behind the superomedial orbital rim",
    "Function": "Fibrocartilaginous pulley that redirects the superior oblique tendon backwards and laterally to the globe, so the muscle pulls from the front of the orbit",
    "Structure": "U-shaped fibrocartilaginous loop lined by a synovial sheath around the tendon",
-   "Clinical test": "Restricted elevation in adduction with a click suggests Brown syndrome; local tenderness worse on up-and-in gaze suggests trochleitis"
+   "Clinical test (for clinicians)": "Restricted elevation in adduction with a click suggests Brown syndrome; local tenderness worse on up-and-in gaze suggests trochleitis"
   },
   "function": "The trochlea is a small U-shaped fibrocartilaginous loop attached to the trochlear fovea of the frontal bone at the superomedial angle of the orbit. The tendon of superior oblique runs through it within a synovial sheath and then turns sharply backwards and laterally beneath superior rectus to insert behind the equator, so the functional origin of the muscle lies at the front of the orbit. This change of direction gives superior oblique its actions of intorsion, depression in adduction and abduction, and problems with tendon gliding here restrict elevation of the adducted eye.",
-  "activation": [
-   "Clinical test: ask the person to look in towards the nose and then up; limited elevation in adduction, sometimes with a palpable or audible click, suggests Brown syndrome.",
-   "Palpation: gentle pressure just inside the superomedial orbital rim locates the trochlea; tenderness that worsens on looking up and in suggests trochleitis."
-  ],
-  "pathology": {
-   "injuries": [
-    "Brown syndrome: restricted gliding of the superior oblique tendon through the trochlea, congenital or acquired after inflammation (e.g. rheumatoid arthritis, sinusitis) or trauma.",
-    "Trochleitis: inflammation of the pulley causing pain and tenderness at the inner upper orbit, sometimes with headache.",
-    "Displacement after superomedial orbital fractures or frontal sinus surgery, causing vertical or torsional double vision."
-   ],
-   "warningSigns": [
-    "New double vision with eyelid swelling, redness, fever or painful eye movements: emergency assessment for orbital cellulitis.",
-    "Persistent pain at the inner upper corner of the orbit with double vision: prompt eye review."
-   ],
-   "prevention": [
-    "Protective eyewear and helmets reduce orbital rim injuries in sport and work.",
-    "Prompt treatment of sinusitis and control of inflammatory arthritis may lower the risk of acquired trochlear inflammation."
-   ]
-  },
   "related": [
    "superior_oblique",
    "frontal_bone",
@@ -3037,25 +2014,6 @@
    "Action": "Extorsion (main); elevation (greatest in adduction) and abduction"
   },
   "function": "Inferior oblique is the only extraocular muscle that arises from the front of the orbit rather than its apex, running backwards and laterally beneath inferior rectus to insert on the back of the globe near the macula. Pulling from in front and below, it elevates the eye most in adduction and extorts it in primary position, opposing superior oblique. Its nerve also carries the parasympathetic fibres for pupillary constriction and accommodation to the ciliary ganglion.",
-  "activation": [
-   "Clinical test: ask the person to look in towards the nose and then up.",
-   "Head-tilt and alternate cover tests by an orthoptist to distinguish inferior oblique overaction from superior oblique weakness."
-  ],
-  "pathology": {
-   "injuries": [
-    "Inferior oblique overaction: upshoot of the adducting eye, common with childhood esotropia and superior oblique palsy, giving a V-pattern squint.",
-    "Brown syndrome can mimic inferior oblique palsy because both limit elevation in adduction.",
-    "Injury during lower lid, orbital floor or lacrimal surgery, causing double vision."
-   ],
-   "warningSigns": [
-    "A child whose eye drifts upwards when looking to the side, or who tilts the head: orthoptic review.",
-    "New double vision after eyelid or orbital surgery: report promptly to the surgical team."
-   ],
-   "prevention": [
-    "Childhood vision screening to detect squint and amblyopia early.",
-    "Eye protection in high-risk activities."
-   ]
-  },
   "related": [
    "extraocular_muscles",
    "oculomotor_nerve",
@@ -3088,28 +2046,6 @@
    "Action": "Elevates and retracts the upper eyelid"
   },
   "function": "Levator palpebrae superioris runs forwards above superior rectus from the orbital apex and fans out behind the orbital septum into a broad aponeurosis that inserts into the upper tarsal plate and eyelid skin. Whitnall's superior transverse ligament acts as a fulcrum, redirecting its pull from horizontal to vertical. It holds the upper lid open, opposed by orbicularis oculi (CN VII), and its deep smooth-muscle portion (Müller's muscle) adds sympathetic tone. Because both levators are supplied from one midline subnucleus, a lesion there causes ptosis of both eyes.",
-  "activation": [
-   "Levator function test: with the brow fixed by the examiner's thumb, measure lid-margin excursion from full downgaze to full upgaze (normal about 12-17 mm).",
-   "Marginal reflex distance 1: distance from the upper lid margin to the corneal light reflex (normal about 4-5 mm).",
-   "Fatigue and ice-pack tests: sustained upgaze for 60 s worsens myasthenic ptosis, and 2 minutes of ice over the lid temporarily improves it."
-  ],
-  "pathology": {
-   "injuries": [
-    "Aponeurotic (involutional) ptosis: stretching or detachment of the aponeurosis with age, contact lens wear or eye surgery; levator function is good and the lid crease is high.",
-    "Congenital ptosis: poorly developed levator with reduced function, risking amblyopia if the pupil is covered.",
-    "Third nerve palsy: complete ptosis with the eye turned down and out.",
-    "Myasthenic ptosis: variable, fatigable and often asymmetric."
-   ],
-   "warningSigns": [
-    "Sudden ptosis with a dilated pupil, eye pain or headache: emergency assessment.",
-    "Ptosis that varies through the day with double vision: urgent medical assessment for myasthenia gravis; any swallowing or breathing difficulty needs emergency care (myasthenic crisis).",
-    "Ptosis covering the pupil in a baby or young child: prompt referral to prevent amblyopia."
-   ],
-   "prevention": [
-    "Handle the lids gently when inserting and removing contact lenses, as long-term hard lens wear is a recognised cause of aponeurotic ptosis.",
-    "Avoid vigorous eye rubbing and remove eye make-up gently."
-   ]
-  },
   "related": [
    "extraocular_muscles",
    "superior_tarsal_muscle",
@@ -3141,23 +2077,6 @@
    "Action": "Raises the upper eyelid by about 2 mm; widens the eye in alertness and fear"
   },
   "function": "The superior tarsal muscle is a thin sheet of smooth muscle on the underside of levator palpebrae superioris, running to the upper edge of the tarsal plate beneath the conjunctiva. Its sympathetic tone holds the lid about 2 mm higher than levator alone, which is why interruption of the oculosympathetic pathway produces the mild ptosis of Horner syndrome, and sympathetic arousal widens the eyes. It is the tissue shortened in the Müller muscle-conjunctival resection operation for mild ptosis.",
-  "activation": [
-   "Phenylephrine test: a 2.5% phenylephrine eye drop contracts Müller's muscle; a good lid rise predicts success of Müller muscle resection.",
-   "Apraclonidine test: in Horner syndrome the drop reverses the ptosis and pupil difference because of denervation supersensitivity."
-  ],
-  "pathology": {
-   "injuries": [
-    "Horner syndrome: interruption of the oculosympathetic pathway (brainstem stroke, carotid dissection, apical lung tumour, neck surgery) causes mild ptosis, a small pupil and reduced facial sweating.",
-    "Lid retraction in thyroid eye disease: sympathetic overactivity and fibrosis of Müller's muscle and levator."
-   ],
-   "warningSigns": [
-    "A new droopy eyelid with a small pupil, especially with neck, face or head pain: emergency assessment for carotid artery dissection.",
-    "Horner signs with shoulder or arm pain, cough or weight loss in a smoker: urgent investigation for an apical lung tumour."
-   ],
-   "prevention": [
-    "Report a new one-sided small pupil or droopy lid promptly: early treatment of carotid dissection reduces the risk of stroke."
-   ]
-  },
   "related": [
    "levator_palpebrae_superioris",
    "extraocular_muscles",
@@ -3244,19 +2163,6 @@
    "Outside the ring": "Lacrimal, frontal and trochlear nerves and the superior ophthalmic vein"
   },
   "function": "The common tendinous ring is an oval fibrous cuff at the orbital apex from which the four recti arise, forming the apex of the muscle cone. It surrounds the optic canal and the middle part of the superior orbital fissure, so the optic nerve, ophthalmic artery and most motor nerves to the eye enter the cone through it, while the trochlear, frontal and lacrimal nerves pass above and outside it. Because the superior and medial recti are adherent to the optic nerve sheath here, optic neuritis typically causes pain on eye movement.",
-  "pathology": {
-   "injuries": [
-    "Orbital apex syndrome: tumour, infection, inflammation or fracture at the ring causes loss of vision with paralysis of eye movements and forehead numbness.",
-    "Optic neuritis: inflammation of the optic nerve within the ring produces pain on moving the eye and reduced vision."
-   ],
-   "warningSigns": [
-    "Rapid loss of vision with painful or paralysed eye movements: emergency eye assessment.",
-    "Painful double vision with eye bulging, fever or sinus symptoms: emergency (orbital infection or cavernous sinus disease)."
-   ],
-   "prevention": [
-    "Prompt treatment of complicated sinusitis and diabetes-related infections reduces the risk of spread to the orbital apex."
-   ]
-  },
   "related": [
    "extraocular_muscles",
    "superior_rectus",
@@ -3288,19 +2194,6 @@
    "Clinical use": "Sub-Tenon's injection of anaesthetic or steroid is placed in the space between the sheath and the sclera"
   },
   "function": "The fascial sheath of the eyeball (Tenon's capsule) is a thin membrane enveloping the globe from the optic nerve to the corneal margin, separated from the sclera by the narrow episcleral space. The extraocular tendons pierce it on their way to the sclera, and it is reflected back along each muscle as a tubular sleeve; expansions from these sleeves attach to the orbital walls as the check ligaments and, below, form the suspensory ligament. It allows the globe to rotate smoothly in the orbital fat and provides a pocket for an orbital implant after removal of the eye.",
-  "pathology": {
-   "injuries": [
-    "Posterior scleritis and tenonitis: inflammation of the sheath causing deep eye pain, painful movements and lid swelling.",
-    "Orbital cellulitis: infection spreading from the sinuses into the orbit around the sheath."
-   ],
-   "warningSigns": [
-    "Swollen red eyelids with fever, painful or restricted eye movements or reduced vision: emergency assessment for orbital cellulitis.",
-    "A painful red eye with reduced vision or severe ache at night: same-day eye assessment."
-   ],
-   "prevention": [
-    "Prompt treatment of sinus infections, especially in children, and of underlying autoimmune disease."
-   ]
-  },
   "related": [
    "extraocular_muscles",
    "eye",
@@ -3413,28 +2306,6 @@
    "Embryology": "Occipital somite myoblasts that migrate forwards with the hypoglossal nerve"
   },
   "function": "The tongue is a muscular hydrostat made of four extrinsic muscles that anchor it to bone and palate and move it as a whole, and an intrinsic group that alters its shape. Apart from palatoglossus (vagus via the pharyngeal plexus), all are supplied by the hypoglossal nerve (CN XII). Together they shape speech sounds, position the food bolus, drive the oral phase of swallowing and help hold the airway open during sleep.",
-  "activation": [
-   "Tongue push-ups: press the whole tongue flat against the hard palate, hold 5 s, 10 repetitions, 2 sets daily.",
-   "Tongue-out and side-to-side: protrude the tongue maximally then touch each mouth corner slowly, 10 repetitions each way.",
-   "Resisted press: press the tongue tip against a spoon held by a clinician, 5 s holds, 10 repetitions (speech and swallow therapy)."
-  ],
-  "pathology": {
-   "injuries": [
-    "Hypoglossal nerve palsy: the protruded tongue deviates toward the weak side with ipsilateral atrophy and fasciculation.",
-    "Macroglossia or angioedema: tongue swelling threatens the airway.",
-    "Oral cancer: most commonly on the lateral border of the mobile tongue."
-   ],
-   "warningSigns": [
-    "Rapid tongue or lip swelling with breathing or swallowing difficulty: emergency care (call emergency services).",
-    "Tongue deviation, slurred speech or new swallowing difficulty of sudden onset: emergency stroke assessment.",
-    "A tongue ulcer or white or red patch persisting beyond 3 weeks: urgent dental or medical review."
-   ],
-   "prevention": [
-    "Avoid tobacco and heavy alcohol use to lower oral cancer risk.",
-    "Oropharyngeal (myofunctional) exercise programmes of tongue, palate and cheek movements, about 30 minutes daily for 3 months, reduced severity in trials of mild to moderate sleep apnoea, as an adjunct to standard treatment.",
-    "Good oral hygiene and regular dental checks for sharp teeth that cause ulceration."
-   ]
-  },
   "related": [
    "extrinsic_tongue_muscles",
    "intrinsic_tongue_muscles",
@@ -3462,26 +2333,6 @@
    "Blood supply": "Lingual artery; facial artery branches (submental, ascending palatine, tonsillar)"
   },
   "function": "The extrinsic tongue muscles arise from the mandible, hyoid, styloid process and soft palate and insert into the tongue. They protrude, retract, depress and elevate the tongue as a whole and set its position for chewing, swallowing and speech. Genioglossus, hyoglossus and styloglossus are supplied by the hypoglossal nerve; palatoglossus by the pharyngeal plexus of the vagus.",
-  "activation": [
-   "Protrude and retract: stick the tongue straight out, hold 5 s, then pull it back, 10 repetitions.",
-   "Lateralisation against resistance: push the tongue into each cheek against fingertip pressure, 5 s holds, 10 repetitions per side.",
-   "Elevation: lift the back of the tongue against the soft palate while saying \"k\" or \"g\", 20 repetitions."
-  ],
-  "pathology": {
-   "injuries": [
-    "Hypoglossal nerve injury: after carotid endarterectomy, neck surgery or skull base lesions the tongue deviates to the injured side.",
-    "Genioglossus collapse: reduced tone in sleep causes obstructive sleep apnoea.",
-    "Floor-of-mouth trauma: lacerations bleed profusely from the lingual vessels."
-   ],
-   "warningSigns": [
-    "Sudden tongue weakness or deviation with facial droop or speech change: emergency stroke care.",
-    "Loud snoring with witnessed apnoeas and daytime sleepiness: routine medical referral for a sleep assessment, sooner if sleepy while driving."
-   ],
-   "prevention": [
-    "Oropharyngeal (myofunctional) exercise programmes of tongue, palate and cheek movements, about 30 minutes daily for 3 months, reduced severity in trials of mild to moderate sleep apnoea, as an adjunct to standard treatment.",
-    "Side-sleeping and weight control reduce tongue-base airway collapse."
-   ]
-  },
   "related": [
    "genioglossus",
    "hyoglossus",
@@ -3514,26 +2365,6 @@
    "Action": "Protrudes the tongue; depresses its centre; lowest fibres draw the hyoid forward"
   },
   "function": "Genioglossus is the fan-shaped bulk of the tongue, lying either side of the median lingual septum above geniohyoid. Its posterior fibres pull the tongue forward and, through the hyoid attachment, enlarge the pharyngeal airway; the anterior fibres retract the tip. It is the principal protruder of the tongue (helped by the intrinsic transverse and vertical fibres), and its reflex activity during inspiration helps keep the airway patent.",
-  "activation": [
-   "Tongue protrusion: stick the tongue out as far as possible, hold 5 s, 10 repetitions, 2 sets daily.",
-   "Tongue-to-chin and nose reach: try to touch the chin then the nose, 10 repetitions each.",
-   "Clinical test: ask the patient to protrude the tongue; deviation toward the weak side indicates hypoglossal palsy."
-  ],
-  "pathology": {
-   "injuries": [
-    "Hypoglossal palsy: unopposed contralateral genioglossus pushes the tongue toward the paralysed side.",
-    "Obstructive sleep apnoea: reduced genioglossus tone lets the tongue base fall back.",
-    "Tongue-tie (ankyloglossia): a short frenulum limits protrusion."
-   ],
-   "warningSigns": [
-    "Sudden tongue deviation with weakness or speech difficulty: emergency stroke care.",
-    "Infant with feeding difficulty and restricted tongue movement: paediatric review."
-   ],
-   "prevention": [
-    "Oropharyngeal (myofunctional) exercise programmes of tongue, palate and cheek movements, about 30 minutes daily for 3 months, reduced severity in trials of mild to moderate sleep apnoea, as an adjunct to standard treatment.",
-    "Hypoglossal nerve stimulation is an option for selected CPAP-intolerant patients."
-   ]
-  },
   "related": [
    "mandible",
    "hypoglossal_nerve",
@@ -3566,26 +2397,6 @@
    "Note": "Chondroglossus, from the lesser horn, is sometimes described as part of it"
   },
   "function": "Hyoglossus is a thin quadrilateral sheet on the side of the tongue base, deep to mylohyoid. It is an important surgical landmark: the lingual nerve, submandibular duct, hypoglossal nerve and its accompanying veins lie on its superficial surface, while the lingual artery and glossopharyngeal nerve pass deep to it. Contraction depresses and retracts the tongue, flattening the dorsum when the mouth opens or the bolus is cleared.",
-  "activation": [
-   "Tongue depression: press the tongue down behind the lower teeth with the mouth open, hold 5 s, 10 repetitions.",
-   "Tongue retraction: pull the tip back toward the throat, hold 5 s, 10 repetitions.",
-   "Clinical test: ask the patient to protrude and move the tongue; asymmetry or wasting suggests hypoglossal weakness."
-  ],
-  "pathology": {
-   "injuries": [
-    "Hypoglossal nerve lesion: atrophy and weakness of the tongue sides.",
-    "Submandibular or floor-of-mouth surgery: risk to the nerve and lingual artery lying either side of the muscle.",
-    "Lingual haemorrhage: the lingual artery may need ligation through the hyoglossus triangle."
-   ],
-   "warningSigns": [
-    "New tongue weakness or wasting: prompt medical review for a neurological or skull base cause; sudden onset with other stroke signs: emergency services.",
-    "Bleeding from the tongue not stopping with 10 min of firm pressure: emergency care."
-   ],
-   "prevention": [
-    "In submandibular and floor-of-mouth surgery the lingual and hypoglossal nerves are identified on the surface of hyoglossus before deeper structures are divided.",
-    "Swallow therapy exercises for persistent tongue weakness."
-   ]
-  },
   "related": [
    "hypoglossal_nerve",
    "hyoid_bone",
@@ -3647,27 +2458,6 @@
    "Action": "Retracts the tongue and draws it up and back; elevates the sides"
   },
   "function": "Styloglossus is the smallest and shortest of the styloid muscles. It runs forward and down between the internal and external carotid arteries to enter the side of the tongue. Acting with its partner it retracts and elevates the back of the tongue, completing the oral phase of swallowing when the bolus is propelled into the oropharynx.",
-  "activation": [
-   "Tongue retraction: draw the tongue straight back into the mouth, hold 5 s, 10 repetitions.",
-   "Say \"k, g, ng\" repeatedly (back-of-tongue sounds), 20 repetitions.",
-   "Clinical test: observe symmetric tongue retraction after protrusion."
-  ],
-  "pathology": {
-   "injuries": [
-    "Elongated styloid process (Eagle syndrome): throat pain and a foreign-body sensation along the styloid chain.",
-    "Hypoglossal palsy: reduced tongue retraction.",
-    "Parapharyngeal surgery: styloid structures lie close to the carotids and are at risk."
-   ],
-   "warningSigns": [
-    "Persistent unilateral throat or ear pain on swallowing or head turning: medical or ENT review.",
-    "Sudden tongue weakness: emergency stroke care.",
-    "Neck pain followed by a droopy eyelid, small pupil or stroke symptoms in someone with an elongated styloid: emergency services (possible carotid dissection)."
-   ],
-   "prevention": [
-    "Effortful swallow (squeeze the tongue base back, 10 repetitions, 3 times daily) in dysphagia under therapist guidance.",
-    "Persistent Eagle syndrome symptoms are assessed by an ENT surgeon; confirmed cases may need surgical shortening of the styloid process."
-   ]
-  },
   "related": [
    "temporal_bone",
    "hypoglossal_nerve",
@@ -3698,26 +2488,6 @@
    "Action": "Elevates the back of the tongue and narrows the oropharyngeal isthmus"
   },
   "function": "Palatoglossus lies in the anterior tonsillar pillar (palatoglossal arch), forming the boundary between mouth and oropharynx. Although classed with the tongue muscles, it is supplied by the vagus through the pharyngeal plexus, not the hypoglossal nerve. Contraction raises the back of the tongue and lowers the soft palate, closing the oropharyngeal isthmus to retain the bolus in the mouth until swallowing begins.",
-  "activation": [
-   "Say \"k\" or \"g\" repeatedly, 20 repetitions.",
-   "Gargle 10 mL of water for 30 s without swallowing, 3 rounds, to engage the tongue base against the palate.",
-   "Clinical test: the palate and uvula rise on saying \"ah\" and the gag reflex (CN IX afferent, CN X efferent) is symmetric."
-  ],
-  "pathology": {
-   "injuries": [
-    "Tonsillectomy: the muscle forms the anterior pillar; deep dissection risks bleeding and scarring.",
-    "Peritonsillar abscess: swelling of the soft palate displaces the pillars and uvula.",
-    "Vagal lesion: palatal weakness with the uvula pulled toward the normal side."
-   ],
-   "warningSigns": [
-    "Severe unilateral sore throat with muffled voice, trismus and drooling: urgent same-day medical care (possible quinsy); emergency services if breathing is difficult.",
-    "Difficulty swallowing with nasal regurgitation: prompt medical review."
-   ],
-   "prevention": [
-    "Treat tonsillitis promptly and complete prescribed antibiotics.",
-    "Dysphagia exercises such as the Masako manoeuvre (hold the tongue tip between the teeth while swallowing, 10 repetitions, 3 times daily) under speech therapist guidance."
-   ]
-  },
   "related": [
    "soft_palate_muscles",
    "palatopharyngeus",
@@ -3746,26 +2516,6 @@
    "Framework": "Lingual septum (midline) and lingual aponeurosis (beneath the dorsal mucosa)"
   },
   "function": "The intrinsic tongue muscles lie wholly within the tongue and have no bony attachments. Interlaced with each other and with the extrinsic fibres, they change the shape of the tongue by shortening, narrowing, widening, flattening and curling it. All are supplied by the hypoglossal nerve (CN XII). They are essential for articulation of consonants, manipulation of food and cleaning of the oral vestibule.",
-  "activation": [
-   "Tongue curling: curl the tip up toward the palate, then down toward the chin, 10 repetitions each.",
-   "Articulation drills (\"la la la\", \"ta ka\"), 1 min, 3 times daily.",
-   "Tongue-tip tracing: trace a circle around the lips both ways, 5 circles each direction."
-  ],
-  "pathology": {
-   "injuries": [
-    "Hypoglossal palsy or motor neurone disease: atrophy, fasciculation and slow, weak movements.",
-    "Glossitis: smooth sore tongue with B12, iron or folate deficiency.",
-    "Macroglossia: amyloidosis, hypothyroidism, acromegaly or Down syndrome enlarge the tongue, affecting speech, chewing and the airway."
-   ],
-   "warningSigns": [
-    "Tongue wasting with twitching and slurred speech: urgent neurological review.",
-    "Painful, smooth, red tongue with fatigue: medical review and blood tests for deficiency."
-   ],
-   "prevention": [
-    "Balanced diet with adequate B12, iron and folate.",
-    "Speech and language therapy for articulation difficulty."
-   ]
-  },
   "related": [
    "superior_longitudinal_muscle_of_tongue",
    "inferior_longitudinal_muscle_of_tongue",
@@ -3971,28 +2721,6 @@
    "Embryology": "4th pharyngeal arch (vagal muscles); tensor veli palatini from the 1st arch"
   },
   "function": "The soft palate is a mobile muscular curtain suspended from the posterior edge of the hard palate and stiffened by the palatine aponeurosis. Its muscles elevate and tense it to seal the nasopharynx during swallowing and speech, and lower it to open the nasal airway. All are supplied by the pharyngeal plexus (CN X with cranial accessory fibres) except tensor veli palatini, which is supplied by the nerve to medial pterygoid (CN V3). The tensor and levator also open the pharyngotympanic tube.",
-  "activation": [
-   "Sustained \"ah\": say \"ah\" for 5 s and watch the uvula rise symmetrically in a mirror, 10 repetitions.",
-   "Blowing against resistance: blow through a straw into water or a resistance device for 10 s, 5 repetitions (speech therapy for velopharyngeal closure).",
-   "Yawn or swallow with a closed mouth to feel the palate and tube open; Valsalva or Toynbee manoeuvre to equalise ear pressure."
-  ],
-  "pathology": {
-   "injuries": [
-    "Vagal or pharyngeal plexus palsy: nasal speech, nasal regurgitation and uvula deviation away from the lesion.",
-    "Cleft palate: failure of palatal muscle fusion causes velopharyngeal insufficiency and middle ear effusion.",
-    "Obstructive sleep apnoea: palatal collapse and snoring."
-   ],
-   "warningSigns": [
-    "Sudden nasal speech or swallowing difficulty with other neurological signs: emergency stroke assessment.",
-    "Persistent snoring with witnessed apnoeas and daytime sleepiness: medical review.",
-    "Recurrent middle ear fluid or hearing loss in a child with cleft palate: ENT review."
-   ],
-   "prevention": [
-    "Weight control, avoiding alcohol before bed and side sleeping reduce palatal snoring.",
-    "Speech therapy and surgical repair as advised for cleft palate.",
-    "Treat nasal allergy and congestion to protect tube function."
-   ]
-  },
   "related": [
    "tensor_veli_palatini",
    "levator_veli_palatini",
@@ -4023,27 +2751,6 @@
    "Action": "Tenses the soft palate; opens the pharyngotympanic tube on swallowing and yawning"
   },
   "function": "Tensor veli palatini is a thin triangular muscle whose tendon hooks around the pterygoid hamulus, changing direction by 90 degrees to spread out as the palatine aponeurosis. It is the only palatal muscle supplied by the trigeminal nerve. Its main role is to dilate the pharyngotympanic tube during swallowing and yawning, equalising middle ear pressure, and it tenses the palate so the levator can act against a firm plate.",
-  "activation": [
-   "Swallow or yawn repeatedly with the mouth closed, 10 repetitions, to open the tube.",
-   "Toynbee manoeuvre: pinch the nose and swallow, 3 attempts, to equalise ear pressure.",
-   "Chew gum during ascent or descent in flight to promote frequent tube opening."
-  ],
-  "pathology": {
-   "injuries": [
-    "Eustachian tube dysfunction: failure of the muscle to open the tube causes ear fullness and hearing change.",
-    "Cleft palate: abnormal insertion of the muscle leads to chronic otitis media with effusion in children.",
-    "V3 lesion: ipsilateral weakness of tube opening with other mandibular signs."
-   ],
-   "warningSigns": [
-    "Sudden hearing loss or severe ear pain: same-day medical review.",
-    "Child with persistent hearing difficulty or speech delay after colds: audiology and ENT assessment."
-   ],
-   "prevention": [
-    "Treat allergic rhinitis, and postpone flying or diving with a heavy cold where possible.",
-    "Equalise early and often during descent by swallowing, yawning or a gentle Valsalva manoeuvre.",
-    "Grommet surgery for persistent effusion as advised by ENT."
-   ]
-  },
   "related": [
    "sphenoid_bone",
    "medial_pterygoid",
@@ -4073,26 +2780,6 @@
    "Action": "Elevates the soft palate to close the nasopharyngeal isthmus"
   },
   "function": "Levator veli palatini descends obliquely through the lateral nasopharynx, passing beneath the pharyngotympanic tube and above the superior constrictor. It forms a sling that lifts the soft palate up and back against the posterior pharyngeal wall (Passavant ridge) in swallowing and in producing oral consonants and vowels. The muscle also contributes slightly to tube opening.",
-  "activation": [
-   "Say \"ah\" in a mirror for 5 s: both sides of the palate should lift symmetrically, 10 repetitions.",
-   "Blow up a balloon or blow bubbles through a straw without air leaking from the nose, 5 repetitions.",
-   "Clinical test (nose-pinch test): say 'ee' or a sentence without nasal sounds while the nostrils are alternately pinched and released; a change in resonance indicates air escaping through the nose (velopharyngeal insufficiency)."
-  ],
-  "pathology": {
-   "injuries": [
-    "Vagal lesion: palate droops on the affected side and the uvula deviates to the healthy side.",
-    "Velopharyngeal insufficiency: nasal speech and nasal regurgitation after cleft repair, adenoidectomy or neuromuscular disease.",
-    "Diphtheria and bulbar palsy: palatal paralysis."
-   ],
-   "warningSigns": [
-    "Sudden nasal voice and swallowing difficulty: emergency stroke or neurological assessment.",
-    "Persistent nasal speech in a child: speech and language and ENT review."
-   ],
-   "prevention": [
-    "Speech therapy for velopharyngeal function after cleft repair.",
-    "Vaccination against diphtheria."
-   ]
-  },
   "related": [
    "palatine_aponeurosis",
    "tensor_veli_palatini",
@@ -4124,26 +2811,6 @@
    "Action": "Shortens and elevates the uvula; thickens the dorsum of the soft palate"
   },
   "function": "Musculus uvulae is a paired slip running down the midline of the soft palate into the uvula. Contraction shortens and lifts the uvula and bulks up the nasal surface of the palate, helping to fill the gap between the palate and the posterior pharyngeal wall during nasopharyngeal closure. The uvula also keeps food and fluid from passing back into the nasopharynx and contributes to speech.",
-  "activation": [
-   "Say \"ah\" and observe the uvula rise centrally, 10 repetitions.",
-   "Gargle with 10 mL of water for 30 s, 3 rounds, to engage the palate and uvula.",
-   "Clinical test: uvula deviation on phonation indicates a vagal lesion on the opposite side."
-  ],
-  "pathology": {
-   "injuries": [
-    "Uvulitis: painful swollen uvula after infection, allergy or irritants.",
-    "Bifid uvula: a mild form of cleft that may accompany submucous cleft palate.",
-    "Snoring: an elongated uvula contributes to vibration of the soft palate."
-   ],
-   "warningSigns": [
-    "Uvular swelling with breathing or swallowing difficulty or drooling: emergency care.",
-    "Uvula deviation with other cranial nerve signs: urgent neurological review."
-   ],
-   "prevention": [
-    "Avoid smoking and irritants; treat allergy and reflux.",
-    "Hydration and throat lozenges for mild irritation."
-   ]
-  },
   "related": [
    "soft_palate_muscles",
    "palatine_aponeurosis",
@@ -4173,27 +2840,6 @@
    "Action": "Depresses the soft palate; narrows the oropharyngeal isthmus; elevates the pharynx and larynx"
   },
   "function": "Palatopharyngeus forms the posterior tonsillar pillar (palatopharyngeal arch), with the palatine tonsil lying between it and palatoglossus. It pulls the pharyngeal walls up and inward and lowers the palate, narrowing the isthmus and directing the bolus toward the oesophagus. Its upper fibres meet across the midline and, with the superior constrictor, form the Passavant ridge in velopharyngeal closure.",
-  "activation": [
-   "Effortful swallow: squeeze the throat muscles hard while swallowing, 10 repetitions, 3 times daily.",
-   "Shaker exercise (head lift while lying) or Mendelsohn manoeuvre (hold the larynx up mid-swallow for 2 to 3 s) under speech therapist guidance.",
-   "Clinical test: gag reflex with symmetric movement of the posterior pillars."
-  ],
-  "pathology": {
-   "injuries": [
-    "Tonsillectomy: the posterior pillar bounds the tonsil bed and is at risk of scarring.",
-    "Dysphagia: weakness after stroke impairs swallow safety.",
-    "Peritonsillar abscess: displacement of the pillars and uvula."
-   ],
-   "warningSigns": [
-    "Difficulty swallowing with coughing or choking on fluids: urgent medical or speech therapy assessment.",
-    "Sudden severe one-sided sore throat with drooling or trismus: urgent same-day care."
-   ],
-   "prevention": [
-    "Swallowing exercises as prescribed after stroke or head and neck cancer treatment.",
-    "Eat upright and take small mouthfuls if swallowing is impaired.",
-    "Do not smoke; treat tonsillitis promptly."
-   ]
-  },
   "related": [
    "soft_palate_muscles",
    "palatoglossus",
@@ -4223,26 +2869,6 @@
    "Clinical relevance": "Deficient in submucous cleft palate (bifid uvula, notched posterior hard palate, translucent midline zone)"
   },
   "function": "The palatine aponeurosis is a thin, strong fibrous sheet attached to the posterior border of the hard palate and expanded from the tendon of tensor veli palatini. It forms the firm framework of the soft palate, giving the palatal muscles a surface to insert into and keeping the palate rigid against the force of the levator muscles.",
-  "activation": [
-   "Say \"ah\" in a mirror for 5 s to see a symmetric palatal lift, 10 repetitions.",
-   "Blow through a straw into water for 10 s, 5 repetitions.",
-   "Clinical test: palatal elevation and uvula position on phonation."
-  ],
-  "pathology": {
-   "injuries": [
-    "Submucous cleft palate: deficiency of the aponeurosis and muscle with an intact mucosa, causing nasal speech.",
-    "Cleft palate repair: scarring of the aponeurosis alters velopharyngeal closure.",
-    "Trauma: penetrating injuries from objects in the mouth (e.g. in children)."
-   ],
-   "warningSigns": [
-    "Nasal speech or milk regurgitation through the nose in an infant: paediatric review.",
-    "Penetrating injury to the back of the palate or tonsil area (e.g. a child falling with a pencil or toothbrush in the mouth): emergency assessment, as the internal carotid artery lies close behind."
-   ],
-   "prevention": [
-    "Supervise young children with pencils or toothbrushes in the mouth.",
-    "Early speech therapy and surgical review for cleft anomalies."
-   ]
-  },
   "related": [
    "tensor_veli_palatini",
    "levator_veli_palatini",
@@ -4273,28 +2899,6 @@
    "Gaps": "Skull base to superior constrictor (tube, levator veli palatini); superior-middle (stylopharyngeus, CN IX); middle-inferior (internal laryngeal nerve, superior laryngeal vessels); below inferior (recurrent laryngeal nerve, inferior laryngeal artery)"
   },
   "function": "The pharyngeal wall has an outer circular layer of three overlapping constrictors and an inner longitudinal layer of elevators (stylopharyngeus, salpingopharyngeus and palatopharyngeus), all lined by mucosa and bound by the pharyngobasilar fascia. The constrictors contract in sequence from above downward to drive the bolus into the oesophagus, while the longitudinal muscles shorten and widen the pharynx and raise the larynx. Motor supply is the pharyngeal plexus (CN X), except stylopharyngeus (glossopharyngeal nerve, CN IX).",
-  "activation": [
-   "Effortful swallow: swallow hard, squeezing the tongue base and throat, 10 repetitions, 3 times daily (speech therapy).",
-   "Mendelsohn manoeuvre: hold the larynx at its highest point mid-swallow for 2 to 3 s, 10 repetitions.",
-   "Shaker head-lift: lying flat with shoulders down, lift the head to look at the toes for three 1-minute holds with 1-minute rests, then 30 quick repeated lifts, three times a day for 6 weeks, under speech and language therapist guidance."
-  ],
-  "pathology": {
-   "injuries": [
-    "Dysphagia after stroke or head and neck cancer treatment: weak or uncoordinated constriction causes aspiration.",
-    "Zenker diverticulum: mucosal pouch through the weak gap above cricopharyngeus.",
-    "Foreign body impaction: fish bones commonly lodge in the tonsil, tongue base, vallecula or piriform fossa."
-   ],
-   "warningSigns": [
-    "Coughing or choking with meals, recurrent chest infections or weight loss: urgent medical and speech therapy assessment.",
-    "Sudden inability to swallow saliva, drooling or stridor: emergency care.",
-    "Persistent sore throat or lump in the throat beyond 3 weeks: urgent medical review (cancer exclusion)."
-   ],
-   "prevention": [
-    "Sit upright to eat and take small mouthfuls; follow speech therapist advice on food and fluid consistency.",
-    "Do not smoke; limit alcohol to reduce pharyngeal cancer risk.",
-    "Swallowing exercises started early during head and neck radiotherapy."
-   ]
-  },
   "related": [
    "superior_pharyngeal_constrictor",
    "middle_pharyngeal_constrictor",
@@ -4326,26 +2930,6 @@
    "Parts": "Pterygopharyngeal, buccopharyngeal, mylopharyngeal and glossopharyngeal parts (named by origin)"
   },
   "function": "The superior constrictor is the uppermost and weakest of the three constrictors, forming a quadrilateral sheet around the oropharynx and nasopharynx. Its lower border overlaps the middle constrictor, and its upper free border leaves a gap (sinus of Morgagni) through which the pharyngotympanic tube, levator veli palatini and ascending palatine artery pass. Together with palatopharyngeus it creates the Passavant ridge that seals the nasopharynx from the oropharynx in swallowing and speech.",
-  "activation": [
-   "Effortful swallow with chin tuck: swallow hard, 10 repetitions, 3 times daily.",
-   "Blow against resistance (straw in water) for 10 s, 5 repetitions, for velopharyngeal closure.",
-   "Clinical test: ask the patient to say \"ah\" and observe the posterior pharyngeal wall contracting toward the midline (curtain sign if the glossopharyngeal or vagal supply is damaged)."
-  ],
-  "pathology": {
-   "injuries": [
-    "Stroke or vagal palsy: weak pharyngeal squeeze and pooling of secretions.",
-    "Velopharyngeal insufficiency: hypernasal speech from incomplete closure.",
-    "Nasopharyngeal cancer: tumour infiltration through the sinus of Morgagni."
-   ],
-   "warningSigns": [
-    "Swallowing difficulty with nasal regurgitation or coughing: medical review.",
-    "Unilateral neck lump, blocked ear or nosebleeds persisting more than 3 weeks: urgent ENT review."
-   ],
-   "prevention": [
-    "Swallowing therapy after stroke.",
-    "Do not smoke; in endemic regions limit Cantonese-style salted fish, a nitrosamine-rich food linked to nasopharyngeal cancer."
-   ]
-  },
   "related": [
    "pterygomandibular_raphe",
    "pharyngobasilar_fascia",
@@ -4376,26 +2960,6 @@
    "Parts": "Chondropharyngeal and ceratopharyngeal parts"
   },
   "function": "The middle constrictor is a fan-shaped sheet arising from the hyoid bone that overlaps the superior constrictor above and is overlapped by the inferior constrictor below, and squeezes the bolus downwards as part of the pharyngeal peristaltic wave. The stylopharyngeus and glossopharyngeal nerve enter the pharynx through the gap between its upper border and the superior constrictor, whereas the internal laryngeal nerve and superior laryngeal vessels pierce the thyrohyoid membrane below it.",
-  "activation": [
-   "Effortful swallow: 10 repetitions, 3 times daily.",
-   "Mendelsohn manoeuvre: hold the larynx raised for 2 to 3 s mid-swallow, 10 repetitions.",
-   "Tongue-hold (Masako) swallow: swallow with the tongue tip gently held between the teeth, 10 repetitions."
-  ],
-  "pathology": {
-   "injuries": [
-    "Pharyngeal dysphagia: residue in the valleculae after swallowing in stroke or neuromuscular disease.",
-    "Foreign body impaction: sharp items lodge at the level of the hyoid.",
-    "Post-radiotherapy fibrosis: stiff pharyngeal walls and poor squeeze."
-   ],
-   "warningSigns": [
-    "Food sticking in the throat, recurrent pneumonia or weight loss: urgent medical review.",
-    "Complete obstruction or inability to speak while eating: emergency (call emergency services)."
-   ],
-   "prevention": [
-    "Chew thoroughly, eat slowly and avoid talking with food in the mouth.",
-    "Early swallowing therapy during and after radiotherapy."
-   ]
-  },
   "related": [
    "hyoid_bone",
    "stylopharyngeus",
@@ -4428,26 +2992,6 @@
    "Parts": "Thyropharyngeus (oblique propulsive fibres) and cricopharyngeus (horizontal fibres, upper oesophageal sphincter)"
   },
   "function": "The inferior constrictor is the thickest constrictor and has two parts: the obliquely oriented thyropharyngeus and the horizontal cricopharyngeus, which forms the upper oesophageal sphincter and is tonically contracted except during swallowing, belching and vomiting. The weak triangle between the two parts (Killian dehiscence) is the site of herniation in Zenker diverticulum. The external laryngeal nerve runs on its surface, giving it twigs on the way to cricothyroid, and the recurrent laryngeal nerve enters the larynx deep to its lower border.",
-  "activation": [
-   "Effortful swallow: 10 repetitions, 3 times daily.",
-   "Shaker head-lift: lying flat with shoulders down, lift the head to look at the toes for three 1-minute holds with 1-minute rests, then 30 quick repeated lifts, three times a day for 6 weeks; it strengthens the suprahyoid muscles and widens upper oesophageal sphincter opening.",
-   "Chin tuck against resistance: squeeze a soft ball (about 12 cm) between the chin and upper chest, three 60 s holds then 30 repeated squeezes, daily, an alternative to the Shaker exercise."
-  ],
-  "pathology": {
-   "injuries": [
-    "Zenker diverticulum: pouch through Killian dehiscence causing regurgitation of undigested food, halitosis and gurgling.",
-    "Cricopharyngeal dysfunction: failure of upper oesophageal sphincter relaxation causing dysphagia.",
-    "Thyroid surgery: injury to the external or recurrent laryngeal nerves."
-   ],
-   "warningSigns": [
-    "Regurgitation of undigested food, progressive dysphagia or weight loss: urgent medical referral (endoscopy or swallow study).",
-    "Hoarseness after neck surgery: prompt review by the surgical team; noisy breathing or breathlessness is an emergency."
-   ],
-   "prevention": [
-    "Treating reflux may ease throat symptoms associated with cricopharyngeal spasm.",
-    "Swallowing exercises as prescribed; cricopharyngeal myotomy for selected persistent cases."
-   ]
-  },
   "related": [
    "thyropharyngeus",
    "cricopharyngeus",
@@ -4513,28 +3057,6 @@
    "Action": "Tonically closes the upper oesophageal sphincter at rest; relaxes and is pulled open by hyolaryngeal elevation during swallowing, belching and vomiting"
   },
   "function": "Cricopharyngeus is the lowest, horizontal part of the inferior constrictor, a muscular sling attached only to the two sides of the cricoid cartilage and continuous around the back without a raphe. With the adjoining upper oesophageal muscle it forms the upper oesophageal sphincter, which stays contracted between swallows to keep air out of the oesophagus during breathing and to limit reflux of oesophageal contents into the pharynx. During a swallow it relaxes and is pulled open as the suprahyoid muscles draw the hyoid and larynx upwards and forwards, so either poor relaxation or weak hyolaryngeal elevation leaves residue and raises aspiration risk.",
-  "activation": [
-   "Shaker head-lift: lying flat with shoulders down, lift the head to look at the toes for three 1-minute holds with 1-minute rests, then 30 quick repeated lifts, three times a day for 6 weeks; it strengthens the suprahyoids and widens sphincter opening.",
-   "Mendelsohn manoeuvre: during a swallow feel the larynx rise and hold it at the top for 2-3 s by squeezing, 10 repetitions, under speech and language therapist guidance, to prolong sphincter opening.",
-   "Clinical assessment: videofluoroscopy or high-resolution pharyngeal manometry shows sphincter relaxation and opening."
-  ],
-  "pathology": {
-   "injuries": [
-    "Zenker (pharyngeal pouch) diverticulum: mucosa herniates through Killian dehiscence above cricopharyngeus, associated with reduced sphincter compliance in older adults.",
-    "Cricopharyngeal dysfunction (cricopharyngeal bar): failure to relax or open fully causes a feeling of food sticking at the throat and residue after swallowing.",
-    "Globus pharyngeus: a persistent lump-in-the-throat sensation without true swallowing difficulty, sometimes associated with raised sphincter tone or reflux and usually benign."
-   ],
-   "warningSigns": [
-    "Food sticking in the throat with progressive difficulty swallowing, regurgitation of undigested food, coughing on swallowing or weight loss: urgent medical referral for endoscopy or a swallow study.",
-    "A lump-in-the-throat feeling with pain, hoarseness, a neck lump or weight loss: urgent ENT review to exclude cancer.",
-    "Food stuck in the throat with inability to swallow saliva or difficulty breathing: emergency services."
-   ],
-   "prevention": [
-    "Swallowing rehabilitation (Shaker or chin-tuck-against-resistance exercises) prescribed by a speech and language therapist can improve sphincter opening after stroke or in older adults.",
-    "When swallowing is impaired, eat upright, take small mouthfuls and stay upright for 30 minutes after meals.",
-    "Persistent cricopharyngeal dysfunction or a symptomatic pouch may be treated by dilatation, botulinum toxin or myotomy (endoscopic or open)."
-   ]
-  },
   "related": [
    "inferior_pharyngeal_constrictor",
    "thyropharyngeus",
@@ -4565,26 +3087,6 @@
    "Action": "Elevates and widens the pharynx and raises the larynx during swallowing and speech"
   },
   "function": "Stylopharyngeus is a long slender muscle that descends between the superior and middle constrictors, accompanied by the glossopharyngeal nerve, which winds around its lateral border. It is the sole muscle supplied by CN IX. By lifting the pharynx and larynx it shortens and dilates the pharynx to receive the bolus and helps the epiglottis tilt over the laryngeal inlet.",
-  "activation": [
-   "Say \"ah\" with a yawn: the pharynx lifts and widens, 10 repetitions.",
-   "Effortful swallow with laryngeal elevation, 10 repetitions, 3 times daily.",
-   "Clinical test: gag reflex with the glossopharyngeal afferent limb; uvula deviation is assessed along with the efferent vagus."
-  ],
-  "pathology": {
-   "injuries": [
-    "Glossopharyngeal nerve lesion: loss of the gag reflex, pharyngeal sensory loss and mild dysphagia.",
-    "Eagle syndrome: an elongated styloid process or calcified stylohyoid ligament causes throat pain and a foreign-body sensation.",
-    "Tonsillectomy: the glossopharyngeal nerve lies in the tonsil bed close to the muscle."
-   ],
-   "warningSigns": [
-    "Severe stabbing throat or ear pain triggered by swallowing: prompt medical review (glossopharyngeal neuralgia; imaging excludes a compressive cause).",
-    "Persistent unilateral throat pain with head turning: ENT review."
-   ],
-   "prevention": [
-    "Treat tonsil and throat infection promptly.",
-    "Persistent Eagle syndrome symptoms are assessed by an ENT surgeon; surgical shortening of the styloid process helps most confirmed cases."
-   ]
-  },
   "related": [
    "temporal_bone",
    "glossopharyngeal_nerve",
@@ -4615,27 +3117,6 @@
    "Action": "Elevates the pharynx and may open the pharyngotympanic tube on swallowing"
   },
   "function": "Salpingopharyngeus is a slender muscle in the salpingopharyngeal fold, which runs down from the torus tubarius. It raises the pharynx and may help open the tube mouth. The pharyngeal recess (fossa of Rosenmüller), the commonest site of nasopharyngeal carcinoma, lies just behind the torus tubarius and the upper end of this fold.",
-  "activation": [
-   "Swallow with the lips closed or yawn, 10 repetitions, to open the tube.",
-   "Valsalva or Toynbee manoeuvre to equalise ear pressure, 3 attempts.",
-   "Chew gum during flight descent to stimulate frequent swallowing."
-  ],
-  "pathology": {
-   "injuries": [
-    "Eustachian tube dysfunction: blockage and fullness with colds, allergy or changing altitude.",
-    "Nasopharyngeal carcinoma: arises in the pharyngeal recess behind the fold.",
-    "Adenoid hypertrophy: obstruction of the tube opening in children."
-   ],
-   "warningSigns": [
-    "Persistent one-sided blocked ear with fluid in an adult: urgent ENT review to exclude a nasopharyngeal tumour.",
-    "Neck lump with epistaxis or cranial nerve symptoms: urgent referral."
-   ],
-   "prevention": [
-    "Treat allergic rhinitis and avoid flying with severe nasal congestion.",
-    "Do not smoke.",
-    "Children with persistent glue ear: ENT and audiology follow-up."
-   ]
-  },
   "related": [
    "auditory_tube",
    "palatopharyngeus",
@@ -4663,26 +3144,6 @@
    "Clinical relevance": "Its deficiency at the sinus of Morgagni lets nasopharyngeal tumour and infection spread laterally"
   },
   "function": "The pharyngobasilar fascia is the thick fibrous layer of the upper pharyngeal wall lying between the mucosa and the superior constrictor. It anchors the pharynx to the skull base and keeps the nasopharynx patent. Its upper margin is deficient laterally, creating the gap that transmits the pharyngotympanic tube and levator veli palatini.",
-  "activation": [
-   "No voluntary activation; maintain pharyngeal function through swallowing practice (effortful swallow, 10 repetitions, 3 times daily).",
-   "Yawn or swallow to open the pharyngotympanic tube, 10 repetitions.",
-   "Clinical examination is by nasendoscopy."
-  ],
-  "pathology": {
-   "injuries": [
-    "Nasopharyngeal carcinoma: spreads through the sinus of Morgagni or erodes the fascia.",
-    "Retropharyngeal abscess: infection in the plane behind the buccopharyngeal fascia.",
-    "Post-radiotherapy fibrosis: stiffness and dysphagia."
-   ],
-   "warningSigns": [
-    "Fever, neck stiffness or inability to swallow with drooling: emergency care.",
-    "Neck lump with unilateral blocked ear or nosebleeds: urgent ENT review."
-   ],
-   "prevention": [
-    "Do not smoke; treat throat infections early.",
-    "Swallowing exercises during and after radiotherapy."
-   ]
-  },
   "related": [
    "superior_pharyngeal_constrictor",
    "occipital_bone",
@@ -4713,20 +3174,6 @@
    "Relations": "Forms the front wall of the retropharyngeal space; the alar fascia lies behind it, with the danger space further back"
   },
   "function": "The buccopharyngeal fascia is the thin areolar layer covering the outer surface of the pharyngeal constrictors and extending forwards over buccinator. Behind the pharynx it forms the front wall of the retropharyngeal space, which separates it from the alar and prevertebral fasciae and lets the pharynx move freely during swallowing. Infection from the nose, pharynx or teeth can collect in this space and track down into the mediastinum.",
-  "pathology": {
-   "injuries": [
-    "Retropharyngeal abscess: infection of retropharyngeal lymph nodes (mostly in young children), pharyngeal injury or a foreign body collects behind the fascia.",
-    "Descending mediastinitis: deep neck infection spreads along the retropharyngeal and danger spaces into the chest."
-   ],
-   "warningSigns": [
-    "Fever with neck stiffness, painful swallowing, drooling, a muffled voice or noisy breathing, especially in a child: emergency care.",
-    "Chest pain and worsening illness after a throat infection or pharyngeal injury: emergency assessment for mediastinitis."
-   ],
-   "prevention": [
-    "Prompt treatment of pharyngeal and dental infections and early assessment of throat injuries, such as a child falling with an object in the mouth.",
-    "Seek care for persistent throat pain after a suspected swallowed fish or chicken bone."
-   ]
-  },
   "related": [
    "pharyngobasilar_fascia",
    "superior_pharyngeal_constrictor",
@@ -4755,26 +3202,6 @@
    "Clinical use": "Landmark for the inferior alveolar nerve block (palpable as a fold of mucosa)"
   },
   "function": "The pterygomandibular raphe is a tendinous band that stretches from the pterygoid hamulus to the mandible behind the last molar. It joins buccinator, which compresses the cheek, to the superior constrictor, which compresses the pharynx, forming a continuous muscle loop from lips to oesophagus. It raises a visible mucosal fold behind the last molars, in front of the palatoglossal arch, and the needle for the inferior alveolar nerve block is inserted just lateral to it.",
-  "activation": [
-   "Wide mouth opening stretches the raphe, making the fold visible, 5 s, 5 repetitions.",
-   "No voluntary activation; contraction of buccinator and the constrictor tenses it during chewing and swallowing.",
-   "Clinical use: palpate the fold to guide the injection site."
-  ],
-  "pathology": {
-   "injuries": [
-    "Trismus: scarring or infection near the raphe limits mouth opening.",
-    "Inferior alveolar nerve block errors: a needle placed medial to the raphe can enter medial pterygoid (trismus) or the parapharyngeal space, and one placed too far back can reach the parotid and cause temporary facial palsy.",
-    "Oral cancer of the retromolar trigone: involves the raphe and spreads to the pharynx."
-   ],
-   "warningSigns": [
-    "Painful restricted mouth opening with swelling after dental work: urgent dental or medical review.",
-    "Non-healing ulcer behind the last molar: urgent referral."
-   ],
-   "prevention": [
-    "Regular dental checks and prompt treatment of wisdom tooth infection.",
-    "Jaw-opening stretches after surgery or radiotherapy: 5 repetitions, 30 s holds, 3 times daily."
-   ]
-  },
   "related": [
    "buccinator",
    "superior_pharyngeal_constrictor",
@@ -4803,26 +3230,6 @@
    "Function": "Midline fibrous seam where the left and right constrictors meet and interdigitate"
   },
   "function": "The pharyngeal raphe is the midline tendinous seam of the posterior pharyngeal wall, where the three constrictors of each side meet. It runs from the pharyngeal tubercle to the cricopharyngeal junction and gives a firm line of attachment so that the paired muscles pull the wall inward symmetrically during swallowing.",
-  "activation": [
-   "No voluntary activation; swallow practice trains the muscles that attach to it (effortful swallow, 10 repetitions, 3 times daily).",
-   "Mendelsohn manoeuvre, 10 repetitions under therapist supervision.",
-   "Examination is by nasendoscopy or videofluoroscopy."
-  ],
-  "pathology": {
-   "injuries": [
-    "Zenker diverticulum: posterior herniation through Killian dehiscence above the cricopharyngeus.",
-    "Post-radiotherapy fibrosis: tight pharyngeal wall.",
-    "Pharyngeal perforation: trauma from endoscopy or foreign body."
-   ],
-   "warningSigns": [
-    "Regurgitation of food, dysphagia or neck swelling after instrumentation: urgent medical care.",
-    "Fever with severe throat pain after swallowing a sharp object: emergency care."
-   ],
-   "prevention": [
-    "Eat slowly and chew well; avoid very hard or sharp-edged foods when swallowing is poor.",
-    "Seek assessment for progressive dysphagia early."
-   ]
-  },
   "related": [
    "superior_pharyngeal_constrictor",
    "middle_pharyngeal_constrictor",
@@ -4852,28 +3259,6 @@
    "Role": "Acoustic (stapedial) reflex damps loud low-frequency sound and self-generated noise"
   },
   "function": "The two tiny middle ear muscles protect the inner ear and tune the ossicular chain: tensor tympani (attached to the malleus, supplied by the mandibular nerve) and stapedius (attached to the stapes, supplied by the facial nerve). They contract reflexly to loud sound, dampening ossicular vibration, reducing masking by low-frequency noise and stiffening the chain. Stapedius is the smallest skeletal muscle in the body.",
-  "activation": [
-   "Acoustic reflex test (tympanometry): a loud tone of about 85 dB triggers bilateral stapedius contraction, measured by a probe in the ear canal.",
-   "Voluntary ear rumbling: some people can contract tensor tympani at will and hear a low rumble; it also contracts with startle, chewing and swallowing.",
-   "Clinical test: stapedial reflex absence localises facial or vestibulocochlear nerve lesions."
-  ],
-  "pathology": {
-   "injuries": [
-    "Hyperacusis: facial palsy paralyses stapedius and ordinary sounds become painfully loud.",
-    "Tinnitus and middle ear myoclonus: spasm of tensor tympani or stapedius produces clicking or thumping.",
-    "Otosclerosis: stapes fixation impairs conductive hearing and abolishes the stapedial reflex."
-   ],
-   "warningSigns": [
-    "Sudden hearing loss, with or without facial droop: emergency same-day medical care.",
-    "Persistent clicking or thumping in the ear: ENT assessment.",
-    "Loud sound sensitivity with facial weakness: urgent review."
-   ],
-   "prevention": [
-    "Use hearing protection at noisy venues (earplugs rated 20 to 30 dB) since the reflex is slow and cannot protect against sudden impact noise.",
-    "Follow the 60/60 guide for headphones: no more than about 60 per cent volume for about 60 minutes at a time.",
-    "Prompt treatment of facial palsy and middle ear infection."
-   ]
-  },
   "related": [
    "tensor_tympani",
    "stapedius",
@@ -4903,27 +3288,6 @@
    "Action": "Pulls the malleus medially, tensing the tympanic membrane and damping loud sounds"
   },
   "function": "Tensor tympani lies in a bony semicanal above the pharyngotympanic tube and sends a slender tendon around the cochleariform process to the malleus. Contraction draws the manubrium medially, tightening the tympanic membrane and reducing transmission of low-frequency sound, including chewing noise. In humans it contributes little to the acoustic reflex, which is mainly stapedial, but it contracts with startle, chewing, swallowing and vocalisation.",
-  "activation": [
-   "Yawn or chew: the muscle contracts with jaw movement and eating, producing a rumbling sensation.",
-   "Clinical test: acoustic reflex testing and tympanometry.",
-   "Startle response: an unexpected loud sound or a puff of air to the eye can evoke tensor tympani contraction, detectable as a pressure change on tympanometry."
-  ],
-  "pathology": {
-   "injuries": [
-    "Tonic tensor tympani syndrome (a proposed mechanism): heightened muscle activity is associated with fluttering, ear fullness, tinnitus and sound sensitivity, often with anxiety.",
-    "Eustachian tube dysfunction: tension and discomfort with pressure changes.",
-    "Acoustic shock: a sudden unexpected loud sound (e.g. through a headset) is associated with ear pain, fullness and sound sensitivity, thought to involve tensor tympani overactivity."
-   ],
-   "warningSigns": [
-    "Sudden hearing loss or severe ear pain: urgent same-day care.",
-    "Persistent ear fullness with fluttering over several weeks: ENT review."
-   ],
-   "prevention": [
-    "Use hearing protection at loud events and avoid prolonged loud headphone listening.",
-    "Stress reduction and sleep hygiene may lessen spasm symptoms.",
-    "Treat nasal allergy and colds that affect the Eustachian tube."
-   ]
-  },
   "related": [
    "malleus",
    "tympanic_membrane",
@@ -4953,28 +3317,6 @@
    "Action": "Pulls the stapes posteriorly, tilting the footplate and stiffening the ossicular chain"
   },
   "function": "Stapedius is the smallest skeletal muscle in the body, lodged in the pyramidal eminence of the posterior wall of the tympanic cavity. Its tendon passes forward to the neck of the stapes. Acting as the stapedial (acoustic) reflex, it contracts in response to sounds roughly 70-90 dB above the hearing threshold, reducing the movement of the stapes in the oval window and protecting the cochlea from loud noise.",
-  "activation": [
-   "Stapedial reflex testing: a tone of 85 to 100 dB contralaterally triggers contraction in the tested ear.",
-   "Vocalisation: stapedius contracts just before and during one's own speech, damping self-generated sound.",
-   "Clinical test: loss of the reflex with intact hearing suggests a facial nerve lesion proximal to the nerve to stapedius."
-  ],
-  "pathology": {
-   "injuries": [
-    "Bell palsy and facial nerve injury: stapedius paralysis causes hyperacusis (sounds painfully loud).",
-    "Otosclerosis: stapes fixation abolishes the reflex and causes conductive hearing loss.",
-    "Stapedial myoclonus: involuntary spasms cause objective clicking tinnitus."
-   ],
-   "warningSigns": [
-    "Facial droop with sound sensitivity: same-day assessment (Bell's palsy or Ramsay Hunt syndrome); emergency services if there are limb or speech symptoms.",
-    "Sudden sensorineural hearing loss: same-day ENT or emergency assessment, as steroid treatment works best when started early.",
-    "Persistent objective clicking in the ear: ENT referral."
-   ],
-   "prevention": [
-    "Ear protection in noisy workplaces (above 85 dB average exposure).",
-    "Early steroid treatment for Bell palsy when prescribed, with eye protection.",
-    "Treat ear infections promptly."
-   ]
-  },
   "related": [
    "stapes",
    "facial_nerve",

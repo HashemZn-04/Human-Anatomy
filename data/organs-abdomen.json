@@ -28,32 +28,6 @@
    "nafld"
   ],
   "function": "The largest internal organ, lying in the right upper quadrant beneath the diaphragm, with a dual blood supply from the hepatic artery and the portal vein. It stores glycogen and releases glucose during fasting and prolonged exercise, makes plasma proteins (albumin, clotting factors) and bile for fat digestion, and metabolises lipids. It also detoxifies drugs, alcohol and ammonia (urea cycle) and converts lactate back to glucose through the Cori cycle, which supports energy supply during endurance work.",
-  "activation": [
-   "Regular aerobic exercise of 150-240 min/week lowers liver fat even without weight loss; both moderate and vigorous intensities work.",
-   "Resistance training 2-3x/week improves insulin sensitivity and can modestly reduce liver fat, a useful option for people who find aerobic work difficult.",
-   "Long endurance efforts of 60-90 min or more deplete liver glycogen; taking in 30-60 g carbohydrate/hour maintains blood glucose and spares liver glycogen.",
-   "Losing 7-10% of body weight through diet and activity can reverse fatty liver and reduce liver inflammation."
-  ],
-  "pathology": {
-   "injuries": [
-    "Liver laceration: blunt trauma to the right lower ribs (contact sports, falls, handlebar impacts) tears the capsule and tissue, causing internal bleeding.",
-    "Metabolic dysfunction-associated steatotic liver disease (MASLD): fat builds up in the liver with insulin resistance, obesity and inactivity, and can progress to inflammation and fibrosis.",
-    "Alcohol-related liver disease: long-term heavy drinking leads from fatty liver to alcoholic hepatitis and eventually cirrhosis.",
-    "Viral hepatitis (A, B, C): infection inflames liver cells; chronic B and C can progress to cirrhosis."
-   ],
-   "warningSigns": [
-    "Right upper abdominal or right shoulder-tip pain after an impact, with dizziness, pallor or a rapid pulse (possible internal bleeding): seek emergency care.",
-    "Yellowing of the skin or eyes (jaundice), dark urine or pale stools: get prompt medical assessment.",
-    "Vomiting blood, black tarry stools or new confusion in someone with known liver disease: emergency.",
-    "Abdominal swelling, easy bruising, persistent itching or unexplained fatigue warrant medical review."
-   ],
-   "prevention": [
-    "150-300 min/week of moderate aerobic activity plus 2 resistance sessions; if overweight, aiming for 7-10% weight loss reduces liver fat.",
-    "Keep alcohol within national low-risk limits (e.g. UK: no more than 14 units/week, spread over 3 or more days, with drink-free days).",
-    "Get vaccinated against hepatitis A and B where recommended, and never share needles, razors or unsterile tattoo equipment.",
-    "Return to contact sport after a liver laceration only with surgical clearance; timing depends on injury grade, from several weeks for minor tears to 3-6 months for severe ones."
-   ]
-  },
   "related": [
    "gallbladder",
    "stomach",
@@ -80,32 +54,6 @@
    "stomach acid"
   ],
   "function": "A J-shaped muscular reservoir between the oesophagus and duodenum, lying mostly in the left upper quadrant and epigastrium. It stores food, churns it with acid and pepsin using three smooth-muscle layers, and releases chyme a little at a time through the pyloric sphincter. Parietal cells secrete hydrochloric acid and intrinsic factor (essential for vitamin B12 absorption), while vagal and hormonal signals such as gastrin and ghrelin regulate secretion, motility and hunger.",
-  "activation": [
-   "Eat pre-exercise meals 1-4 hours before training so the stomach can empty; large, high-fat or high-fibre meals slow emptying and raise the risk of GI distress.",
-   "Gut training: practise race-day carbohydrate intake (e.g. 60-90 g/hour) during long sessions over several weeks to improve tolerance.",
-   "Drink small amounts regularly to keep a moderate volume in the stomach, which speeds emptying; very concentrated (hypertonic) drinks slow it.",
-   "Light walking for 10-15 min after meals supports gastric emptying and post-meal blood glucose control."
-  ],
-  "pathology": {
-   "injuries": [
-    "Exercise-related reflux: raised abdominal pressure, jostling and a relaxed lower oesophageal sphincter push acid upward, especially in running and heavy lifting.",
-    "Peptic ulcer: Helicobacter pylori infection or regular NSAID use erodes the protective lining of the stomach.",
-    "Exercise-associated GI distress: blood flow to the gut drops during intense or hot exercise, causing nausea, cramping and vomiting.",
-    "Gastroenteritis: viral or bacterial infection causes vomiting, dehydration and loss of electrolytes."
-   ],
-   "warningSigns": [
-    "Vomiting blood or coffee-ground material, or black tarry stools: seek emergency care.",
-    "Sudden severe upper abdominal pain with a rigid, board-like abdomen (possible perforation): emergency.",
-    "Difficulty swallowing at any age, or unintentional weight loss, persistent vomiting or early fullness, especially over age 55: prompt medical review.",
-    "Chest pain that feels like heartburn but comes on with exertion should be treated as cardiac until proven otherwise."
-   ],
-   "prevention": [
-    "Avoid regular NSAID use around training unless medically advised, because it increases the risk of ulcers and gut bleeding.",
-    "Eat the pre-competition meal 3-4 hours before the start, low in fat and fibre, and trial all race-day foods and drinks in training first.",
-    "For reflux: avoid eating within 2-3 hours of lying down or hard training, raise the head of the bed, and limit personal trigger foods.",
-    "During gastroenteritis, use hand and food hygiene and oral rehydration; return to training once symptom-free for 24-48 hours and eating normally."
-   ]
-  },
   "related": [
    "esophagus",
    "intestines",
@@ -143,32 +91,6 @@
    "kidney stones"
   ],
   "function": "Paired bean-shaped retroperitoneal organs at roughly T12-L3; the right kidney sits slightly lower, beneath the liver. Around one million nephrons per kidney filter about 180 L of plasma daily, regulating fluid volume, electrolytes and acid-base balance, and controlling blood pressure partly through the renin-angiotensin-aldosterone system. They excrete urea and creatinine, release erythropoietin to stimulate red blood cell production, and activate vitamin D for calcium balance and bone health.",
-  "activation": [
-   "Regular moderate aerobic exercise helps control blood pressure and blood glucose; hypertension and diabetes are the two leading causes of chronic kidney disease.",
-   "Drink to thirst during exercise and use pale-straw urine as a practical guide; drinking far beyond thirst risks hyponatraemia.",
-   "Heat acclimatisation over 10-14 days of exercise in the heat expands plasma volume and improves the kidneys' conservation of water and sodium.",
-   "Altitude or hypoxic exposure increases renal erythropoietin release, boosting red blood cell production over several weeks."
-  ],
-  "pathology": {
-   "injuries": [
-    "Renal contusion or laceration: a blow to the flank (tackle, fall, kick) bruises or tears the kidney, causing blood in the urine.",
-    "Exertional rhabdomyolysis: extreme or unaccustomed exercise, especially eccentric work in the heat, releases myoglobin that can cause acute kidney injury.",
-    "Kidney stones: chronically concentrated urine from low fluid intake promotes crystal formation, causing severe colicky flank pain.",
-    "Acute kidney injury from heat illness or severe dehydration, made worse by NSAIDs reducing renal blood flow."
-   ],
-   "warningSigns": [
-    "Cola- or tea-coloured urine after intense exercise with marked muscle pain, swelling or weakness (possible rhabdomyolysis): seek urgent care.",
-    "Visible blood in the urine after a flank impact, or severe flank pain with dizziness: emergency evaluation.",
-    "Waves of severe flank pain spreading to the groin with fever, rigors or vomiting (possible infected, obstructed stone): urgent care.",
-    "Markedly reduced urine output, swelling of the ankles or face, or persistently foamy urine: prompt medical review, urgently if little or no urine is passed."
-   ],
-   "prevention": [
-    "Increase new high-volume or eccentric training gradually (about 10% per week) and avoid extreme sessions in the heat before acclimatising.",
-    "After a kidney stone, drink enough to produce at least 2.5 L of urine daily, with lower salt and moderate animal protein, to reduce recurrence.",
-    "Avoid NSAIDs before and during endurance events, particularly in hot conditions.",
-    "Wear flank and rib protection in high-risk contact sports; athletes with a single kidney should discuss sport choice and protective equipment with a specialist."
-   ]
-  },
   "related": [
    "aorta",
    "urinary_bladder",
@@ -196,32 +118,6 @@
    "ibs"
   ],
   "function": "The small intestine (duodenum, jejunum, ileum, roughly 3-6 m long) is the main site of digestion and nutrient absorption, with villi and microvilli greatly enlarging its surface; the terminal ileum absorbs vitamin B12 and bile salts. The large intestine (caecum, colon, rectum, about 1.5 m) absorbs water and electrolytes, hosts gut microbiota that ferment fibre into short-chain fatty acids, and stores faeces until defecation. The enteric nervous system coordinates peristalsis, modulated by parasympathetic (vagal and pelvic splanchnic) and sympathetic input.",
-  "activation": [
-   "Regular moderate physical activity speeds colonic transit and is associated with a lower risk of colon cancer.",
-   "Eat about 25-30 g/day of fibre from varied plant foods to feed the microbiota and keep bowel habits regular.",
-   "Gut training: gradually practise carbohydrate intake during long sessions, using glucose-fructose blends, to improve intestinal absorption and tolerance.",
-   "Walk after meals and respond promptly to the urge to defecate to support normal motility."
-  ],
-  "pathology": {
-   "injuries": [
-    "Exercise-associated GI syndrome: reduced gut blood flow and jostling during long or hot endurance events cause cramping, diarrhoea and occasionally bleeding (runner's trots).",
-    "Hollow viscus injury: blunt abdominal trauma (handlebar, seatbelt, kick) can perforate the bowel, sometimes with delayed symptoms.",
-    "Inguinal hernia: abdominal contents push through a weak point in the inguinal canal during straining or heavy lifting.",
-    "Irritable bowel syndrome or inflammatory bowel disease: gut-brain or immune-mediated disorders causing pain and altered bowel habit."
-   ],
-   "warningSigns": [
-    "Blood in the stool, black stools, or a persistent change in bowel habit over several weeks: medical review, urgently if bleeding is heavy.",
-    "Severe or worsening abdominal pain after a blow, with a rigid abdomen, fever or vomiting (possible perforation): emergency.",
-    "Abdominal distension with vomiting and inability to pass stool or gas (possible obstruction): seek urgent care.",
-    "Unexplained weight loss, iron-deficiency anaemia or diarrhoea that wakes a person from sleep: prompt medical review."
-   ],
-   "prevention": [
-    "If prone to GI symptoms, cut back on high-fibre, high-fat and high-FODMAP foods for 24-48 hours before long races, and trial the strategy in training.",
-    "Stay hydrated and avoid NSAIDs during endurance events, as both dehydration and NSAIDs increase intestinal injury and permeability.",
-    "Take part in colorectal cancer screening as offered by the national programme, commonly from age 45-50.",
-    "After hernia repair or abdominal surgery, resume lifting gradually as the surgeon advises: light activity within days, heavy lifting only after several weeks."
-   ]
-  },
   "related": [
    "stomach",
    "liver",
@@ -260,32 +156,6 @@
    "pancreatitis"
   ],
   "function": "The pancreas is a mostly retroperitoneal gland lying across the posterior abdominal wall from the duodenal C-loop to the splenic hilum. Its exocrine acini secrete digestive enzymes (amylase, lipase, proteases) and its duct cells add bicarbonate, together about 1.5 litres of alkaline juice daily, delivered via the pancreatic duct to the duodenum to digest carbohydrates, fats and proteins. Its islets of Langerhans secrete insulin (beta cells), glucagon (alpha cells) and somatostatin (delta cells), tightly regulating blood glucose.",
-  "activation": [
-   "Eating triggers exocrine secretion: duodenal acid releases secretin (bicarbonate) and fats and proteins release cholecystokinin (enzymes), with vagal cephalic-phase input.",
-   "Rising blood glucose after carbohydrate intake stimulates beta-cell insulin release, amplified by the gut incretins GLP-1 and GIP.",
-   "Regular aerobic and resistance exercise increases muscle insulin sensitivity, lowering the insulin demand placed on beta cells.",
-   "Fasting or prolonged exercise lowers blood glucose and raises alpha-cell glucagon secretion to mobilise liver glucose."
-  ],
-  "pathology": {
-   "injuries": [
-    "Acute pancreatitis, most often from gallstones blocking the ampulla or heavy alcohol use, causing premature enzyme activation and autodigestion.",
-    "Chronic pancreatitis from long-term alcohol use, smoking or genetic factors, causing fibrosis, fat malabsorption and diabetes.",
-    "Diabetes mellitus: autoimmune beta-cell destruction (type 1) or insulin resistance with progressive beta-cell failure (type 2).",
-    "Pancreatic adenocarcinoma, linked to smoking, obesity and chronic pancreatitis, often presenting late with painless jaundice."
-   ],
-   "warningSigns": [
-    "Severe constant upper-abdominal pain radiating to the back, with vomiting: seek emergency care (possible acute pancreatitis).",
-    "Painless jaundice, dark urine, pale stools or unexplained weight loss warrant urgent medical review.",
-    "Extreme thirst, frequent urination and weight loss need same-day testing; with vomiting, abdominal pain, drowsiness or fruity breath it is an emergency (possible diabetic ketoacidosis).",
-    "Upper-abdominal pain after a handlebar, seatbelt or contact-sport blow to the abdomen needs emergency evaluation."
-   ],
-   "prevention": [
-    "Limit alcohol (UK guidance: no more than 14 units per week, ideally less) and stop smoking to reduce pancreatitis and cancer risk.",
-    "At least 150 minutes of moderate aerobic activity weekly plus resistance training on 2 or more days to improve insulin sensitivity.",
-    "Maintain a healthy weight; 5-7% weight loss in people with prediabetes substantially reduces progression to type 2 diabetes.",
-    "Screen at-risk adults for diabetes with HbA1c or fasting glucose, and treat symptomatic gallstones to prevent gallstone pancreatitis."
-   ]
-  },
   "related": [
    "liver",
    "gallbladder",
@@ -324,32 +194,6 @@
    "splenectomy"
   ],
   "function": "The spleen is the largest secondary lymphoid organ, lying in the left upper quadrant beneath ribs 9-11. Its red pulp filters blood, removing aged or damaged red cells and recycling their iron, and stores platelets and monocytes. Its white pulp contains B and T lymphocytes that mount immune responses to blood-borne antigens, particularly encapsulated bacteria such as pneumococcus, meningococcus and Haemophilus influenzae. It can also produce blood cells in fetal life or marrow failure.",
-  "activation": [
-   "Exercise and acute stress trigger sympathetic splenic contraction, releasing stored red cells and platelets into the circulation.",
-   "Breath-holding, as in the diving response, provokes splenic contraction that can transiently raise haemoglobin by a few percent; breath-hold practice in water is dangerous without supervision.",
-   "Vaccination stimulates white-pulp antibody production; this matters most for people with absent or poorly functioning spleens.",
-   "Infections such as Epstein-Barr virus drive white-pulp lymphoid expansion, which can enlarge the spleen for several weeks."
-  ],
-  "pathology": {
-   "injuries": [
-    "Traumatic rupture from blunt left upper-quadrant or lower-rib impact in contact sport, falls or road collisions; one of the most commonly injured abdominal organs in blunt trauma.",
-    "Splenomegaly from infectious mononucleosis, portal hypertension, blood cancers or haemolytic anaemia, raising rupture risk.",
-    "Splenic infarction from emboli, sickle cell disease or splenic vessel thrombosis.",
-    "Asplenia or hyposplenism after splenectomy or in sickle cell disease, increasing the risk of overwhelming infection by encapsulated bacteria."
-   ],
-   "warningSigns": [
-    "Left upper abdominal or left shoulder-tip pain (Kehr sign) after a blow to the abdomen or ribs: seek emergency care.",
-    "Dizziness, fainting, pallor or a racing pulse after abdominal trauma suggests internal bleeding: call emergency services.",
-    "Fever in anyone without a functioning spleen needs same-day emergency assessment because of overwhelming sepsis risk.",
-    "Persistent left upper-quadrant fullness, early satiety, night sweats or easy bruising warrant prompt medical review."
-   ],
-   "prevention": [
-    "After infectious mononucleosis, avoid contact sport and heavy lifting for at least 3-4 weeks from symptom onset, with clinical review before return.",
-    "Use appropriate protective equipment and tackling technique in collision sports, and wear seatbelts with the lap belt low across the pelvis.",
-    "People without a functioning spleen should keep pneumococcal, meningococcal, Hib and annual influenza vaccinations up to date and follow medical infection plans.",
-    "After significant splenic injury, contact sport is typically restricted for about 2-3 months, guided by injury grade, imaging and surgeon advice."
-   ]
-  },
   "related": [
    "rib_cage",
    "liver",
@@ -376,32 +220,6 @@
    "cholecystitis"
   ],
   "function": "The gallbladder is a pear-shaped sac on the inferior surface of the liver that stores and concentrates bile, holding roughly 30-50 millilitres. Between meals the sphincter of Oddi closes, diverting bile through the cystic duct into the gallbladder, where water and electrolytes are absorbed to concentrate it up to tenfold. After a fatty meal, cholecystokinin contracts the gallbladder and relaxes the sphincter, delivering bile salts into the duodenum to emulsify fats and aid absorption of fat-soluble vitamins.",
-  "activation": [
-   "Meals containing fat and protein release cholecystokinin from the duodenum; gallbladder contraction begins within minutes and peaks around 30-60 minutes after eating.",
-   "Vagal cephalic-phase stimulation from the sight, smell and taste of food starts modest gallbladder contraction before eating.",
-   "Regular meal patterns empty the gallbladder routinely; prolonged fasting or very-low-calorie diets let bile stagnate.",
-   "Clinically, a fatty meal or cholecystokinin given during ultrasound or HIDA scintigraphy measures gallbladder ejection fraction."
-  ],
-  "pathology": {
-   "injuries": [
-    "Gallstones (cholelithiasis) from cholesterol-supersaturated bile or stasis; risk rises with female sex, obesity, pregnancy, rapid weight loss and age.",
-    "Biliary colic: transient cystic duct obstruction, often after meals, causing episodic right upper-quadrant or epigastric pain.",
-    "Acute cholecystitis when a stone impacts in the cystic duct, causing gallbladder wall inflammation and possible infection.",
-    "Choledocholithiasis, cholangitis or gallstone pancreatitis when stones pass into the common bile duct and block bile or pancreatic outflow."
-   ],
-   "warningSigns": [
-    "Right upper abdominal pain lasting more than 4-6 hours with fever or vomiting needs urgent assessment (possible acute cholecystitis).",
-    "Jaundice with fever, rigors and abdominal pain is an emergency (possible ascending cholangitis).",
-    "Severe upper-abdominal pain radiating to the back with vomiting: seek emergency care for possible gallstone pancreatitis.",
-    "Painless jaundice, dark urine, pale stools or unexplained weight loss warrant urgent medical review."
-   ],
-   "prevention": [
-    "Aim for gradual weight loss of about 0.5-1 kg per week rather than crash dieting, which promotes gallstone formation.",
-    "Regular physical activity, at least 150 minutes of moderate exercise per week, is associated with lower gallstone risk.",
-    "Eat regular meals with adequate fibre and unsaturated fats, avoiding prolonged fasting that leaves bile static.",
-    "Symptomatic gallstones are usually managed with laparoscopic cholecystectomy to prevent recurrent attacks and complications."
-   ]
-  },
   "related": [
    "liver",
    "pancreas",

@@ -26,32 +26,6 @@
    "Lymphatic drainage": "Prelaryngeal (Delphian), pretracheal, paratracheal and deep cervical nodes"
   },
   "function": "The thyroid is a butterfly-shaped endocrine gland whose two lobes and isthmus wrap the anterior trachea below the larynx, at about C5-T1. Follicular cells use dietary iodine to synthesise thyroxine (T4) and triiodothyronine (T3) under pituitary TSH control, setting basal metabolic rate, heat production and heart rate, and driving childhood growth and brain development. Parafollicular C cells secrete calcitonin, which modestly lowers blood calcium. Its posterior relations, the recurrent laryngeal nerves and parathyroid glands, matter in neck surgery.",
-  "activation": [
-   "Hypothalamic TRH stimulates pituitary TSH, which drives thyroid hormone synthesis and release; rising T4 and T3 feed back to suppress both.",
-   "Adequate dietary iodine, about 150 micrograms daily for adults from iodised salt, dairy and seafood, is required for hormone synthesis.",
-   "Cold exposure increases sympathetic activity and local T4-to-T3 conversion in brown fat, supporting heat production.",
-   "Clinically, swallowing during neck palpation lifts the gland, and TSH and free T4 blood tests assess its function."
-  ],
-  "pathology": {
-   "injuries": [
-    "Hypothyroidism, most often from autoimmune Hashimoto thyroiditis or iodine deficiency, slowing metabolism.",
-    "Hyperthyroidism, most often from autoimmune Graves disease or toxic nodules, accelerating metabolism and heart rate.",
-    "Thyroid nodules and goitre; a minority of nodules are cancers, with risk increased by childhood radiation exposure.",
-    "Thyroiditis (postpartum, painless or viral subacute) causing a transient hyperthyroid phase followed by a hypothyroid phase."
-   ],
-   "warningSigns": [
-    "A rapidly enlarging neck lump, hoarseness or difficulty swallowing warrants urgent assessment; noisy breathing or breathlessness is an emergency.",
-    "Fever, very fast heart rate, agitation or confusion in someone with hyperthyroidism is an emergency (possible thyroid storm).",
-    "Extreme drowsiness, low body temperature and confusion in severe hypothyroidism is an emergency (myxoedema coma).",
-    "Palpitations, unexplained weight loss and heat intolerance, or persistent fatigue, cold intolerance and weight gain, merit prompt blood testing."
-   ],
-   "prevention": [
-    "Ensure adequate iodine intake, for example through iodised salt, especially during pregnancy and breastfeeding.",
-    "Avoid unnecessary radiation to the neck, especially in childhood, the main established risk factor for thyroid cancer.",
-    "Newborn screening and targeted TSH testing in higher-risk groups, such as people with other autoimmune diseases or symptoms in pregnancy.",
-    "Avoid high-dose iodine and kelp supplements unless medically indicated, as excess iodine can trigger thyroid dysfunction."
-   ]
-  },
   "related": [
    "pituitary_gland",
    "hypothalamus",
@@ -86,25 +60,6 @@
    "Venous drainage": "Superior, middle and inferior thyroid veins"
   },
   "function": "Each thyroid lobe is a pear-shaped mass of hormone-producing follicles with a narrow upper pole reaching the thyroid cartilage and a broad lower pole beside the trachea. Its posteromedial surface is bound to the cricoid cartilage and trachea by the suspensory (Berry) ligament, which is why the gland rises with the larynx on swallowing and why the recurrent laryngeal nerve is most at risk at this point during surgery. The lobes are where most thyroid nodules, cysts and cancers arise.",
-  "activation": [
-   "Palpate from behind the seated person with the neck slightly flexed, asking them to take a sip of water and swallow so each lobe glides upward under the fingers.",
-   "Neck ultrasound measures lobe size and grades nodules (for example with the U or TI-RADS systems) to decide whether fine-needle aspiration is needed."
-  ],
-  "pathology": {
-   "injuries": [
-    "Solitary or dominant nodule: usually a benign colloid nodule or adenoma; a minority are papillary or follicular cancers.",
-    "Recurrent laryngeal nerve injury during lobectomy, causing a hoarse or weak voice.",
-    "Haemorrhage into a cyst, producing sudden painful swelling of one lobe."
-   ],
-   "warningSigns": [
-    "A new, hard or fixed lump in one side of the neck, especially with hoarseness or enlarged neck glands, needs urgent assessment.",
-    "Sudden painful swelling with difficulty breathing or swallowing needs emergency care."
-   ],
-   "prevention": [
-    "Have any persistent neck lump examined rather than monitoring it alone; ultrasound with biopsy where indicated detects cancers early.",
-    "Shield the neck during dental and other diagnostic X-rays when advised, particularly in children."
-   ]
-  },
   "related": [
    "thyroid_isthmus",
    "inferior_thyroid_artery",
@@ -161,25 +116,6 @@
    "Attachments": "May be tethered to the hyoid by a fibrous or muscular band (levator glandulae thyroideae)"
   },
   "function": "The pyramidal lobe is a variable finger of thyroid tissue extending upward from the isthmus, marking the path the gland took when it descended from the base of the tongue in the embryo. When present it functions like normal thyroid tissue, so it can enlarge in Graves disease or goitre and can leave hormone-producing tissue behind if missed at thyroidectomy. Remnants of the same thyroglossal tract give rise to midline neck cysts.",
-  "activation": [
-   "A thyroglossal tract lesion classically moves up when the tongue is protruded as well as on swallowing, because it is tethered to the tongue base.",
-   "Ultrasound or a radioiodine scan identifies a pyramidal lobe before thyroid surgery."
-  ],
-  "pathology": {
-   "injuries": [
-    "Thyroglossal duct cyst: the commonest congenital midline neck lump, usually near the hyoid, which can become infected.",
-    "Residual thyroid tissue after thyroidectomy when the pyramidal lobe is not removed, causing persistent hormone output or recurrence of Graves disease.",
-    "Ectopic or lingual thyroid when descent fails, sometimes the only functioning thyroid tissue."
-   ],
-   "warningSigns": [
-    "A red, painful, swelling midline neck lump suggests an infected cyst and needs same-day assessment.",
-    "A firm or growing midline lump in an adult should be checked promptly, as rare cancers can arise in thyroglossal remnants."
-   ],
-   "prevention": [
-    "Complete excision of a thyroglossal cyst with the central part of the hyoid bone (Sistrunk operation) greatly reduces recurrence.",
-    "Pre-operative mapping of pyramidal tissue helps surgeons remove all of the gland when total thyroidectomy is intended."
-   ]
-  },
   "related": [
    "thyroid_isthmus",
    "thyroid_lobe",
@@ -213,29 +149,6 @@
    "Lymphatic drainage": "Paratracheal and deep cervical nodes"
   },
   "function": "The parathyroid glands are small endocrine glands, usually two on each side, whose chief cells secrete parathyroid hormone (PTH) within seconds to minutes of a fall in ionised calcium. PTH raises blood calcium by increasing bone resorption, increasing calcium reabsorption and phosphate excretion in the kidney, and stimulating renal production of calcitriol, which boosts intestinal calcium absorption. The superior pair develop from the fourth pharyngeal pouch and stay fairly constant in position, whereas the inferior pair develop with the thymus from the third pouch and may lie anywhere from the angle of the jaw to the mediastinum.",
-  "activation": [
-   "A fall in serum ionised calcium is the physiological stimulus; blood tests pair adjusted calcium with PTH and vitamin D to assess the glands.",
-   "Chvostek sign (tapping the facial nerve in front of the ear causes facial twitching) and Trousseau sign (carpal spasm with a blood pressure cuff inflated above systolic for up to 3 minutes) test for hypocalcaemia.",
-   "Sestamibi scanning and neck ultrasound localise an overactive gland before surgery."
-  ],
-  "pathology": {
-   "injuries": [
-    "Primary hyperparathyroidism, about 80-85% from a single benign adenoma, causing high calcium, kidney stones, bone loss and fatigue.",
-    "Hypoparathyroidism after thyroid or neck surgery from bruising, devascularisation or removal of the glands, causing low calcium.",
-    "Secondary hyperparathyroidism from vitamin D deficiency or chronic kidney disease.",
-    "Parathyroid carcinoma: rare, with very high calcium and a palpable neck mass."
-   ],
-   "warningSigns": [
-    "Tingling around the mouth or in the fingers, or muscle cramps after neck surgery, needs urgent same-day calcium testing.",
-    "Seizures, laryngeal spasm or severe muscle spasms from low calcium are an emergency.",
-    "Confusion, vomiting, severe thirst or drowsiness with known high calcium is an emergency."
-   ],
-   "prevention": [
-    "Maintain vitamin D sufficiency (UK guidance suggests 10 micrograms, 400 IU, daily in autumn and winter) to avoid secondary hyperparathyroidism.",
-    "After thyroid surgery, early calcium or PTH checks within 24 hours detect hypoparathyroidism before symptoms escalate.",
-    "People with mild hyperparathyroidism are advised to stay well hydrated and have periodic bone density and kidney monitoring."
-   ]
-  },
   "related": [
    "thyroid_gland",
    "inferior_thyroid_artery",
@@ -328,31 +241,6 @@
    "Lymphatic drainage": "Above the vocal folds to upper deep cervical nodes; below them to prelaryngeal, pretracheal, paratracheal and lower deep cervical nodes"
   },
   "function": "The larynx is a cartilaginous valve at the top of the airway built from nine cartilages linked by membranes, ligaments and small intrinsic muscles. Its oldest role is airway protection: during swallowing it rises under the tongue base while the epiglottis tips down and the vestibular and vocal folds close tightly, and its sensitive mucosa triggers coughing. It also generates voice by vibrating the vocal folds in exhaled air, and closes to fix the chest for lifting, straining and coughing.",
-  "activation": [
-   "Maximum phonation time: take a full breath and sustain a comfortable 'ah' as long as possible; adults typically manage at least 15 seconds, shorter times suggest incomplete fold closure.",
-   "Straw phonation (a semi-occluded vocal tract exercise): hum or glide through a narrow straw for about 5 minutes, two to three times a day, to promote efficient, low-strain voicing.",
-   "Place two fingers on the thyroid cartilage and swallow; it should rise about 2 cm, the movement swallowing therapists train with the Mendelsohn manoeuvre (hold the larynx at its highest point for 2-5 seconds).",
-   "Flexible nasendoscopy or laryngostroboscopy shows fold movement, closure and mucosal wave."
-  ],
-  "pathology": {
-   "injuries": [
-    "Acute laryngitis from viral infection or voice overuse, causing hoarseness for days to a couple of weeks.",
-    "Laryngeal cancer, mostly squamous cell carcinoma linked to smoking and alcohol; glottic tumours cause early hoarseness.",
-    "Recurrent laryngeal nerve palsy from thyroid or chest surgery, lung cancer or aortic disease, giving a weak breathy voice and aspiration.",
-    "Blunt laryngeal trauma from strangulation, clothesline injuries or steering-wheel impact."
-   ],
-   "warningSigns": [
-    "Hoarseness lasting more than 3 weeks, especially in smokers or with a neck lump, warrants urgent ENT referral.",
-    "Stridor (high-pitched noisy breathing), drooling or inability to swallow saliva is an emergency.",
-    "Voice change, crackling under the skin or coughing blood after a blow to the neck needs emergency assessment."
-   ],
-   "prevention": [
-    "Stop smoking and limit alcohol, the two main causes of laryngeal cancer, whose risks multiply when combined.",
-    "Voice hygiene for heavy voice users: stay well hydrated, use amplification rather than shouting, and build short voice-rest breaks into long speaking days.",
-    "Treat persistent reflux symptoms and avoid habitual throat clearing, replacing it with a dry swallow or a sip of water.",
-    "Use throat protection where standard in sport (ice hockey goaltending, lacrosse goalkeeping, fencing)."
-   ]
-  },
   "related": [
    "trachea",
    "hyoid_bone",
@@ -382,25 +270,6 @@
    "Ossification": "Hyaline cartilages begin to ossify from the third decade, earlier and more extensively in men"
   },
   "function": "The laryngeal cartilages form the framework of the larynx: the thyroid and cricoid cartilages give a rigid box and ring that hold the airway open, while the small arytenoid cartilages pivot on the cricoid to open, close and tense the vocal folds. The elastic epiglottis, corniculate and cuneiform cartilages support the flexible upper rim of the larynx that folds over during swallowing. Synovial joints between them (cricothyroid and cricoarytenoid) let the intrinsic muscles change pitch and glottic width.",
-  "activation": [
-   "Palpate from above down in the midline: hyoid bone, thyrohyoid gap, thyroid notch and prominence, the soft cricothyroid membrane, then the firm cricoid ring.",
-   "Pitch glides from low to high tilt the thyroid cartilage forward on the cricoid; a finger on the thyroid prominence feels the movement."
-  ],
-  "pathology": {
-   "injuries": [
-    "Laryngeal fracture from blunt trauma; ossified cartilages in older adults fracture more easily.",
-    "Chondritis or chondronecrosis after radiotherapy or infection.",
-    "Relapsing polychondritis, an autoimmune disease that can soften the cartilages and collapse the airway."
-   ],
-   "warningSigns": [
-    "Pain, voice change, noisy breathing or neck swelling after a blow to the front of the neck needs emergency care.",
-    "Increasing pain, swelling or breathing difficulty months after laryngeal radiotherapy needs urgent review."
-   ],
-   "prevention": [
-    "Wear sport-appropriate throat protection and avoid choke or neck holds outside supervised combat sport.",
-    "Correct seat-belt and head restraint use reduces laryngeal impact injuries in vehicles."
-   ]
-  },
   "related": [
    "larynx",
    "hyoid_bone",
@@ -433,26 +302,6 @@
    "Laminar angle": "About 90 degrees in men and 120 degrees in women, explaining the male prominence"
   },
   "function": "The thyroid cartilage is the largest laryngeal cartilage, a shield whose two laminae meet in front to form the laryngeal prominence (Adam's apple) at about C4-C5. It protects the vocal folds, whose front ends attach just below the notch inside the angle, and its forward tilt on the cricoid at the cricothyroid joints lengthens and tenses the folds to raise pitch. It is suspended from the hyoid by the thyrohyoid membrane, so it rises visibly with each swallow.",
-  "activation": [
-   "Watch or feel the prominence rise about 2 cm on swallowing; reduced elevation is a sign of swallowing weakness.",
-   "Sing a pitch glide from the lowest to highest comfortable note to feel the cartilage tilt and the cricothyroid gap close.",
-   "Laryngeal framework surgery (thyroplasty) works through a window cut in the lamina to medialise a paralysed vocal fold."
-  ],
-  "pathology": {
-   "injuries": [
-    "Thyroid cartilage fracture from strangulation, sport or vehicle impact, which can disrupt the vocal fold attachments.",
-    "Chondroradionecrosis after radiotherapy for laryngeal cancer.",
-    "Tumour invasion of the cartilage, which upstages laryngeal cancer."
-   ],
-   "warningSigns": [
-    "Hoarseness, painful swallowing, coughing blood or surgical emphysema after a neck blow requires emergency care.",
-    "Persistent pain over the larynx after radiotherapy should be reported urgently to the treating team."
-   ],
-   "prevention": [
-    "Use throat guards where standard in ice hockey, lacrosse and fencing.",
-    "Avoid neck compression holds outside supervised, regulated combat sport."
-   ]
-  },
   "related": [
    "cricoid_cartilage",
    "hyoid_bone",
@@ -486,25 +335,6 @@
    "Attachments": "Cricothyroid muscle (arch), posterior cricoarytenoid (lamina), cricopharyngeus, cricotracheal ligament, conus elasticus"
   },
   "function": "The cricoid cartilage is a signet-ring of hyaline cartilage with a narrow arch in front and a tall lamina behind, forming the base on which the thyroid and arytenoid cartilages move. As the only complete cartilaginous ring of the airway it keeps the subglottis open, and its lower border at C6 marks where the larynx becomes the trachea and the pharynx becomes the oesophagus. In children it encloses the narrowest part of the upper airway, so swelling or scarring here has a large effect on airflow.",
-  "activation": [
-   "Locate it by sliding a finger down from the thyroid prominence over the soft cricothyroid membrane onto the firm ring; it is the landmark for C6 and for the thyroid isthmus just below.",
-   "Cricoid pressure (about 30 N, backward against C6) has been used during rapid-sequence anaesthesia to compress the oesophagus, though its benefit is debated."
-  ],
-  "pathology": {
-   "injuries": [
-    "Subglottic stenosis after prolonged intubation, particularly in premature infants, or from autoimmune disease.",
-    "Cricoid fracture, which can collapse the ring and the airway.",
-    "Cricopharyngeal dysfunction at its posterior lamina, contributing to dysphagia and pharyngeal pouch formation."
-   ],
-   "warningSigns": [
-    "Noisy breathing or breathlessness on exertion that worsens over weeks after intubation needs urgent ENT review.",
-    "Any neck injury followed by noisy breathing or loss of voice is an emergency."
-   ],
-   "prevention": [
-    "Use appropriately sized, cuff-pressure-monitored endotracheal tubes (typically 20-30 cmH2O) to limit mucosal ischaemia.",
-    "Early tracheostomy planning when prolonged ventilation is expected reduces laryngeal injury."
-   ]
-  },
   "related": [
    "thyroid_cartilage",
    "arytenoid_cartilages",
@@ -536,26 +366,6 @@
    "Blood supply": "Superior laryngeal artery"
   },
   "function": "The epiglottis is a flexible, leaf-shaped flap of elastic cartilage that stands up behind the tongue base at the entrance to the larynx. During swallowing, elevation of the hyoid and larynx and backward thrust of the tongue tip it down over the laryngeal inlet, steering food and liquid sideways into the piriform recesses and the oesophagus. It is a secondary barrier: closure of the vocal and vestibular folds does most of the work of preventing aspiration.",
-  "activation": [
-   "Supraglottic swallow: take a breath, hold it, swallow, then cough before breathing in, to close the airway before and after the bolus passes.",
-   "Effortful swallow: squeeze the tongue and throat muscles hard while swallowing, 5-10 repetitions per meal, to improve tongue-base retraction and epiglottic tilt.",
-   "Flexible nasendoscopy shows epiglottic shape and movement; do not use a tongue depressor on a child with suspected epiglottitis."
-  ],
-  "pathology": {
-   "injuries": [
-    "Acute epiglottitis (supraglottitis): rapid bacterial swelling that can obstruct the airway, now rarer in children since Hib vaccination but still seen in adults.",
-    "Laryngomalacia in infants: a soft, curled (omega-shaped) epiglottis collapsing inward, the commonest cause of infant stridor.",
-    "Supraglottic carcinoma and epiglottic cysts."
-   ],
-   "warningSigns": [
-    "Severe sore throat with drooling, a muffled voice, difficulty breathing or sitting forward to breathe is an emergency; keep the person calm and upright.",
-    "Infant stridor with feeding difficulty, poor weight gain, pauses in breathing or blue spells needs urgent assessment."
-   ],
-   "prevention": [
-    "Routine Haemophilus influenzae type b (Hib) vaccination in infancy.",
-    "Chin-tuck posture during swallowing, when advised by a speech and language therapist, narrows the vallecular space and helps the epiglottis protect the airway."
-   ]
-  },
   "related": [
    "aryepiglottic_folds",
    "hyoepiglottic_ligament",
@@ -587,25 +397,6 @@
    "Attachments": "Vocal ligament and vocalis to the vocal process; posterior and lateral cricoarytenoid muscles to the muscular process; transverse and oblique arytenoid muscles across the back"
   },
   "function": "The arytenoid cartilages are small pyramids perched on the back of the cricoid lamina that anchor the rear ends of the vocal folds. By rocking, gliding and slightly rotating at the cricoarytenoid joints they swing the vocal processes apart to open the airway for breathing, or together to close it for voice, coughing and swallowing. Fine positioning by the intrinsic muscles also sets fold tension and the shape of the glottis.",
-  "activation": [
-   "A quick sniff abducts the arytenoids (posterior cricoarytenoid), while a sustained 'ee' adducts them; alternating the two during laryngoscopy tests their mobility.",
-   "Gentle onset phonation, starting the voice on an 'h' (as in 'hello'), reduces hard arytenoid contact in people prone to granulomas."
-  ],
-  "pathology": {
-   "injuries": [
-    "Arytenoid dislocation or subluxation from intubation or neck trauma, causing hoarseness that can mimic nerve palsy.",
-    "Contact granuloma on the vocal process from reflux, intubation or forceful throat clearing.",
-    "Cricoarytenoid fixation in rheumatoid arthritis or after long intubation."
-   ],
-   "warningSigns": [
-    "Hoarseness that persists beyond 1-2 weeks after intubation needs prompt ENT review, as early reduction of a dislocation works better.",
-    "Stridor or breathlessness with a weak voice needs emergency assessment."
-   ],
-   "prevention": [
-    "Gentle intubation technique with an appropriately sized tube.",
-    "Replace habitual throat clearing with a dry swallow or a sip of water, and treat reflux."
-   ]
-  },
   "related": [
    "cricoarytenoid_joint",
    "cricoid_cartilage",
@@ -712,25 +503,6 @@
    "Function": "Bind the cartilages together, suspend the larynx from the hyoid and frame the vestibular and vocal folds"
   },
   "function": "The laryngeal membranes and ligaments tie the cartilages to each other, to the hyoid above and to the trachea below. The extrinsic set suspends the larynx so it moves as a unit with the hyoid during swallowing, while the intrinsic fibroelastic membrane lines the cavity, its free upper edge forming the aryepiglottic folds and vestibular ligaments and its lower part (conus elasticus) thickening into the vocal ligaments. These sheets also act as barriers that partly channel the spread of laryngeal tumours.",
-  "activation": [
-   "Laryngeal handshake: steady the larynx between thumb and middle finger, then slide the index finger down from the thyroid notch into the soft dip of the cricothyroid membrane.",
-   "Neck extension stretches the membranes and widens the thyrohyoid and cricothyroid gaps, which is why it is used for airway procedures."
-  ],
-  "pathology": {
-   "injuries": [
-    "Tearing of the membranes in laryngeal fracture, with air leaking into the neck.",
-    "Laryngocele herniating out through the thyrohyoid membrane.",
-    "Tumour spread through membrane weak points into the pre-epiglottic and paraglottic spaces."
-   ],
-   "warningSigns": [
-    "A neck lump that balloons when blowing, coughing or straining needs ENT review.",
-    "Crackling under the skin of the neck after injury is an emergency."
-   ],
-   "prevention": [
-    "Throat protection in high-risk sports.",
-    "Avoid neck compression holds outside regulated combat sport."
-   ]
-  },
   "related": [
    "thyrohyoid_membrane",
    "cricothyroid_membrane",
@@ -760,9 +532,6 @@
    "Function": "Suspends the larynx from the hyoid bone"
   },
   "function": "The thyrohyoid membrane is a broad fibroelastic sheet slung between the upper border of the thyroid cartilage and the hyoid bone, so the larynx is hung from the hyoid and rises with it in swallowing. Its central part is thickened into the median thyrohyoid ligament and its posterior edges into the lateral thyrohyoid ligaments. The internal laryngeal nerve and superior laryngeal vessels pierce it, which makes it the target for a superior laryngeal nerve block before awake airway procedures.",
-  "activation": [
-   "Palpate the soft gap between the hyoid and the thyroid notch; it widens with neck extension and narrows when you swallow."
-  ],
   "related": [
    "thyroid_cartilage",
    "hyoid_bone",
@@ -790,27 +559,9 @@
    "Attachments": "Lower border of the thyroid cartilage to the upper border of the cricoid arch, in the midline",
    "Size": "Roughly 1 cm high in adults; small cricothyroid arteries cross its upper part",
    "Function": "Thickened anterior part of the conus elasticus, closing the gap between thyroid and cricoid",
-   "Clinical test": "Laryngeal handshake palpation or ultrasound marking before predicted difficult airway management"
+   "Clinical test (for clinicians)": "Laryngeal handshake palpation or ultrasound marking before predicted difficult airway management"
   },
   "function": "The cricothyroid membrane is the thickened midline part of the conus elasticus filling the gap between the thyroid and cricoid cartilages. It lies just under the skin with no major vessels, nerves or thyroid tissue in front of it, which makes it the safest point for emergency front-of-neck access when a person can be neither intubated nor oxygenated. The space narrows when the cricothyroid muscles tilt the thyroid cartilage forward to raise pitch.",
-  "activation": [
-   "Find it by sliding a finger down from the thyroid prominence into the soft dip above the cricoid ring; in difficult necks ultrasound marks it before anaesthesia.",
-   "Front-of-neck access drills (for example the scalpel-bougie-tube technique) are practised regularly by airway teams to maintain the skill."
-  ],
-  "pathology": {
-   "injuries": [
-    "Complications of emergency cricothyroidotomy: bleeding, false passage, and later subglottic stenosis, especially in young children, in whom a needle technique is used.",
-    "Penetrating or blunt injury opening the airway at this level."
-   ],
-   "warningSigns": [
-    "A 'can't intubate, can't oxygenate' situation is an immediate emergency requiring front-of-neck access by trained staff.",
-    "Hoarseness or noisy breathing weeks after a cricothyroidotomy needs ENT review."
-   ],
-   "prevention": [
-    "Pre-procedure airway assessment and ultrasound identification of the membrane in predicted difficult airways.",
-    "Conversion of an emergency cricothyroidotomy to a formal tracheostomy when prolonged airway support is needed."
-   ]
-  },
   "related": [
    "thyroid_cartilage",
    "cricoid_cartilage",
@@ -940,9 +691,6 @@
    "Function": "Tilting the thyroid forward lengthens and tenses the vocal folds, raising pitch"
   },
   "function": "The cricothyroid joints are small synovial joints between each inferior horn of the thyroid cartilage and the side of the cricoid. Contraction of the cricothyroid muscle rotates the thyroid cartilage forward and down on the cricoid (or the cricoid up and back), which stretches the vocal folds and raises vocal pitch. Loss of this movement after external laryngeal nerve injury causes a voice that cannot reach high notes and tires easily.",
-  "activation": [
-   "Sing a pitch glide from low to high; the cricothyroid gap under your fingertip narrows as the joint rotates."
-  ],
   "related": [
    "thyroid_cartilage",
    "cricoid_cartilage",
@@ -971,24 +719,6 @@
    "Function": "Opens and closes the glottis"
   },
   "function": "The cricoarytenoid joints carry the arytenoid cartilages on the cricoid lamina and are the hinges of the glottis. Rocking the arytenoids inward and down swings the vocal processes together for voice and airway closure, while rocking outward and up opens the airway for breathing. Because they are true synovial joints, they can be affected by arthritis, dislocation and fixation.",
-  "activation": [
-   "Alternate a sniff (opening) and a sustained 'ee' (closing) during laryngoscopy to assess joint mobility."
-  ],
-  "pathology": {
-   "injuries": [
-    "Cricoarytenoid arthritis in rheumatoid arthritis and other inflammatory arthritides, causing pain on speaking or swallowing and hoarseness.",
-    "Joint fixation (ankylosis) after prolonged intubation, which can be mistaken for nerve palsy.",
-    "Arytenoid dislocation from intubation or trauma."
-   ],
-   "warningSigns": [
-    "New stridor or breathlessness in someone with rheumatoid arthritis needs emergency assessment.",
-    "Throat pain on speaking with hoarseness and a feeling of fullness in a person with inflammatory arthritis needs prompt review."
-   ],
-   "prevention": [
-    "Good control of inflammatory arthritis, and pre-anaesthetic airway assessment in people with long-standing rheumatoid disease.",
-    "Minimising intubation time and tube size where possible."
-   ]
-  },
   "related": [
    "arytenoid_cartilages",
    "cricoid_cartilage",
@@ -1019,26 +749,6 @@
    "Sensory": "Internal laryngeal nerve above the vocal folds; recurrent laryngeal nerve below"
   },
   "function": "The laryngeal cavity is the airway through the larynx, divided by two pairs of shelves, the vestibular folds above and the vocal folds below, into the vestibule, the ventricle with the glottis, and the infraglottic cavity. The folds act as layered valves: they open widely for breathing, close in sequence from below upward during swallowing, and approximate to vibrate for voice. Clinicians divide laryngeal cancers into supraglottic, glottic and subglottic sites because each spreads and presents differently.",
-  "activation": [
-   "A voluntary cough shows the full sequence: deep breath, tight glottic closure, pressure build-up, then explosive release.",
-   "Hold your breath against a closed throat while bracing (Valsalva) to feel the glottis seal the airway; release gently to avoid blood pressure spikes."
-  ],
-  "pathology": {
-   "injuries": [
-    "Glottic carcinoma (most common laryngeal cancer site), presenting early with hoarseness.",
-    "Supraglottic carcinoma, presenting later with throat pain, ear pain or a neck lump because of rich lymphatic drainage.",
-    "Croup and angio-oedema narrowing the airway.",
-    "Inhaled foreign bodies lodging at the glottis."
-   ],
-   "warningSigns": [
-    "Stridor, inability to speak or cyanosis is an emergency.",
-    "Hoarseness for more than 3 weeks or persistent pain on swallowing with ear pain needs urgent ENT assessment."
-   ],
-   "prevention": [
-    "Avoid tobacco and heavy alcohol use.",
-    "Supervise young children while eating and keep small objects out of reach."
-   ]
-  },
   "related": [
    "larynx",
    "vocal_folds",
@@ -1096,24 +806,6 @@
    "Relations": "Laryngeal vestibule medially, piriform recess laterally"
   },
   "function": "The aryepiglottic folds are mucosa-covered ridges running from the epiglottis to the arytenoids that form the sides of the laryngeal inlet. The aryepiglottic muscles within them act like a purse string, drawing the inlet closed during swallowing while food is diverted into the piriform recesses lateral to them. Their stiffness, from the cuneiform and corniculate cartilages, keeps them from being sucked inward during breathing.",
-  "activation": [
-   "Flexible laryngoscopy while the infant or adult breathes in shows whether the folds stay open or collapse inward."
-  ],
-  "pathology": {
-   "injuries": [
-    "Laryngomalacia: short, tight folds pulling the epiglottis into an omega shape and prolapsing inward on inspiration in infants.",
-    "Oedema of the folds in supraglottitis, anaphylaxis or angio-oedema.",
-    "Supraglottic carcinoma involving the fold margin."
-   ],
-   "warningSigns": [
-    "Infant noisy breathing with feeding difficulty, poor weight gain, pauses in breathing or blue spells needs urgent review.",
-    "Rapid throat swelling with breathing difficulty after an allergen or medicine is an emergency; use an adrenaline auto-injector if prescribed."
-   ],
-   "prevention": [
-    "Most infant laryngomalacia resolves by 12-24 months; treating reflux and positioning during feeds reduce symptoms, with supraglottoplasty reserved for severe cases.",
-    "People with angio-oedema triggered by ACE inhibitors should avoid that drug class."
-   ]
-  },
   "related": [
    "epiglottis",
    "arytenoid_cartilages",
@@ -1170,24 +862,6 @@
    "Function": "Allows free vibration of the vocal folds; saccular glands lubricate the folds"
   },
   "function": "The laryngeal ventricle is a narrow recess on each side of the larynx between the vestibular and vocal folds, giving the vocal folds space to vibrate. Its anterior extension, the laryngeal saccule, is packed with mucous glands whose secretions are squeezed onto the vocal folds by surrounding muscle fibres. Abnormal air-filled dilatation of the saccule forms a laryngocele.",
-  "activation": [
-   "Videostroboscopy and laryngoscopy view the ventricle opening between the false and true cords."
-  ],
-  "pathology": {
-   "injuries": [
-    "Laryngocele: air-filled dilatation of the saccule, internal or bulging through the thyrohyoid membrane, more common in wind instrumentalists and glassblowers.",
-    "Saccular cyst: mucus-filled saccule causing hoarseness or airway obstruction in infants or adults.",
-    "Transglottic cancer spreading across the ventricle from the supraglottis to the glottis."
-   ],
-   "warningSigns": [
-    "A neck swelling that inflates when blowing or coughing, especially with hoarseness, needs ENT review; an infected or rapidly growing laryngocele with breathing difficulty is an emergency.",
-    "Persistent hoarseness over 3 weeks needs urgent assessment, as laryngoceles can coexist with laryngeal cancer."
-   ],
-   "prevention": [
-    "Wind players can reduce excessive laryngeal pressure through breath-support training with a teacher.",
-    "Do not ignore persistent hoarseness; early laryngoscopy detects coexisting tumours."
-   ]
-  },
   "related": [
    "vestibular_folds",
    "vocal_folds",
@@ -1221,30 +895,6 @@
    "Lymphatic drainage": "Very sparse at the free edge, so early glottic cancers rarely spread to nodes"
   },
   "function": "The vocal folds are two pearly-white shelves of mucosa, ligament and muscle stretched from the thyroid cartilage to the arytenoids, bordering the rima glottidis. When brought together and set in vibration by exhaled air, their loose surface layer ripples in a mucosal wave that chops airflow into the pulses we hear as voice, typically around 100-120 Hz in men and 200-220 Hz in women. They also close tightly to protect the airway during swallowing and to build pressure for coughing, and open widely for breathing.",
-  "activation": [
-   "Straw phonation or lip trills: gentle pitch glides for about 5 minutes, two to three times a day, as a vocal warm-up and rehabilitation exercise.",
-   "Resonant voice practice: hum 'mmm' with a buzzing sensation on the lips, then carry it into words, 5-10 minutes daily.",
-   "Laryngostroboscopy assesses closure, symmetry and the mucosal wave; sustained 'ee' allows the best view."
-  ],
-  "pathology": {
-   "injuries": [
-    "Vocal fold nodules: bilateral callus-like swellings from repetitive phonotrauma in teachers, singers and children.",
-    "Polyps and haemorrhage after a single episode of forceful voice use, especially on blood thinners.",
-    "Reinke's oedema: floppy, swollen folds and a low, rough voice, strongly linked to smoking.",
-    "Vocal fold paralysis from recurrent laryngeal nerve injury; glottic carcinoma; recurrent respiratory papillomatosis (HPV 6 and 11)."
-   ],
-   "warningSigns": [
-    "Hoarseness persisting more than 3 weeks, particularly in a smoker, needs urgent ENT referral.",
-    "Sudden loss of voice during shouting or singing suggests haemorrhage: rest the voice and seek prompt ENT review.",
-    "Hoarseness with breathlessness, stridor or difficulty swallowing needs emergency assessment."
-   ],
-   "prevention": [
-    "Drink enough water to keep secretions thin and use steam inhalation in dry environments.",
-    "Avoid shouting and forceful whispering, use a microphone for large groups, and take short voice breaks during long speaking days.",
-    "Stop smoking; HPV vaccination may reduce papillomatosis in future generations.",
-    "Warm up before singing and get voice therapy early if hoarseness recurs."
-   ]
-  },
   "related": [
    "rima_glottidis",
    "arytenoid_cartilages",
@@ -1274,26 +924,6 @@
    "Shapes": "Narrow triangle in quiet breathing, wide diamond in forced inspiration, closed slit in voice and swallowing"
   },
   "function": "The rima glottidis is the gap between the vocal folds and arytenoid cartilages, the variable opening that together with the folds forms the glottis. It is the narrowest point of the adult airway, so its width directly controls airflow resistance: it opens widely in deep inspiration and closes completely in swallowing, coughing and straining. In voice it narrows to a slit so the folds can vibrate.",
-  "activation": [
-   "Sniff sharply to open it widely; hum or say 'ee' to close it; laryngoscopy compares both.",
-   "Slow nasal breathing with a long exhalation helps people with exercise-induced laryngeal obstruction keep the glottis open (taught by speech therapists)."
-  ],
-  "pathology": {
-   "injuries": [
-    "Laryngospasm: reflex sustained closure triggered by secretions, light anaesthesia or reflux.",
-    "Bilateral vocal fold paralysis narrowing the opening and causing stridor.",
-    "Foreign body impaction at the narrowest point of the adult airway.",
-    "Inducible laryngeal obstruction: inappropriate closure during exercise or triggers, mimicking asthma."
-   ],
-   "warningSigns": [
-    "Inability to breathe, speak or cough with choking is an emergency: call emergency services and give back blows and abdominal thrusts.",
-    "Episodes of throat tightness with noisy breathing on inhalation during exercise that do not respond to asthma inhalers need specialist assessment."
-   ],
-   "prevention": [
-    "Cut food into small pieces, chew thoroughly and avoid talking or laughing with a full mouth.",
-    "Breathing retraining with a speech and language therapist for inducible laryngeal obstruction."
-   ]
-  },
   "related": [
    "vocal_folds",
    "arytenoid_cartilages",
@@ -1324,25 +954,6 @@
    "Sensory": "Recurrent laryngeal nerve"
   },
   "function": "The infraglottic cavity is the funnel-shaped lower part of the laryngeal cavity, widening from the vocal folds to the cricoid ring where it becomes the trachea. Because it is enclosed by the complete, non-expandable cricoid ring, even small amounts of swelling here sharply reduce airflow, which is why croup and intubation injury in children cause stridor. Its loose submucosa swells readily in infection and allergy.",
-  "activation": [
-   "Listen for inspiratory stridor and a barking cough, the signs of subglottic narrowing in a child.",
-   "Microlaryngoscopy and bronchoscopy measure the subglottic diameter by passing sized tubes."
-  ],
-  "pathology": {
-   "injuries": [
-    "Croup (laryngotracheobronchitis): viral subglottic swelling in children aged about 6 months to 3 years.",
-    "Subglottic stenosis, congenital or after intubation, or from granulomatosis with polyangiitis in adults.",
-    "Subglottic haemangioma in infants."
-   ],
-   "warningSigns": [
-    "A child with stridor at rest, chest wall indrawing, drowsiness, pallor or blue lips needs emergency care.",
-    "Progressive noisy breathing or breathlessness weeks after intubation needs urgent ENT assessment."
-   ],
-   "prevention": [
-    "Correct tube size and cuff pressure monitoring during intubation, and minimising duration in infants.",
-    "Routine childhood vaccination (including influenza where offered) reduces severe respiratory infection."
-   ]
-  },
   "related": [
    "cricoid_cartilage",
    "conus_elasticus",
