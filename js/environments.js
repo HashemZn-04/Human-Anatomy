@@ -60,7 +60,7 @@ const landscape = `
   // The cylindrical panorama covers the horizon only. Explicit LOD prevents
   // the wrap seam and the zenith from bleeding into the surrounding sky.
   vec4 panorama(vec3 d) {
-    float u = .5 + atan(d.x, -d.z) / 6.2831853;
+    float u = dot(d.xz, d.xz) < 1.e-10 ? .5 : .5 + atan(d.x, -d.z) / 6.2831853;
     if (!horizonReady) return vec4(.077, .112, .134, .74);
     float v = (.5 - d.y) / .6;
     return textureLod(horizon, vec2(u, v), 0.);
@@ -100,8 +100,9 @@ const alpine = `
     vec2 wind = ground * vec2(12., 86.);
     float swell = detail(wind) - .5;
     vec2 ripple = vec2(.017, .058) * swell * smoothstep(.0, .055, incidence);
-    vec3 reflected = normalize(vec3(d.x + ripple.x, abs(d.y + ripple.y), d.z));
-    vec3 r = mix(d, reflected, floorFade);
+    // Fade the reflected colour, never the ray. Blending opposite directions
+    // sweeps the mountains across the lake and collapses the ray at nadir.
+    vec3 r = normalize(vec3(d.x + ripple.x, abs(d.y + ripple.y), d.z));
     vec3 sky = mix(vec3(.159, .35, .554), vec3(.88, .918, .94), exp(-5. * max(0.,r.y)));
     sky += vec3(.30, .25, .207) * (clouds(r) + pow(max(0., dot(r, normalize(vec3(-.43,.31,-1.)))), 18.));
     vec4 peaks = panorama(r);
@@ -109,6 +110,10 @@ const alpine = `
     vec3 deep = vec3(.026, .107, .152);
     vec3 water = mix(deep, vista * vec3(.79, .9, .98), fresnel);
     water += (.054 + .075 * fresnel) * swell;
+    if (incidence > 0. && floorFade < 1.) {
+      vec4 shore = panorama(d);
+      vista = shore.rgb + (1. - shore.a) * vec3(.88, .918, .94);
+    }
     return mix(vista, water, floorFade);
   }
 `;
@@ -124,8 +129,10 @@ const fragment = `
   ${alpine}
   void main() {
     vec3 d = normalize(ray);
-    vec2 ground = cameraPosition.xz + d.xz * cameraPosition.y / max(-d.y, .0001);
-    float floorFade = smoothstep(.002, .12, cameraPosition.y) * smoothstep(.0, .004, -d.y);
+    // Fade the grid, moss, water and contact shadow over the last 8 cm.
+    // Keep intersections finite at grazing angles and suppress all upward rays.
+    vec2 ground = cameraPosition.xz + d.xz * max(cameraPosition.y, 0.) / max(-d.y, .001);
+    float floorFade = smoothstep(0., .08, cameraPosition.y) * smoothstep(0., .004, -d.y);
     vec3 c;
     if (mode == 0) c = studio(d, ground, floorFade);
     else if (mode == 1) c = forest(d, ground, floorFade);
