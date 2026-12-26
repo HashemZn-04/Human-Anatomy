@@ -1,0 +1,350 @@
+{
+  "sprain": {
+    "label": "NHS · Sprains and strains",
+    "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+  },
+  "tendon": {
+    "label": "NHS · Tendon injury and recovery",
+    "url": "https://www.nhs.uk/conditions/tendonitis/"
+  },
+  "joint": {
+    "label": "NHS · Joint pain",
+    "url": "https://www.nhs.uk/symptoms/joint-pain/"
+  },
+  "bursa": {
+    "label": "NHS · Bursitis",
+    "url": "https://www.nhs.uk/conditions/bursitis/"
+  },
+  "overuse": {
+    "label": "NHS · Repetitive strain",
+    "url": "https://www.nhs.uk/conditions/repetitive-strain-injury-rsi/"
+  },
+  "exercise": {
+    "label": "NHS · Strength exercises",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/"
+  },
+  "activity": {
+    "label": "NHS · Physical activity for adults",
+    "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+  },
+  "mobility": {
+    "label": "NHS · Flexibility exercises",
+    "url": "https://www.nhs.uk/live-well/exercise/flexibility-exercises/"
+  },
+  "shoulder": {
+    "label": "NHS · Shoulder pain",
+    "url": "https://www.nhs.uk/symptoms/shoulder-pain/"
+  },
+  "elbow": {
+    "label": "NHS · Tennis elbow",
+    "url": "https://www.nhs.uk/conditions/tennis-elbow/"
+  },
+  "finger": {
+    "label": "NHS · Finger pain",
+    "url": "https://www.nhs.uk/symptoms/hand-pain/finger-pain/"
+  },
+  "hip": {
+    "label": "NHS · Hip pain",
+    "url": "https://www.nhs.uk/symptoms/hip-pain/"
+  },
+  "knee": {
+    "label": "NHS · Knee pain",
+    "url": "https://www.nhs.uk/symptoms/knee-pain/"
+  },
+  "meniscus": {
+    "label": "NHS · Knee cartilage injuries",
+    "url": "https://www.nhs.uk/conditions/meniscus-tear/"
+  },
+  "ankle": {
+    "label": "NHS · Ankle pain",
+    "url": "https://www.nhs.uk/symptoms/foot-pain/ankle-pain/"
+  },
+  "plantar": {
+    "label": "NHS · Plantar fasciitis",
+    "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
+  },
+  "neck": {
+    "label": "NHS · Neck pain",
+    "url": "https://www.nhs.uk/symptoms/neck-pain-and-stiff-neck/"
+  },
+  "back": {
+    "label": "NHS · Back pain",
+    "url": "https://www.nhs.uk/conditions/back-pain/"
+  },
+  "hernia": {
+    "label": "NHS · Hernias",
+    "url": "https://www.nhs.uk/conditions/hernia/"
+  },
+  "osteoporosis": {
+    "label": "NHS · Bone health",
+    "url": "https://www.nhs.uk/conditions/osteoporosis/"
+  },
+  "arm": {
+    "label": "NHS · Arm and wrist fractures",
+    "url": "https://www.nhs.uk/conditions/broken-arm-or-wrist/"
+  },
+  "leg": {
+    "label": "NHS · Leg fractures",
+    "url": "https://www.nhs.uk/conditions/broken-leg/"
+  },
+  "ribs": {
+    "label": "NHS · Rib injuries",
+    "url": "https://www.nhs.uk/conditions/broken-or-bruised-ribs/"
+  },
+  "head": {
+    "label": "NHS · Head injury",
+    "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/"
+  },
+  "jaw": {
+    "label": "NHS · Jaw pain",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/"
+  },
+  "dental": {
+    "label": "NHS · Toothache",
+    "url": "https://www.nhs.uk/symptoms/toothache/"
+  },
+  "vision": {
+    "label": "NHS · Vision loss",
+    "url": "https://www.nhs.uk/conditions/vision-loss/"
+  },
+  "hearing": {
+    "label": "NHS · Hearing loss",
+    "url": "https://www.nhs.uk/conditions/hearing-loss/"
+  },
+  "swallow": {
+    "label": "NHS · Swallowing problems",
+    "url": "https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/"
+  },
+  "sinus": {
+    "label": "NHS · Sinusitis",
+    "url": "https://www.nhs.uk/conditions/sinusitis-sinus-infection/"
+  },
+  "larynx": {
+    "label": "NHS · Laryngitis",
+    "url": "https://www.nhs.uk/conditions/laryngitis/"
+  },
+  "thyroid": {
+    "label": "NHS · Overactive thyroid",
+    "url": "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/"
+  },
+  "skin": {
+    "label": "NHS · Cuts and grazes",
+    "url": "https://www.nhs.uk/conditions/cuts-and-grazes/"
+  },
+  "sun": {
+    "label": "NHS · Sun protection",
+    "url": "https://www.nhs.uk/live-well/seasonal-health/sunscreen-and-sun-safety/"
+  },
+  "stroke": {
+    "label": "NHS · Stroke symptoms",
+    "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+  },
+  "tingling": {
+    "label": "NHS · Pins and needles",
+    "url": "https://www.nhs.uk/symptoms/pins-and-needles/"
+  },
+  "neuropathy": {
+    "label": "NHS · Peripheral neuropathy",
+    "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/"
+  },
+  "sciatica": {
+    "label": "NHS · Sciatica",
+    "url": "https://www.nhs.uk/conditions/sciatica/"
+  },
+  "footdrop": {
+    "label": "NHS · Foot drop",
+    "url": "https://www.nhs.uk/conditions/foot-drop/"
+  },
+  "wrist": {
+    "label": "NHS · Carpal tunnel syndrome",
+    "url": "https://www.nhs.uk/conditions/carpal-tunnel-syndrome/"
+  },
+  "artery": {
+    "label": "NHS · Peripheral arterial disease",
+    "url": "https://www.nhs.uk/conditions/peripheral-arterial-disease-pad/"
+  },
+  "vein": {
+    "label": "NHS · Deep vein thrombosis",
+    "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+  },
+  "lymph": {
+    "label": "NHS · Lymphoedema care",
+    "url": "https://www.nhs.uk/conditions/lymphoedema/treatment/"
+  },
+  "nodes": {
+    "label": "NHS · Swollen glands",
+    "url": "https://www.nhs.uk/symptoms/swollen-glands/"
+  },
+  "heart": {
+    "label": "NHS · Cardiovascular health",
+    "url": "https://www.nhs.uk/conditions/cardiovascular-disease/"
+  },
+  "infarct": {
+    "label": "NHS · Heart attack",
+    "url": "https://www.nhs.uk/conditions/heart-attack/"
+  },
+  "aorta": {
+    "label": "NHS · Abdominal aortic aneurysm",
+    "url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/"
+  },
+  "chest": {
+    "label": "NHS · Chest pain",
+    "url": "https://www.nhs.uk/symptoms/chest-pain/"
+  },
+  "breath": {
+    "label": "NHS · Shortness of breath",
+    "url": "https://www.nhs.uk/symptoms/shortness-of-breath/"
+  },
+  "fainting": {
+    "label": "NHS · Fainting",
+    "url": "https://www.nhs.uk/symptoms/fainting/"
+  },
+  "gut": {
+    "label": "NHS · Abdominal pain",
+    "url": "https://www.nhs.uk/symptoms/stomach-ache/"
+  },
+  "indigestion": {
+    "label": "NHS · Indigestion",
+    "url": "https://www.nhs.uk/conditions/indigestion/"
+  },
+  "bowel": {
+    "label": "NHS · Constipation",
+    "url": "https://www.nhs.uk/conditions/constipation/"
+  },
+  "liver": {
+    "label": "NHS · Liver disease",
+    "url": "https://www.nhs.uk/conditions/liver-disease/"
+  },
+  "jaundice": {
+    "label": "NHS · Jaundice",
+    "url": "https://www.nhs.uk/conditions/jaundice/"
+  },
+  "pancreas": {
+    "label": "NHS · Acute pancreatitis",
+    "url": "https://www.nhs.uk/conditions/acute-pancreatitis/"
+  },
+  "appendix": {
+    "label": "NHS · Appendicitis",
+    "url": "https://www.nhs.uk/conditions/appendicitis/"
+  },
+  "spleen": {
+    "label": "NHS · Spleen injuries",
+    "url": "https://www.nhs.uk/tests-and-treatments/spleen-problems-and-spleen-removal/"
+  },
+  "stone": {
+    "label": "NHS · Kidney stones",
+    "url": "https://www.nhs.uk/conditions/kidney-stones/"
+  },
+  "uti": {
+    "label": "NHS · Urinary tract infection",
+    "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+  },
+  "urine": {
+    "label": "NHS · Blood in urine",
+    "url": "https://www.nhs.uk/symptoms/blood-in-urine/"
+  },
+  "prostate": {
+    "label": "NHS · Prostate enlargement",
+    "url": "https://www.nhs.uk/conditions/enlarged-prostate/"
+  },
+  "sexual": {
+    "label": "NHS · Sexual health",
+    "url": "https://www.nhs.uk/conditions/sexually-transmitted-infections-stis/"
+  },
+  "testis": {
+    "label": "NHS · Testicular pain",
+    "url": "https://www.nhs.uk/symptoms/testicle-pain/"
+  },
+  "priapism": {
+    "label": "NHS · Prolonged painful erection",
+    "url": "https://www.nhs.uk/symptoms/priapism-painful-erections/"
+  },
+  "cuff": {
+    "label": "AAOS · Shoulder conditioning",
+    "url": "https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-and-shoulder-conditioning-program/"
+  },
+  "hipWork": {
+    "label": "AAOS · Hip conditioning",
+    "url": "https://www.orthoinfo.org/bodypart/hip-thigh/hip-conditioning-program/"
+  },
+  "legWork": {
+    "label": "AAOS · Knee conditioning",
+    "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/knee-conditioning-program/"
+  },
+  "footWork": {
+    "label": "AAOS · Foot and ankle exercises",
+    "url": "https://www.orthoinfo.org/bodypart/foot-ankle/foot-and-ankle-conditioning-program/"
+  },
+  "spineWork": {
+    "label": "AAOS · Spine conditioning",
+    "url": "https://www.orthoinfo.org/bodypart/back/spine-conditioning-program/"
+  },
+  "handWork": {
+    "label": "NHS Bexley · Finger exercises",
+    "url": "https://msk-bexley.nhs.uk/conditions/hand-pain/strengthening-finger-exercises"
+  },
+  "pulley": {
+    "label": "American Society for Surgery of the Hand · Climbing injuries (PDF)",
+    "url": "https://www.assh.org/handcare/servlet/servlet.FileDownload?file=00P5b000015AFcVEAW"
+  },
+  "achilles": {
+    "label": "Cambridge University Hospitals · Achilles tendinopathy",
+    "url": "https://www.cuh.nhs.uk/patient-information/achilles-tendinopathy-management-advice/"
+  },
+  "pelvic": {
+    "label": "Cambridge University Hospitals · Male pelvic floor",
+    "url": "https://www.cuh.nhs.uk/patient-information/pelvic-floor-exercises-in-men-frequently-asked-questions/"
+  },
+  "voice": {
+    "label": "NIDCD · Voice care",
+    "url": "https://www.nidcd.nih.gov/health/taking-care-your-voice"
+  },
+  "eye": {
+    "label": "National Eye Institute · Eye health",
+    "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/keep-your-eyes-healthy"
+  },
+  "brain": {
+    "label": "NINDS · Brain anatomy",
+    "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain"
+  },
+  "cognitive": {
+    "label": "National Institute on Aging · Cognitive health",
+    "url": "https://www.nia.nih.gov/health/brain-health/cognitive-health-and-older-adults"
+  },
+  "plexus": {
+    "label": "Johns Hopkins Medicine · Brachial plexus injury",
+    "url": "https://www.hopkinsmedicine.org/health/conditions-and-diseases/brachial-plexus-injuries"
+  },
+  "ulnar": {
+    "label": "AAOS · Ulnar nerve at the elbow",
+    "url": "https://www.orthoinfo.org/bodypart/elbow/ulnar-nerve-entrapment-at-the-elbow/"
+  },
+  "radial": {
+    "label": "MedlinePlus · Radial nerve",
+    "url": "https://medlineplus.gov/ency/article/000790.htm"
+  },
+  "intercostal": {
+    "label": "NCBI Bookshelf · Intercostal anatomy",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK549847/"
+  },
+  "ischemia": {
+    "label": "Society for Vascular Surgery · Acute limb ischaemia",
+    "url": "https://vascular.org/patients-and-referring-physicians/conditions/acute-limb-ischemia"
+  },
+  "flow": {
+    "label": "OpenStax · Circulatory pathways",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways"
+  },
+  "lungs": {
+    "label": "NHLBI · Lung health",
+    "url": "https://www.nhlbi.nih.gov/health/lungs/lung-health"
+  },
+  "kidney": {
+    "label": "NIDDK · Kidney health",
+    "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/prevention"
+  },
+  "retention": {
+    "label": "NIDDK · Urinary retention",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention/symptoms-causes"
+  }
+}

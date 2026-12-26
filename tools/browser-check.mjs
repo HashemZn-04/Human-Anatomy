@@ -8,6 +8,9 @@ import { fileURLToPath } from 'node:url';
 import { setTimeout as delay } from 'node:timers/promises';
 const root=fileURLToPath(new URL('..',import.meta.url));
 const bench=process.argv[2]==='--bench';
+const studio=process.argv[2]==='--studio';
+const brainOnly=process.argv[2]==='--brain';
+const query=bench||studio?'':brainOnly?'mode=brain':process.argv[2]||'';
 // Compare an earlier viewer against the same local vendor files and atlas data.
 const baseline = new Map();
 if (bench && process.argv[3]) {
@@ -47,7 +50,11 @@ chrome.stdio[4].on('data',chunk=>{
     const cb=pending.get(msg.id);
     if(cb){pending.delete(msg.id);if(msg.error)cb.reject(Error(msg.error.message));else cb.resolve(msg.result);}
     if(msg.method==='Runtime.exceptionThrown'){errors.push(msg.params.exceptionDetails.exception?.description); console.log(errors.at(-1));}
-    if(msg.method==='Runtime.consoleAPICalled'&&['info','error','warning'].includes(msg.params.type)) console.log(msg.params.args.map(a=>a.value||a.description).join(' ').slice(0,350));
+    if(msg.method==='Runtime.consoleAPICalled'&&['info','error','warning'].includes(msg.params.type)){
+      const detail=msg.params.args.map(a=>a.value||a.description).join(' ').slice(0,600);
+      console.log(detail);
+      if(msg.params.type==='error')errors.push(detail);
+    }
     if(msg.method==='Network.responseReceived'&&msg.params.response.status>=400)console.log('HTTP',msg.params.response.url);
   }
 });
@@ -65,9 +72,9 @@ const evaluate=async expression=>{
 async function shot(name){
   await delay(650);
   const pic=await send('Page.captureScreenshot',{format:'png'});
-  writeFileSync(join(shots,process.argv[2]?'custom.png':name+'.png'),Buffer.from(pic.data,'base64'));
+  writeFileSync(join(shots,query&&!brainOnly?'custom.png':name+'.png'),Buffer.from(pic.data,'base64'));
 }
-const timer=setTimeout(()=>chrome.kill(),120000);
+const timer=setTimeout(()=>chrome.kill(),180000);
 try{
   const {targetId}=await send('Target.createTarget',{url:'about:blank'});
   ({sessionId}=await send('Target.attachToTarget',{targetId,flatten:true}));
@@ -84,7 +91,7 @@ try{
       }
     });
   `});
-  await send('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+'/index.html?'+(bench?'':process.argv[2]||'')});
+  await send('Page.navigate',{url:'http://127.0.0.1:'+server.address().port+'/index.html?'+query});
   const start=Date.now();
   while(!await evaluate('!!window.anatomy')){
     if(errors.length||Date.now()-start>30000)throw Error('Boot failed: '+await evaluate('document.body.innerText.slice(-350)'));
@@ -119,7 +126,8 @@ try{
       return {readyMs, drawnMs, backgroundFrames, lookup200Ms, indexed, times, selectMs, clipMs};
     })()`));
   }else{
-    await shot('front');
+    if (!brainOnly) await shot('front');
+    if (studio || !process.argv[2]) await (await import('./studio-check.mjs')).default(evaluate,shot,send,delay);
     if(!process.argv[2])await (await import('./views.mjs')).default(evaluate,shot,send,delay);
   }
   if(errors.length)throw Error(errors.join(', '));

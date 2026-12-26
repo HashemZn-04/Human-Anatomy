@@ -1,6 +1,9 @@
 // Knowledge base: data/<part>.json files, one per body region, merged into DATA keyed by id.
 // Each entry gets .part (its file) and .children (ids of entries naming it as parent).
 import { PARTS } from './rig/index.js';
+import profiles from '../data/guidance/profiles.json' with { type: 'json' };
+import additions from '../data/guidance/catalog.json' with { type: 'json' };
+import references from '../data/guidance/references.json' with { type: 'json' };
 
 export const DATA = {};
 
@@ -46,4 +49,41 @@ export function descendants(id) {
 export function inherited(id, key) {
   for (const k of [id, ...ancestors(id)]) if (DATA[k]?.[key] !== undefined) return { value: DATA[k][key], from: k };
   return null;
+}
+
+// Prefer the selected tissue over descendants of a compound structure.
+function profileFor(d, types) {
+  const tissue = types[0] || ['', 'skin', 'muscle', 'organ', 'artery', 'nerve', 'bone'][d.layer];
+  return profiles[tissue] ?? profiles.organ;
+}
+
+// The legacy activation and pathology fields include clinical tests and
+// prescriptions. Keep them in DATA, but only show curated guidance here.
+function brief(d) {
+  if (d.summary) return d.summary;
+  const line = d.function?.split(/(?<=\.)\s+(?=[A-Z])/)[0];
+  return line?.replaceAll('—', ', ').replaceAll('; ', '. ') || '';
+}
+
+export function resolveGuidance(id, types = []) {
+  if (!Object.hasOwn(DATA, id)) return null;
+  const d = DATA[id], record = additions[id] ?? d;
+  const lineage = ancestors(id).map(key => additions[key] ?? DATA[key]);
+  const parent = lineage.find(entry => entry && brief(entry));
+  const profile = profileFor(d, types);
+  const authored = brief(record);
+  const inheritedFrom = !authored && parent ? parent.id : null;
+  const source = inheritedFrom ? parent : record;
+  const tier = authored ? 'direct' : inheritedFrom ? 'parent' : 'regional';
+  const context = inheritedFrom ? 'Parent context: ' + DATA[inheritedFrom].name :
+    tier === 'regional' ? profile.label + ' guidance' : '';
+  const fields = {};
+  for (const field of ['training', 'maintenance', 'resolution', 'redFlags']) {
+    fields[field] = record[field] ?? source[field] ?? profile[field] ?? [];
+  }
+  const keys = new Set([...(source.references ?? []), ...profile.references]);
+  return {
+    summary: authored || profile.summary, ...fields, tier, inheritedFrom, context,
+    sources: [...keys].map(key => references[key]).filter(Boolean),
+  };
 }

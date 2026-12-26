@@ -1,9 +1,9 @@
 // DOM: control panel (layers, peel, sex, browser, cross-section, views, model), inspector drawer, search, input.
 import { connections } from './connections.js';
-import { DATA, ancestors, inherited } from './data.js';
+import { DATA, ancestors, resolveGuidance } from './data.js';
 import { PARTS } from './rig/index.js';
 import {
-  LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet,
+  LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
   compareWith, indexMeshes, refresh, select, focusOn, toggleIsolate, hideSelected, unhideAll, resetCamera, view, goTo, setSex, updateClip, dropHiddenSelection, pick, setHover,
 } from './app.js';
 
@@ -35,7 +35,7 @@ function measure() {
   const left = !mobile.matches && panel.open ? $('panel').offsetWidth : 0;
   const right = w - (!mobile.matches && inspecting ? drawer.offsetWidth : 0);
   const top = mobile.matches ? $('mobile-bar').offsetHeight : 0;
-  const bottom = mobile.matches && inspecting ? drawer.offsetTop : h - (mobile.matches ? 64 : 56);
+  const bottom = mobile.matches && inspecting ? drawer.offsetTop : h - (mobile.matches ? 72 : 70);
   viewport = { left, right, top, bottom, w, h };
   document.body.style.setProperty('--center', (left + right) / 2 + 'px');
 }
@@ -298,10 +298,23 @@ function motorSupply(d, sel, types) {
       ? 'The nerve is gold. The muscle is translucent.'
       : 'Select a link to isolate the pair. Only selected motor links are shown.'}</p>`);
 }
+function references(sources) {
+  if (!sources?.length) return '';
+  const items = sources.map(({label, title, url}) =>
+    /^https:\/\//i.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label || title)}</a>` : esc(label || title));
+  return disclosure('References', items.join(''), 'references');
+}
+function disclosure(title, body, key, open = false) {
+  return body ? `<details class="reading" data-topic="${key}"${open ? ' open' : ''}>
+    <summary>${title}</summary><div>${body}</div></details>` : '';
+}
+const disclaimer = '<p class="disclaimer">For learning only. Training and recovery guidance is general. A clinician can assess your symptoms and advise on safe activity.</p>';
 function anatomyNotes(d, sel, types, metadata) {
   if (!d) return '<p>This mesh has no matching atlas entry. Its layer is estimated from its name.</p>';
-  const act = !d.catalog && inherited(d.id, 'activation'), pat = !d.catalog && inherited(d.id, 'pathology');
-  const from = r => r && r.from !== d.id ? `<p class="note">From the ${esc(DATA[r.from].name)} entry.</p>` : '';
+  const guide = resolveGuidance(d.id, types);
+  const bullets = key => guide[key]?.length ? list(guide[key]) : '';
+  const inherited = guide.inheritedFrom && DATA[guide.inheritedFrom];
+  const context = guide.context || (inherited ? 'Based on ' + inherited.name + '.' : '');
   const related = (d.related || []).filter(id => DATA[id] && id !== d.id);
   const reverse = (referencedBy.get(d.id) ?? []).filter(id => presentIdSet().has(id) && !related.includes(id));
   const kids = d.children.filter(id => presentIdSet().has(id)).sort((a, b) => compareNames(DATA[a].name, DATA[b].name));
@@ -310,18 +323,20 @@ function anatomyNotes(d, sel, types, metadata) {
     motorSupply(d, sel, types),
     d.inferredLevel ? '<p class="note">Level inferred from the order of the roots and their exits alongside the vertebrae. The source groups several levels together.</p>' : '',
     d.id.endsWith('_tendon_surface') ? '<p class="note">This selection follows the attachment markings on the muscle surface. It may include more than one attachment.</p>' : '',
-    d.function ? section('Overview', `<p>${esc(d.function)}</p>`) : '',
-    d.facts && Object.keys(d.facts).length ? section('Key facts', factsTable(d.facts)) : '',
-    d.catalog && !d.function ? section('Structure details', factsTable(metadata)) : '',
+    section('Explanation', `<p data-tier="${guide.tier}">${esc(guide.summary)}</p>` +
+      (context ? `<p class="note">${esc(context)}</p>` : '')),
+    disclosure('How to train', bullets('training'), 'training', true),
+    disclosure('Maintenance &amp; injury prevention', bullets('maintenance'), 'maintenance'),
+    disclosure('First steps for symptoms', bullets('resolution'), 'resolution'),
+    disclosure('When to seek help', bullets('redFlags'), 'redFlags', true),
+    d.function && guide.summary !== d.function ? disclosure('Anatomy in detail', '<p>' + esc(d.function) + '</p>', 'anatomy') : '',
+    d.facts && Object.keys(d.facts).length ? disclosure('Key facts', factsTable(d.facts), 'facts') : '',
+    d.catalog && !d.function ? disclosure('Structure details', factsTable(metadata), 'metadata') : '',
+    references(guide.sources),
     links('Includes (' + kids.length + ')', kids),
-    act ? section('Activation &amp; stimulation', list(act.value) + from(act)) : '',
-    pat ? section('Pathology &amp; injury prevention',
-      '<h4>Common injuries</h4>' + list(pat.value.injuries) +
-      '<h4>Warning signs</h4>' + list(pat.value.warningSigns) +
-      '<h4>Prevention &amp; mobility</h4>' + list(pat.value.prevention) + from(pat)) : '',
     links('Related structures', related),
     links('Referenced by', reverse),
-    '<p class="disclaimer">For learning only. The atlas has not been clinically validated.</p>',
+    disclaimer,
   ].join('');
 }
 function openDrawer(sel) {
@@ -564,12 +579,31 @@ function closeTools() {
   openTool = null;
 }
 function initTools() {
-  for (const button of [$('help-toggle'), $('view-toggle')]) button.onclick = () => {
+  const syncEnvironment = () => {
+    const id = environments.current;
+    $('env-name').textContent = { holo:'Holographic', forest:'Forest', alaska:'Alaska' }[id];
+    $('env-toggle').dataset.scene = id;
+    for (const b of $('environments').querySelectorAll('[data-env]')) setPressed(b, b.dataset.env === id);
+  };
+  syncEnvironment();
+  $('environments').onclick = e => {
+    const env = e.target.closest('[data-env]')?.dataset.env;
+    if (!env) return;
+    environments.set(env);
+    syncEnvironment();
+    closeTools();
+    $('env-toggle').focus();
+  };
+  hooks.camera = degrees => {
+    if (!$('views').hidden) setText($('elevation'), Math.round(degrees) + '°');
+  };
+  for (const button of [$('help-toggle'), $('view-toggle'), $('env-toggle')]) button.onclick = () => {
     const reopen = openTool !== button;
     closeTools();
     if (reopen) {
       openTool = button;
       $(button.getAttribute('aria-controls')).hidden = false;
+      hooks.camera(90 - controls.getPolarAngle() * 180 / Math.PI);
       button.setAttribute('aria-expanded', true);
     }
   };

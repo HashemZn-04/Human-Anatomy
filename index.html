@@ -154,12 +154,24 @@
 <div id="tip" hidden></div>
 <nav id="camera-tools" aria-label="Viewport controls">
   <div class="tool">
+    <button id="env-toggle" aria-label="Environment" aria-controls="environments" aria-expanded="false" title="Change environment">
+      <i class="swatch"></i><span id="env-name">Holographic</span><i class="chevron"></i>
+    </button>
+    <div id="environments" class="popover" hidden>
+      <h3>Environment</h3>
+      <button data-env="holo"><i class="swatch"></i>Holographic Minimal</button>
+      <button data-env="forest"><i class="swatch"></i>Forest</button>
+      <button data-env="alaska"><i class="swatch"></i>Alaska Alpine</button>
+    </div>
+  </div>
+  <div class="tool">
     <button id="view-toggle" aria-controls="views" aria-expanded="false"><svg><use href="#view-icon"/></svg><span>Views</span><i class="chevron"></i></button>
     <div id="views" class="popover" hidden>
-      <h3>Camera view</h3>
+      <h3>Camera view <output id="elevation" aria-label="Camera elevation"></output></h3>
       <button data-look="front" data-view="front">Front</button><button data-look="back" data-view="back">Back</button>
       <button data-look="left" data-view="left">Left</button><button data-look="right" data-view="right">Right</button>
-      <button data-look="top" data-view="top">Top</button>
+      <button data-look="top" data-view="top">Top <span>Zenith</span></button>
+      <button data-look="bottom" data-view="bottom">Bottom <span>Nadir</span></button>
     </div>
   </div>
   <button id="btn-reset" data-look="reset" title="Reset camera (R)"><svg><use href="#reset-icon"/></svg>Reset <kbd>R</kbd></button>

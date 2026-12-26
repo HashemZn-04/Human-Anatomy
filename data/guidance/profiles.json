@@ -1,0 +1,1138 @@
+{
+  "muscle": {
+    "label": "Muscle",
+    "summary": "Muscle fibres shorten to generate force and can also brake movement as they lengthen.",
+    "training": [
+      "Practise the movement slowly without extra weight. Add a small resistance once the full range is comfortable."
+    ],
+    "maintenance": [
+      "Warm up at low effort and alternate demanding work with lighter days."
+    ],
+    "resolution": [
+      "For a mild strain, pause the provoking activity. Resume comfortable movement as pain settles. Seek advice if function fails to improve."
+    ],
+    "redFlags": [
+      "Get urgent care for marked swelling or loss of use. An injured limb that turns cold, numb or blue needs emergency care."
+    ],
+    "references": [
+      "sprain",
+      "activity"
+    ]
+  },
+  "tendon": {
+    "label": "Tendon",
+    "summary": "The tissue passes force from contracting muscle into its attachments.",
+    "training": [
+      "Build up the associated muscle movement gradually. Increase resistance before adding fast or explosive repetitions."
+    ],
+    "maintenance": [
+      "Introduce faster movements in short bouts and avoid abrupt increases in total repetitions."
+    ],
+    "resolution": [
+      "Ease off painful loading. Resume comfortable movement as symptoms settle. A physiotherapist can guide a gradual return to resistance work."
+    ],
+    "redFlags": [
+      "A snap with sudden pain, bruising or loss of strength needs urgent assessment for a possible tear."
+    ],
+    "references": [
+      "tendon",
+      "activity"
+    ]
+  },
+  "ligament": {
+    "label": "Ligaments and joint support",
+    "summary": "Fibrous tissue helps guide movement and stabilise the joint.",
+    "training": [
+      "Condition the muscles around a healthy joint through controlled, comfortable movements. Avoid forcing its end range."
+    ],
+    "maintenance": [
+      "Practise unfamiliar movements at low speed before increasing force."
+    ],
+    "resolution": [
+      "After a twist, protect the joint and reduce loading. Seek an assessment if it catches, gives way or stays swollen."
+    ],
+    "redFlags": [
+      "Seek urgent care for a hot, swollen joint or inability to use it. Get emergency help for deformity or loss of feeling after injury."
+    ],
+    "references": [
+      "joint",
+      "sprain"
+    ]
+  },
+  "fascia": {
+    "label": "Fascia",
+    "summary": "Sheets of connective tissue organise neighbouring muscles and provide sliding planes between tissues.",
+    "training": [],
+    "maintenance": [
+      "Vary working positions and increase repetitive loading gradually."
+    ],
+    "resolution": [
+      "For a mild strain, pause the provoking activity. Resume comfortable movement as pain settles. Seek advice if function fails to improve."
+    ],
+    "redFlags": [
+      "Get urgent care for marked swelling or loss of use. An injured limb that turns cold, numb or blue needs emergency care."
+    ],
+    "references": [
+      "overuse",
+      "sprain"
+    ]
+  },
+  "aponeurosis": {
+    "label": "Tendinous sheets",
+    "summary": "This broad connective sheet distributes tension from muscle fibres over a wide attachment.",
+    "training": [],
+    "maintenance": [
+      "Build tolerance to repeated contractions with light efforts and regular breaks."
+    ],
+    "resolution": [
+      "Ease off painful loading. Resume comfortable movement as symptoms settle. A physiotherapist can guide a gradual return to resistance work."
+    ],
+    "redFlags": [
+      "A snap with sudden pain, bruising or loss of strength needs urgent assessment for a possible tear."
+    ],
+    "references": [
+      "tendon",
+      "overuse"
+    ]
+  },
+  "sheath": {
+    "label": "Tendon sheaths",
+    "summary": "A lubricated sleeve helps the enclosed tendon slide past nearby structures.",
+    "training": [],
+    "maintenance": [
+      "Vary repetitive motions and reduce sustained squeezing or pressure."
+    ],
+    "resolution": [
+      "Temporarily reduce the repeated motion. Have painful catching, swelling or loss of movement assessed."
+    ],
+    "redFlags": [
+      "Seek urgent care for a hot, swollen joint or inability to use it. Get emergency help for deformity or loss of feeling after injury."
+    ],
+    "references": [
+      "tendon",
+      "overuse",
+      "joint"
+    ]
+  },
+  "bursa": {
+    "label": "Bursae",
+    "summary": "A thin fluid-filled sac reduces friction as neighbouring tissues move past one another.",
+    "training": [],
+    "maintenance": [
+      "Pad surfaces where you kneel or lean and interrupt prolonged pressure."
+    ],
+    "resolution": [
+      "Avoid direct pressure. A cold pack wrapped in cloth can ease discomfort. Arrange a review if swelling persists."
+    ],
+    "redFlags": [
+      "Get urgent advice for increasing redness, heat, fever or severe pain around a swollen area."
+    ],
+    "references": [
+      "bursa",
+      "joint"
+    ]
+  },
+  "bone": {
+    "label": "Limb bones",
+    "summary": "Bone provides a rigid lever for movement and transfers force between joints.",
+    "training": [
+      "For healthy bones, combine weight-bearing activity with gradual resistance exercise appropriate to your ability."
+    ],
+    "maintenance": [
+      "Build impact gradually and allow time between new or strenuous activities."
+    ],
+    "resolution": [
+      "Stop loading a painful bone after injury. Support it in the position found and get urgent assessment for a suspected fracture."
+    ],
+    "redFlags": [
+      "Emergency care is needed for a visible deformity, an open fracture or new numbness after injury."
+    ],
+    "references": [
+      "osteoporosis",
+      "arm",
+      "leg"
+    ]
+  },
+  "cartilage": {
+    "label": "Joint cartilage",
+    "summary": "This tissue helps distribute compression and support nearby joint surfaces.",
+    "training": [
+      "Maintain nearby muscle strength with controlled, low-impact movements."
+    ],
+    "maintenance": [
+      "Avoid sudden increases in twisting or heavy repetitive loading."
+    ],
+    "resolution": [
+      "After a twist, protect the joint and reduce loading. Seek an assessment if it catches, gives way or stays swollen."
+    ],
+    "redFlags": [
+      "Seek urgent care for a hot, swollen joint or inability to use it. Get emergency help for deformity or loss of feeling after injury."
+    ],
+    "references": [
+      "joint",
+      "sprain"
+    ]
+  },
+  "skin": {
+    "label": "Skin",
+    "summary": "The skin forms a protective barrier and senses touch, pressure, heat and cold.",
+    "training": [],
+    "maintenance": [
+      "Use shade, clothing and broad-spectrum sunscreen. Protect exposed skin from friction."
+    ],
+    "resolution": [
+      "For a small graze, wash your hands, rinse with clean water and cover with a sterile dressing."
+    ],
+    "redFlags": [
+      "Get emergency help for uncontrolled bleeding or a deep wound. Seek urgent advice for spreading redness, pus or fever."
+    ],
+    "references": [
+      "skin",
+      "sun"
+    ]
+  },
+  "nerve": {
+    "label": "Peripheral nerves",
+    "summary": "Nerve fibres carry signals between the central nervous system and peripheral tissues. Individual branches can have different roles.",
+    "training": [],
+    "maintenance": [
+      "Change positions regularly and avoid prolonged pressure over superficial nerves."
+    ],
+    "resolution": [
+      "Release any obvious pressure. Have persistent or recurrent tingling, sensory loss or weakness assessed."
+    ],
+    "redFlags": [
+      "Sudden one-sided weakness, facial droop or a speech change needs emergency help, even if it passes."
+    ],
+    "references": [
+      "tingling",
+      "neuropathy",
+      "stroke"
+    ]
+  },
+  "root": {
+    "label": "Spinal roots",
+    "summary": "Roots link the spinal cord with peripheral nerves. Anterior roots carry outgoing signals and posterior roots carry sensory input.",
+    "training": [],
+    "maintenance": [
+      "Vary sitting and working positions. Avoid stretches that reproduce shooting pain or numbness."
+    ],
+    "resolution": [
+      "If symptoms radiate into a limb, keep gently active as tolerated. Get persistent pain or altered sensation assessed."
+    ],
+    "redFlags": [
+      "Emergency signs include new saddle numbness, loss of bladder or bowel control, inability to pass urine or rapidly worsening leg weakness."
+    ],
+    "references": [
+      "sciatica",
+      "back"
+    ]
+  },
+  "brain": {
+    "label": "Brain",
+    "summary": "This feature is part of the central nervous system. Its function depends on connections across several regions.",
+    "training": [],
+    "maintenance": [
+      "Protect sleep time and discuss blood pressure control with a clinician."
+    ],
+    "resolution": [
+      "Arrange a medical review for persistent changes in memory, movement or coordination. Record when they began."
+    ],
+    "redFlags": [
+      "Call emergency services for sudden weakness, facial droop, confusion or a change in speech or vision. Do so even if symptoms clear."
+    ],
+    "references": [
+      "brain",
+      "cognitive",
+      "stroke"
+    ]
+  },
+  "organ": {
+    "label": "Internal organs",
+    "summary": "The function of this structure depends on its surrounding tissues and blood supply.",
+    "training": [],
+    "maintenance": [
+      "Keep up regular activity as tolerated and avoid tobacco."
+    ],
+    "resolution": [
+      "Seek medical advice for new or persistent changes in function. Record when symptoms began and what makes them worse."
+    ],
+    "redFlags": [
+      "Get emergency help for sudden severe pain, collapse or severe breathing difficulty."
+    ],
+    "references": [
+      "gut",
+      "breath"
+    ]
+  },
+  "artery": {
+    "label": "Arteries",
+    "summary": "Arteries carry blood away from the heart and distribute it through smaller branches.",
+    "training": [
+      "Brisk walking at a pace that still allows conversation supports overall cardiovascular fitness. Build duration gradually."
+    ],
+    "maintenance": [
+      "Avoid tobacco and have blood pressure and cholesterol checked as advised."
+    ],
+    "resolution": [
+      "Arrange a review for exertional limb pain that keeps returning. Stop exercise if symptoms start."
+    ],
+    "redFlags": [
+      "A suddenly painful, cold, pale or numb limb needs emergency assessment."
+    ],
+    "references": [
+      "flow",
+      "heart",
+      "artery",
+      "ischemia"
+    ]
+  },
+  "vein": {
+    "label": "Veins",
+    "summary": "Veins collect blood from smaller vessels and direct it towards the heart.",
+    "training": [
+      "Break up long sitting periods with short walks to engage the leg muscle pump."
+    ],
+    "maintenance": [
+      "Change position regularly during travel and follow any prescribed clot prevention plan."
+    ],
+    "resolution": [
+      "Seek urgent assessment for new one-sided limb pain and swelling. Avoid exercising through it."
+    ],
+    "redFlags": [
+      "Call emergency services if limb swelling occurs with breathlessness or chest pain."
+    ],
+    "references": [
+      "flow",
+      "vein"
+    ]
+  },
+  "lymph": {
+    "label": "Lymphatic tissue",
+    "summary": "Lymphatic channels return tissue fluid to the circulation. Nodes along them help filter lymph and coordinate immune responses.",
+    "training": [],
+    "maintenance": [
+      "Protect the skin from cuts and keep it clean. Gentle movement supports fluid return."
+    ],
+    "resolution": [
+      "Have a growing, hard or persistent lump examined. Seek clinical advice before starting compression or drainage techniques."
+    ],
+    "redFlags": [
+      "Seek urgent help for hot, red swelling with fever. Call emergency services for severe breathing difficulty."
+    ],
+    "references": [
+      "lymph",
+      "nodes",
+      "breath"
+    ]
+  },
+  "shoulder": {
+    "label": "Shoulder and arm muscles",
+    "summary": "This muscle helps control movement of the upper limb.",
+    "training": [
+      "Start with smooth, comfortable arm movements, then add a light band or weight. Keep the trunk steady."
+    ],
+    "maintenance": [
+      "Build overhead work gradually. Avoid prolonged work with the arms unsupported above shoulder level."
+    ],
+    "resolution": [
+      "For a mild strain, pause the provoking activity. Resume comfortable movement as pain settles. Seek advice if function fails to improve."
+    ],
+    "redFlags": [
+      "Seek urgent care if the arm cannot move after injury, the shoulder looks misshapen or sensation is lost."
+    ],
+    "references": [
+      "cuff",
+      "shoulder"
+    ]
+  },
+  "shoulderJoint": {
+    "label": "Shoulder joint support",
+    "summary": "Connective tissue guides shoulder motion while nearby muscles provide active stability.",
+    "training": [
+      "For indirect support, practise light band rotations with the upper arm at your side and elbow bent."
+    ],
+    "maintenance": [
+      "Progress overhead range before adding heavy loads. Avoid forcing a joint that feels unstable."
+    ],
+    "resolution": [
+      "After a twist, protect the joint and reduce loading. Seek an assessment if it catches, gives way or stays swollen."
+    ],
+    "redFlags": [
+      "Seek urgent care for a hot, swollen joint or inability to use it. Get emergency help for deformity or loss of feeling after injury."
+    ],
+    "references": [
+      "cuff",
+      "shoulder",
+      "joint"
+    ]
+  },
+  "forearm": {
+    "label": "Forearm muscles",
+    "summary": "Forearm muscles control the wrist and fingers and help stabilise the hand during grip.",
+    "training": [
+      "With the forearm supported, practise wrist flexion and extension through a comfortable range before adding light resistance."
+    ],
+    "maintenance": [
+      "Alternate gripping tasks with breaks. Keep the wrist close to neutral when carrying."
+    ],
+    "resolution": [
+      "For a mild strain, pause the provoking activity. Resume comfortable movement as pain settles. Seek advice if function fails to improve."
+    ],
+    "redFlags": [
+      "Get urgent care for marked swelling or loss of use. An injured limb that turns cold, numb or blue needs emergency care."
+    ],
+    "references": [
+      "overuse",
+      "elbow",
+      "sprain"
+    ]
+  },
+  "hand": {
+    "label": "Hand and wrist",
+    "summary": "Small muscles coordinate thumb and finger placement during fine grip and release.",
+    "training": [
+      "Touch the thumb to each fingertip, then open the hand. Practise spreading the fingers against gentle resistance."
+    ],
+    "maintenance": [
+      "Build grip endurance gradually. Take short breaks during sustained pinching and tool use."
+    ],
+    "resolution": [
+      "Reduce painful gripping and keep comfortable finger movement. Seek assessment for persistent locking, swelling or loss of dexterity."
+    ],
+    "redFlags": [
+      "Get urgent care if a finger changes colour, becomes numb or cannot bend or straighten after injury."
+    ],
+    "references": [
+      "handWork",
+      "finger",
+      "overuse"
+    ]
+  },
+  "pulley": {
+    "label": "Finger pulleys",
+    "summary": "A pulley keeps a flexor tendon close to the finger bones as the finger bends.",
+    "training": [],
+    "maintenance": [
+      "Warm up on easy holds. Limit abrupt increases in hard gripping and avoid repeated maximal crimping."
+    ],
+    "resolution": [
+      "Stop forceful gripping after a painful pull. A hand specialist can assess the pulley and advise when to resume loading."
+    ],
+    "redFlags": [
+      "A pop followed by swelling, weak grip, loss of bending or a tendon lifting away from the finger needs urgent assessment."
+    ],
+    "references": [
+      "pulley",
+      "finger"
+    ]
+  },
+  "hip": {
+    "label": "Hip and thigh muscles",
+    "summary": "Thigh and hip muscles generate force for walking and help control the pelvis and knee.",
+    "training": [
+      "Start with slow chair rises. Use support for balance and increase repetitions before adding load."
+    ],
+    "maintenance": [
+      "Build hills, faster running and heavy lifting in stages."
+    ],
+    "resolution": [
+      "For a mild strain, pause the provoking activity. Resume comfortable movement as pain settles. Seek advice if function fails to improve."
+    ],
+    "redFlags": [
+      "Get urgent care for marked swelling or loss of use. An injured limb that turns cold, numb or blue needs emergency care."
+    ],
+    "references": [
+      "hipWork",
+      "exercise",
+      "sprain"
+    ]
+  },
+  "knee": {
+    "label": "Knee support",
+    "summary": "This tissue helps guide the knee or distribute load as the joint bends and straightens.",
+    "training": [
+      "For a healthy knee, practise controlled mini squats or sit-to-stands. Keep the knees tracking over the feet."
+    ],
+    "maintenance": [
+      "Practise controlled landings before introducing faster changes of direction."
+    ],
+    "resolution": [
+      "After a twist, protect the joint and reduce loading. Seek an assessment if it catches, gives way or stays swollen."
+    ],
+    "redFlags": [
+      "Get urgent help for a locked knee, inability to bear weight, major swelling or a hot joint with fever."
+    ],
+    "references": [
+      "legWork",
+      "knee"
+    ]
+  },
+  "ankle": {
+    "label": "Foot and ankle support",
+    "summary": "Support tissues guide the foot as it accepts body weight and pushes away from the ground.",
+    "training": [
+      "Build balance near a stable support, then practise slow heel raises on level ground."
+    ],
+    "maintenance": [
+      "Use suitable footwear and introduce uneven terrain in short sessions."
+    ],
+    "resolution": [
+      "After a twist, protect the joint and reduce loading. Seek an assessment if it catches, gives way or stays swollen."
+    ],
+    "redFlags": [
+      "Seek urgent care for a hot, swollen joint or inability to use it. Get emergency help for deformity or loss of feeling after injury."
+    ],
+    "references": [
+      "footWork",
+      "ankle",
+      "joint"
+    ]
+  },
+  "foot": {
+    "label": "Foot muscles",
+    "summary": "Small foot muscles steady the toes and help control load during stance and push-off.",
+    "training": [
+      "While seated, practise spreading the toes, then gently gather a towel with them. Relax between repetitions."
+    ],
+    "maintenance": [
+      "Increase time on your feet gradually and leave space for toe movement in footwear."
+    ],
+    "resolution": [
+      "For a mild strain, pause the provoking activity. Resume comfortable movement as pain settles. Seek advice if function fails to improve."
+    ],
+    "redFlags": [
+      "Get urgent care for marked swelling or loss of use. An injured limb that turns cold, numb or blue needs emergency care."
+    ],
+    "references": [
+      "footWork",
+      "sprain"
+    ]
+  },
+  "back": {
+    "label": "Back muscles",
+    "summary": "Overlapping muscle groups control the spine as the trunk bends, turns and resists gravity.",
+    "training": [
+      "On hands and knees, reach one arm forward, then practise extending the opposite leg while keeping the pelvis still."
+    ],
+    "maintenance": [
+      "Alternate prolonged sitting with movement. Rehearse lifting lighter loads before progressing."
+    ],
+    "resolution": [
+      "For uncomplicated back soreness, keep up comfortable daily movement and avoid prolonged bed rest. Seek care for persistent or worsening pain."
+    ],
+    "redFlags": [
+      "Call emergency services for new numbness around the genitals or anus, loss of bladder or bowel control, difficulty passing urine or weakness in both legs."
+    ],
+    "references": [
+      "spineWork",
+      "back"
+    ]
+  },
+  "spine": {
+    "label": "Spine and discs",
+    "summary": "The vertebral column supports the trunk and protects the spinal cord. Discs help spread compressive loads between vertebral bodies.",
+    "training": [
+      "Use comfortable walking and controlled trunk exercises to condition the supporting muscles."
+    ],
+    "maintenance": [
+      "Break up fixed sitting postures and introduce heavy lifting gradually."
+    ],
+    "resolution": [
+      "For uncomplicated back pain, stay gently active. Seek prompt care for sudden severe or rapidly worsening pain."
+    ],
+    "redFlags": [
+      "Call emergency services for new numbness around the genitals or anus, loss of bladder or bowel control, difficulty passing urine or weakness in both legs."
+    ],
+    "references": [
+      "spineWork",
+      "back"
+    ]
+  },
+  "neck": {
+    "label": "Neck movement",
+    "summary": "Neck muscles help orient and support the head.",
+    "training": [
+      "With the shoulders relaxed, turn the head slowly to each side within a comfortable range. Avoid forceful end positions."
+    ],
+    "maintenance": [
+      "Place screens where you can look ahead and change position frequently."
+    ],
+    "resolution": [
+      "For mild stiffness without injury, keep the neck moving gently. Get advice for persistent pain or arm tingling."
+    ],
+    "redFlags": [
+      "After a serious impact with neck pain, weakness or loss of feeling, keep still and call emergency services."
+    ],
+    "references": [
+      "neck",
+      "mobility",
+      "head"
+    ]
+  },
+  "core": {
+    "label": "Abdominal wall",
+    "summary": "Layers of abdominal muscle and connective tissue stabilise the trunk and transmit force during movement.",
+    "training": [
+      "Practise gentle trunk bracing as you slide one heel away while lying on your back. Keep breathing normally."
+    ],
+    "maintenance": [
+      "Build resistance in stages and avoid holding your breath during effort."
+    ],
+    "resolution": [
+      "Ease off painful lifting. Have a new abdominal or groin bulge examined."
+    ],
+    "redFlags": [
+      "Get emergency care for sudden or severe abdominal pain, vomiting blood, black tarry stools or collapse."
+    ],
+    "references": [
+      "spineWork",
+      "hernia",
+      "gut"
+    ]
+  },
+  "thorax": {
+    "label": "Chest wall",
+    "summary": "The chest wall changes shape during breathing and helps protect the heart and lungs.",
+    "training": [
+      "When well, start with easy walking and build time at a conversational pace."
+    ],
+    "maintenance": [
+      "Introduce twisting, lifting and vigorous activity gradually. Protect the chest in contact sports."
+    ],
+    "resolution": [
+      "Never assume chest pain is muscular. Seek prompt medical advice for unexplained or recurring chest discomfort."
+    ],
+    "redFlags": [
+      "Call emergency services for persistent pressure in the chest, pain spreading to the arm or jaw, collapse or severe breathlessness."
+    ],
+    "references": [
+      "activity",
+      "chest",
+      "ribs"
+    ]
+  },
+  "pelvic": {
+    "label": "Pelvic floor",
+    "summary": "These tissues support the pelvic organs and contribute to bladder and bowel control.",
+    "training": [
+      "For comfortable control practice, gently lift the pelvic floor as if preventing wind, then fully release. Keep breathing."
+    ],
+    "maintenance": [
+      "Avoid straining during bowel movements. Do not practise by interrupting urine flow."
+    ],
+    "resolution": [
+      "Seek a pelvic health assessment for continuing leakage or pain. Avoid repeated tightening if it worsens symptoms."
+    ],
+    "redFlags": [
+      "Get emergency care for sudden inability to urinate, new saddle numbness or loss of bladder or bowel control."
+    ],
+    "references": [
+      "pelvic",
+      "retention",
+      "back"
+    ]
+  },
+  "jaw": {
+    "label": "Jaw movement",
+    "summary": "This region coordinates chewing and jaw positioning.",
+    "training": [],
+    "maintenance": [
+      "Avoid clenching, prolonged gum chewing and repeatedly opening the jaw to its limit."
+    ],
+    "resolution": [
+      "For mild jaw discomfort, temporarily choose softer foods and reduce hard chewing. Arrange dental or medical review if pain persists."
+    ],
+    "redFlags": [
+      "Seek urgent advice if the jaw locks or you cannot eat or drink."
+    ],
+    "references": [
+      "jaw"
+    ]
+  },
+  "head": {
+    "label": "Head and face",
+    "summary": "These tissues support coordinated movement or protection of the head and face.",
+    "training": [],
+    "maintenance": [
+      "Protect the head and face during activities with impact risk."
+    ],
+    "resolution": [
+      "After a head impact stop sport and seek advice for symptoms. Avoid another impact while recovering."
+    ],
+    "redFlags": [
+      "Call emergency services for a seizure, new weakness, problems speaking or difficulty staying awake after a head injury."
+    ],
+    "references": [
+      "head"
+    ]
+  },
+  "face": {
+    "label": "Facial movement",
+    "summary": "Facial muscles move the skin and soft tissues during expression.",
+    "training": [],
+    "maintenance": [
+      "Protect the face during contact activities. Avoid forceful resistance drills around the eyes and mouth."
+    ],
+    "resolution": [
+      "Have new facial movement changes assessed. Do not try to exercise through new weakness."
+    ],
+    "redFlags": [
+      "Call emergency services for sudden arm weakness, facial droop or trouble speaking, even if it improves."
+    ],
+    "references": [
+      "stroke",
+      "head"
+    ]
+  },
+  "skull": {
+    "label": "Skull",
+    "summary": "The skull encloses the brain and supports the face.",
+    "training": [],
+    "maintenance": [
+      "Wear a suitable helmet for cycling or activities with a risk of head impact."
+    ],
+    "resolution": [
+      "Stop sport after a head impact. Seek medical advice for symptoms and avoid further impact during recovery."
+    ],
+    "redFlags": [
+      "Call emergency services for a seizure, new weakness, problems speaking or difficulty staying awake after a head injury."
+    ],
+    "references": [
+      "head"
+    ]
+  },
+  "rib": {
+    "label": "Thoracic cage",
+    "summary": "The rib cage helps protect the heart and lungs while allowing the chest to expand.",
+    "training": [],
+    "maintenance": [
+      "Use protective equipment for contact sports. Avoid tight binding around injured ribs."
+    ],
+    "resolution": [
+      "After a minor rib injury, keep breathing normally and avoid activities that worsen pain. Get assessed if pain limits breathing."
+    ],
+    "redFlags": [
+      "Get emergency help after serious trauma or for coughing blood, worsening chest pain or increasing breathlessness."
+    ],
+    "references": [
+      "ribs",
+      "chest"
+    ]
+  },
+  "cord": {
+    "label": "Spinal cord",
+    "summary": "The spinal cord relays information between the brain and body and coordinates many reflexes.",
+    "training": [],
+    "maintenance": [
+      "Protect the spine during sport and travel. Use appropriate restraints and avoid diving into shallow water."
+    ],
+    "resolution": [
+      "Get prompt evaluation for new weakness, a change in walking or persistent numbness. Avoid manipulating an injured neck or back."
+    ],
+    "redFlags": [
+      "Call emergency services for new numbness around the genitals or anus, loss of bladder or bowel control, difficulty passing urine or weakness in both legs."
+    ],
+    "references": [
+      "back",
+      "sciatica"
+    ]
+  },
+  "autonomic": {
+    "label": "Autonomic nerves",
+    "summary": "Autonomic pathways adjust involuntary functions such as heart rate, sweating and digestion.",
+    "training": [],
+    "maintenance": [
+      "Stand up gradually if prone to light-headedness. Avoid pressure on the neck."
+    ],
+    "resolution": [
+      "Sit or lie down if faint. Arrange a medical review after a fainting episode."
+    ],
+    "redFlags": [
+      "Call emergency services for fainting during exercise, chest pain, difficulty speaking or incomplete recovery."
+    ],
+    "references": [
+      "fainting",
+      "stroke"
+    ]
+  },
+  "plexus": {
+    "label": "Brachial plexus",
+    "summary": "This network carries sensory and motor signals between the neck and upper limb.",
+    "training": [],
+    "maintenance": [
+      "Avoid forceful traction between the neck and shoulder. Use appropriate protection for contact sports."
+    ],
+    "resolution": [
+      "Stop contact activity after a burning sensation down the arm. Get new weakness or persistent sensory changes assessed promptly."
+    ],
+    "redFlags": [
+      "Call emergency services after serious neck trauma or sudden loss of arm movement."
+    ],
+    "references": [
+      "plexus",
+      "stroke"
+    ]
+  },
+  "intercostal": {
+    "label": "Intercostal nerves",
+    "summary": "Intercostal nerves run between ribs, supplying muscles and conveying sensation from the chest wall.",
+    "training": [],
+    "maintenance": [
+      "Protect the ribs from impact and avoid tight chest binding."
+    ],
+    "resolution": [
+      "New chest pain needs assessment. Record whether breathing or movement changes the pain, without assuming a nerve is the cause."
+    ],
+    "redFlags": [
+      "Call emergency services for persistent pressure in the chest, pain spreading to the arm or jaw, collapse or severe breathlessness."
+    ],
+    "references": [
+      "intercostal",
+      "ribs",
+      "chest"
+    ]
+  },
+  "legNerve": {
+    "label": "Lower limb nerves",
+    "summary": "Lower limb nerves carry sensory or movement signals between the spinal nerve networks and the leg or foot.",
+    "training": [],
+    "maintenance": [
+      "Avoid prolonged compression at the outside of the knee and check numb skin for rubbing or injury."
+    ],
+    "resolution": [
+      "Change position if brief tingling follows pressure. Seek prompt review for persistent numbness, tripping or difficulty lifting the foot."
+    ],
+    "redFlags": [
+      "Call emergency services for new numbness around the genitals or anus, loss of bladder or bowel control, difficulty passing urine or weakness in both legs."
+    ],
+    "references": [
+      "footdrop",
+      "neuropathy",
+      "sciatica"
+    ]
+  },
+  "vision": {
+    "label": "Eye and visual pathways",
+    "summary": "Structures in and around the eye help protect the globe, focus light or relay visual information.",
+    "training": [],
+    "maintenance": [
+      "Use protective eyewear for impact or splash risks. Attend eye checks at the interval your eye professional recommends."
+    ],
+    "resolution": [
+      "Have new double vision, flashes, shadows or blurred vision assessed urgently."
+    ],
+    "redFlags": [
+      "Sudden loss of sight or severe eye pain needs immediate emergency care."
+    ],
+    "references": [
+      "vision",
+      "eye"
+    ]
+  },
+  "hearing": {
+    "label": "Hearing and balance",
+    "summary": "Structures in the ear help transmit sound or sense head movement and position.",
+    "training": [],
+    "maintenance": [
+      "Reduce exposure to loud sound and wear hearing protection when appropriate."
+    ],
+    "resolution": [
+      "Arrange a hearing assessment for persistent changes. Keep objects out of the ear canal."
+    ],
+    "redFlags": [
+      "Get urgent same-day care for sudden hearing loss or hearing that worsens over days."
+    ],
+    "references": [
+      "hearing"
+    ]
+  },
+  "swallow": {
+    "label": "Mouth and throat",
+    "summary": "This region coordinates movement of food towards the oesophagus while protecting the airway.",
+    "training": [],
+    "maintenance": [
+      "Eat without rushing and avoid speaking with food in your mouth."
+    ],
+    "resolution": [
+      "Seek urgent advice for new swallowing difficulty, coughing with meals or food that feels stuck. Do not try forceful swallowing drills."
+    ],
+    "redFlags": [
+      "Call emergency services for severe breathing difficulty or choking that prevents speaking or breathing."
+    ],
+    "references": [
+      "swallow",
+      "breath"
+    ]
+  },
+  "voice": {
+    "label": "Larynx and voice",
+    "summary": "The larynx regulates airflow, supports voice production and protects the airway during swallowing.",
+    "training": [],
+    "maintenance": [
+      "Take voice breaks, avoid smoke and do not push the voice when hoarse."
+    ],
+    "resolution": [
+      "For mild hoarseness, reduce voice use and avoid whispering or shouting. Seek review if it lasts beyond two weeks."
+    ],
+    "redFlags": [
+      "Call emergency services for severe breathing difficulty or choking that prevents speaking or breathing."
+    ],
+    "references": [
+      "larynx",
+      "voice"
+    ]
+  },
+  "tooth": {
+    "label": "Teeth and gums",
+    "summary": "Teeth cut, tear or grind food as the jaws move together.",
+    "training": [],
+    "maintenance": [
+      "Brush twice daily with fluoride toothpaste and clean between the teeth."
+    ],
+    "resolution": [
+      "Arrange dental care for toothache lasting more than two days or accompanied by swelling."
+    ],
+    "redFlags": [
+      "Get emergency help for swelling around an eye or the neck, or if mouth swelling makes breathing or swallowing difficult."
+    ],
+    "references": [
+      "dental"
+    ]
+  },
+  "sinus": {
+    "label": "Nose and sinuses",
+    "summary": "The nasal cavity and connected air spaces are lined by tissue that helps manage inhaled particles and mucus.",
+    "training": [],
+    "maintenance": [
+      "Avoid smoke and other irritants."
+    ],
+    "resolution": [
+      "For mild congestion, rest and drink fluids as appropriate. Seek advice if symptoms persist or recur."
+    ],
+    "redFlags": [
+      "Seek urgent help for worsening pain, feeling very unwell or severe symptoms with reduced immunity."
+    ],
+    "references": [
+      "sinus"
+    ]
+  },
+  "thyroid": {
+    "label": "Neck glands",
+    "summary": "Glands in the neck release hormones that regulate metabolism or calcium balance.",
+    "training": [],
+    "maintenance": [
+      "Keep prescribed thyroid or calcium reviews. Avoid self-treating neck swelling with supplements."
+    ],
+    "resolution": [
+      "Seek assessment for a new neck lump, tremor, persistent palpitations or unexplained weight change."
+    ],
+    "redFlags": [
+      "Call emergency services for severe breathing difficulty or choking that prevents speaking or breathing."
+    ],
+    "references": [
+      "thyroid",
+      "breath"
+    ]
+  },
+  "heart": {
+    "label": "Heart",
+    "summary": "Heart chambers, muscle and valves coordinate forward blood flow to the lungs and body.",
+    "training": [
+      "For healthy adults, build up brisk walking or cycling gradually. People with a heart condition should follow their agreed activity plan."
+    ],
+    "maintenance": [
+      "Avoid tobacco. Review blood pressure and cholesterol with a clinician."
+    ],
+    "resolution": [
+      "Stop activity and seek prompt assessment for new exertional discomfort, unusual breathlessness or recurrent palpitations."
+    ],
+    "redFlags": [
+      "Call emergency services for persistent pressure in the chest, pain spreading to the arm or jaw, collapse or severe breathlessness."
+    ],
+    "references": [
+      "activity",
+      "heart",
+      "infarct",
+      "breath"
+    ]
+  },
+  "lungs": {
+    "label": "Lungs and airways",
+    "summary": "The airways distribute air to lung regions where oxygen and carbon dioxide are exchanged.",
+    "training": [
+      "Build aerobic endurance with comfortable walks, increasing time before pace."
+    ],
+    "maintenance": [
+      "Avoid tobacco smoke and use appropriate protection around dust or fumes."
+    ],
+    "resolution": [
+      "Pause exertion for unexpected breathlessness and seek urgent advice. Have a persistent cough assessed."
+    ],
+    "redFlags": [
+      "Call emergency services for severe breathing difficulty or choking that prevents speaking or breathing."
+    ],
+    "references": [
+      "lungs",
+      "breath",
+      "activity"
+    ]
+  },
+  "gut": {
+    "label": "Digestive tract",
+    "summary": "The digestive tract moves and processes food, absorbs nutrients and passes waste.",
+    "training": [],
+    "maintenance": [
+      "Build dietary fibre gradually and maintain appropriate fluid intake. Regular walking can support bowel regularity."
+    ],
+    "resolution": [
+      "Ask a clinician about persistent pain, a change in bowel habit, rectal bleeding or unexplained weight loss."
+    ],
+    "redFlags": [
+      "Get emergency care for sudden or severe abdominal pain, vomiting blood, black tarry stools or collapse."
+    ],
+    "references": [
+      "gut",
+      "bowel"
+    ]
+  },
+  "stomach": {
+    "label": "Upper digestive tract",
+    "summary": "The upper digestive tract transports food towards the stomach and starts digestion.",
+    "training": [],
+    "maintenance": [
+      "Eat unhurried meals. If reflux is a problem, avoid large meals close to bedtime."
+    ],
+    "resolution": [
+      "Ask a pharmacist about occasional indigestion. Seek assessment for recurring symptoms, weight loss or difficulty swallowing."
+    ],
+    "redFlags": [
+      "Get emergency care for sudden or severe abdominal pain, vomiting blood, black tarry stools or collapse."
+    ],
+    "references": [
+      "indigestion",
+      "swallow",
+      "gut"
+    ]
+  },
+  "liver": {
+    "label": "Liver and bile ducts",
+    "summary": "The liver processes nutrients and produces bile, which flows through ducts towards the intestine.",
+    "training": [],
+    "maintenance": [
+      "Limit alcohol and keep regular activity and balanced meals part of your routine."
+    ],
+    "resolution": [
+      "Seek urgent medical assessment for yellowing of the skin or whites of the eyes. Avoid self-treating suspected liver problems."
+    ],
+    "redFlags": [
+      "Get emergency care for sudden or severe abdominal pain, vomiting blood, black tarry stools or collapse."
+    ],
+    "references": [
+      "liver",
+      "jaundice",
+      "gut"
+    ]
+  },
+  "urinary": {
+    "label": "Urinary tract",
+    "summary": "The urinary tract collects and conveys urine, allowing the body to remove water and dissolved waste.",
+    "training": [],
+    "maintenance": [
+      "Drink regularly unless advised to restrict fluids. Discuss blood pressure control and kidney health at routine visits."
+    ],
+    "resolution": [
+      "Seek urgent medical advice for visible blood in urine, fever with flank pain or suspected urinary infection in a man."
+    ],
+    "redFlags": [
+      "Go to emergency care immediately for sudden inability to urinate, especially with lower abdominal pain."
+    ],
+    "references": [
+      "kidney",
+      "urine",
+      "uti",
+      "retention"
+    ]
+  },
+  "male": {
+    "label": "Male reproductive tract",
+    "summary": "The male reproductive tract produces and transports sperm and contributes fluid to semen.",
+    "training": [],
+    "maintenance": [
+      "Use barrier protection to reduce infection risk. Have persistent changes or new lumps checked."
+    ],
+    "resolution": [
+      "Arrange prompt assessment for a new swelling, discomfort or a change in the size or feel of a testicle."
+    ],
+    "redFlags": [
+      "Get emergency care for sudden severe testicular pain, especially with nausea or abdominal pain."
+    ],
+    "references": [
+      "testis",
+      "sexual"
+    ]
+  },
+  "arterialChest": {
+    "label": "Head and chest arteries",
+    "summary": "Branches of the arterial system distribute blood to tissues in the head, neck or chest.",
+    "training": [
+      "Regular moderate walking supports cardiovascular fitness. Build volume at a comfortable pace."
+    ],
+    "maintenance": [
+      "Avoid tobacco and review blood pressure and cholesterol as advised."
+    ],
+    "resolution": [
+      "Arrange medical assessment for recurring chest discomfort or unusual breathlessness."
+    ],
+    "redFlags": [
+      "Call emergency services for persistent pressure in the chest, pain spreading to the arm or jaw, collapse or severe breathlessness.",
+      "Call emergency services for sudden arm weakness, facial droop or trouble speaking, even if it improves."
+    ],
+    "references": [
+      "flow",
+      "heart",
+      "chest",
+      "stroke"
+    ]
+  },
+  "arterialGut": {
+    "label": "Abdominal and pelvic arteries",
+    "summary": "Arteries in the abdomen and pelvis supply the digestive tract, pelvic organs and body wall.",
+    "training": [
+      "Progress gradually from easy walks to moderate aerobic activity if well."
+    ],
+    "maintenance": [
+      "Avoid tobacco and have high blood pressure monitored."
+    ],
+    "resolution": [
+      "Get unexplained persistent abdominal or back pain assessed. Do not assume it is an exercise strain."
+    ],
+    "redFlags": [
+      "Call emergency services for sudden severe abdominal or back pain or collapse."
+    ],
+    "references": [
+      "flow",
+      "heart",
+      "aorta"
+    ]
+  },
+  "veinCentral": {
+    "label": "Central venous drainage",
+    "summary": "Veins drain blood from organs and surrounding tissues into larger venous channels.",
+    "training": [],
+    "maintenance": [
+      "Break up long periods without movement and follow prescribed clot prevention measures."
+    ],
+    "resolution": [
+      "Seek medical assessment for unexplained swelling, especially if it develops quickly."
+    ],
+    "redFlags": [
+      "Call emergency services for sudden chest pain with breathlessness, collapse or severe breathing difficulty."
+    ],
+    "references": [
+      "flow",
+      "vein",
+      "breath"
+    ]
+  }
+}

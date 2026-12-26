@@ -402,3 +402,61 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 @media (prefers-reduced-motion: reduce) {
   .viewer *, .viewer *::before, .viewer *::after { transition: none !important; }
 }
+
+/* Studio chrome uses opaque fallbacks on browsers without compositing support. */
+.viewer { --muted: #909cad; --secondary: #b0bac9; }
+#panel, #drawer, #camera-tools, .popover { box-shadow: inset 0 1px 0 rgb(228 239 255 / 6%); }
+@supports (backdrop-filter: blur(12px)) {
+  #panel, #drawer, #camera-tools, .popover {
+    background: rgb(22 25 30 / 93%);
+    backdrop-filter: blur(12px);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  #panel, #drawer, #camera-tools, .popover { background: var(--panel); backdrop-filter: none; }
+}
+#camera-tools button { padding-inline: 8px; }
+#camera-tools #btn-unhide:disabled { display: none; }
+#camera-tools .swatch {
+  height: 12px; width: 14px; background: #405b7b; border-radius: 3px; flex: none;
+  border: 1px solid rgb(228 239 255 / 28%); box-shadow: inset 0 -4px 0 #22354c;
+}
+#camera-tools :is([data-env=forest],[data-scene=forest]) .swatch { background: #8da686; box-shadow: inset 0 -5px 0 #37554b; }
+#camera-tools :is([data-env=alaska],[data-scene=alaska]) .swatch { background: #c8ddea; box-shadow: inset 0 -5px 0 #53718b; }
+#env-name, #elevation { font: 11.5px var(--font-mono); font-variant-numeric: tabular-nums; }
+#views { left: 50%; transform: translateX(-50%); width: 182px; }
+#views h3, #views button { display: flex; align-items: center; justify-content: space-between; }
+#views button span { font-size: 11px; color: var(--muted); }
+#environments { left: 0; width: 210px; }
+#environments button { width: 100%; min-height: 34px; justify-content: flex-start; gap: 10px; }
+#environments button[aria-pressed=true] { border-color: var(--accent); background: var(--active); }
+#notes .reading { border-top: 1px solid var(--line); color: var(--secondary); }
+#notes :is(section,p) + .reading { margin-top: 16px; }
+.reading summary {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  min-height: 38px; padding: 6px 0; color: var(--text); font-size: 12.5px; font-weight: 500;
+}
+.reading summary::after {
+  content: ""; width: 6px; height: 6px; border: solid var(--secondary); border-width: 0 1.5px 1.5px 0;
+  flex: none; transform: rotate(-45deg); margin-right: 4px;
+}
+.reading[open] summary::after { transform: rotate(45deg); }
+.reading summary:hover { color: #90b9ea; }
+.reading > div { padding-bottom: 14px; }
+.reading[data-topic=redFlags] summary { color: #e0b467; }
+.reading[data-topic=references] a {
+  display: block; color: #91bce9; font-size: 12px; padding: 5px 0; text-decoration: underline;
+  text-decoration-color: #51637a; text-underline-offset: 3px;
+}
+@media (max-width: 1023px), (pointer: coarse) {
+  #environments button, .reading summary, #notes .reading a { min-height: 44px; }
+  #env-name, #btn-unhide span { display: none; }
+  #camera-tools button { padding-inline: 7px; }
+}
+@media (max-width: 460px) {
+  #camera-tools:has(#clip-indicator:not([hidden])) #view-toggle span,
+  #camera-tools:has(#btn-unhide:enabled) #view-toggle span { display: none; }
+  #camera-tools { max-width: calc(100vw - 12px); }
+  #camera-tools button { padding-inline: 6px; }
+  #views { left: 0; transform: none; }
+}
