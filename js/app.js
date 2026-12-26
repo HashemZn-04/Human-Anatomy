@@ -225,12 +225,6 @@ function addHits(m,hits) {
   m.raycast(raycaster,hits);
   if (clip.on && m.userData.cap?.visible) m.userData.cap.raycast(raycaster,hits);
 }
-function castHits(candidates) {
-  const hits = [];
-  for (const m of candidates) addHits(m,hits);
-  return hits.filter(h => !clippedAway(h)).sort((a,b) => a.distance-b.distance)
-    .map(h => h.object.userData.capOf ?? h.object);
-}
 // Pickable meshes hit before the target along 5 rays from eye.
 function occluders(eye, center, radius, group, candidates, limit) {
   const found = new Set(), view = center.clone().sub(eye).normalize();
@@ -315,15 +309,18 @@ export function view(name) {
 export const pointer = { ndc: new THREE.Vector2(), dirty: false, in: false };
 export function pick() {
   raycaster.setFromCamera(pointer.ndc, camera);
-  if (brain?.view === 'networks') {
-    // Tubes are intentionally drawn over the tissue. Prefer their visible hit.
-    const hits = castHits(pickables);
-    return hits.find(m => m.userData.network) ?? hits[0] ?? null;
-  }
-  return castHits(pickables)[0] ?? null;
+  const hits = [];
+  for (const m of pickables) addHits(m,hits);
+  if (brain?.view === 'networks') return brain.networkHit(hits);
+  let best;
+  for (const hit of hits) if ((!best || hit.distance < best.distance) && !clippedAway(hit)) best = hit;
+  return best?.object.userData.capOf ?? best?.object ?? null;
 }
 export function setHover(m) {
-  if (m === state.hovered) return;
+  if (m === state.hovered) {
+    if (m?.userData.labels) hooks.hover?.(m);
+    return;
+  }
   needsRender=true;
   const prev = state.hoverGroup;
   state.hovered = m;
@@ -521,9 +518,19 @@ function leaveBrain() {
   bodyState = null;
 }
 function frameBrain(ms = 450) {
-  const eye = brain.center.clone().addScaledVector(new THREE.Vector3(state.sel?.side === 'R' ? -1 : 1,.25,.42).normalize(),
-    fitDistance(brain.radius,1.1));
+  brain.fittedDistance = fitDistance(brain.radius,1.1);
+  const eye = brain.center.clone().addScaledVector(new THREE.Vector3(state.sel?.side === 'R' ? -1 : 1,.25,.42).normalize(),brain.fittedDistance);
   flyTo(eye,brain.center,ms,true);
+}
+// Refitting a panel or rotating a phone must preserve a manual zoom or pan.
+export function refitBrain() {
+  if (!brain || tween || !brain.fittedDistance || controls.target.distanceToSquared(brain.center)>1e-12 ||
+      Math.abs(controls.getDistance()-brain.fittedDistance)>.00001) return;
+  const dist = fitDistance(brain.radius,1.1);
+  if (Math.abs(dist-brain.fittedDistance)<.00001) return;
+  brain.fittedDistance = dist;
+  camera.position.copy(controls.target).addScaledVector(back.clone().applyQuaternion(camera.quaternion),dist);
+  invalidate();
 }
 export function setBrainView(view, id = brain?.network) {
   if (!brain || !['anatomy','networks'].includes(view) || (view === 'networks' && !brain.system(id))) return false;
@@ -537,7 +544,7 @@ export function setBrainView(view, id = brain?.network) {
   hooks.buttons();
   hooks.select(null);
   refresh();
-  if (view === 'anatomy' || changing || !tween && !controls.target.equals(brain.center)) frameBrain();
+  if (view === 'anatomy' || changing) frameBrain();
   return true;
 }
 export const setNetwork = id => setBrainView('networks',id);

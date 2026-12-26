@@ -481,8 +481,8 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   margin-inline: var(--pad); grid-template-columns: 1.4fr 1fr;
   gap: 0; padding-bottom: 9px;
 }
-#brain-views button { border-radius: 0; padding: 0 0 8px; border-bottom: 2px solid transparent; }
-#brain-views button[aria-pressed=true] { border-color: #78a6d9; color: var(--text); }
+#brain-views button { border: 0; border-radius: 0; padding: 0 0 8px; border-bottom: 2px solid transparent; }
+#brain-views button[aria-pressed=true] { border-bottom-color: #78a6d9; color: var(--text); }
 #brain-structures .fold { padding-bottom: 0; }
 #brain-structures .fold[open] { padding-bottom: 10px; }
 #brain-structures .fold > summary { font-weight: 600; }

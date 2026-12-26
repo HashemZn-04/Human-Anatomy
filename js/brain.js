@@ -176,16 +176,17 @@ class BrainScene {
     const {networks} = this.data, overview = this.system(id).members;
     const roots = {};
     for (const key of overview || [id]) {
-      const n = networks[key], tubes = [], nodes = [], rings = [];
+      const n = networks[key], tubes = [], nodes = [], rings = [], labels = [];
       const hubs = n.hubs.map(h => h.ids.flatMap(i => this.byId.get(i) || []));
       for (const m of hubs.flat()) if (!this.members.has(m)) this.members.set(m,key);
       roots[key] = [];
       for (const side of sides) {
-        const points = hubs.map(group => {
+        const points = hubs.map((group,i) => {
           const ms = group.filter(m => onSide(m,side));
           if (!ms.length) return null;
           const pt = ms.reduce((v,m) => v.add(centroid(m)),vec()).divideScalar(ms.length);
           const radius = overview ? .00155 : .002;
+          labels.push(n.hubs[i].name + (ms.some(m => m.userData.side) ? (side === 'L' ? ' (left)' : ' (right)') : ''));
           nodes.push(new THREE.SphereGeometry(radius, 12, 8).translate(...pt.toArray()));
           rings.push(new THREE.SphereGeometry(radius+.00055, 12, 8).translate(...pt.toArray()));
           return pt;
@@ -196,8 +197,8 @@ class BrainScene {
         }
       }
       this.batch(tubes, key, n.color, 100, overview ? .88 : 1);
-      this.batch(rings, key, '#151e2b', 102, .95);
-      this.batch(nodes, key, new THREE.Color(n.color).lerp(new THREE.Color(),.24), 103, 1);
+      this.batch(rings, key, '#151e2b', 102, .95, labels);
+      this.batch(nodes, key, new THREE.Color(n.color).lerp(new THREE.Color(),.24), 103, 1, labels);
     }
     if (id === 'triple') {
       const links = [];
@@ -215,13 +216,30 @@ class BrainScene {
     return new THREE.TubeGeometry(new THREE.CatmullRomCurve3([a, via, b]), 24, width, 6, false);
   }
   // Three draw calls per network, regardless of edge count.
-  batch(geometries, network, color, order, opacity) {
+  batch(geometries, network, color, order, opacity, labels) {
     if (!geometries.length) return;
     const geometry = mergeGeometries(geometries);
     const mat = new THREE.MeshBasicMaterial({color,transparent:true,depthTest:false,depthWrite:false,opacity,toneMapped:false});
     const mesh = new THREE.Mesh(geometry,mat);
     mesh.userData = {network, label:this.system(network).name, kind:order >= 102 ? 'hubs' : 'arcs'};
+    if (labels) {
+      mesh.userData.labels = labels;
+      mesh.userData.facesPerHub = geometries[0].index.count/3;
+    }
     mesh.renderOrder = order;
     this.arcs.add(mesh);
+  }
+  // Preserve individual hub identities in each batch. The nodes and curves
+  // are drawn in front of the surface, so prefer them when hit testing too.
+  networkHit(hits) {
+    let best;
+    for (const h of hits) {
+      if (!best || h.object.renderOrder > best.object.renderOrder ||
+          (h.object.renderOrder === best.object.renderOrder && h.distance < best.distance)) best = h;
+    }
+    if (!best) return null;
+    const d = best.object.userData;
+    if (d.labels) d.label = this.system(d.network).short + ' · ' + d.labels[Math.floor(best.faceIndex/d.facesPerHub)];
+    return best.object;
   }
 }

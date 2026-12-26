@@ -3,6 +3,7 @@
 //   ?study=combined|muscles|deep|nerves|tendons|organs|skeletal|circulation|atlas    ?rig=legacy   old procedural rig
 //   ?focus=<id>[&side=L|R][&isolate=1]   select & frame a structure or group
 //   ?view=front|back|left|right|top|bottom    ?env=holo|forest|alaska    ?solo=<layer>
+//   ?mode=brain&brainView=anatomy&focus=broca    ?mode=brain&brainView=networks&network=dmn
 //   ?layers=2,6                           visible layers           ?op=1:40,2:100    layer opacity (%)
 //   ?peel=2:1                             peel depth levels        ?sex=F            reproductive anatomy
 //   ?only=muscles-hand,skeleton-upper-limb  show only meshes from these part modules   ?hide=<id>,<id>
@@ -124,6 +125,7 @@ async function applyParams() {
   app.refresh();
   if (q.has('clip')) app.updateClip(!q.has('focus') && !q.has('view'));
   const mode = q.get('mode');
+  if (q.has('env') && app.environments.current !== q.get('env')) toast('Unknown environment. Keeping the current lighting.');
   if (mode === 'brain') {
     await app.setMode(mode,q.get('brainView') || 'anatomy',q.get('network') || 'all');
     app.finishTween();

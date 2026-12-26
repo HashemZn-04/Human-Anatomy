@@ -5,7 +5,11 @@ export default async function checkBrain(ev,shot,send,delay,fromURL) {
   const click = async selector => ev(`document.querySelector('${selector}').click();anatomy.finishTween()`);
   if (fromURL) await test(()=>anatomy.brain?.view==='anatomy');
   else {
-    await test(()=>!anatomy.brain && !performance.getEntriesByType('resource').some(r=>r.name.includes('brain-research.json')));
+    await test(()=>{
+      const resources=performance.getEntriesByType('resource');
+      return !anatomy.brain && !resources.some(r=>r.name.includes('brain-research.json')) &&
+        resources.filter(r=>r.name.endsWith('.glb.gz')).length===6;
+    });
     await click('[data-mode=brain]');
     for (let i=0;i<50 && !await ev('!!anatomy.brain');i++) await delay(100);
   }
@@ -61,7 +65,20 @@ export default async function checkBrain(ev,shot,send,delay,fromURL) {
         [...b.members.keys()].every(m=>m.visible && m.material.opacity===1) &&
         !!document.querySelector('#notes [data-topic=dynamics]') && anatomy.renderer.getContext().getError()===0;
     });
-    if (id==='dmn') await shot('connectome');
+    if (id==='dmn') {
+      await shot('connectome');
+      await test(()=>{
+        const a=anatomy, b=a.brain;
+        const nodes=b.arcs.children.find(o=>o.renderOrder===103);
+        const pt=b.center.clone().fromBufferAttribute(nodes.geometry.attributes.position,0);
+        pt.y-=.002;
+        pt.project(a.camera);
+        a.pointer.ndc.set(pt.x,pt.y);
+        const hit=a.pick();
+        return hit?.userData.kind==='hubs' && hit.userData.label.includes('DMN') &&
+          !hit.userData.label.includes('undefined');
+      });
+    }
     if (id==='triple') await shot('triple');
   }
   console.log('Network switch CPU ms',times);
@@ -76,6 +93,23 @@ export default async function checkBrain(ev,shot,send,delay,fromURL) {
   });
   await click('[data-brain-view=anatomy]');
   await test(()=>!anatomy.brain.arcs.children.length && anatomy.pickables.length===260);
+  await test(()=>{
+    const input = document.getElementById('search');
+    input.value = 'right hippocampus';
+    input.dispatchEvent(new Event('input'));
+    document.getElementById('search-form').requestSubmit();
+    anatomy.finishTween();
+    const picked = anatomy.state.sel;
+    anatomy.toggleIsolate();
+    anatomy.finishTween();
+    const isolated = anatomy.state.isolated && anatomy.pickables.every(m=>m.userData.id==='hippocampus' && m.userData.side==='R');
+    anatomy.hideSelected();
+    const hidden = anatomy.state.hidden.size>0 && !anatomy.state.sel;
+    anatomy.unhideAll();
+    anatomy.resetCamera();
+    anatomy.finishTween();
+    return picked?.id==='hippocampus' && picked.side==='R' && isolated && hidden && anatomy.pickables.length===260;
+  });
   await send('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
   await delay(300);
   await click('#mobile-layers');

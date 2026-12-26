@@ -3,7 +3,7 @@ import { connections } from './connections.js';
 import { DATA, ancestors, resolveGuidance } from './data.js';
 import { PARTS } from './rig/index.js';
 import {
-  brain, setMode, setBrainView, setNetwork, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
+  brain, setMode, setBrainView, setNetwork, refitBrain, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
   compareWith, indexMeshes, refresh, select, focusOn, toggleIsolate, hideSelected, unhideAll, resetCamera, view, goTo, setSex, updateClip, dropHiddenSelection, pick, setHover,
 } from './app.js';
 
@@ -37,6 +37,7 @@ function measure() {
   const top = mobile.matches ? $('mobile-bar').offsetHeight : 0;
   const bottom = mobile.matches && inspecting ? drawer.offsetTop : h - (mobile.matches ? 72 : 70);
   viewport = { left, right, top, bottom, w, h };
+  if (brain) refitBrain();
   document.body.style.setProperty('--center', (left + right) / 2 + 'px');
 }
 hud.rect = () => {
@@ -320,15 +321,16 @@ function anatomyNotes(d, sel, types, metadata) {
   const kids = d.children.filter(id => presentIdSet().has(id)).sort((a, b) => compareNames(DATA[a].name, DATA[b].name));
   const links = (label, ids) => ids.length ? section(label, ids.map(chipFor).join('')) : '';
   return [
-    motorSupply(d, sel, types),
     d.inferredLevel ? '<p class="note">Level inferred from the order of the roots and their exits alongside the vertebrae. The source groups several levels together.</p>' : '',
     d.id.endsWith('_tendon_surface') ? '<p class="note">This selection follows the attachment markings on the muscle surface. It may include more than one attachment.</p>' : '',
     section('Explanation', `<p data-tier="${guide.tier}">${esc(guide.summary)}</p>` +
       (context ? `<p class="note">${esc(context)}</p>` : '')),
+    motorSupply(d, sel, types),
     disclosure('How to train', bullets('training'), 'training', true),
     disclosure('Maintenance &amp; injury prevention', bullets('maintenance'), 'maintenance'),
     disclosure('First steps for symptoms', bullets('resolution'), 'resolution'),
     disclosure('When to seek help', bullets('redFlags'), 'redFlags', true),
+    disclaimer,
     d.function && guide.summary !== d.function ? disclosure('Anatomy in detail', '<p>' + esc(d.function) + '</p>', 'anatomy') : '',
     d.facts && Object.keys(d.facts).length ? disclosure('Key facts', factsTable(d.facts), 'facts') : '',
     d.catalog && !d.function ? disclosure('Structure details', factsTable(metadata), 'metadata') : '',
@@ -336,7 +338,6 @@ function anatomyNotes(d, sel, types, metadata) {
     links('Includes (' + kids.length + ')', kids),
     links('Related structures', related),
     links('Referenced by', reverse),
-    disclaimer,
   ].join('');
 }
 /* Brain rail and research inspector */
@@ -348,7 +349,7 @@ const networkDot = n => `<i class="dot" style="background:${esc(n.color)}"></i>`
 function buildBrainRail() {
   const {sections,profiles,networks,overviews} = brain.data;
   $('brain-structures').innerHTML = sections.map(({name,ids},i) => {
-    const rows = ids.filter(id => profiles[id]).map(id => {
+    const rows = ids.filter(id => profiles[id] && (!profiles[id].marker || state.schematics)).map(id => {
       const p = profiles[id];
       return `<button data-profile="${esc(id)}" aria-pressed="false">${esc(p.name)}${p.marker ? '<small class="estimated">Schematic</small>' : ''}</button>`;
     });
@@ -356,7 +357,7 @@ function buildBrainRail() {
   }).join('');
   $('network-list').innerHTML = Object.entries({...overviews,...networks}).map(([id,n]) =>
     `<button data-network="${esc(id)}" aria-pressed="false">${networkDot(n)}<span>${esc(n.name)}</span>${n.hubs ? '<small>'+esc(n.short)+'</small>' : ''}</button>`
-  ).join('') + '<p>Choose a network to trace its hubs. Curves illustrate functional associations, not measured fibre tracts.</p>';
+  ).join('') + '<p>Choose a network to trace its hubs. Curves illustrate functional associations between regions.</p>';
 }
 function markBrain(sel) {
   const panel = $('brain-panel');
@@ -557,7 +558,7 @@ let searchIndex = [], matches = [], active = -1;
 function indexSearch() {
   if (brain) {
     const {profiles,networks,overviews} = brain.data;
-    searchIndex = Object.entries({...profiles,...networks,...overviews}).map(([id,p]) => ({
+    searchIndex = Object.entries({...profiles,...networks,...overviews}).filter(([,p]) => !p.marker || state.schematics).map(([id,p]) => ({
       d:{id,name:p.name,layer:5}, keys:[p.name,id,p.short,DATA[id]?.latin,...(DATA[id]?.aliases || [])].filter(Boolean).map(normalize),
       sides:new Set(p.side ? [p.side] : brain.resolve(id).map(m => m.userData.side)), schematic:!!p.marker,
     }));
@@ -799,7 +800,7 @@ export function initUI({ loadFile, loadRig }) {
   hooks.hover = m => {
     canvas.style.cursor = m ? 'pointer' : '';
     tip.hidden = !m;
-    if (m) tip.textContent = labelOf(selectionOf(m)) + (m.userData.source === 'schematic' ? ' · schematic' : '');
+    if (m) setText(tip, labelOf(selectionOf(m)) + (m.userData.source === 'schematic' ? ' · schematic' : ''));
   };
   initRails();
   initBrain();

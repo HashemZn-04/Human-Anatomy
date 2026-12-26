@@ -218,4 +218,14 @@ export default async function verify(ev,shot,send,delay) {
  await send('Page.navigate',{url:new URL('../index.html?model=models/coverage.json&parts=skin&layers=1',link).href});
  await waitFor("window.anatomy?.model.name==='Z-Anatomy'&&anatomy.meshes.length===1&&anatomy.meshes[0].visible");
  console.log('Direct external URL and invalid file fallback passed');
+ await send('Page.navigate',{url:new URL('../index.html?mode=brain&brainView=networks&network=cen&env=forest&parts=nervous-brain',link).href});
+ await waitFor("window.anatomy?.brain?.network==='cen'");
+ await dom(async ()=>{
+   const a=window.anatomy;
+   await a.environments.ready;
+   return a.brain.view==='networks' && a.environments.current==='forest' &&
+     a.brain.arcs.children.length>0 && a.renderer.getContext().getError()===0 &&
+     performance.getEntriesByType('resource').filter(r=>r.name.endsWith('.glb.gz')).length===1;
+ });
+ console.log('Shared network, environment and partial atlas URL passed');
 }
