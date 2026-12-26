@@ -36,7 +36,7 @@
   <button id="mobile-inspect" aria-label="Inspector" aria-controls="drawer"><svg class="mirror"><use href="#rail-icon"/></svg></button>
 </header>
 <button id="open-panel" class="reopen" aria-label="Show controls" aria-controls="panel" title="Show controls">
-  <svg><use href="#rail-icon"/></svg> Layers
+  <svg><use href="#rail-icon"/></svg> <span>Layers</span>
 </button>
 <aside id="panel" aria-label="Dissection controls">
   <details id="panel-details" open>
@@ -52,6 +52,18 @@
       <div id="parts" role="listbox" aria-label="Matching structures" hidden></div>
     </form>
     <div class="rail-scroll">
+      <div id="mode-switch" class="seg" role="group" aria-label="Explorer mode">
+        <button data-mode="body" aria-pressed="true">Full Body Atlas</button>
+        <button data-mode="brain" aria-pressed="false">Brain Explorer</button>
+      </div>
+      <section id="brain-panel" hidden>
+        <div class="seg" id="brain-views" role="group" aria-label="Brain view">
+          <button data-brain-view="anatomy">Grey matter &amp; structures</button>
+          <button data-brain-view="networks">Neural networks</button>
+        </div>
+        <div id="brain-structures"></div>
+        <div id="network-list" hidden></div>
+      </section>
       <section id="study">
         <h2>Study views</h2>
         <div id="presets">

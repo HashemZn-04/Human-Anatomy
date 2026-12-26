@@ -94,7 +94,7 @@ function outsideSkin() {
   return out.sort((a, b) => b.maxMm - a.maxMm);
 }
 
-function applyParams() {
+async function applyParams() {
   const list = k => q.get(k)?.split(',').filter(Boolean) ?? [];
   if (q.has('study')) study(q.get('study'));
   if (['M','F'].includes(q.get('sex')) && app.model.name!=='Z-Anatomy') app.setSex(q.get('sex'));
@@ -123,6 +123,11 @@ function applyParams() {
   syncButtons();
   app.refresh();
   if (q.has('clip')) app.updateClip(!q.has('focus') && !q.has('view'));
+  const mode = q.get('mode');
+  if (mode === 'brain') {
+    await app.setMode(mode,q.get('brainView') || 'anatomy',q.get('network') || 'all');
+    app.finishTween();
+  } else if (mode && mode !== 'body') toast('Unknown mode. Showing the full atlas.');
   if (q.has('focus')) {
     if (!app.goTo(q.get('focus'), q.get('side'))) toast(`"${q.get('focus')}" is not in the loaded model`);
     else if (q.get('isolate') === '1') app.toggleIsolate();
@@ -153,8 +158,8 @@ app.camera.position.copy(app.HOME.eye);
 // A standalone model does not need any of the six bundled layers.
 if (!q.get('model') || !await loadModel(q.get('model'))) await loadRig().catch(fail);
 const test = selfTest();
-applyParams();
-window.anatomy = { ...app, get pickables(){return app.pickables;}, DATA, setModel, loadModel, loadRig, parseName, resolveByKnowledge, resolveMeshName, selfTest, outsideSkin };
+await applyParams();
+window.anatomy = { ...app, get brain(){return app.brain;}, get pickables(){return app.pickables;}, DATA, setModel, loadModel, loadRig, parseName, resolveByKnowledge, resolveMeshName, selfTest, outsideSkin };
 
 if (q.get('report') === '1') {
   setTimeout(() => {

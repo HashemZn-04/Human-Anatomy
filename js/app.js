@@ -105,6 +105,7 @@ export const selectionOf = m => (m ? (m.userData.id ? { id: m.userData.id, side:
 export function meshesOf(sel) {
   if (!sel) return [];
   if (!sel.id) return [sel.mesh];
+  if (brain) return brain.resolve(sel.id,sel.side);
   if (sel.partner) {
     const nerve=DATA[sel.id].layer===5?sel.id:sel.partner;
     const muscle=nerve===sel.id?sel.partner:sel.id;
@@ -130,6 +131,11 @@ function capOf(m) {
 
 export function refresh() {
   needsRender=true;
+  if (brain) {
+    pickables = brain.refresh(state);
+    if (state.hovered && !pickables.includes(state.hovered)) setHover(null);
+    return;
+  }
   pickables = [];
   for (const m of meshes) {
     const ud = m.userData, L = LAYERS[ud.layer], on = state.solo ? state.solo === ud.layer : L.on;
@@ -154,23 +160,24 @@ export function refresh() {
   if (state.hovered && !pickables.includes(state.hovered)) setHover(null);
 }
 function paint(m) {
+  if (brain) return brain.color(m,state);
   const e = m.material.emissive;
   if (state.group.has(m)) e.copy(SELECT_COLOR).multiplyScalar(0.3);
   else if (state.hoverGroup.has(m)) e.copy(m.material.color).multiplyScalar(m.material.vertexColors ? .12 : .3);
   else e.copy(m.userData.baseEmissive);
 }
-export const labelOf = sel => !sel ? '' : (DATA[sel.id]?.name ?? sel.mesh?.userData.label ?? sel.id) + (sel.side ? (sel.side === 'L' ? ' (left)' : ' (right)') : '');
+export const labelOf = sel => !sel ? '' : (brain?.profile(sel.id)?.name ?? DATA[sel.id]?.name ?? sel.mesh?.userData.label ?? sel.id) + (sel.side ? (sel.side === 'L' ? ' (left)' : ' (right)') : '');
 const centerOf = m => new THREE.Box3().setFromObject(m).getCenter(new THREE.Vector3());
 
 /* ── Camera tween & deep-zoom focus ── */
 let tween = null;
 const back = new THREE.Vector3(0,0,1);
-export function flyTo(eye, target, ms = 700, square = false) {
+export function flyTo(eye, target, ms = 700, square = false, rotation = null) {
   controls.stop();
   controls.update();
   const q0 = camera.quaternion.clone();
-  const q1 = square ? orientation(eye, target) : new THREE.Quaternion().setFromUnitVectors(
-    back.clone().applyQuaternion(q0), eye.clone().sub(target).normalize()).multiply(q0);
+  const q1 = rotation ?? (square ? orientation(eye, target) : new THREE.Quaternion().setFromUnitVectors(
+    back.clone().applyQuaternion(q0), eye.clone().sub(target).normalize()).multiply(q0));
   tween = {
     t0: controls.target.clone(), t1: target.clone(), q0, q1,
     l0: controls.getDistance(), l1: Math.max(controls.minDistance,eye.distanceTo(target)),
@@ -203,10 +210,10 @@ const raycaster = new THREE.Raycaster();
 const boxHit = new THREE.Vector3();
 
 // Ray hits (raycaster already aimed) as meshes, nearest first; ignores geometry the clip plane removed; a cap counts as its mesh.
-export const clippedAway = h => !!h.object.material.clippingPlanes && clipPlane.distanceToPoint(h.point) < 0;
+export const clippedAway = h => !!h.object.material.clippingPlanes?.some(plane => plane.distanceToPoint(h.point) < 0);
 function castHits(candidates) {
   // Only the nearest hit per mesh matters unless a cut could remove that face.
-  raycaster.firstHitOnly = !clip.on;
+  raycaster.firstHitOnly = !clip.on && state.sel?.id !== 'wernicke';
   const possible = [];
   for (const m of candidates) {
     const box = atlasBounds.get(m);
@@ -274,6 +281,7 @@ export function fitBody(){
   HOME.eye.set(.11,.037,1).normalize().multiplyScalar(distance).add(HOME.target);
 }
 export function resetCamera() {
+  if (brain) return frameBrain();
   fitBody();
   state.ghosts.clear();
   refresh();
@@ -283,7 +291,7 @@ const VIEWS = { front: [0, 0, 1], back: [0, 0, -1], left: [1, 0, 0], right: [-1,
 export function view(name) {
   if (!Object.hasOwn(VIEWS, name)) return;
   const d = VIEWS[name];
-  const t = state.sel ? controls.target.clone() : HOME.target.clone(), dist = camera.position.distanceTo(controls.target);
+  const t = state.sel || brain ? controls.target.clone() : HOME.target.clone(), dist = camera.position.distanceTo(controls.target);
   flyTo(t.clone().addScaledVector(new THREE.Vector3(...d).normalize(), dist), t, 600, true);
 }
 
@@ -291,6 +299,11 @@ export function view(name) {
 export const pointer = { ndc: new THREE.Vector2(), dirty: false, in: false };
 export function pick() {
   raycaster.setFromCamera(pointer.ndc, camera);
+  if (brain?.view === 'networks') {
+    // Tubes are intentionally drawn over the tissue. Prefer their visible hit.
+    const hits = castHits(pickables);
+    return hits.find(m => m.userData.network) ?? hits[0] ?? null;
+  }
   return castHits(pickables)[0] ?? null;
 }
 export function setHover(m) {
@@ -305,6 +318,11 @@ export function setHover(m) {
 }
 // sel: { id, side } or a mesh, or null to clear.
 export function select(sel, fly = true) {
+  if (brain && sel?.isMesh) {
+    const network = sel.userData.network || brain.members.get(sel);
+    if (network) return setNetwork(network);
+    return goToBrain(sel.userData.id,sel.userData.side,true);
+  }
   if (sel?.isMesh) sel = selectionOf(sel);
   const prev = state.group;
   state.sel = sel;
@@ -312,7 +330,7 @@ export function select(sel, fly = true) {
   if (!sel || ![...state.group].some(m => prev.has(m))) state.isolated = false;
   prev.forEach(paint);
   state.group.forEach(paint);
-  outline.selectedObjects = sel?.partner ? [] : [...state.group];
+  outline.selectedObjects = brain || sel?.partner ? [] : [...state.group];
   hooks.buttons();
   hooks.select(sel);
   if (!sel) { state.ghosts.clear(); refresh(); return; }
@@ -364,6 +382,7 @@ function reveal(ms) {
 }
 // Select a structure (or group) by id. Picks the side nearest the camera when it exists on both. false if absent.
 export function goTo(id, side = null) {
+  if (brain) return goToBrain(id,side);
   const d = DATA[id];
   if (d?.sex && d.sex !== state.sex) setSex(d.sex);
   else if (!d?.sex && DATA[id]) { // a group whose members are all of one sex
@@ -425,6 +444,110 @@ export function updateClip(viewCut = false) {
   }
 }
 
+/* Brain Explorer. Only the active view owns temporary materials and overlays. */
+export let brain = null;
+let bodyState, modeRequest = 0;
+export async function setMode(mode, brainView = 'anatomy', network = 'all') {
+  const request = ++modeRequest;
+  if (mode === 'body') {
+    if (brain) leaveBrain();
+    return true;
+  }
+  if (mode !== 'brain') return false;
+  if (brain) return setBrainView(brainView,network);
+  const parts = meshes.filter(m => m.userData.tissue === 'brain');
+  if (model.name !== 'Z-Anatomy' || !parts.length) {
+    hooks.notice?.('Load the bundled atlas with its brain surfaces to use Brain Explorer.');
+    return false;
+  }
+  let instance;
+  try {
+    const {loadBrain} = await import('./brain.js');
+    instance = await loadBrain(parts);
+  } catch (error) {
+    if (request === modeRequest) hooks.notice?.('Could not open Brain Explorer. ' + error.message);
+    return false;
+  }
+  if (request !== modeRequest) { instance.leave(); return false; }
+  finishTween();
+  setHover(null);
+  const {sel,group,isolated,ghosts,hidden} = state;
+  bodyState = {
+    state:{sel,group,isolated,ghosts,hidden}, clip:clip.on,
+    eye:camera.position.clone(), target:controls.target.clone(), rotation:camera.quaternion.clone(),
+  };
+  Object.assign(state,{sel:null,group:new Set(),isolated:false,ghosts:new Set(),hidden:new Set()});
+  clip.on = clipFrame.visible = false;
+  hooks.clip?.();
+  outline.selectedObjects = [];
+  brain = instance;
+  brain.enter(scene,meshes);
+  hooks.mode?.();
+  if (!setBrainView(brainView,network)) {
+    hooks.notice?.('Unknown brain view or network. Showing brain anatomy.');
+    setBrainView('anatomy');
+  }
+  return true;
+}
+function leaveBrain() {
+  setHover(null);
+  brain.leave();
+  brain = null;
+  Object.assign(state,bodyState.state);
+  clip.on = clipFrame.visible = bodyState.clip;
+  hooks.clip?.();
+  hooks.mode?.();
+  outline.selectedObjects = state.sel?.partner ? [] : [...state.group];
+  refresh();
+  hooks.buttons();
+  hooks.select(state.sel);
+  flyTo(bodyState.eye,bodyState.target,550,true,bodyState.rotation);
+  bodyState = null;
+}
+function frameBrain(ms = 450) {
+  const eye = brain.center.clone().addScaledVector(new THREE.Vector3(state.sel?.side === 'R' ? -1 : 1,.25,.42).normalize(),
+    fitDistance(brain.radius,1.1));
+  flyTo(eye,brain.center,ms,true);
+}
+export function setBrainView(view, id = brain?.network) {
+  if (!brain || !['anatomy','networks'].includes(view) || (view === 'networks' && !brain.system(id))) return false;
+  const changing = brain.view !== view;
+  setHover(null);
+  brain.showNetwork(view === 'networks' ? id : null);
+  state.group.clear();
+  state.sel = null;
+  state.isolated = false;
+  hooks.brainView?.();
+  hooks.buttons();
+  hooks.select(null);
+  refresh();
+  if (view === 'anatomy' || changing || !tween && !controls.target.equals(brain.center)) frameBrain();
+  return true;
+}
+export const setNetwork = id => setBrainView('networks',id);
+function goToBrain(id,side,picked = false) {
+  if (brain.system(id)) return setNetwork(id);
+  const profile = brain.profile(id);
+  if (!profile && !brain.byId.has(id)) return false;
+  if (profile?.marker && !state.schematics) {
+    hooks.notice?.('Enable schematic additions in Full Body Atlas to show this marker.');
+    return false;
+  }
+  side = profile?.side || (['L','R'].includes(side) ? side : null);
+  const ms = brain.resolve(id,side);
+  if (!ms.length) return false;
+  if (brain.view !== 'anatomy') {
+    setHover(null);
+    brain.showNetwork(null);
+    hooks.brainView?.();
+  }
+  ms.forEach(m => state.hidden.delete(m));
+  state.isolated = false;
+  select({id,side,mesh:ms[0]},false);
+  if (!picked) frameBrain();
+  return true;
+}
+
 /* ── Model ── */
 let modelRoot = null;
 export const model = { name: '' };
@@ -446,6 +569,8 @@ function warmPicking(root, pending) {
 }
 // Replace the whole model; adopt(root) must fill each mesh's userData (see adapter.js).
 export function setModelRoot(root, name, adopt) {
+  ++modeRequest;
+  if (brain) leaveBrain();
   select(null);
   setHover(null);
   if (modelRoot) {
@@ -508,10 +633,10 @@ renderer.setAnimationLoop(now => {
   if (!needsRender && !motion) return;
   // During camera movement the emissive selection is enough. Draw the full
   // multi-pass outline once the camera comes to rest.
-  const outlined = state.sel && !state.sel.partner;
+  const outlined = !brain && state.sel && !state.sel.partner;
   needsRender = !!outlined && motion;
   const glow = state.sel?.partner ? 0 : 0.14;
-  for (const m of state.group) {
+  if (!brain) for (const m of state.group) {
     if(!state.sel?.partner)m.material.emissive.copy(SELECT_COLOR).multiplyScalar(glow);
     else m.material.emissive.copy(m.userData.baseEmissive);
   }

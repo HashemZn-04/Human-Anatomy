@@ -460,3 +460,52 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   #camera-tools button { padding-inline: 6px; }
   #views { left: 0; transform: none; }
 }
+
+
+/* Brain Explorer shares the inspector and the exposed canvas with the body atlas. */
+#mode-switch {
+  margin: 0 var(--pad) 14px; background: var(--input);
+  border: 1px solid var(--line); padding: 3px; border-radius: 6px;
+}
+#mode-switch button, #brain-views button {
+  min-width: 0; padding: 4px 6px; font-size: 12px; line-height: 1.3;
+  border-color: transparent; background: transparent;
+}
+#mode-switch button[aria-pressed=true] {
+  color: var(--text); border-color: #39485c; background: #273243;
+  box-shadow: inset 0 1px 0 rgb(228 239 255 / 7%);
+}
+#mode-switch button:hover, #brain-views button:hover { color: var(--text); background: var(--hover); }
+.brain-mode :is(#study,.layers-section,#tissue-menu,#section-menu,#structure-menu) { display: none; }
+#brain-views {
+  margin-inline: var(--pad); grid-template-columns: 1.4fr 1fr;
+  gap: 0; padding-bottom: 9px;
+}
+#brain-views button { border-radius: 0; padding: 0 0 8px; border-bottom: 2px solid transparent; }
+#brain-views button[aria-pressed=true] { border-color: #78a6d9; color: var(--text); }
+#brain-structures .fold { padding-bottom: 0; }
+#brain-structures .fold[open] { padding-bottom: 10px; }
+#brain-structures .fold > summary { font-weight: 600; }
+#brain-panel :is([data-profile],[data-network]) {
+  display: flex; width: 100%; text-align: left; justify-content: flex-start;
+  min-height: 29px; background: transparent; border: 0; border-radius: 0;
+  padding: 5px 8px; font-size: 12.5px; font-weight: 400; gap: 9px;
+}
+#brain-panel :is([data-profile],[data-network]):hover { background: var(--hover); color: var(--text); }
+#brain-panel :is([data-profile],[data-network])[aria-pressed=true] {
+  color: var(--text); background: var(--active); box-shadow: inset 2px 0 0 #78a6d9;
+}
+#brain-panel small { margin-left: auto; font: 11px var(--font-mono); }
+#network-list { padding: 0 var(--pad) 16px; }
+#network-list [data-network] { min-height: 42px; border-bottom: 1px solid var(--line); }
+#network-list p, #d-warning .mapping { font-size: 12px; margin-top: 12px; }
+#network-list .dot, #notes .chip .dot { flex: none; }
+#notes .chip .dot { margin-right: 4px; }
+@media (max-width: 1023px), (pointer: coarse) {
+  #brain-panel :is([data-profile],[data-network]) { min-height: 44px; }
+  #mode-switch button { min-height: 40px; }
+}
+@media (max-width: 1023px) {
+  .brain-mode #panel-details > summary h1::after { content: 'Brain controls'; }
+}
+

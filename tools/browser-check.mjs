@@ -128,6 +128,8 @@ try{
   }else{
     if (!brainOnly) await shot('front');
     if (studio || !process.argv[2]) await (await import('./studio-check.mjs')).default(evaluate,shot,send,delay);
+    if (!process.argv[2]) await (await import('./guidance-check.mjs')).default(evaluate);
+    if (brainOnly || !process.argv[2]) await (await import('./brain-check.mjs')).default(evaluate,shot,send,delay,brainOnly);
     if(!process.argv[2])await (await import('./views.mjs')).default(evaluate,shot,send,delay);
   }
   if(errors.length)throw Error(errors.join(', '));

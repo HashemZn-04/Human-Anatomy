@@ -3,7 +3,7 @@ import { connections } from './connections.js';
 import { DATA, ancestors, resolveGuidance } from './data.js';
 import { PARTS } from './rig/index.js';
 import {
-  LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
+  brain, setMode, setBrainView, setNetwork, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
   compareWith, indexMeshes, refresh, select, focusOn, toggleIsolate, hideSelected, unhideAll, resetCamera, view, goTo, setSex, updateClip, dropHiddenSelection, pick, setHover,
 } from './app.js';
 
@@ -56,10 +56,10 @@ function arrange(left, right) {
 }
 function showControls() {
   restorePanel = false;
-  arrange(true, !drawer.inert && innerWidth >= 1360);
+  arrange(true, !drawer.inert && (brain ? !mobile.matches : innerWidth >= 1360));
 }
 function showInspector() {
-  const keepLeft = panel.open && (innerWidth >= 2600 || (!drawer.inert && innerWidth >= 1360));
+  const keepLeft = panel.open && ((brain && !mobile.matches) || innerWidth >= 2600 || (!drawer.inert && innerWidth >= 1360));
   if (panel.open && !mobile.matches && !keepLeft) restorePanel = true;
   arrange(keepLeft, true);
 }
@@ -268,7 +268,7 @@ export function syncButtons() {
   badge.hidden = !state.hidden.size;
   if (state.hidden.size) badge.textContent = new Set([...state.hidden].map(m => m.userData.id ? m.userData.id + '|' + m.userData.side : m.uuid)).size;
   for (const b of $('sex').children) setPressed(b, b.dataset.sex === state.sex);
-  syncStudy();
+  if (!brain) syncStudy();
 }
 
 /* Inspector */
@@ -339,7 +339,134 @@ function anatomyNotes(d, sel, types, metadata) {
     disclaimer,
   ].join('');
 }
+/* Brain rail and research inspector */
+const brainChip = id => {
+  const p = brain.profile(id);
+  return `<button class="chip" data-go="${esc(id)}">${esc(p?.name || DATA[id]?.name || id)}</button>`;
+};
+const networkDot = n => `<i class="dot" style="background:${esc(n.color)}"></i>`;
+function buildBrainRail() {
+  const {sections,profiles,networks,overviews} = brain.data;
+  $('brain-structures').innerHTML = sections.map(({name,ids},i) => {
+    const rows = ids.filter(id => profiles[id]).map(id => {
+      const p = profiles[id];
+      return `<button data-profile="${esc(id)}" aria-pressed="false">${esc(p.name)}${p.marker ? '<small class="estimated">Schematic</small>' : ''}</button>`;
+    });
+    return `<details class="fold"${i<3 ? ' open' : ''}><summary>${esc(name)} <span>${rows.length}</span></summary>${rows.join('')}</details>`;
+  }).join('');
+  $('network-list').innerHTML = Object.entries({...overviews,...networks}).map(([id,n]) =>
+    `<button data-network="${esc(id)}" aria-pressed="false">${networkDot(n)}<span>${esc(n.name)}</span>${n.hubs ? '<small>'+esc(n.short)+'</small>' : ''}</button>`
+  ).join('') + '<p>Choose a network to trace its hubs. Curves illustrate functional associations, not measured fibre tracts.</p>';
+}
+function markBrain(sel) {
+  const panel = $('brain-panel');
+  for (const b of panel.querySelectorAll('[data-network][aria-pressed=true],[data-profile][aria-pressed=true]')) setPressed(b,false);
+  const key = brain.view === 'networks' ? 'network' : 'profile';
+  const id = key === 'network' ? brain.network : sel?.id;
+  if (!id) return;
+  const b = panel.querySelector(`[data-${key}="${CSS.escape(id)}"]`);
+  if (b) {
+    setPressed(b,true);
+    const fold = b.closest('details');
+    if (fold) fold.open = true;
+  }
+}
+function syncBrainView() {
+  for (const b of $('brain-views').children) setPressed(b,b.dataset.brainView === brain.view);
+  $('brain-structures').hidden = brain.view === 'networks';
+  $('network-list').hidden = brain.view !== 'networks';
+  $('btn-unhide').hidden = brain.view === 'networks';
+  markBrain(state.sel);
+}
+function updateModeUI() {
+  const active = !!brain;
+  document.body.classList.toggle('brain-mode',active);
+  $('brain-panel').hidden = !active;
+  $('btn-unhide').hidden = false;
+  for (const b of $('mode-switch').children) setPressed(b,active === (b.dataset.mode === 'brain'));
+  $('panel').setAttribute('aria-label',active ? 'Brain controls' : 'Dissection controls');
+  $('mobile-layers').setAttribute('aria-label',active ? 'Brain controls' : 'Layers and controls');
+  $('mobile-bar').querySelector('strong').textContent = active ? 'Brain Explorer' : 'Human Anatomy Explorer';
+  $('open-panel').querySelector('span').textContent = active ? 'Brain' : 'Layers';
+  $('specimen').textContent = active ? 'Brain Explorer' : 'Adult male reference';
+  search.placeholder = active ? 'Search regions and networks...' : 'Search muscles, nerves, tendons...';
+  search.value = '';
+  closeSearch();
+  if (active) buildBrainRail();
+  $('featured').innerHTML = active ? ['broca','amygdala','hippocampus'].map(brainChip).join('') :
+    FEATURED.filter(id => presentIdSet().has(id)).map(chipFor).join('');
+  indexSearch();
+  restorePanel = false;
+  arrange(!mobile.matches,false);
+  $('panel').querySelector('.rail-scroll').scrollTop = 0;
+}
+function initBrain() {
+  hooks.notice = toast;
+  hooks.mode = updateModeUI;
+  hooks.brainView = syncBrainView;
+  $('mode-switch').onclick = e => {
+    const mode = e.target.closest('button')?.dataset.mode;
+    if (mode) setMode(mode);
+  };
+  $('brain-panel').onclick = e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    const {brainView,profile,network} = b.dataset;
+    if (brainView) setBrainView(brainView);
+    if (profile) goTo(profile);
+    if (network) setNetwork(network);
+  };
+}
+function openBrainDrawer(sel) {
+  const network = brain.view === 'networks';
+  const id = network ? brain.network : sel.id;
+  const p = network ? brain.system(id) : brain.profile(id);
+  if (!p) {
+    closeDrawer();
+    toast('A research profile is unavailable for this surface.');
+    return;
+  }
+  markBrain(sel);
+  $('empty').hidden = true;
+  $('selection').hidden = $('d-close').hidden = false;
+  $('d-body').querySelector('.actions').hidden = network;
+  $('mobile-inspect').classList.add('selected');
+  $('d-name').textContent = p.name;
+  $('d-latin').textContent = network ? '' : DATA[id]?.latin || '';
+  $('d-path').textContent = network ? 'Brain Explorer / Neural networks' :
+    brain.data.sections.find(s => s.ids.includes(id))?.name || 'Brain Explorer';
+  const pair = !network && !p.side && hasBoth(brain.resolve(id));
+  const source = p.marker ? 'Schematic' : p.approximate ? 'Approximate extent' : p.ids?.length > 1 ? 'Atlas group' : 'Atlas surface';
+  $('d-badges').innerHTML = network ? networkDot(p) + '<span>' + esc(p.short) + '</span><span>Functional model</span>' :
+    dot(5) + '<span>' + (sel.side ? sideNames[sel.side] : pair ? 'Bilateral' : 'Anatomy') + '</span><span class="' + (p.marker ? 'estimated' : '') + '">' + source + '</span>';
+  $('d-side').innerHTML = pair ? '<div class="seg laterality">' +
+    Object.entries(sideNames).map(([k,name]) => `<button data-go="${esc(id)}" data-side="${k}" aria-pressed="${(sel.side || 'both') === k}">${name}</button>`).join('') + '</div>' : '';
+  $('d-warning').innerHTML = p.approximate ? `<p class="${p.marker ? 'caution' : 'mapping'}">${esc(p.approximate)}</p>` : '';
+  const para = key => p[key] ? '<p>'+esc(p[key])+'</p>' : '';
+  const topics = [];
+  if (network) {
+    if (p.members) topics.push(section('Networks', p.members.map(key => {
+      const n = brain.system(key);
+      return `<button class="chip" data-go="${esc(key)}">${networkDot(n)}${esc(n.name)}</button>`;
+    }).join('')));
+    if (p.hubs) topics.push(section('Core hubs',list(p.hubs.map(h => h.name))));
+    topics.push('<p class="note">Curves show illustrative associations between regional centres. They do not measure signal flow or trace nerve fibres.</p>');
+  } else topics.push(section('Structural anatomy',para('anatomy')));
+  topics.push(section(network ? 'Primary function' : 'Function',para('function')));
+  if (network) topics.push(disclosure('Cross-network dynamics',para('dynamics'),'dynamics',true));
+  topics.push(disclosure('Research findings',para('research'),'research',true),
+    disclosure(network ? 'Modulation &amp; practice' : 'Learning &amp; maintenance',para('practice'),'practice'),
+    references(p.refs?.map(key => brain.data.sources[key]).filter(Boolean)));
+  const mapped = network ? p.hubs?.flatMap(h => h.ids) : p.ids.filter(key => key !== id);
+  if (mapped?.length) topics.push(disclosure('Explore mapped structures',[...new Set(mapped)].map(brainChip).join(''),'mapped'));
+  topics.push('<p class="disclaimer">'+esc(brain.data.disclaimer)+'</p>');
+  $('notes').innerHTML = topics.join('');
+  showInspector();
+  $('selection').scrollTop = 0;
+}
+
 function openDrawer(sel) {
+  $('d-body').querySelector('.actions').hidden = false;
   const d = DATA[sel.id], pieces = meshesOf(sel), own = sel.partner ? meshesOf({ id: sel.id, side: sel.side }) : pieces;
   const layer = d?.layer ?? sel.mesh?.userData.layer ?? 2;
   const types = [...new Set(own.map(m => m.userData.tissue).filter(Boolean))];
@@ -377,6 +504,7 @@ function openDrawer(sel) {
   markTree(sel);
 }
 function closeDrawer() {
+  if (brain) markBrain(null);
   $('selection').hidden = $('d-close').hidden = true;
   $('empty').hidden = false;
   $('mobile-inspect').classList.remove('selected');
@@ -389,6 +517,7 @@ function onGo(e) {
   const b = e.target.closest('[data-go]');
   if (!b) return;
   e.preventDefault();
+  if (brain) { goTo(b.dataset.go,b.dataset.side); return; }
   const side = state.sel?.side;
   const preferred = side && drawer.contains(b) && meshesOf({id:b.dataset.go,side}).length ? side : null;
   if (!goTo(b.dataset.go, b.dataset.side || preferred)) toast((DATA[b.dataset.go]?.name ?? b.dataset.go) + ' is not in the loaded model');
@@ -426,6 +555,14 @@ function markTree(sel) {
 const normalize = s => s.trim().toLowerCase().replace(/[_\s]+/g, ' ');
 let searchIndex = [], matches = [], active = -1;
 function indexSearch() {
+  if (brain) {
+    const {profiles,networks,overviews} = brain.data;
+    searchIndex = Object.entries({...profiles,...networks,...overviews}).map(([id,p]) => ({
+      d:{id,name:p.name,layer:5}, keys:[p.name,id,p.short,DATA[id]?.latin,...(DATA[id]?.aliases || [])].filter(Boolean).map(normalize),
+      sides:new Set(p.side ? [p.side] : brain.resolve(id).map(m => m.userData.side)), schematic:!!p.marker,
+    }));
+    return;
+  }
   searchIndex = Object.values(DATA).filter(d => presentIdSet().has(d.id)).map(d => {
     const parts = meshesOf({ id:d.id });
     const keys = [d.name, d.id, d.latin, ...(d.aliases || [])].filter(Boolean).map(normalize);
@@ -578,6 +715,10 @@ function closeTools() {
   openTool.setAttribute('aria-expanded', false);
   openTool = null;
 }
+function clearSelection() {
+  if (brain?.view === 'networks') collapseInspector();
+  else select(null);
+}
 function initTools() {
   const syncEnvironment = () => {
     const id = environments.current;
@@ -613,18 +754,19 @@ function initTools() {
     const v = e.target.closest('[data-view]')?.dataset.view;
     if (v) { view(v); closeTools(); $('view-toggle').focus(); }
   };
-  $('btn-reset').onclick = () => { select(null); resetCamera(); };
+  $('btn-reset').onclick = () => { if (brain?.view !== 'networks') select(null); resetCamera(); };
   $('btn-isolate').onclick = $('d-isolate').onclick = toggleIsolate;
   $('d-hide').onclick = hideSelected;
   $('btn-unhide').onclick = unhideAll;
   $('d-focus').onclick = () => state.sel && focusOn(state.sel);
-  $('d-close').onclick = () => select(null);
+  $('d-close').onclick = () => clearSelection();
 }
 
 export function onModel() {
   $('model-name').textContent = model.name;
   const atlas = model.name === 'Z-Anatomy';
   $('btn-rig').disabled = atlas;
+  $('mode-switch').hidden = !atlas || !meshes.some(m => m.userData.tissue === 'brain');
   $('study').hidden = $('tissue-menu').hidden = $('origin').hidden = !atlas;
   $('specimen').textContent = atlas ? 'Adult male reference' : model.name;
   syncCounts();
@@ -645,7 +787,11 @@ export function initUI({ loadFile, loadRig }) {
       referencedBy.get(related).push(d.id);
     }
   }
-  hooks.select = sel => sel ? openDrawer(sel) : closeDrawer();
+  hooks.select = sel => {
+    if (brain && (sel || brain.view === 'networks')) openBrainDrawer(sel);
+    else if (sel) openDrawer(sel);
+    else closeDrawer();
+  };
   hooks.layers = syncLayerUI;
   hooks.buttons = syncButtons;
   hooks.clip = syncClipUI;
@@ -656,6 +802,7 @@ export function initUI({ loadFile, loadRig }) {
     if (m) tip.textContent = labelOf(selectionOf(m)) + (m.userData.source === 'schematic' ? ' · schematic' : '');
   };
   initRails();
+  initBrain();
   buildLayerUI();
   initStudy();
   initSearch();
@@ -688,7 +835,8 @@ export function initUI({ loadFile, loadRig }) {
     if (!d || e.pointerId !== d.id || Math.hypot(e.clientX - d.x, e.clientY - d.y) > 6) return;
     setNdc(e);
     const m = pick();
-    select(m && (e.altKey ? null : m)); // plain click selects the structure
+    if (m && !e.altKey) select(m);
+    else clearSelection();
   });
   canvas.addEventListener('pointercancel', () => { downAt = null; });
   canvas.addEventListener('pointerleave', () => { pointer.in = pointer.dirty = false; setHover(null); });
@@ -700,14 +848,14 @@ export function initUI({ loadFile, loadRig }) {
     else if (k === 'escape') {
       if (openTool) { openTool.focus(); closeTools(); }
       else if (mobile.matches && panel.open) arrange(false,false);
-      else select(null);
+      else clearSelection();
     }
     else if (k === 'r') resetCamera();
     else if (k === 'f' && state.sel) focusOn(state.sel);
     else if (k === 'i') toggleIsolate();
     else if (k === 'h') hideSelected();
     else if (k === 'u') unhideAll();
-    else if (LAYERS[k]) { LAYERS[k].on = !LAYERS[k].on; syncLayerUI(); refresh(); dropHiddenSelection(); }
+    else if (!brain && LAYERS[k]) { LAYERS[k].on = !LAYERS[k].on; syncLayerUI(); refresh(); dropHiddenSelection(); }
   });
 }
 export { PICK_MIN };

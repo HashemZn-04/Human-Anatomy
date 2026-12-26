@@ -3,7 +3,7 @@
 import { connections } from './connections.js';
 import * as THREE from 'three';
 import { DATA, inherited } from './data.js';
-import { LAYERS, state, clip, meshes, model, pickables, refresh, updateClip, clipPlane, clippedAway, pointer, presentIdSet } from './app.js';
+import { brain, LAYERS, state, clip, meshes, model, pickables, refresh, updateClip, clipPlane, clippedAway, pointer, presentIdSet } from './app.js';
 import { parseName, resolveByKnowledge, guessLayer } from './adapter.js';
 
 export function selfTest() {
@@ -39,22 +39,27 @@ export function selfTest() {
     if (DATA.median_nerve && !DATA.median_cubital_vein) ok(resolveByKnowledge('Median cubital vein')?.id !== 'median_nerve', 'resolver false positive (vein → nerve)');
   }
   ok(guessLayer('optic nerve') === 5 && guessLayer('navicular bone') === 6 && guessLayer('left renal vein') === 4 && guessLayer('right kidney') === 3, 'guessLayer');
-  const saved = { on: LAYERS[5].on, opacity: LAYERS[2].opacity, solo: state.solo, isolated: state.isolated };
-  state.solo = null; state.isolated = false;
-  LAYERS[5].on = false; LAYERS[2].opacity = 0.2; refresh();
-  ok(!pickables.some(m => m.userData.layer === 5 || m.userData.layer === 2), 'hidden/faded layer is pickable');
-  LAYERS[5].on = saved.on; LAYERS[2].opacity = saved.opacity; state.solo = saved.solo; state.isolated = saved.isolated; refresh();
-  pointer.dirty = pointer.in;
-  const headMesh = meshes.find(m => m.userData.head);
-  if (headMesh) {
-    const savedClip = { ...clip }, p = new THREE.Vector3();
-    Object.assign(clip, { on: true, axis: 'x', pos: 0.5, flip: false, scope: 'head' });
-    updateClip();
-    clipPlane.coplanarPoint(p);
-    const hit = d => ({ object: headMesh, point: p.clone().addScaledVector(clipPlane.normal, d) });
-    ok(clippedAway(hit(-0.01)) && !clippedAway(hit(0.01)), 'clip hit filter');
-    Object.assign(clip, savedClip);
-    updateClip();
+  if (brain) {
+    ok(pickables.every(m => m.userData.tissue === 'brain' || brain.arcs === m.parent ||
+      brain.landmarks === m.parent), 'body mesh pickable in brain mode');
+  } else {
+    const saved = { on: LAYERS[5].on, opacity: LAYERS[2].opacity, solo: state.solo, isolated: state.isolated };
+    state.solo = null; state.isolated = false;
+    LAYERS[5].on = false; LAYERS[2].opacity = 0.2; refresh();
+    ok(!pickables.some(m => m.userData.layer === 5 || m.userData.layer === 2), 'hidden/faded layer is pickable');
+    LAYERS[5].on = saved.on; LAYERS[2].opacity = saved.opacity; state.solo = saved.solo; state.isolated = saved.isolated; refresh();
+    pointer.dirty = pointer.in;
+    const headMesh = meshes.find(m => m.userData.head);
+    if (headMesh) {
+      const savedClip = { ...clip }, p = new THREE.Vector3();
+      Object.assign(clip, { on: true, axis: 'x', pos: 0.5, flip: false, scope: 'head' });
+      updateClip();
+      clipPlane.coplanarPoint(p);
+      const hit = d => ({ object: headMesh, point: p.clone().addScaledVector(clipPlane.normal, d) });
+      ok(clippedAway(hit(-0.01)) && !clippedAway(hit(0.01)), 'clip hit filter');
+      Object.assign(clip, savedClip);
+      updateClip();
+    }
   }
   const leaves = Object.values(DATA).filter(d => !d.children.length), missing = leaves.filter(d => !presentIdSet().has(d.id) && !(d.sex && d.sex !== state.sex));
   if (fails.length) console.error('[anatomy self-test] FAIL', fails);
