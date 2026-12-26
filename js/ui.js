@@ -3,7 +3,7 @@ import { connections } from './connections.js';
 import { DATA, ancestors, resolveGuidance } from './data.js';
 import { PARTS } from './rig/index.js';
 import {
-  brain, setMode, setBrainView, setNetwork, refitBrain, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
+  brain, setMode, setBrainView, setNetwork, refitBrain, refitBody, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
   compareWith, indexMeshes, refresh, select, focusOn, toggleIsolate, hideSelected, unhideAll, resetCamera, view, goTo, setSex, updateClip, dropHiddenSelection, hitAt, pivotTo, schedule, invalidate, camera, setHover,
 } from './app.js';
 
@@ -20,6 +20,7 @@ const PART_TITLES = {
 };
 const drawer = $('drawer'), tip = $('tip');
 const panel = $('panel-details'), mobile = matchMedia('(max-width: 1023px)');
+const sheet = matchMedia('(max-width: 1023px) and (min-height: 560px)'); // the phone layout where the rail is a half-height sheet
 const search = $('search'), results = $('parts');
 const compareNames = new Intl.Collator('en', { numeric: true }).compare;
 const dot = n => `<i class="dot" style="background:${LAYERS[n].color}"></i>`;
@@ -32,12 +33,17 @@ let viewport, restorePanel = false;
 function measure() {
   const w = Math.max(innerWidth, 1), h = Math.max(innerHeight, 1);
   const inspecting = !drawer.classList.contains('closed');
-  const left = !mobile.matches && panel.open ? $('panel').offsetWidth : 0;
+  const beside = panel.open && !sheet.matches ? $('panel').offsetWidth : 0;
+  const left = beside < w * .7 ? beside : 0; // a rail covering a tiny screen leaves nothing to centre in
   const right = w - (!mobile.matches && inspecting ? drawer.offsetWidth : 0);
   const top = mobile.matches ? $('mobile-bar').offsetHeight : 0;
-  const bottom = mobile.matches && inspecting ? drawer.offsetTop : h - (mobile.matches ? 72 : 70);
+  const bottom = mobile.matches && inspecting ? drawer.offsetTop :
+    sheet.matches && panel.open ? Math.max($('panel').offsetTop, h * .4) : h - (mobile.matches ? 72 : 70);
   viewport = { left, right, top, bottom, w, h };
   if (brain) refitBrain();
+  else if (mobile.matches) refitBody();
+  const rail = document.querySelector('.rail-scroll');
+  document.body.style.setProperty('--gutter', rail.offsetWidth - rail.clientWidth + 'px');
   document.body.style.setProperty('--center', (left + right) / 2 + 'px');
   document.body.style.setProperty('--right', w - right + 'px');
   invalidate();
@@ -55,6 +61,7 @@ function arrange(left, right) {
   $('mobile-inspect').setAttribute('aria-expanded', right);
   if (!left) closeSearch();
   closeTools();
+  syncSolo();
   measure();
 }
 function showControls() {
@@ -123,7 +130,7 @@ export function study(name){
   updateClip();
   syncLayerUI();
   syncButtons();
-  if (mobile.matches) arrange(false, false);
+  if (mobile.matches && !sheet.matches) arrange(false, false);
   resetCamera();
 }
 function initStudy(){
@@ -157,7 +164,7 @@ function initStudy(){
 function syncStudy(){
   for(const b of document.querySelectorAll('[data-tissue]'))b.checked=!state.excluded.has(b.dataset.tissue);
   $('schematics').checked=state.schematics;
-  setText($('filter-status'),(state.excluded.size?state.excluded.size+' off':'All tissues')+(state.schematics?'':' · Atlas only'));
+  setText($('filter-status'),[state.excluded.size&&state.excluded.size+' off',!state.schematics&&'Schematics off'].filter(Boolean).join(' · '));
   for(const b of document.querySelectorAll('[data-study]')){
     const {layers,peel=0,off}=presets[b.dataset.study];
     const active=!state.solo&&!state.isolated&&LAYERS[2].peel===peel&&
@@ -174,26 +181,26 @@ function syncRange(input, value) {
 }
 function buildLayerUI() {
   $('layers').innerHTML = Object.entries(LAYERS).map(([n, L]) => `
-    <div class="layer" data-layer="${n}">
+    <div class="layer" data-layer="${n}" style="--c:${L.color}">
       <div class="layer-head">
         <label title="${L.detail}">
           <span class="visibility">
-            <input type="checkbox" data-k="on" aria-label="Show ${L.name}">
+            <input type="checkbox" data-k="on" aria-label="Show ${L.name}" aria-keyshortcuts="${n}">
             <svg><use href="#eye"/></svg><svg><use href="#eye-off"/></svg>
           </span>
-          ${dot(n)}<span class="name">${esc(L.name)}</span>
+          <span class="name">${esc(L.name)}</span>
         </label>
         <button type="button" data-k="solo" title="Show only ${L.name}" aria-pressed="false">Solo</button>
-        <output></output><kbd>${n}</kbd>
+        <span class="peeled" hidden>Peeled</span><output></output>
       </div>
       <div class="slider">
         <span class="threshold" title="Clicks pass through below ${100 * PICK_MIN}% opacity">
           <input type="range" min="0" max="100" data-k="opacity" aria-label="${L.name} opacity">
         </span>
-        <span class="pass" hidden>Pass-through</span>
+        <span class="pass" hidden>Clicks pass through</span>
       </div>
       <div data-peel hidden>
-        <div class="row">Peel depth <output></output></div>
+        <div class="row">Peel away <output></output></div>
         <input type="range" min="0" max="2" step="1" data-k="peel" aria-label="${L.name} peel depth">
       </div>
     </div>`).join('');
@@ -207,6 +214,19 @@ function buildLayerUI() {
     refresh();
     dropHiddenSelection();
   });
+  // One switch opens the full mixer for every layer, and stays as the user left it.
+  const adjust = on => {
+    $('layers').classList.toggle('adjust', on);
+    $('layers-adjust').setAttribute('aria-expanded', on);
+  };
+  let saved = false;
+  try { saved = localStorage.getItem('anatomy.adjust') === '1'; } catch { /* Storage can be blocked. */ }
+  adjust(saved);
+  $('layers-adjust').onclick = () => {
+    const on = !$('layers').classList.contains('adjust');
+    adjust(on);
+    try { localStorage.setItem('anatomy.adjust', on ? '1' : '0'); } catch { /* Session only. */ }
+  };
   $('layers').addEventListener('click', e => {
     const b = e.target.closest('[data-k=solo]');
     if (!b) return;
@@ -217,10 +237,16 @@ function buildLayerUI() {
     dropHiddenSelection();
   });
 }
+// Solo empties most of the body, so say so whenever the layer list is out of sight.
+function syncSolo() {
+  $('solo-indicator').hidden = !state.solo || !!brain || panel.open;
+  if (state.solo) setText($('solo-indicator').querySelector('span'), ': ' + LAYERS[state.solo].name);
+}
 export function syncLayerUI() {
   syncStudy();
   const visible = Object.values(LAYERS).filter(l => l.on && l.opacity > 0).length;
-  setText($('layer-status'), state.solo ? 'Solo ' + state.solo : visible + ' / 6');
+  setText($('layer-status'), state.solo ? 'Solo: ' + LAYERS[state.solo].name : visible + ' of 6');
+  syncSolo();
   for (const row of $('layers').children) {
     const n = +row.dataset.layer, L = LAYERS[n], solo = state.solo === n, pct = Math.round(L.opacity * 100);
     row.querySelector('[data-k=on]').checked = L.on;
@@ -229,13 +255,15 @@ export function syncLayerUI() {
     opacity.setAttribute('aria-valuetext', pct + '%' + (L.opacity < PICK_MIN ? ', clicks pass through' : ''));
     row.querySelector('.pass').hidden = L.opacity >= PICK_MIN;
     setText(row.querySelector('output'), pct + '%');
+    row.classList.toggle('faded', (state.solo ? solo : L.on) && pct < 100);
+    row.querySelector('.peeled').hidden = !L.peel;
     const peel = row.querySelector('[data-peel]');
     peel.hidden = (L.maxDepth ?? 1) < 2;
     if (!peel.hidden) {
       const input = peel.querySelector('input');
       input.max = L.maxDepth - 1;
       syncRange(input, L.peel);
-      const value = ['0 · None', '1 · Superficial', '2 · Intermediate'][L.peel] ?? String(L.peel);
+      const value = ['None', 'Superficial', 'Superficial and intermediate'][L.peel] ?? String(L.peel);
       setText(peel.querySelector('output'), value);
       input.setAttribute('aria-valuetext', value);
     }
@@ -254,7 +282,7 @@ function syncCounts() {
   }
   for (const row of $('layers').children) {
     const L = LAYERS[row.dataset.layer];
-    row.querySelector('label').title = L.detail + ' · ' + (per[row.dataset.layer]?.size ?? 0) + ' structures';
+    row.querySelector('label').title = L.detail + ' · ' + (per[row.dataset.layer]?.size ?? 0) + ' structures · Press ' + row.dataset.layer;
   }
   $('count').textContent = ids.size.toLocaleString('en-GB');
   $('estimate').textContent = estimates.size + ' estimated reconstructions';
@@ -329,9 +357,9 @@ function anatomyNotes(d, sel, types, metadata) {
       (context ? `<p class="note">${esc(context)}</p>` : '')),
     motorSupply(d, sel, types),
     disclosure('How to train', bullets('training'), 'training', true),
+    disclosure('When to seek help', bullets('redFlags'), 'redFlags', true),
     disclosure('Maintenance &amp; injury prevention', bullets('maintenance'), 'maintenance'),
     disclosure('First steps for symptoms', bullets('resolution'), 'resolution'),
-    disclosure('When to seek help', bullets('redFlags'), 'redFlags', true),
     disclaimer,
     d.function && guide.summary !== d.function ? disclosure('Anatomy in detail', '<p>' + esc(d.function) + '</p>', 'anatomy') : '',
     d.facts && Object.keys(d.facts).length ? disclosure('Key facts', factsTable(d.facts), 'facts') : '',
@@ -355,7 +383,7 @@ function buildBrainRail() {
       const p = profiles[id];
       return `<button data-profile="${esc(id)}" aria-pressed="false">${esc(p.name)}${p.marker ? '<small class="estimated">Schematic</small>' : ''}</button>`;
     });
-    return `<details class="fold"${i<3 ? ' open' : ''}><summary>${esc(name)} <span>${rows.length}</span></summary>${rows.join('')}</details>`;
+    return `<details class="fold"${i<1 ? ' open' : ''}><summary>${esc(name)}</summary>${rows.join('')}</details>`;
   }).join('');
   $('network-list').innerHTML = Object.entries({...overviews,...networks}).map(([id,n]) =>
     `<button data-network="${esc(id)}" aria-pressed="false">${networkDot(n)}<span>${esc(n.name)}</span>${n.hubs ? '<small>'+esc(n.short)+'</small>' : ''}</button>`
@@ -389,9 +417,9 @@ function updateModeUI() {
   for (const b of $('mode-switch').children) setPressed(b,active === (b.dataset.mode === 'brain'));
   $('panel').setAttribute('aria-label',active ? 'Brain controls' : 'Dissection controls');
   $('mobile-layers').setAttribute('aria-label',active ? 'Brain controls' : 'Layers and controls');
-  $('mobile-bar').querySelector('strong').textContent = active ? 'Brain Explorer' : 'Human Anatomy Explorer';
+  $('mobile-bar').querySelector('strong').textContent = active ? 'Brain' : 'Human Anatomy Explorer';
   $('open-panel').querySelector('span').textContent = active ? 'Brain' : 'Layers';
-  $('specimen').textContent = active ? 'Brain Explorer' : 'Adult male reference';
+  $('specimen').textContent = active ? 'Brain' : 'Adult male reference';
   search.placeholder = active ? 'Search regions and networks...' : 'Search muscles, nerves, tendons...';
   search.value = '';
   closeSearch();
@@ -436,8 +464,8 @@ function openBrainDrawer(sel) {
   $('mobile-inspect').classList.add('selected');
   $('d-name').textContent = p.name;
   $('d-latin').textContent = network ? '' : DATA[id]?.latin || '';
-  $('d-path').textContent = network ? 'Brain Explorer / Neural networks' :
-    brain.data.sections.find(s => s.ids.includes(id))?.name || 'Brain Explorer';
+  $('d-path').textContent = network ? 'Brain / Networks' :
+    brain.data.sections.find(s => s.ids.includes(id))?.name || 'Brain';
   const pair = !network && !p.side && hasBoth(brain.resolve(id));
   const source = p.marker ? 'Schematic' : p.approximate ? 'Approximate extent' : p.ids?.length > 1 ? 'Atlas group' : 'Atlas surface';
   $('d-badges').innerHTML = network ? networkDot(p) + '<span>' + esc(p.short) + '</span><span>Functional model</span>' :
@@ -666,31 +694,31 @@ export function toast(msg, ms = 5000) {
 
 /* A single section plane can be switched between three axes. */
 const positions = { x: .5, y: .5, z: .5 };
+const planes = { x: 'Sagittal', y: 'Axial', z: 'Coronal' };
+const percent = pos => Number((pos * 100).toFixed(1)) + '%';
 function syncClipUI() {
   $('clip-on').checked = clip.on;
-  $('clip-scope').value = clip.scope;
   setPressed($('clip-flip'), clip.flip);
   for (const b of document.querySelectorAll('[data-scope]')) setPressed(b, b.dataset.scope === clip.scope);
   positions[clip.axis] = clip.pos;
-  const label = clip.axis.toUpperCase() + ' · ' + (clip.pos * 100).toFixed(1) + '%';
-  setText($('cut-status'), clip.on ? label : 'Off');
-  $('clip-indicator').hidden = !clip.on;
-  setText($('clip-indicator'), 'Cut ' + clip.axis.toUpperCase() + ' ×');
-  for (const row of $('clip-axis').children) {
-    const check = row.querySelector('[data-axis]'), axis = check.dataset.axis;
-    check.checked = clip.on && axis === clip.axis;
-    const input = row.querySelector('[type=range]');
-    input.id = axis === clip.axis ? 'clip-pos' : 'clip-' + axis;
+  setText($('cut-status'), clip.on ? planes[clip.axis] + ' ' + percent(clip.pos) : '');
+  for (const id of ['clip-indicator', 'clip-edit', 'clip-flip', 'clip-reset']) $(id).hidden = !clip.on;
+  setText($('clip-edit'), 'Cut: ' + planes[clip.axis]);
+  for (const axis of 'xyz') {
+    const on = axis === clip.axis, input = document.querySelector(`[data-pos=${axis}]`);
+    document.querySelector(`[data-axis=${axis}]`).checked = clip.on && on;
+    input.id = on ? 'clip-pos' : 'clip-' + axis;
+    input.parentElement.hidden = !clip.on || !on;
     syncRange(input, Math.round(positions[axis] * 1000));
-    setText(row.querySelector('output'), (positions[axis] * 100).toFixed(1) + '%');
+    setText(input.nextElementSibling, percent(positions[axis]));
   }
 }
 function initClip() {
-  $('clip-axis').innerHTML = Object.entries({x:'Sagittal', y:'Axial', z:'Coronal'}).map(([axis, name]) => `
-    <div><div class="row"><label><input type="checkbox" data-axis="${axis}">${axis.toUpperCase()} · ${name}</label><output></output></div>
-    <input type="range" data-pos="${axis}" max="1000" value="500" aria-label="${name} position"></div>`).join('');
+  const each = render => Object.entries(planes).map(render).join('');
+  $('clip-axis').innerHTML = '<div class="seg" role="group" aria-label="Section plane">' +
+    each(([axis, name]) => `<label><input type="checkbox" data-axis="${axis}">${name}</label>`) + '</div>' +
+    each(([axis, name]) => `<div class="row"><input type="range" data-pos="${axis}" max="1000" value="500" aria-label="${name} position"><output></output></div>`);
   $('clip-on').onchange = e => { clip.on = e.target.checked; updateClip(clip.on); };
-  $('clip-scope').onchange = e => { clip.scope = e.target.value; updateClip(clip.on); };
   for (const b of document.querySelectorAll('[data-scope]')) b.onclick = () => {
     clip.scope = b.dataset.scope;
     updateClip(clip.on);
@@ -701,13 +729,21 @@ function initClip() {
     if (pos) Object.assign(clip, { axis:pos, on:true, pos:e.target.value / 1000 });
     updateClip(!!axis && clip.on);
   };
+  // The controls that end a cut disappear with it. Leave keyboard focus somewhere useful.
   $('clip-flip').onclick = () => { Object.assign(clip, {flip:!clip.flip, on:true}); updateClip(true); };
   $('clip-reset').onclick = () => {
     Object.assign(positions, {x:.5, y:.5, z:.5});
     Object.assign(clip, {axis:'x', pos:.5, on:false, flip:false});
     updateClip();
+    $('clip-on').focus();
   };
-  $('clip-indicator').onclick = () => { clip.on = false; updateClip(); };
+  $('clip-indicator').onclick = () => { clip.on = false; updateClip(); $('btn-reset').focus(); };
+  $('clip-edit').onclick = () => {
+    showControls();
+    $('section-menu').open = true;
+    $('clip-pos').focus();
+    $('clip-pos').scrollIntoView({ block:'nearest' });
+  };
   syncClipUI();
 }
 
@@ -741,7 +777,9 @@ function clearSelection() {
 function initTools() {
   const syncEnvironment = () => {
     const id = environments.current;
-    $('env-name').textContent = { holo:'Holographic', forest:'Forest', alaska:'Alaska' }[id];
+    const label = 'Scene: ' + $('environments').querySelector(`[data-env=${id}]`).textContent;
+    $('env-toggle').setAttribute('aria-label', label);
+    $('env-toggle').title = label;
     $('env-toggle').dataset.scene = id;
     for (const b of $('environments').querySelectorAll('[data-env]')) setPressed(b, b.dataset.env === id);
   };
@@ -786,7 +824,8 @@ function initTools() {
   $('btn-reset').onclick = () => { if (brain?.view !== 'networks') select(null); resetCamera(); };
   $('btn-isolate').onclick = $('d-isolate').onclick = toggleIsolate;
   $('d-hide').onclick = hideSelected;
-  $('btn-unhide').onclick = unhideAll;
+  $('btn-unhide').onclick = () => { unhideAll(); $('btn-reset').focus(); };
+  $('solo-indicator').onclick = () => { state.solo = null; syncLayerUI(); refresh(); dropHiddenSelection(); $('btn-reset').focus(); };
   $('d-focus').onclick = () => state.sel && focusOn(state.sel);
   $('d-close').onclick = () => clearSelection();
 }

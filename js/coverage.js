@@ -131,3 +131,5 @@ if (stats.status === 'fulfilled') showCoverage(stats.value);
 else get('total').replaceWith(element('p', 'Coverage data is unavailable. Open this page through the local atlas server.'));
 if (credits.status === 'fulfilled') showCredits(credits.value);
 else get('credits').append(element('p', 'Credits are unavailable. See the original Markdown file below.'));
+// The sections above grow after loading, so a link to #credits has to find its place again.
+if (location.hash) get(location.hash.slice(1))?.scrollIntoView();

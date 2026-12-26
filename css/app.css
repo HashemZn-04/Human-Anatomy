@@ -15,8 +15,8 @@
   --active: #243142;
   --amber: #d4a24c;
   --red: #c95d5d;
-  --font-sans: 'IBM Plex Sans', Inter, 'Segoe UI', system-ui, -apple-system, sans-serif;
-  --font-mono: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace;
+  /* One family for words and numbers. Every name is a system font, so nothing depends on what a visitor installed. */
+  --font-sans: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
   background: var(--canvas);
   color: var(--text);
   font-family: var(--font-sans);
@@ -35,6 +35,7 @@
 html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow: hidden; }
 .viewer {
   --pad: 16px;
+  --origin: 54px;
   --rail-width: min(304px, 23vw);
   --inspector-width: min(328px, 23vw);
   --center: 50%;
@@ -71,18 +72,32 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 .viewer button:hover:enabled { background: var(--hover); color: var(--text); border-color: #343c4a; }
 .viewer button:is([aria-pressed=true], [aria-expanded=true]) { background: var(--active); border-color: var(--accent); color: var(--text); }
 .viewer button:disabled { cursor: default; color: var(--muted); }
-.viewer button:is(#d-hide, #d-close, .clear, #btn-reset):hover:enabled { color: var(--red); }
-.viewer :is(kbd, .count, output, code, .fold > summary span, #layer-status, #btn-unhide b) {
-  font: 11.5px/1.3 var(--font-mono); color: var(--secondary);
-  font-variant-numeric: tabular-nums; letter-spacing: 0; text-transform: none;
+.viewer button:is(#d-hide, #d-close, .clear):hover:enabled { color: var(--red); }
+.viewer :is(kbd, code, .count, output, .fold > summary span, #layer-status, #btn-unhide b) {
+  font-family: inherit; font-size: 12px; font-weight: 400; color: var(--secondary); letter-spacing: 0; text-transform: none;
 }
 .viewer kbd {
-  color: var(--muted); display: inline-grid; place-items: center; flex: none;
-  min-width: 17px; height: 17px; padding: 0 3px; border: 1px solid var(--line); border-radius: 3px;
+  display: inline-grid; place-items: center; flex: none;
+  min-width: 20px; height: 20px; padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; background: var(--input);
 }
 .viewer .row, .viewer label { display: flex; align-items: center; gap: 8px; }
 .viewer .row { justify-content: space-between; }
-.seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; }
+/* The one "pick one" control: mode, presets, side, section scope and plane, rotation. */
+.seg {
+  display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2px;
+  padding: 3px; background: var(--input); border: 1px solid var(--line); border-radius: 6px;
+}
+.viewer .seg > :is(button, label) {
+  min-width: 0; min-height: 28px; padding: 0 4px; justify-content: center; line-height: 1.2; font-size: 12px; font-weight: 500;
+  color: var(--secondary); background: transparent; border: 1px solid transparent; border-radius: 4px;
+}
+.viewer .seg > :is(button, label):hover { color: var(--text); background: var(--hover); }
+.viewer .seg > button[aria-pressed=true], .viewer .seg > label:has(:checked) {
+  color: var(--text); background: #273243; border-color: #39485c;
+}
+.viewer .seg > label { position: relative; }
+.viewer .seg > label input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+.viewer .seg > label:has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 1px; }
 .dot { flex: none; display: inline-block; width: 6px; height: 6px; border-radius: 50%; }
 .estimated { color: var(--amber); }
 
@@ -99,12 +114,16 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   display: flex; align-items: center; gap: 12px; height: 44px; flex: none;
   padding: 0 var(--pad); border-bottom: 1px solid var(--line);
 }
-#panel-details > summary a { margin-left: auto; font-size: 12px; }
-#panel-details > summary svg { color: var(--secondary); }
+#panel-details > summary svg { margin-left: auto; color: var(--secondary); }
 #panel-details > summary:hover svg { color: var(--text); }
 .viewer summary { list-style: none; }
 .viewer summary::-webkit-details-marker { display: none; }
-.rail-scroll { height: calc(100% - 102px); overflow: auto; overscroll-behavior: contain; }
+/* Pinned to the panel's edges. Percentage heights do not resolve inside <details>, which left the rail unable to scroll. */
+.rail-scroll {
+  position: absolute; inset: 102px 0 var(--origin); overflow: auto; overscroll-behavior: contain;
+  scrollbar-gutter: stable; --end: max(6px, calc(var(--pad) - var(--gutter, 0px))); /* Content never shifts when a scrollbar appears. */
+}
+.rail-scroll:has(+ #origin[hidden]) { bottom: 0; }
 #open-panel, #inspector-tools { position: fixed; top: 16px; z-index: 2; }
 #open-panel { left: 16px; }
 #inspector-tools { right: 16px; display: flex; gap: 6px; }
@@ -121,10 +140,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 }
 #search::placeholder { color: var(--muted); }
 #search:focus { border-color: var(--accent); }
-#search-form > svg, #search-form kbd { position: absolute; top: 50%; transform: translateY(-50%); pointer-events: none; }
-#search-form > svg { left: calc(var(--pad) + 9px); color: var(--secondary); width: 15px; }
-#search-form kbd { right: calc(var(--pad) + 8px); }
-#search:not(:placeholder-shown) + kbd { display: none; }
+#search-form > svg { position: absolute; top: 50%; transform: translateY(-50%); pointer-events: none; left: calc(var(--pad) + 9px); color: var(--secondary); width: 15px; }
 #parts, .popover {
   position: absolute; z-index: 2; overflow: auto; overscroll-behavior: contain;
   border-radius: 5px; border: 1px solid #343c4a; background: var(--panel);
@@ -136,56 +152,66 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 #parts [aria-selected=true] { background: var(--active); }
 #parts [role=option]:hover { background: var(--hover); }
 #parts span { flex: 1; overflow-wrap: anywhere; }
-#parts small { font: 10.5px var(--font-mono); }
+#parts small { font-size: 11px; }
 #parts small:last-child, .no-match { color: var(--secondary); }
 #parts small:empty { display: none; }
 
 /* Dissection controls */
-#study { padding: 4px var(--pad) 16px; border-bottom: 1px solid var(--line); }
-#presets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
-#presets button { padding: 0 2px; min-width: 0; }
-.layers-section { padding: 16px var(--pad) 6px; }
-#panel .layers-section h2 { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
-.layer { padding: 6px 0 7px; }
-.layer + .layer { border-top: 1px solid var(--divider); }
-.layer-head { display: flex; align-items: center; gap: 8px; min-height: 22px; }
+#study { padding: 0 var(--end) 16px var(--pad); }
+#presets { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); }
+.layers-section { margin: 0 var(--end) 0 var(--pad); padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.layers-section h2 { margin: 0 !important; }
+.layers-section > .row { justify-content: flex-start; min-height: 24px; margin-bottom: 4px; }
+#layers-adjust { margin: 0 -6px 0 auto; padding-inline: 6px; min-height: 24px; font-size: 12px; border-color: transparent; background: transparent; }
+#layers-adjust[aria-expanded=true] { background: var(--active); }
+/* At rest a layer is an eye and a name. Its value joins them only when it differs from the default. */
+.layer-head { display: flex; align-items: center; gap: 8px; min-height: 32px; margin-inline: -4px; padding-inline: 4px; border-radius: 4px; }
+.layer-head:hover { background: var(--hover); }
 .layer-head label { flex: 1; min-width: 0; font-weight: 500; }
-.visibility { display: grid; place-items: center; width: 18px; position: relative; color: var(--secondary); }
+.layer-head .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.visibility { display: grid; place-items: center; width: 24px; height: 24px; margin-left: -3px; flex: none; position: relative; color: color-mix(in srgb, var(--c) 80%, white); }
 .visibility svg { width: 18px; height: 18px; }
-.visibility input { position: absolute; inset: -3px; width: 24px; height: 24px; opacity: 0; }
-.visibility:has(input:focus-visible) { outline: 2px solid var(--accent); }
+.visibility input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+.visibility:has(input:focus-visible) { outline: 2px solid var(--accent); border-radius: 4px; }
 .visibility input:checked ~ svg:last-child, .visibility input:not(:checked) + svg { display: none; }
-.layer-head label:hover .visibility { color: var(--accent-hover); }
-.layer-head output { width: 4ch; color: var(--text); text-align: right; }
-.layer-head button { padding: 0 5px; min-height: 20px; font-size: 11px; font-weight: 400; background: none; border-color: transparent; }
-.layer-head button[aria-pressed=false] { color: var(--muted); }
-.layer.dim :is(label,output,.visibility) { color: var(--muted); }
+.layer-head :is(output, .peeled) { font-size: 12px; color: var(--secondary); text-align: right; }
+.layer:not(.faded) .layer-head output, .slider, [data-peel] { display: none; }
+/* Solo keeps its place in the row and in the tab order, so nothing shifts when it appears. */
+.layer-head button { width: 40px; padding: 0; min-height: 24px; font-size: 12px; font-weight: 400; background: none; border-color: transparent; }
+.layer-head button[aria-pressed=false] { opacity: 0; pointer-events: none; }
+.adjust .layer-head button, .layer:is(:hover, :has(:focus-visible)) .layer-head button { opacity: 1; pointer-events: auto; }
+.layer.dim :is(label, .visibility) { color: var(--muted); }
 .layer.dim input[type=range] { --range-color: #424b58; }
-.slider { display: flex; align-items: center; margin-left: 26px; position: relative; }
+.adjust .layer { padding-bottom: 6px; }
+.adjust .layer-head { min-height: 28px; }
+.adjust .layer .layer-head output { display: inline; min-width: 34px; color: var(--text); }
+.adjust .slider { display: flex; align-items: center; margin-left: 29px; position: relative; }
+.adjust [data-peel] { display: block; margin: 8px 0 4px 29px; color: var(--secondary); font-size: 12px; }
 .threshold { position: relative; flex: 1; min-width: 0; }
 .threshold::before {
   content: ""; position: absolute; pointer-events: none; z-index: 1;
   width: 1px; height: 6px; top: calc(50% - 3px); left: var(--threshold); background: var(--secondary);
 }
-.pass { position: absolute; right: 0; top: calc(50% + 2px); font: 10px/1 var(--font-mono); color: var(--secondary); pointer-events: none; }
-[data-peel] { margin: 5px 0 0 12px; border-left: 1px solid #343c4a; padding-left: 13px; color: var(--secondary); font-size: 12px; }
+.pass { position: absolute; right: 0; top: calc(50% + 5px); font-size: 11px; line-height: 1; color: var(--secondary); pointer-events: none; }
 .viewer input[type=range] {
-  display: block; width: 100%; min-width: 0; height: 16px; appearance: none; background: transparent;
+  display: block; width: 100%; min-width: 0; height: 24px; appearance: none; background: transparent;
   --track: linear-gradient(to right, var(--range-color,var(--accent)) var(--fill), var(--line) var(--fill));
 }
 .viewer input[type=range]::-webkit-slider-runnable-track { height: 2px; background: var(--track); }
 .viewer input[type=range]::-moz-range-track { height: 2px; background: var(--track); }
 .viewer input[type=range]::-webkit-slider-thumb {
-  appearance: none; margin-top: -4px; width: 10px; height: 10px; border: none;
+  appearance: none; margin-top: -5px; width: 12px; height: 12px; border: none;
   border-radius: 50%; background: var(--range-color,var(--accent));
 }
-.viewer input[type=range]::-moz-range-thumb { width: 10px; height: 10px; border: 0; border-radius: 50%; background: var(--range-color,var(--accent)); }
+.viewer input[type=range]::-moz-range-thumb { width: 12px; height: 12px; border: 0; border-radius: 50%; background: var(--range-color,var(--accent)); }
 .viewer input[type=range]:is(:hover,:focus-visible) { --range-color: var(--accent-hover); }
-.fold { border-top: 1px solid var(--line); padding: 0 var(--pad); }
+.fold { padding: 0 var(--end) 0 var(--pad); }
+.layers-section + .fold { margin-top: 6px; }
 .fold[open] { padding-bottom: 14px; }
-.fold > summary { min-height: 37px; display: flex; align-items: center; gap: 12px; font-weight: 500; }
-.fold > summary span { margin-left: auto; color: var(--muted); }
-.fold > summary::after, .chevron, .chip::after, [data-pair]::after {
+.fold > summary { min-height: 34px; display: flex; align-items: center; gap: 12px; font-weight: 500; }
+.fold > summary span { margin-left: auto; }
+#structure-menu:not([open]) #count { visibility: hidden; }
+.fold > summary::after, .chip::after, [data-pair]::after {
   content: ""; display: inline-block; flex: none; border: solid currentColor; border-width: 0 1.5px 1.5px 0;
   width: 6px; height: 6px; transform: rotate(-45deg); color: var(--secondary); margin-right: 3px;
 }
@@ -206,13 +232,20 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 #tissues h4:first-child { margin-top: 4px; }
 .schematic-setting { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
 #estimate, #model-name { display: block; font-size: 11.5px; color: var(--secondary); margin-top: 3px; }
-#section-menu .seg, #clip-axis > div, #clip-flip, #btn-rig { width: 100%; margin-top: 10px; }
-#section-menu .clear { border: none; background: none; padding: 0; font-size: 12px; }
+.fold .seg { margin-top: 8px; }
+#clip-axis > .row { margin-top: 6px; }
+#clip-axis output { width: 5ch; text-align: right; color: var(--text); }
+#clip-flip, #btn-rig { width: 100%; margin-top: 8px; }
+#section-menu .clear { border: none; background: none; padding: 0 6px; margin-right: -6px; min-height: 28px; font-size: 12px; }
 #external .file-target { border: 1px dashed #343c4a; border-radius: 4px; justify-content: center; min-height: 54px; margin: 4px 0 8px; }
 #external .file-target:is(:hover,:focus-within) { border-color: var(--accent); }
 #model-name { overflow-wrap: anywhere; }
-#origin { border-top: 1px solid var(--line); padding: 12px var(--pad); color: var(--muted); font-size: 11px; line-height: 1.6; }
-#origin a { display: block; }
+/* The licence credit stays in sight however far the rail scrolls. */
+#origin {
+  position: absolute; inset: auto 0 0; height: var(--origin);
+  border-top: 1px solid var(--line); padding: 7px var(--pad) 5px; color: var(--secondary); font-size: 11px; line-height: 1.5;
+}
+#origin a { display: inline-flex; align-items: center; min-height: 24px; margin-right: 14px; text-decoration: underline; text-decoration-color: #51637a; text-underline-offset: 3px; }
 
 #tree { margin-top: 4px; }
 #tree details details { margin-left: 8px; border-left: 1px solid var(--line); padding-left: 8px; }
@@ -244,12 +277,14 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 #d-badges { display: flex; align-items: center; gap: 7px; margin-top: 12px; color: var(--secondary); font-size: 12px; }
 #d-badges span:last-child { margin-left: auto; text-align: right; flex-shrink: 0; max-width: 60%; }
 .laterality, .actions { margin-top: 14px; }
-.actions button { padding: 0 3px; }
+.actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.viewer .actions button[aria-pressed=false], .actions button:not([aria-pressed]) { border-color: transparent; }
 #d-warning .caution {
   margin-top: 12px; border-left: 2px solid var(--amber); padding: 8px 10px;
   background: rgb(212 162 76 / 10%); color: var(--amber); font-size: 12px;
 }
 #notes { color: var(--secondary); font-size: 13px; line-height: 1.55; }
+#notes > section:first-child { border-top: 0; padding-top: 0; }
 #notes section, #notes .disclaimer { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 16px; }
 #notes h4 { margin: 10px 0 4px; }
 #notes ul { margin: 0; padding: 0 0 0 16px; list-style-type: square; }
@@ -277,29 +312,30 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 
 /* Viewport tools */
 #camera-tools {
+  gap: 2px;
   position: fixed; bottom: max(16px, env(safe-area-inset-bottom)); left: var(--center); transform: translateX(-50%);
   display: flex; align-items: center; height: 36px; padding: 3px;
   border: 1px solid var(--line); border-radius: 6px; background: var(--panel); z-index: 3;
   transition: left var(--motion); white-space: nowrap;
 }
-#camera-tools > * + * { border-left: 1px solid var(--line); border-radius: 0; }
 #camera-tools button { min-height: 26px; padding: 0 10px; font-size: 12px; background: transparent; border-color: transparent; }
-#camera-tools > button { border-left-color: var(--line); }
 #camera-tools button:enabled:hover, #camera-tools button[aria-expanded=true] { color: var(--text); background: var(--hover); }
-#camera-tools #btn-reset:hover { color: var(--red); }
-#camera-tools #clip-indicator, #camera-tools #btn-unhide b { color: var(--accent-hover); }
+/* Whatever is altering the view says so here, and one press undoes it. */
+#camera-tools :is(.state, .state b) { color: #8ab6ea; }
+#camera-tools .state:hover { color: var(--text); }
+#solo-indicator { gap: 0; white-space: pre; }
+#clip-edit:not([hidden]) + #clip-indicator span { display: none; }
 #camera-tools #help-toggle { width: 30px; padding: 0; font-size: 14px; }
 #camera-tools svg { width: 16px; height: 16px; }
-#camera-tools kbd { font-size: 11px; }
-.chevron { transform: rotate(45deg); margin: -3px 2px 0 4px; }
 .popover { bottom: calc(100% + 8px); padding: 12px; white-space: normal; max-height: calc(100dvh - 124px); }
-#views { left: 0; width: 158px; }
-#views button { width: 100%; justify-content: start; padding-left: 4px; min-height: 30px; }
 #shortcuts { width: min(280px, 90vw); right: 0; padding: 16px; }
 #shortcuts p { font-size: 12px; }
+#shortcuts p + p { margin-top: 8px; }
+#shortcuts b { font-weight: 600; color: var(--text); }
+#shortcuts a { text-decoration: underline; text-underline-offset: 3px; }
 #shortcuts p + h3 { margin-top: 16px; }
 #shortcuts dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; margin-bottom: 16px; }
-#shortcuts kbd { color: var(--secondary); background: var(--input); min-width: 26px; }
+#shortcuts kbd { min-width: 30px; }
 #tip, #toast {
   position: fixed; z-index: 8; pointer-events: none; color: var(--text); background: var(--input);
   border: 1px solid #343c4a; border-radius: 4px; padding: 6px 10px; font-size: 12px;
@@ -307,62 +343,49 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 #tip { left: 0; top: 0; }
 #toast { left: var(--center); bottom: 68px; max-width: min(380px, 90vw); transform: translateX(-50%); overflow-wrap: anywhere; }
 #drop, #loading { position: fixed; z-index: 10; inset: 0; display: grid; place-content: center; justify-items: center; gap: 12px; text-align: center; padding: 32px; }
-#drop { background: rgb(17 19 23 / 88%); font: 13px var(--font-mono); pointer-events: none; }
+#drop { background: rgb(17 19 23 / 88%); font-size: 14px; pointer-events: none; }
 #drop::before { content: ""; position: absolute; inset: 24px; border: 1px dashed var(--accent); }
 #loading { background: var(--canvas); }
 #loading.done { display: none; }
 .bar { width: min(240px, 70vw); height: 2px; background: var(--line); }
 .bar i { display: block; height: 100%; width: 0; background: var(--accent); }
 #loading-text { font-size: 12px; }
-#report { position: fixed; left: 0; bottom: 0; z-index: 12; max-height: 40vh; overflow: auto; width: min(100%, 560px); margin: 0; background: var(--input); font: 11px var(--font-mono); }
+#report { position: fixed; left: 0; bottom: 0; z-index: 12; max-height: 40vh; overflow: auto; width: min(100%, 560px); margin: 0; background: var(--input); font: 11px ui-monospace, monospace; }
 
 @media (min-width: 1024px) and (max-width: 1239px) {
   .viewer { --pad: 10px; }
-  #panel-details > summary { gap: 6px; }
-  #presets button, .layer-head .name { font-size: 12px; }
-  .layer-head { gap: 5px; }
+  .viewer #presets button { font-size: 11.5px; padding: 0; }
   #search { font-size: 12px; }
-  #search-form kbd { display: none; }
+  /* Room for every state chip beside the gizmo: the familiar icons give up their labels. */
+  #camera-tools:has(.state:enabled:not([hidden])) :is(#view-toggle, #btn-reset, #env-toggle) span { display: none; }
 }
 @media (min-width: 1024px) and (max-width: 1120px) {
-  #panel-details > summary { gap: 4px; }
-  #panel-details > summary a { font-size: 11px; }
-  #presets button { font-size: 11.5px; }
-  #search { padding-left: 25px; font-size: 11.5px; }
-  #search-form > svg { left: 16px; }
-  #drawer kbd { display: none; }
-  .layer-head { gap: 4px; }
-  .layer-head label { gap: 5px; }
-  .layer-head button { padding: 0 3px; }
-  .slider { margin-left: 23px; }
-}
-@media (min-width: 1024px) and (max-height: 850px) and (pointer: fine) {
-  #study { padding-top: 0; padding-bottom: 12px; }
-  .layers-section { padding-top: 12px; padding-bottom: 4px; }
-  .layer { padding-block: 4px 6px; }
-  .fold > summary { min-height: 34px; }
-  #origin { padding-block: 8px; }
+  .viewer #presets { gap: 0; }
+  .viewer #presets button { font-size: 11px; }
 }
 
 @media (max-width: 1023px), (pointer: coarse) {
   .touch-hint { display: block; }
   .mouse-hint { display: none; }
-  .viewer button, #views button, #drawer :is(.chip,[data-pair]), #d-path button, .fold label,
+  .viewer button, #layers-adjust, #views button, #drawer :is(.chip,[data-pair]), #d-path button, .fold label,
   .fold > summary, #tree summary, #tree button, #parts > div, #origin a { min-height: 40px; }
-  .viewer .layer-head button { min-width: 40px; min-height: 40px; }
+  .viewer .layer-head button, .viewer .visibility { width: 40px; min-height: 40px; }
+  .viewer .visibility { height: 40px; margin-left: -11px; }
   .viewer input[type=range] { height: 40px; }
-  .layer { padding-block: 0; }
-  .visibility { width: 20px; height: 40px; }
-  .visibility input { inset: 0; height: 40px; width: 100%; }
-  .layer-head label { min-height: 40px; }
+  .layer-head label, .viewer .seg > :is(button, label) { min-height: 40px; }
+  .adjust :is(.slider, [data-peel]) { margin-left: 37px; }
   #search { height: 42px; font-size: 16px; }
   #search::placeholder { font-size: 12.5px; }
   #search-form { height: 66px; }
-  #search-form kbd, #tip { display: none; }
-  .rail-scroll { height: calc(100% - 110px); }
+  #tip { display: none; }
+  .viewer { --origin: 72px; }
+  .rail-scroll { top: 110px; }
   #camera-tools { height: 48px; }
   #camera-tools button, #camera-tools #help-toggle, .rail-head button { min-width: 40px; min-height: 40px; }
-  #panel-details > summary a { line-height: 40px; }
+}
+/* Without hover there is nothing to reveal Solo, so never leave an invisible tap target. */
+@media (hover: none) {
+  #layers:not(.adjust) .layer-head button[aria-pressed=false] { display: none; }
 }
 
 @media (max-width: 1023px) {
@@ -376,11 +399,16 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   #mobile-bar button[aria-expanded=true] { background: var(--active); color: var(--text); }
   #mobile-bar .selected::after { content: ""; position: absolute; width: 6px; height: 6px; border-radius: 50%; background: var(--accent-hover); top: 6px; right: 6px; }
   #mobile-bar svg { width: 19px; height: 19px; }
-  #open-panel, #inspector-tools, #camera-tools kbd,
+  #open-panel, #inspector-tools,
   .viewer:has(aside:not([inert])) #camera-tools { display: none; }
   #panel { top: 48px; }
   #panel-details > summary h1 { font-size: 0; }
-  #panel-details > summary h1::after { content: "Layers and controls"; font-size: 13px; }
+  #panel-details > summary h1::after { content: "Layers"; font-size: 13px; }
+  #d-path { white-space: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .viewer { --origin: 44px; }
+  #origin { padding-block: 0; display: flex; align-items: center; gap: 14px; }
+  #origin a { margin: 0; }
+  #origin :is(br, span) { display: none; }
   #drawer { width: 100%; height: min(52dvh, 480px); max-height: 65dvh; top: auto; border-top: 1px solid var(--line); border-left: none; }
   #drawer.closed { transform: translateY(100%); }
   .viewer:has(#panel:not([inert])) #drawer.closed, .viewer:has(#drawer:not(.closed)) #panel[inert] { visibility: hidden; }
@@ -390,7 +418,16 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   #d-badges, .laterality, .actions { margin-top: 10px; }
   #camera-tools { bottom: max(10px,env(safe-area-inset-bottom)); }
   #camera-tools button { padding: 0 9px; }
-  #camera-tools:has(#clip-indicator:not([hidden])) #btn-unhide span { display: none; }
+}
+/* A half-height sheet, so the body stays in sight while a slider moves. Typing a search gets the full height. */
+@media (max-width: 1023px) and (min-height: 560px) {
+  /* Leaving the search shrinks the sheet. The delay lets the tap that left it land first. */
+  #panel {
+    top: calc(100dvh - min(56dvh, 480px)); width: 100%; border-right: 0; border-top: 1px solid var(--line);
+    transition: transform var(--motion), top 0s .25s;
+  }
+  #panel[inert] { transform: translateY(100%); }
+  #panel:has(#search:focus) { top: 48px; transition-delay: 0s; }
 }
 @media (max-width: 360px) {
   .viewer { --pad: 12px; }
@@ -401,6 +438,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 }
 @media (prefers-reduced-motion: reduce) {
   .viewer *, .viewer *::before, .viewer *::after { transition: none !important; }
+  .viewer #panel { transition: top 0s .25s !important; } /* a pause for the tap, not motion */
 }
 
 /* Studio chrome uses opaque fallbacks on browsers without compositing support. */
@@ -423,11 +461,11 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 }
 #camera-tools :is([data-env=forest],[data-scene=forest]) .swatch { background: #8da686; box-shadow: inset 0 -5px 0 #37554b; }
 #camera-tools :is([data-env=alaska],[data-scene=alaska]) .swatch { background: #c8ddea; box-shadow: inset 0 -5px 0 #53718b; }
-#env-name, #elevation { font: 11.5px var(--font-mono); font-variant-numeric: tabular-nums; }
-#views { left: 50%; transform: translateX(-50%); width: 182px; }
+#views { left: 0; width: 212px; }
+#views button { width: 100%; padding-left: 4px; min-height: 30px; }
 #views h3, #views button { display: flex; align-items: center; justify-content: space-between; }
 #views button span { font-size: 11px; color: var(--muted); }
-#environments { left: 0; width: 210px; }
+#environments { right: 0; width: 210px; }
 #environments button { width: 100%; min-height: 34px; justify-content: flex-start; gap: 10px; }
 #environments button[aria-pressed=true] { border-color: var(--accent); background: var(--active); }
 #notes .reading { border-top: 1px solid var(--line); color: var(--secondary); }
@@ -450,39 +488,28 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 }
 @media (max-width: 1023px), (pointer: coarse) {
   #environments button, .reading summary, #notes .reading a { min-height: 44px; }
-  #env-name, #btn-unhide span { display: none; }
+  #btn-unhide span { display: none; }
   #camera-tools button { padding-inline: 7px; }
 }
-@media (max-width: 460px) {
-  #camera-tools:has(#clip-indicator:not([hidden])) #view-toggle span,
-  #camera-tools:has(#btn-unhide:enabled) #view-toggle span { display: none; }
+@media (max-width: 620px) {
+  /* With a state showing, the familiar icons give up their labels first. */
+  #clip-edit, #solo-indicator span,
+  #camera-tools:has(.state:enabled:not([hidden])) :is(#view-toggle, #btn-reset, #env-toggle) span { display: none; }
+  #camera-tools #clip-edit + #clip-indicator span { display: inline; }
   #camera-tools { max-width: calc(100vw - 12px); }
   #camera-tools button { padding-inline: 6px; }
-  #views { left: 0; transform: none; }
 }
 
 
-/* Brain Explorer shares the inspector and the exposed canvas with the body atlas. */
-#mode-switch {
-  margin: 0 var(--pad) 14px; background: var(--input);
-  border: 1px solid var(--line); padding: 3px; border-radius: 6px;
-}
-#mode-switch button, #brain-views button {
-  min-width: 0; padding: 4px 6px; font-size: 12px; line-height: 1.3;
-  border-color: transparent; background: transparent;
-}
-#mode-switch button[aria-pressed=true] {
-  color: var(--text); border-color: #39485c; background: #273243;
-  box-shadow: inset 0 1px 0 rgb(228 239 255 / 7%);
-}
-#mode-switch button:hover, #brain-views button:hover { color: var(--text); background: var(--hover); }
+/* Brain mode shares the inspector and the exposed canvas with the body atlas. */
+#mode-switch { margin: 0 var(--end) 16px var(--pad); }
 .brain-mode :is(#study,.layers-section,#tissue-menu,#section-menu,#structure-menu) { display: none; }
-#brain-views {
-  margin-inline: var(--pad); grid-template-columns: 1.4fr 1fr;
-  gap: 0; padding-bottom: 9px;
-}
-#brain-views button { border: 0; border-radius: 0; padding: 0 0 8px; border-bottom: 2px solid transparent; }
-#brain-views button[aria-pressed=true] { border-bottom-color: #78a6d9; color: var(--text); }
+#brain-views { display: grid; grid-template-columns: 1fr 1fr; margin: 0 var(--end) 8px var(--pad); }
+#brain-views button { background: none; }
+#brain-views button:hover { color: var(--text); }
+.brain-mode #external { padding: 0; margin: 6px var(--end) 0 var(--pad); border-top: 1px solid var(--line); }
+#brain-views button { border: 0; border-radius: 0; padding: 0 0 8px; border-bottom: 2px solid var(--line); }
+#brain-views button[aria-pressed=true] { background: none; border-bottom-color: #78a6d9; color: var(--text); }
 #brain-structures .fold { padding-bottom: 0; }
 #brain-structures .fold[open] { padding-bottom: 10px; }
 #brain-structures .fold > summary { font-weight: 600; }
@@ -495,25 +522,27 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 #brain-panel :is([data-profile],[data-network])[aria-pressed=true] {
   color: var(--text); background: var(--active); box-shadow: inset 2px 0 0 #78a6d9;
 }
-#brain-panel small { margin-left: auto; font: 11px var(--font-mono); }
-#network-list { padding: 0 var(--pad) 16px; }
-#network-list [data-network] { min-height: 42px; border-bottom: 1px solid var(--line); }
+#brain-panel small { margin-left: auto; font-size: 11.5px; white-space: nowrap; }
+[data-network][aria-pressed=false] small { display: none; }
+#network-list { padding: 0 var(--end) 16px var(--pad); }
+#network-list [data-network] { min-height: 34px; }
 #network-list p, #d-warning .mapping { font-size: 12px; margin-top: 12px; }
 #network-list .dot, #notes .chip .dot { flex: none; }
 #notes .chip .dot { margin-right: 4px; }
 @media (max-width: 1023px), (pointer: coarse) {
   #brain-panel :is([data-profile],[data-network]) { min-height: 44px; }
-  #mode-switch button { min-height: 40px; }
 }
 @media (max-width: 1023px) {
-  .brain-mode #panel-details > summary h1::after { content: 'Brain controls'; }
+  .brain-mode #panel-details > summary h1::after { content: 'Brain'; }
 }
 
 /* Orientation gizmo. Bottom right of the exposed canvas, clear of either rail. */
-#views { width: 212px; }
 #views h3:not(:first-child) { margin-top: 12px; }
-#views #orbit-mode button { justify-content: center; padding: 0 4px; }
-#views #orbit-mode button[aria-pressed=true] { border-color: var(--accent); background: var(--active); }
+#views #orbit-mode button { justify-content: center; padding: 0 4px; min-height: 28px; }
+#views #orbit-mode button[aria-pressed=true] { border-color: #39485c; background: #273243; }
+@media (max-width: 1023px), (pointer: coarse) {
+  #views button, #views #orbit-mode button, #section-menu .clear { min-height: 40px; }
+}
 #gizmo {
   position: fixed; right: calc(var(--right, 0px) + 16px); bottom: max(16px,env(safe-area-inset-bottom));
   width: 72px; height: 72px; z-index: 2; pointer-events: none; transition: right var(--motion);
@@ -522,7 +551,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 #gizmo line { stroke: var(--secondary); stroke-width: 1; opacity: .7; }
 #gizmo button {
   position: absolute; left: 26px; top: 26px; width: 20px; height: 20px; min-width: 0; min-height: 0; padding: 0;
-  border-radius: 50%; font: 600 10.5px var(--font-mono); background: var(--panel); border-color: #3b4555;
+  border-radius: 50%; font-size: 11px; font-weight: 600; background: var(--panel); border-color: #3b4555;
   color: var(--text); pointer-events: auto; transition: none;
 }
 #gizmo button:is([data-axis-view=front],[data-axis-view=left],[data-axis-view=top]) { border-color: var(--accent); background: var(--active); }

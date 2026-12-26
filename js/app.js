@@ -190,7 +190,7 @@ export function flyTo(eye, target, ms = 700, square = false, rotation = null) {
   tween = {
     t0: controls.target.clone(), t1: target.clone(), q0, q1, a0, a1, level: controls.mode === 'turntable',
     l0: controls.getDistance(), l1: Math.max(controls.minDistance,eye.distanceTo(target)),
-    start: performance.now(), ms: Math.max(ms, 1),
+    start: performance.now(), ms: Math.max(ms, 1), home: eye === HOME.eye,
   };
   setHover(null);
   if (reducedMotion.matches || ms === 0) stepTween(Infinity);
@@ -299,6 +299,16 @@ export function fitBody(){
   const f=hud.rect(), freeH=Math.max(.35,(f.bottom-f.top)/f.h),freeW=Math.max(.18,(f.right-f.left)/f.h);
   const distance=Math.max(2.71/freeH,1.12/freeW);
   HOME.eye.set(.11,.037,1).normalize().multiplyScalar(distance).add(HOME.target);
+}
+// Showing the whole body, or on the way there.
+const atHome = () => tween ? tween.home :
+  camera.position.distanceTo(HOME.eye)<.02 && controls.target.distanceTo(HOME.target)<.02;
+// Opening or closing a phone sheet changes the free height. Follow it only from the untouched home view.
+export function refitBody() {
+  if (brain || !atHome()) return;
+  const before = HOME.eye.clone();
+  fitBody();
+  if (before.distanceTo(HOME.eye) > 1e-5) flyTo(HOME.eye, HOME.target, 300, true);
 }
 export function resetCamera() {
   if (brain) return frameBrain();
@@ -494,7 +504,7 @@ export async function setMode(mode, brainView = 'anatomy', network = 'all') {
   if (brain) return setBrainView(brainView,network);
   const parts = meshes.filter(m => m.userData.tissue === 'brain');
   if (model.name !== 'Z-Anatomy' || !parts.length) {
-    hooks.notice?.('Load the bundled atlas with its brain surfaces to use Brain Explorer.');
+    hooks.notice?.('Load the bundled atlas with its brain surfaces to use brain mode.');
     return false;
   }
   let instance;
@@ -502,7 +512,7 @@ export async function setMode(mode, brainView = 'anatomy', network = 'all') {
     const {loadBrain} = await import('./brain.js');
     instance = await loadBrain(parts);
   } catch (error) {
-    if (request === modeRequest) hooks.notice?.('Could not open Brain Explorer. ' + error.message);
+    if (request === modeRequest) hooks.notice?.('Could not open brain mode. ' + error.message);
     return false;
   }
   if (request !== modeRequest) { instance.leave(); return false; }
@@ -510,7 +520,7 @@ export async function setMode(mode, brainView = 'anatomy', network = 'all') {
   setHover(null);
   const {sel,group,isolated,ghosts,hidden} = state;
   bodyState = {
-    state:{sel,group,isolated,ghosts,hidden}, clip:clip.on,
+    state:{sel,group,isolated,ghosts,hidden}, clip:clip.on, home:atHome(),
     eye:camera.position.clone(), target:controls.target.clone(), rotation:camera.quaternion.clone(),
   };
   Object.assign(state,{sel:null,group:new Set(),isolated:false,ghosts:new Set(),hidden:new Set()});
@@ -538,7 +548,8 @@ function leaveBrain() {
   refresh();
   hooks.buttons();
   hooks.select(state.sel);
-  flyTo(bodyState.eye,bodyState.target,550,true,bodyState.rotation);
+  if (bodyState.home) fitBody(); // the free height may differ from when the body was left
+  flyTo(bodyState.home ? HOME.eye : bodyState.eye,bodyState.target,550,true,bodyState.rotation);
   bodyState = null;
 }
 function frameBrain(ms = 450) {
@@ -577,7 +588,7 @@ function goToBrain(id,side,picked = false) {
   const profile = brain.profile(id);
   if (!profile && !brain.byId.has(id)) return false;
   if (profile?.marker && !state.schematics) {
-    hooks.notice?.('Enable schematic additions in Full Body Atlas to show this marker.');
+    hooks.notice?.('Turn on schematic additions under Tissue types in Full body to show this marker.');
     return false;
   }
   side = profile?.side || (['L','R'].includes(side) ? side : null);
@@ -652,12 +663,15 @@ export function setModelRoot(root, name, adopt) {
 export function resize() {
   invalidate();
   const w = Math.max(innerWidth, 1), h = Math.max(innerHeight, 1);
-  const wasHome=camera.position.distanceTo(HOME.eye)<.02 && controls.target.distanceTo(HOME.target)<.02;
+  const wasHome=atHome();
   renderer.setSize(w, h, false);
   composer.setSize(w, h);
   camera.aspect = w / h;
   camera.updateProjectionMatrix();
-  if(wasHome) {fitBody();camera.position.copy(HOME.eye);}
+  if(wasHome) {
+    fitBody();
+    if(tween) flyTo(HOME.eye,HOME.target,300,true); else camera.position.copy(HOME.eye);
+  }
 }
 addEventListener('resize', resize);
 resize();

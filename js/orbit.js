@@ -34,7 +34,7 @@ export class OrbitController extends THREE.EventDispatcher {
     this.canvas = canvas;
     this.target = target.clone();
     this.minDistance = .001;
-    this.maxDistance = 7;
+    this.maxDistance = 8; // the whole body above a half-height phone sheet needs 7.7
     this.enabled = true;
     this.reducedMotion = reducedMotion;
     this.schedule = schedule;

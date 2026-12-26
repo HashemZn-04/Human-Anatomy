@@ -43,31 +43,29 @@
   <details id="panel-details" open>
     <summary title="Collapse controls">
       <h1>Human Anatomy Explorer</h1>
-      <a href="models/index.html" target="_blank" rel="noopener">Coverage</a>
       <svg><use href="#rail-icon"/></svg>
     </summary>
     <form id="search-form" autocomplete="off" role="search">
       <svg><use href="#search-icon"/></svg>
-      <input id="search" type="search" placeholder="Search muscles, nerves, tendons..." aria-label="Search anatomical structures" role="combobox" aria-autocomplete="list" aria-controls="parts" aria-expanded="false" spellcheck="false">
-      <kbd>/</kbd>
+      <input id="search" type="search" placeholder="Search muscles, nerves, tendons..." aria-label="Search anatomical structures" role="combobox" aria-autocomplete="list" aria-controls="parts" aria-expanded="false" aria-keyshortcuts="/" spellcheck="false">
       <div id="parts" role="listbox" aria-label="Matching structures" hidden></div>
     </form>
     <div class="rail-scroll">
       <div id="mode-switch" class="seg" role="group" aria-label="Explorer mode">
-        <button data-mode="body" aria-pressed="true">Full Body Atlas</button>
-        <button data-mode="brain" aria-pressed="false">Brain Explorer</button>
+        <button data-mode="body" aria-pressed="true">Full body</button>
+        <button data-mode="brain" aria-pressed="false">Brain</button>
       </div>
       <section id="brain-panel" hidden>
-        <div class="seg" id="brain-views" role="group" aria-label="Brain view">
-          <button data-brain-view="anatomy">Grey matter &amp; structures</button>
-          <button data-brain-view="networks">Neural networks</button>
+        <div id="brain-views" role="group" aria-label="Brain view">
+          <button data-brain-view="anatomy">Regions</button>
+          <button data-brain-view="networks">Networks</button>
         </div>
         <div id="brain-structures"></div>
         <div id="network-list" hidden></div>
       </section>
       <section id="study">
-        <h2>Study views</h2>
-        <div id="presets">
+        <h2>Presets</h2>
+        <div id="presets" class="seg">
           <button data-study="combined">Combined</button>
           <button data-study="muscles">Muscles</button>
           <button data-study="nerves">Nerves</button>
@@ -80,11 +78,14 @@
         </div>
       </section>
       <section class="layers-section">
-        <h2>Anatomical layers <span id="layer-status"></span></h2>
+        <div class="row">
+          <h2>Layers</h2><span id="layer-status"></span>
+          <button id="layers-adjust" aria-expanded="false" aria-controls="layers" title="Show opacity, solo and peel controls">Adjust</button>
+        </div>
         <div id="layers"></div>
       </section>
       <details id="tissue-menu" class="fold">
-        <summary>Fine controls <span id="filter-status"></span></summary>
+        <summary>Tissue types <span id="filter-status"></span></summary>
         <div id="tissues"></div>
         <label class="schematic-setting"><input type="checkbox" id="schematics" checked>
           <span>Include schematic additions<small id="estimate"></small></span>
@@ -94,19 +95,16 @@
         <summary>Cross-section <span id="cut-status"></span></summary>
         <div class="row">
           <label><input id="clip-on" type="checkbox"> Enable cut</label>
-          <button id="clip-reset" class="clear">Reset cut</button>
+          <button id="clip-reset" class="clear">Reset</button>
         </div>
-        <select id="clip-scope" aria-label="Section scope" hidden>
-          <option value="body">Whole body</option><option value="head">Head</option>
-        </select>
         <div class="seg" role="group" aria-label="Section scope">
           <button data-scope="body">Whole body</button><button data-scope="head">Head</button>
         </div>
-        <div id="clip-axis" role="group" aria-label="Section plane"></div>
-        <button id="clip-flip" aria-pressed="false">Flip cut direction</button>
+        <div id="clip-axis"></div>
+        <button id="clip-flip" aria-pressed="false">Flip direction</button>
       </details>
       <details id="structure-menu" class="fold">
-        <summary>Structures <span id="count"></span></summary>
+        <summary>Browse structures <span id="count"></span></summary>
         <div id="tree"></div>
       </details>
       <details id="external" class="fold">
@@ -120,10 +118,11 @@
       <div hidden>
         <div id="sex"><button data-sex="M">Male</button><button data-sex="F">Female</button></div>
       </div>
-      <footer id="origin">Adult male reference · Educational use only
-        <a href="models/index.html" target="_blank" rel="noopener">Z-Anatomy · CC BY-SA 4.0</a>
-      </footer>
     </div>
+    <footer id="origin"><span>Adult male reference · </span>Educational use only<br>
+      <a href="models/index.html#credits" target="_blank" rel="noopener">Z-Anatomy · CC BY-SA 4.0</a>
+      <a href="models/index.html" target="_blank" rel="noopener">Coverage</a>
+    </footer>
   </details>
 </aside>
 
@@ -154,10 +153,10 @@
     <div id="d-body">
       <div id="d-side"></div>
       <div id="d-warning"></div>
-      <div class="seg actions">
-        <button id="d-focus">Focus <kbd>F</kbd></button>
-        <button id="d-isolate"><span>Isolate</span> <kbd>I</kbd></button>
-        <button id="d-hide">Hide <kbd>H</kbd></button>
+      <div class="actions">
+        <button id="d-focus" title="Focus (F)" aria-keyshortcuts="F">Focus</button>
+        <button id="d-isolate" title="Isolate (I)" aria-keyshortcuts="I"><span>Isolate</span></button>
+        <button id="d-hide" title="Hide (H)" aria-keyshortcuts="H">Hide</button>
       </div>
       <div id="notes"></div>
     </div>
@@ -167,18 +166,7 @@
 <div id="tip" hidden></div>
 <nav id="camera-tools" aria-label="Viewport controls">
   <div class="tool">
-    <button id="env-toggle" aria-label="Environment" aria-controls="environments" aria-expanded="false" title="Change environment">
-      <i class="swatch"></i><span id="env-name">Holographic</span><i class="chevron"></i>
-    </button>
-    <div id="environments" class="popover" hidden>
-      <h3>Environment</h3>
-      <button data-env="holo"><i class="swatch"></i>Holographic Minimal</button>
-      <button data-env="forest"><i class="swatch"></i>Forest</button>
-      <button data-env="alaska"><i class="swatch"></i>Alaska Alpine</button>
-    </div>
-  </div>
-  <div class="tool">
-    <button id="view-toggle" aria-controls="views" aria-expanded="false"><svg><use href="#view-icon"/></svg><span>Views</span><i class="chevron"></i></button>
+    <button id="view-toggle" aria-label="Views" aria-controls="views" aria-expanded="false"><svg><use href="#view-icon"/></svg><span>Views</span></button>
     <div id="views" class="popover" hidden>
       <h3>Camera view <output id="elevation" aria-label="Camera elevation"></output></h3>
       <button data-look="front" data-view="front">Front</button><button data-look="back" data-view="back">Back</button>
@@ -192,9 +180,21 @@
       </div>
     </div>
   </div>
-  <button id="btn-reset" data-look="reset" title="Reset camera (R)"><svg><use href="#reset-icon"/></svg>Reset <kbd>R</kbd></button>
-  <button id="btn-unhide" title="Show hidden (U)" disabled><svg><use href="#eye"/></svg><span>Show hidden</span><b hidden></b><kbd>U</kbd></button>
-  <button id="clip-indicator" title="Disable cross-section" hidden></button>
+  <button id="btn-reset" data-look="reset" title="Reset camera (R)" aria-label="Reset view" aria-keyshortcuts="R"><svg><use href="#reset-icon"/></svg><span>Reset view</span></button>
+  <!-- These appear only while they change what you see. -->
+  <button id="btn-unhide" class="state" title="Show hidden (U)" aria-keyshortcuts="U" disabled><svg><use href="#eye"/></svg><span>Show hidden</span><b hidden></b></button>
+  <button id="solo-indicator" class="state" hidden>Solo<span></span> ×</button>
+  <button id="clip-edit" class="state" title="Adjust the cross-section" hidden></button>
+  <button id="clip-indicator" class="state" aria-label="Turn off the cross-section" title="Turn off the cross-section" hidden><span>Cut</span> ×</button>
+  <div class="tool">
+    <button id="env-toggle" aria-controls="environments" aria-expanded="false"><i class="swatch"></i><span>Scene</span></button>
+    <div id="environments" class="popover" hidden>
+      <h3>Scene</h3>
+      <button data-env="holo"><i class="swatch"></i>Holographic Minimal</button>
+      <button data-env="forest"><i class="swatch"></i>Forest</button>
+      <button data-env="alaska"><i class="swatch"></i>Alaska Alpine</button>
+    </div>
+  </div>
   <div class="tool">
     <button id="help-toggle" aria-label="Keyboard shortcuts and navigation" aria-controls="shortcuts" aria-expanded="false">?</button>
     <div id="shortcuts" class="popover" hidden>
@@ -207,11 +207,12 @@
         <dt><kbd>I</kbd></dt><dd>Toggle isolation</dd>
         <dt><kbd>H</kbd></dt><dd>Hide selection</dd>
         <dt><kbd>U</kbd></dt><dd>Show hidden</dd>
-        <dt><kbd>1–6</kbd></dt><dd>Toggle layers</dd>
+        <dt><kbd>1–6</kbd></dt><dd>Show or hide layers, top to bottom</dd>
         <dt><kbd>R</kbd></dt><dd>Reset camera</dd>
         <dt><kbd>Esc</kbd></dt><dd>Clear selection</dd>
       </dl>
-      <p>Below 35% opacity, clicks pass through a layer. Peel depth uncovers deeper muscles.</p>
+      <p>Use <b>Adjust</b> beside Layers for opacity, solo and peel. Below 35% opacity, clicks pass through a layer.</p>
+      <p><a href="models/index.html" target="_blank" rel="noopener">Sources, licence and coverage</a></p>
     </div>
   </div>
 </nav>

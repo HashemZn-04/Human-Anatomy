@@ -41,7 +41,7 @@ article h2 { margin: 20px 0 8px; font-size: 14px; }
 }
 #total div { display: flex; flex-direction: column-reverse; padding: 12px; background: var(--panel); }
 dt { font-size: 12px; }
-dd { margin: 0; font: 500 14px/1.5 var(--font-mono); color: var(--text); }
+dd { margin: 0; font-size: 15px; line-height: 1.5; font-weight: 500; color: var(--text); }
 
 table {
   width: 100%;
@@ -83,7 +83,7 @@ th[aria-sort] button { color: var(--text); }
 th[aria-sort] button::after { border-color: var(--accent-hover); }
 th[aria-sort="ascending"] button::after { transform: translateY(2px) rotate(225deg); }
 tbody th, td { padding: 6px 12px; border-top: 1px solid var(--divider); }
-td { font: 12px/1.5 var(--font-mono); text-align: right; }
+td { font-size: 12.5px; text-align: right; }
 th button:hover, tbody tr:hover { background: var(--hover); }
 #layer-table tbody th { position: relative; padding-left: 28px; }
 #layer-table tbody th::before {
@@ -114,7 +114,7 @@ details { margin-top: 24px; }
 summary { width: fit-content; cursor: pointer; color: var(--text); font-weight: 500; }
 summary::marker { color: var(--secondary); }
 summary:hover { color: var(--accent-hover); }
-h2 span, summary span { color: var(--secondary); font: 12px var(--font-mono); margin-left: 8px; }
+h2 span, summary span { color: var(--secondary); font-size: 12px; font-weight: 400; margin-left: 8px; }
 dd, td, h2 span, summary span { font-variant-numeric: tabular-nums; }
 
 @media (max-width: 900px) {
