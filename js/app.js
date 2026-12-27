@@ -157,6 +157,7 @@ function syncGuide() {
 export function refresh() {
   invalidate();
   syncGuide();
+  if (guide) guide.material.clippingPlanes = clip.on ? CLIP_PLANES : null;
   if (brain) {
     pickables = brain.refresh(state);
     if (state.hovered && !pickables.includes(state.hovered)) setHover(null);
@@ -233,7 +234,7 @@ function stepTween(now) {
   if (tween.level) level(camera.quaternion, THREE.MathUtils.lerp(a0.theta, a1.theta, e), THREE.MathUtils.lerp(a0.phi, a1.phi, e));
   else camera.quaternion.slerpQuaternions(tween.q0, tween.q1, e);
   controls.place(tween.l0 * (tween.l1 / tween.l0) ** e);
-  if (k === 1) { tween = null; pointer.dirty = pointer.in; }
+  if (k === 1) { tween = null; pointer.dirty = pointer.in; refit(); } // a panel may have moved on the way
 }
 controls.addEventListener('start', () => { tween = null; });
 
@@ -243,6 +244,17 @@ export function fitDistance(radius, margin = 1.25) {
   const f = hud.rect(), t = Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2);
   const frac = Math.max(0.25, Math.min((f.bottom - f.top) / f.h, (camera.aspect * (f.right - f.left)) / f.w));
   return Math.max((radius / Math.sin(Math.atan(t * frac))) * margin, 0.002);
+}
+
+// The same for a box seen from one side, so that a tall view can use the full height of a narrow screen.
+function fitBox(box, eye, wide) {
+  const half = box.getSize(new THREE.Vector3()).multiplyScalar(.5), radius = half.length() * wide;
+  const right = new THREE.Vector3(eye.z, 0, -eye.x).normalize(), up = right.clone().cross(eye);
+  const along = v => (Math.abs(v.x) * half.x + Math.abs(v.y) * half.y + Math.abs(v.z) * half.z) * wide;
+  return () => {
+    const f = hud.rect(), t = Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2) / f.h;
+    return Math.min(fitDistance(radius), Math.max(along(up) / (f.bottom - f.top), along(right) / (f.right - f.left)) / t * 1.25 + along(eye));
+  };
 }
 
 const DIRS = [[0, 0, 1], [1, 0, 0], [-1, 0, 0], [0, 0, -1], [1, 0, 1], [-1, 0, 1], [1, 0, -1], [-1, 0, -1], [0, 0.6, -1], [0, 0.6, 1], [0.7, 0.6, 0.7], [-0.7, 0.6, 0.7]].map(a => new THREE.Vector3(...a).normalize());
@@ -371,7 +383,10 @@ export const openView = () => !brain && state.isolated ? (state.sel?.topic ? sta
 export function resetCamera() {
   if (brain) return frameBrain();
   const open = openView();
-  if (open) return showTopic(open.topic, open.side ?? 'both');
+  if (open) {
+    Object.assign(open, { angle:0, step:null });
+    return open === state.sel ? frameTopic(open) : select(open, true, true);
+  }
   fitBody();
   state.ghosts.clear();
   refresh();
@@ -436,6 +451,10 @@ function staging(sel, group) {
   const nerves = group.some(m => m.userData.layer === 5);
   const sheer = m => nerves && (sel.topic ? covers(m) : sel.partner && m.userData.tissue === 'muscle'); // a pair keeps its tendon solid
   for (const m of group) stage.set(m, sheer(m) ? .48 : 1);
+  if (sel?.topic && sel.step != null) {
+    const lit = new Set(collect(topics.get(sel.topic).steps[sel.step].ids, sel.side)), nerve = [...lit].some(m => m.userData.tissue === 'nerve');
+    for (const [m, o] of stage) stage.set(m, lit.has(m) ? (nerve && covers(m) ? o : 1) : o < PICK_MIN ? .06 : .16);
+  }
   return stage;
 }
 // Several structures together keep their own colours, without a highlight or an outline.
@@ -491,14 +510,21 @@ export function switchSide(side) {
   if (!within) reveal(ms);
   select(next, true, state.isolated);
 }
-export function showTopic(id, side) {
+// from: the structure or view whose page holds the link, for the trail back.
+export function showTopic(id, side, from = null) {
   const topic = topics.get(id);
   // Routes and spinal levels are worked out on demand, so these answer later.
-  if (!topic && /^(route|level):\w+$/.test(id)) return import('./route.js').then(({ derive }) => derive(id) && showTopic(id, side));
+  if (!topic && /^(route|level):\w+$/.test(id)) {
+    const before = state.sel;
+    return import('./route.js').then(({ derive }) => derive(id) && (state.sel !== before || showTopic(id, side, from)),
+      () => { hooks.notice?.('Could not open this view. Check the connection and try again.'); return null; });
+  }
   if (!topic || brain) return false;
   if (topic.side === 'both') side = 'both';
   else if (!['L', 'R', 'both'].includes(side)) side = state.side ?? topic.side;
-  const sel = { topic: id, side: side === 'both' ? null : side };
+  // The same view keeps its open step, its angle and its trail.
+  const { angle, step, from:trail } = [state.sel, state.sel?.within].find(s => s?.topic === id) ?? { from:from?.topic ? from.from : from?.within ? null : from };
+  const sel = { topic: id, side: side === 'both' ? null : side, angle, step, from:trail };
   const ms = meshesOf(sel);
   if (!ms.length) return false;
   ms.forEach(m => state.hidden.delete(m));
@@ -513,23 +539,21 @@ export function showPart(ref) {
   select({ id:plainId(ref), side:side || null, within });
 }
 // Angles are written for the left side and mirrored for the right. One step of a view stands out from the rest.
-export function frameTopic(sel, angle = 0, step = null) {
+export function frameTopic(sel, angle = sel.angle ?? 0, step = sel.step ?? null) {
+  Object.assign(sel, { angle, step });
   const { topic, side } = sel, { show, angles, steps } = topics.get(topic), { from } = angles[angle];
   const { frame, wide = 1 } = step === null ? angles[angle] : { frame:steps[step].frame ?? steps[step].ids, wide:steps[step].wide ?? 1.4 };
   state.stage = staging(sel, [...state.group]);
-  if (step !== null) {
-    const lit = new Set(collect(steps[step].ids, side));
-    for (const [m, o] of state.stage) state.stage.set(m, lit.has(m) ? 1 : o < PICK_MIN ? .06 : .16);
-  }
   hooks.framed?.(angle, step);
   const box = new THREE.Box3();
   for (const m of collect(frame ?? show, side)) box.expandByObject(m);
-  const { center, radius } = box.getBoundingSphere(new THREE.Sphere());
-  const eye = new THREE.Vector3(...from).normalize();
+  const center = box.getCenter(new THREE.Vector3()), eye = new THREE.Vector3(...from).normalize();
   if (side === 'R') eye.x *= -1;
   state.ghosts.clear();
   refresh();
-  flyTo(eye.multiplyScalar(fitDistance(radius * wide)).add(center), center);
+  const measure = fitBox(box, eye.clone(), wide);
+  fitted = { center, measure, distance:measure() };
+  flyTo(eye.multiplyScalar(fitted.distance).add(center), center);
 }
 export function toggleIsolate() {
   if(state.sel?.partner){goTo(state.sel.id,state.sel.side||'both');return;}
@@ -539,10 +563,12 @@ export function toggleIsolate() {
   hooks.buttons();
   focusOn(state.sel);
 }
+// From a part to the view around it. The camera stays, unless an open step has its own place.
+export const backToView = view => select(view ?? null, view?.step != null, !!view);
 export function hideSelected() {
   if (!state.sel) return;
   state.group.forEach(m => state.hidden.add(m));
-  select(state.sel.within ?? null, false);
+  backToView(state.sel.within);
   hooks.buttons();
 }
 export function unhideAll() {
@@ -553,7 +579,7 @@ export function unhideAll() {
 export const dropHiddenSelection = () => { if (state.sel && ![...state.group].some(m => m.visible)) select(null); };
 
 // Make a selection's meshes visible: layer on and opaque enough to pick, not soloed out, peeled away or hidden.
-function reveal(ms) {
+export function reveal(ms) {
   state.revealed = new Set(ms.filter(m => state.excluded.has(m.userData.tissue)));
   for (const m of ms) {
     const n = m.userData.layer, L = LAYERS[n];
@@ -669,7 +695,7 @@ export async function setMode(mode, brainView = 'anatomy', network = 'all') {
   const {sel,group,stage,isolated,ghosts,hidden,revealed,side} = state;
   bodyState = {
     state:{sel,group,stage,isolated,ghosts,hidden,revealed,side}, clip:clip.on, home:atHome(),
-    eye:camera.position.clone(), target:controls.target.clone(), rotation:camera.quaternion.clone(),
+    eye:camera.position.clone(), target:controls.target.clone(), rotation:camera.quaternion.clone(), fitted,
   };
   Object.assign(state,{sel:null,group:new Set(),isolated:false,ghosts:new Set(),hidden:new Set(),revealed:new Set()});
   clip.on = clipFrame.visible = false;
@@ -689,6 +715,7 @@ function leaveBrain() {
   brain.leave();
   brain = null;
   Object.assign(state,bodyState.state);
+  fitted = bodyState.fitted;
   clip.on = clipFrame.visible = bodyState.clip;
   hooks.clip?.();
   hooks.mode?.();
@@ -701,17 +728,19 @@ function leaveBrain() {
   bodyState = null;
 }
 function frameBrain(ms = 450) {
-  brain.fittedDistance = fitDistance(brain.radius,1.1);
-  const eye = brain.center.clone().addScaledVector(new THREE.Vector3(state.sel?.side === 'R' ? -1 : 1,.25,.42).normalize(),brain.fittedDistance);
+  const measure = (r => () => fitDistance(r,1.1))(brain.radius);
+  fitted = { center:brain.center, measure, distance:measure() };
+  const eye = brain.center.clone().addScaledVector(new THREE.Vector3(state.sel?.side === 'R' ? -1 : 1,.25,.42).normalize(),fitted.distance);
   flyTo(eye,brain.center,ms,true);
 }
 // Refitting a panel or rotating a phone must preserve a manual zoom or pan.
-export function refitBrain() {
-  if (!brain || tween || !brain.fittedDistance || controls.target.distanceToSquared(brain.center)>1e-12 ||
-      Math.abs(controls.getDistance()-brain.fittedDistance)>.00001) return;
-  const dist = fitDistance(brain.radius,1.1);
-  if (Math.abs(dist-brain.fittedDistance)<.00001) return;
-  brain.fittedDistance = dist;
+let fitted = null; // what the camera last framed: the brain, or a ready-made view
+export function refit() {
+  if (!fitted || tween || controls.target.distanceToSquared(fitted.center)>1e-12 ||
+      Math.abs(controls.getDistance()-fitted.distance)>.00001) return;
+  const dist = fitted.measure();
+  if (Math.abs(dist-fitted.distance)<.00001) return;
+  fitted.distance = dist;
   camera.position.copy(controls.target).addScaledVector(back.clone().applyQuaternion(camera.quaternion),dist);
   invalidate();
 }
@@ -878,13 +907,13 @@ function drawFrame(now, dt) {
 export function picture(white) {
   finishTween();
   controls.update(0);
-  const { background } = scene, backdrop = scene.children.filter(o => o.isMesh && o.visible);
+  const { background } = scene, backdrop = scene.children.filter(o => o.isMesh && o.visible && o !== guide);
   if (white) {
     scene.background = null;
     renderer.setClearColor(0xffffff);
     for (const o of backdrop) o.visible = false;
-    // The faint setting would vanish on paper.
-    if (state.isolated) for (const [m, o] of state.stage) if (o < PICK_MIN) m.material.opacity = PICK_MIN;
+    // The faint setting would vanish on paper. Brain tissue stays faint, or it would hide the areas inside it.
+    if (state.isolated) for (const [m, o] of state.stage) if (o < PICK_MIN && m.userData.tissue !== 'brain') m.material.opacity = o * 2.5;
   }
   renderer.render(scene, camera);
   const f = hud.rect(), k = canvas.width / f.w, out = document.createElement('canvas');

@@ -20,7 +20,8 @@
       {
         "title": "Nerve",
         "text": "Nerve fibres leave the front of the cord as roots. They join, branch and run to the muscle as a named nerve.",
-        "detail": "Here: {nerve}, from {levels}. Anterior roots, spinal nerves, then a plexus for the limbs. Lower lumbar and sacral roots run down together as the cauda equina."
+        "detail": "Here: {nerve}, from {levels}. Anterior roots, spinal nerves, then a plexus for the limbs.",
+        "lower": "Lower lumbar and sacral roots run down together as the cauda equina."
       },
       {
         "title": "Muscle",
@@ -122,7 +123,7 @@
       "gluteus_medius": "Muscles near the trunk also receive uncrossed and brainstem signals. The line shows only the main crossed route.",
       "levator_scapulae": "Branches from C3 and C4 also reach it directly, alongside the dorsal scapular nerve, so the nerve step shows only part of the supply."
     },
-    "limits": "The dashed line is a guide to the main crossed route, not a real tract. It cannot show why a muscle is weak. A smaller uncrossed route, brainstem pathways and feedback also matter, most of all near the spine, shoulder and hip.",
+    "limits": "The dashed line is a guide to the main crossed route, not a real tract. It also bridges gaps where the atlas draws no branch. It cannot show why a muscle is weak. Feedback from the body also matters. So do a smaller uncrossed route and brainstem pathways, most of all near the spine, shoulder and hip.",
     "settled": "Most corticospinal fibres cross in the lowest part of the brainstem and carry skilled movement signals to the opposite limbs, above all to the hands and fingers.",
     "debated": "Researchers still discuss how neatly the movement strip maps the body, and how much uncrossed control the trunk, shoulder and hip muscles receive.",
     "sources": [
@@ -133,11 +134,13 @@
       "motor",
       "motorMap",
       "handKnob",
-      "cortex",
-      "scmCortex",
-      "trapCortex",
-      "spLevatorScapulae"
-    ]
+      "cortex"
+    ],
+    "noteSources": {
+      "levator_scapulae": [
+        "spLevatorScapulae"
+      ]
+    }
   },
   "level": {
     "plain": "Nerve fibres from level {level} of the spinal cord help supply these muscles. Each muscle shows the range of levels it usually draws on.",
@@ -154,9 +157,15 @@
       "openstax13_4",
       "spSpinalCord",
       "spBrachialPlexus",
-      "spAutonomic",
-      "scmCortex",
-      "trapCortex"
-    ]
+      "spAutonomic"
+    ],
+    "missing": {
+      "L2": "Psoas major is not listed, because the atlas has no link to its nerve.",
+      "L3": "Psoas major is not listed, because the atlas has no link to its nerve.",
+      "L5": "Most small muscles of the foot are not listed, because the atlas records no level for them.",
+      "S1": "Most small muscles of the foot are not listed, because the atlas records no level for them.",
+      "S2": "Most small muscles of the foot are not listed, because the atlas records no level for them."
+    },
+    "scope": "Deep muscles of the neck and back are not listed."
   }
 }

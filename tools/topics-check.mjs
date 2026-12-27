@@ -170,7 +170,7 @@ export default async function topics(ev, shot, send, delay, layers) {
   await share('share-link');
   assert.equal(await ev('copied'), base + '#view=carpal_tunnel&side=L');
   await ok("$('#toast').textContent.includes('this computer only')", 'A link to localhost says so');
-  await share('share-picture');
+  await share('share-picture'); for (let i = 0; i < 50 && !await ev('!!window.saved'); i++) await delay(100); // the picture can take a while on a busy computer
   assert.equal(await ev('saved'), 'carpal_tunnel.png');
   await share('share-print');
   await ok(() => {

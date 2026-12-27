@@ -98,6 +98,7 @@ for (const v of views) {
   if (!v.angles.length || v.angles.some(a => !nonempty(a.name) || a.from?.length !== 3 || !a.from.every(Number.isFinite))) bad('invalid angles');
   if (!v.redFlags.routine || Object.entries(v.redFlags).some(([k, list]) => !helpLevels.includes(k) || !strArr(list) || !list.length)) bad('invalid redFlags');
   if (v.reviewed !== null && !(nonempty(v.reviewed?.name) && nonempty(v.reviewed.credentials) && /^\d{1,2} \w+ \d{4}$/.test(v.reviewed.date))) bad('a review needs a name, credentials and a date');
+  if (v.about && (!byId.has(v.about.id) || !v.about.steps.every(i => v.steps?.[i]))) bad('invalid about');
   if (v.kind === 'question') {
     // A question shows its steps and nothing else, says what is uncertain, and never offers an exercise.
     if (!(v.steps?.length >= 3 && v.steps.length <= 6) || v.steps.some(s => !nonempty(s.title) || !nonempty(s.text) || !nonempty(s.detail) || !strArr(s.ids) || !s.ids.length)) bad('invalid steps');
@@ -105,7 +106,7 @@ for (const v of views) {
     if (!nonempty(v.settled) || !nonempty(v.debated)) bad('say what is settled and what is debated');
     if (v.more?.split(/\s+/).length > 60 || v.limits.split(/\s+/).length > 40) bad('keep the closing paragraph under 61 words and the limits under 41');
   }
-  const text = [v.name, v.plain, v.limits, v.more, v.settled, v.debated, ...stepText(v.steps ?? []), ...Object.values(v.redFlags).flat()].join(' ');
+  const text = [v.name, v.plain, v.limits, v.more, v.calm, v.settled, v.debated, ...stepText(v.steps ?? []), ...Object.values(v.redFlags).flat()].join(' ');
   if (text.includes('—')) bad('no em dashes');
   if (claims.test(text)) bad('wording that makes a medical claim: '+text.match(claims)[0]);
   // The light model must match the shipped layers, include every structure and stay small.
@@ -118,7 +119,7 @@ for (const v of views) {
 }
 // The words shared by every route and spinal level.
 const { motor, level } = JSON.parse(readFileSync(new URL('../data/routes.json',import.meta.url)));
-const routeText = [motor.plain, motor.limits, motor.settled, motor.debated, ...stepText(motor.steps), ...Object.values(motor.notes), level.plain, level.overlap, level.numbering];
+const routeText = [motor.plain, motor.limits, motor.settled, motor.debated, ...stepText(motor.steps), ...Object.values(motor.notes), level.plain, level.overlap, level.numbering, level.scope, ...Object.values(level.missing)];
 if (!routeText.every(nonempty) || motor.steps.length !== 5) E('routes.json',null,'missing text');
 if (claims.test(routeText.join(' ')) || /—|PLACEHOLDER/.test(routeText.join(' '))) E('routes.json',null,'wording that makes a medical claim, or unfinished text');
 for (const id of [...motor.notOffered, ...Object.keys(motor.notes)]) if (!byId.has(id)) E('routes.json',id,'unknown muscle');

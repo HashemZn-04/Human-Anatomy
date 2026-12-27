@@ -141,7 +141,7 @@ async function applyParams() {
     else if (q.has('pair')) app.compareWith(q.get('pair'));
     else if (q.get('isolate') === '1') app.toggleIsolate();
   }
-  if (q.has('topic') && !await app.showTopic(q.get('topic'), q.get('side'))) toast(`"${q.get('topic')}" is not a ready-made view`);
+  if (q.has('topic') && await app.showTopic(q.get('topic'), q.get('side')) === false) toast(`"${q.get('topic')}" is not a ready-made view`);
   if (q.has('view')) setTimeout(() => app.view(q.get('view')), q.has('focus') ? 1100 : 0);
   if (q.has('cam')) setTimeout(() => { // exact camera: eye x,y,z, target x,y,z
     const coords = list('cam').map(Number);

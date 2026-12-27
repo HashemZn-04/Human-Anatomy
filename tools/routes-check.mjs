@@ -16,8 +16,14 @@ export default async function verify(ev, shot, send, delay, layers) {
     await new Promise(r => setTimeout(r, 300)); anatomy.finishTween(); return anatomy.state.sel?.topic ?? anatomy.state.sel?.id; })()`);
   await ev('window.$ = s => document.querySelector(s); window.$$ = s => [...document.querySelectorAll(s)]; window.line = () => anatomy.scene.children.filter(o => o.name === "Schematic route"); 0');
 
-  // Two presses from the muscle. The code for it loads only now.
+  const press = async selector => {
+    const [x, y] = await ev(`(() => { const e = $('${selector}'); e.scrollIntoView({ block:'nearest' }); const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()`);
+    for (const type of ['mousePressed', 'mouseReleased']) await send('Input.dispatchMouseEvent', { type, x, y, button:'left', clickCount:1 });
+    await delay(300); await ev('anatomy.finishTween(); 0');
+  };
+  // Two presses from the muscle. The code for it loads only now, and a choice made while it loads wins.
   await ok("!performance.getEntriesByType('resource').some(r => /route/.test(r.name))", 'Routes load on first use');
+  await ok("(async () => { const late = anatomy.showTopic('route:soleus'); anatomy.goTo('femur', 'L'); await late; return anatomy.state.sel.id === 'femur'; })()", 'A late route never replaces a newer choice');
   await ev("anatomy.goTo('biceps_brachii', 'R'); $('[data-problem=\"route:biceps_brachii\"]').click(); 0");
   for (let i = 0; i < 40 && !await ev("anatomy.state.sel?.topic === 'route:biceps_brachii'"); i++) await delay(50);
   await ev('anatomy.finishTween(); 0');
@@ -33,10 +39,26 @@ export default async function verify(ev, shot, send, delay, layers) {
   for (let i = 0; i < 5; i++) {
     await ev(`$('[data-step="${i}"] summary').click(); anatomy.finishTween(); 0`);
     await ok(`(() => { const open = $$('[data-step][open]'), t = anatomy.topics.get('route:biceps_brachii'), ids = t.steps[${i}].ids.map(anatomy.plainId);
-      return open.length === 1 && open[0].dataset.step === '${i}' && !$$('[data-angle][aria-pressed=true]').length && anatomy.pickables.length > 0 && anatomy.pickables.every(m => [m.userData.id, ...ids].some(id => ids.includes(id)) && m.material.opacity === 1); })()`, 'Step ' + i);
+      return open.length === 1 && open[0].dataset.step === '${i}' && $$('[data-angle][aria-pressed=true]').length === 1 && anatomy.pickables.length > 0 && anatomy.pickables.every(m => [m.userData.id, ...ids].some(id => ids.includes(id)) && m.material.opacity === 1); })()`, 'Step ' + i);
     if (i === 2) await shot('route-step');
   }
-  await ev("$('[data-angle=\"0\"]').click(); anatomy.finishTween(); 0");
+  // An open step stays open from another angle, on the other side and after a visit to Brain. Paper keeps the dashed line.
+  const step = "$$('[data-step][open]').map(d => d.dataset.step).join()";
+  await ev("$('[data-step=\"1\"] summary').click(); $('[data-angle=\"1\"]').click(); $('#d-side [data-side=L]').click(); $('#d-side [data-side=R]').click(); anatomy.finishTween(); 0");
+  await ev("anatomy.setMode('brain').then(() => anatomy.setMode('body')).then(() => { anatomy.finishTween(); return 0; })");
+  await ok(step + " === '1' && $('[data-angle=\"1\"]').getAttribute('aria-pressed') === 'true' && anatomy.pickables.length < 20", 'The open step is remembered');
+  const amber = await ev(`(() => { const c = anatomy.picture(true), { data } = c.getContext('2d').getImageData(0, 0, c.width, c.height); let n = 0;
+    for (let i = 0; i < data.length; i += 4) if (Math.abs(data[i] - 239) < 6 && Math.abs(data[i + 1] - 173) < 6 && Math.abs(data[i + 2] - 71) < 6) n++; return n; })()`);
+  assert.ok(amber > 200, 'The dashed line on paper: ' + amber);
+  // A redraw keeps the step: from one of its parts by a stray click or Hide, and with reconstructions switched. Show all still shows all.
+  const lit = 'anatomy.pickables.length', only = await ev(lit);
+  await ev("$('[data-part=pons]').click(); anatomy.backToView(anatomy.state.sel.within); anatomy.finishTween(); 0"); assert.equal(await ev(lit), only, 'A stray click keeps the step');
+  await ev("$('#schematics').click(); $('#schematics').click(); 0"); assert.equal(await ev(lit), only, 'Switching reconstructions keeps the step');
+  await ev("$('#d-isolate').click(); anatomy.finishTween(); 0");
+  await ok("!anatomy.state.isolated && $('#d-isolate').textContent === 'Isolate' && anatomy.pickables.length > 1000", 'Show all with a step open');
+  await ev("$('[data-step=\"2\"] summary').click(); anatomy.finishTween(); 0");
+  await ok("anatomy.state.isolated && line().length === 1 && $('#d-isolate').textContent === 'Show all'", 'A step after Show all');
+  await ev("$('[data-step=\"2\"] summary').click(); $('[data-angle=\"0\"]').click(); anatomy.finishTween(); 0");
   await ok("!$$('[data-step][open]').length && $('[data-angle=\"0\"]').getAttribute('aria-pressed') === 'true' && anatomy.meshesOf({ id:'biceps_brachii', side:'R' })[0].material.opacity === .48", 'The whole route again');
   // A part from the brain end keeps its own side, and turning it turns the route.
   await ev("$('[data-step=\"0\"] summary').click(); $('[data-part=\"~precentral_gyrus\"]').click(); anatomy.finishTween(); 0");
@@ -83,7 +105,12 @@ export default async function verify(ev, shot, send, delay, layers) {
   await ev("anatomy.showTopic('level:c6', 'R'); 0"); await delay(200); await ev('anatomy.finishTween(); 0');
   await ok("['biceps_brachii', 'extensor_carpi_radialis_longus'].every(id => $(`[data-part=${id}]`)) && !$('[data-part=gluteus_maximus]')", 'C6 muscles');
   await shot('level');
-  assert.ok(/quadriceps|rectus_femoris|vastus/.test(await search('knee extension')), 'A movement finds its muscles');
+  // The caution comes before the list, gaps are named, and the printed page carries the whole list.
+  await ev("window.print = () => {}; anatomy.showTopic('level:l5', 'L'); $('#share-print').disabled = false; $('#share-print').click(); 0"); await delay(300);
+  await ok("/^Nerve fibres[^]*vary between people[^]*Cauda equina/.test($('#notes').textContent) && $('#notes').textContent.includes('small muscles of the foot are not listed')", 'Cautions on a level page');
+  await ok("$$('#notes [data-part] small').length > 15 && $$('#notes [data-part]').every(b => !b.querySelector('small') || $('#handout').textContent.includes(b.querySelector('span').firstChild.textContent.trim()))", 'The printed list of a level');
+  for (const [text, id] of [['knee extension', /quadriceps|rectus_femoris|vastus/], ['extend the knee', /quadriceps|rectus_femoris|vastus/], ['knee flexion', /hamstrings|biceps_femoris/], ['bending my left knee', /hamstrings|biceps_femoris/], ['trunk flexion', /rectus_abdominis/], ['plantar flexion', /leg|gastrocnemius|soleus/], ['shoulder abduction', /deltoid/],
+    ['heart racing', /racing_heart/], ['upset stomach', /stress_stomach/], ['chronic pain', /how_pain_works/], ['drop foot', /sciatic|fibular/]]) assert.match(await search(text), id, 'Search for ' + text);
 
   // Everyday questions: real answers with their sources, warning signs and no exercises.
   const questions = await ev("[...anatomy.topics.values()].filter(t => t.kind === 'question').map(t => t.id)");
@@ -103,9 +130,32 @@ export default async function verify(ev, shot, send, delay, layers) {
     if (id === 'how_pain_works') { await ev("$('[data-angle=\"0\"]').click(); anatomy.finishTween(); 0"); await shot('question'); }
   }
   await ev("anatomy.goTo('biceps_brachii', 'R'); $('[data-topic=training] [data-problem]').click(); 0");
-  await ok("anatomy.topics.get(anatomy.state.sel.topic).kind === 'question'", 'From training to the nervous system');
+  await ok("anatomy.topics.get(anatomy.state.sel.topic).kind === 'question' && $('#d-path [data-go=biceps_brachii]')", 'From training to the nervous system, with a way back');
+  for (const [organ, id] of [['heart', 'racing_heart'], ['stomach', 'stress_stomach']]) {
+    await ev(`anatomy.goTo('${organ}'); 0`);
+    await ok(`$('#notes [data-problem=${id}]') && /ympathetic/.test($('#notes').textContent)`, organ + ' leads to its question');
+  }
+  await ev("anatomy.goTo('hamstrings', 'R'); 0");
+  await ok("/choose a single muscle/.test($('#notes').textContent)", 'A group says where its routes are');
+
+  // The browser's Back and Forward step through what the reader opened, across both modes.
+  const at = "(anatomy.brain ? 'brain ' : '') + (anatomy.state.sel?.topic ?? anatomy.state.sel?.id)";
+  const travel = async (by, expected) => { await ev(`history.go(${by}); 0`); for (let i = 0; i < 30 && await ev(at) !== expected; i++) await delay(100); assert.equal(await ev(at), expected, 'history.go(' + by + ')'); };
+  await ev("anatomy.goTo('biceps_brachii', 'R'); 0"); await press('[data-problem="route:biceps_brachii"]'); await press('[data-step="1"] summary'); await press('[data-part="pons"]');
+  await press('#open-panel'); await press('[data-mode=brain]'); await delay(300); await press('#brain-starts button');
+  await travel(-3, 'route:biceps_brachii'); await ok(step + " === '1'", 'Back opens the same step'); await travel(-1, 'biceps_brachii'); await travel(2, 'pons'); await travel(-2, 'biceps_brachii');
+  // A pair comes back isolated, a structure out of sight comes back into sight, and a link out of Brain goes back to Brain.
+  await press('[data-pair=musculocutaneous_nerve]'); await press('[data-problem="route:biceps_brachii"]'); await travel(-1, 'biceps_brachii');
+  await ok("anatomy.state.sel.partner && anatomy.state.isolated && $('#d-isolate').textContent === 'Show all'", 'Back to a pair');
+  await ev("anatomy.LAYERS[2].on = false; anatomy.refresh(); 0"); await travel(-1, 'biceps_brachii');
+  await ok("!anatomy.state.sel.partner && anatomy.meshesOf({ id:'biceps_brachii', side:'R' }).some(m => m.visible)", 'Back shows the structure again');
+  await press('#open-panel'); await press('[data-mode=brain]'); await delay(300); await press('#brain-starts button');
+  const region = await ev(at); await press('[data-bridge="route:biceps_brachii"]');
+  assert.equal(await ev(at), 'route:biceps_brachii'); await ok("$('#d-path').textContent === 'Muscles and nerves'", 'No false trail'); await travel(-1, region);
+  await ev("anatomy.setMode('body').then(() => 0)");
 
   // The header of the inspector names the structure once its title has scrolled away.
+  await ev("anatomy.goTo('biceps_brachii', 'R'); 0"); for (let i = 0; i < 30 && await ev("$('#d-title').textContent !== 'Inspector'"); i++) await delay(100);
   await ok("$('#d-title').textContent === 'Inspector'");
   await ev("$('#selection').scrollTop = 900; 0"); await delay(300);
   await ok("$('#d-title').textContent === $('#d-name').textContent && $('#drawer .rail-head').scrollWidth <= $('#drawer').offsetWidth", 'The name in the header');
@@ -121,7 +171,7 @@ export default async function verify(ev, shot, send, delay, layers) {
     const b = anatomy.brain, hubs = $$('[data-hub]');
     hubs[0].click();
     const lit = [...b.members.keys()].filter(m => b.inHub(m));
-    return !line().length && hubs.length === b.data.networks.language.hubs.length && hubs[0].getAttribute('aria-pressed') === 'true' && lit.length > 0 && lit.every(m => m.userData.side === 'L')
+    return !line().length && hubs.length === b.data.networks.language.hubs.length && hubs[0].getAttribute('aria-pressed') === 'true' && hubs[0].querySelector('small').checkVisibility() && !hubs[1].querySelector('small').checkVisibility() && /Call 999/.test($('#notes .disclaimer').textContent) && lit.length > 0 && lit.every(m => m.userData.side === 'L')
       && [...b.members.keys()].every(m => m.userData.side === 'L') && $('#notes .lead').textContent.length > 20;
   }, 'The language network leads on the left');
   await shot('language');
@@ -147,6 +197,20 @@ export default async function verify(ev, shot, send, delay, layers) {
   await ev("anatomy.showTopic('route:tibialis_anterior', 'L')?.then?.(() => 0) ?? 0"); await delay(300); await ev('anatomy.finishTween(); 0');
   await ok("$$('.steps summary').every(s => s.offsetHeight >= 40) && document.documentElement.scrollWidth <= innerWidth && anatomy.hud.rect().bottom - anatomy.hud.rect().top > 200", 'A route on a phone');
   await shot('mobile-route');
+  const near = await ev('anatomy.controls.getDistance()');
+  await ev("$('#collapse-drawer').click(); 0"); await delay(300);
+  await ok(`anatomy.controls.getDistance() < ${near} * .8 && $('#drawer').inert`, 'The view fills the free screen');
+  await ev("$('#btn-reset').click(); anatomy.finishTween(); 0");
+  await ok("$('#drawer').inert && anatomy.state.sel.topic === 'route:tibialis_anterior'", 'Reset leaves the sheet closed');
+  await ev("anatomy.select(null); anatomy.resetCamera(); anatomy.finishTween(); 0"); await delay(300);
+  await ok("$('#mobile-questions').checkVisibility() && $('#mobile-questions').getBoundingClientRect().bottom <= $('#camera-tools').getBoundingClientRect().top", 'Questions on the opening screen');
+  await ev("$('#mobile-questions').click(); 0"); await delay(400);
+  await ok("!$('#mobile-questions').checkVisibility() && $('#everyday button').getBoundingClientRect().bottom < innerHeight", 'One press to the questions');
+  await ev("$('#mobile-layers').click(); $('[data-mode=brain]').click(); 0"); await delay(600);
+  await ok("anatomy.brain && $('#panel-details').open && $('#brain-starts button').checkVisibility()", 'Brain opens with its everyday words');
+  await ev("$('[data-brain-view=networks]').click(); 0"); await delay(400);
+  await ok("$('#panel-details').open && $('[data-network=language]').checkVisibility()", 'The list of networks stays open');
+  await ev("anatomy.setMode('body').then(() => 0)");
   await send('Emulation.clearDeviceMetricsOverride');
 
   // The address of a route, and the light page of a question.

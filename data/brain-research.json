@@ -414,7 +414,8 @@
         "practice",
         "spacing"
       ],
-      "plain": "An area near the front, usually on the left. It helps put words together and plan speech, alongside many other areas."
+      "plain": "An area near the front, usually on the left. It helps put words together and plan speech, alongside many other areas.",
+      "help": "Call 999 if you or someone else suddenly has trouble speaking, a drooping face or a weak arm, even if it passes."
     },
     "wernicke": {
       "name": "Wernicke's area",
@@ -435,7 +436,8 @@
         "practice",
         "spacing"
       ],
-      "plain": "An area towards the back, usually on the left. It helps turn the sounds of speech into meaning, alongside other areas."
+      "plain": "An area towards the back, usually on the left. It helps turn the sounds of speech into meaning, alongside other areas.",
+      "help": "Call 999 if you or someone else suddenly has trouble speaking, a drooping face or a weak arm, even if it passes."
     },
     "motor": {
       "name": "Primary motor cortex",
@@ -2987,33 +2989,38 @@
           "ids": [
             "superior_frontal_gyrus",
             "transverse_frontopolar_gyrus_and_sulcus"
-          ]
+          ],
+          "note": "Busy when you think about yourself or about other people."
         },
         {
           "name": "Posterior cingulate cortex",
           "ids": [
             "cingulate_gyrus_and_sulcus_posterior_dorsal_part",
             "cingulate_gyrus_posteroventral_part"
-          ]
+          ],
+          "note": "Busy when you recall events or let your mind wander."
         },
         {
           "name": "Precuneus",
           "ids": [
             "precuneus"
-          ]
+          ],
+          "note": "Helps you picture scenes and recall your own past."
         },
         {
           "name": "Angular gyrus",
           "ids": [
             "angular_gyrus"
-          ]
+          ],
+          "note": "Helps bring together meaning, memory and what you see and hear."
         },
         {
           "name": "Hippocampal formation",
           "ids": [
             "hippocampus",
             "medial_occipitotemporal_gyrus_parahippocampal"
-          ]
+          ],
+          "note": "Helps form new memories and piece together past events."
         }
       ],
       "edges": [
@@ -3067,26 +3074,30 @@
           "name": "Anterior insula",
           "ids": [
             "circular_sulcus_of_insula"
-          ]
+          ],
+          "note": "Takes part in sensing the state of the body and noticing what matters."
         },
         {
           "name": "Dorsal anterior cingulate cortex (dACC)",
           "ids": [
             "cingulate_gyrus_and_sulcus_middle_anterior_part"
-          ]
+          ],
+          "note": "Often active when a task gets harder or something needs a response."
         },
         {
           "name": "Amygdala",
           "ids": [
             "amygdala"
-          ]
+          ],
+          "note": "Helps you learn what matters, both good and bad. It is not a fear centre."
         },
         {
           "name": "Striatal regions",
           "ids": [
             "caudate_nucleus",
             "putamen"
-          ]
+          ],
+          "note": "Help you choose actions and learn from rewards."
         }
       ],
       "edges": [
@@ -3134,20 +3145,23 @@
           "name": "Dorsolateral prefrontal cortex (DLPFC)",
           "ids": [
             "middle_frontal_gyrus"
-          ]
+          ],
+          "note": "Helps you keep a goal in mind and work with information."
         },
         {
           "name": "Anterior inferior parietal lobule",
           "ids": [
             "supramarginal_gyrus",
             "intermediate_sulcus_of_jensen"
-          ]
+          ],
+          "note": "Helps adjust attention to suit the task."
         },
         {
           "name": "Intraparietal sulcus",
           "ids": [
             "intraparietal_sulcus"
-          ]
+          ],
+          "note": "Helps you hold items in mind, judge amounts and guide attention."
         }
       ],
       "edges": [
@@ -3191,19 +3205,22 @@
           "ids": [
             "precentral_sulcus_superior_part",
             "superior_frontal_sulcus"
-          ]
+          ],
+          "note": "Help move the eyes and point attention at a place."
         },
         {
           "name": "Superior parietal lobule",
           "ids": [
             "superior_parietal_lobule"
-          ]
+          ],
+          "note": "Helps move attention from place to place."
         },
         {
           "name": "Intraparietal sulcus",
           "ids": [
             "intraparietal_sulcus"
-          ]
+          ],
+          "note": "Helps keep attention on the place or feature you chose."
         }
       ],
       "edges": [
@@ -3247,20 +3264,23 @@
           "ids": [
             "supramarginal_gyrus",
             "angular_gyrus"
-          ]
+          ],
+          "note": "Often responds when something unexpected but useful appears."
         },
         {
           "name": "Ventral frontal cortex",
           "ids": [
             "opercular_part_of_inferior_frontal_gyrus",
             "triangular_part_of_inferior_frontal_gyrus"
-          ]
+          ],
+          "note": "Joins in when attention has to break off and move."
         },
         {
           "name": "Superior temporal contribution",
           "ids": [
             "superior_temporal_gyrus_lateral_part"
-          ]
+          ],
+          "note": "May help link a sound or sight to a change of attention."
         }
       ],
       "edges": [
@@ -3303,26 +3323,30 @@
           "name": "Precentral gyrus",
           "ids": [
             "precentral_gyrus"
-          ]
+          ],
+          "note": "Sends the main signals for movement, mostly to the opposite side of the body."
         },
         {
           "name": "Postcentral gyrus",
           "ids": [
             "postcentral_gyrus"
-          ]
+          ],
+          "note": "Receives touch and joint position signals, mostly from the opposite side."
         },
         {
           "name": "Supplementary motor area",
           "ids": [
             "superior_frontal_gyrus"
-          ]
+          ],
+          "note": "Helps plan and order movements, such as those you start yourself."
         },
         {
           "name": "Cerebellar motor regions",
           "ids": [
             "anterior_quadrangular_lobule",
             "biventral_lobule"
-          ]
+          ],
+          "note": "Help time and correct movements as you make them."
         }
       ],
       "edges": [
@@ -3374,25 +3398,29 @@
           "name": "Calcarine sulcus",
           "ids": [
             "calcarine_sulcus"
-          ]
+          ],
+          "note": "The first cortical area for sight lies along this groove."
         },
         {
           "name": "Cuneus",
           "ids": [
             "cuneus"
-          ]
+          ],
+          "note": "Handles signals from the lower half of what you see."
         },
         {
           "name": "Lingual gyrus",
           "ids": [
             "lingual_gyrus"
-          ]
+          ],
+          "note": "Handles signals from the upper half of what you see."
         },
         {
           "name": "Occipital pole",
           "ids": [
             "occipital_pole"
-          ]
+          ],
+          "note": "Handles detail from the centre of your gaze."
         }
       ],
       "edges": [
@@ -3441,31 +3469,36 @@
           "name": "Orbitofrontal cortex",
           "ids": [
             "orbital_gyri"
-          ]
+          ],
+          "note": "Helps weigh up what something is worth to you."
         },
         {
           "name": "Temporal pole",
           "ids": [
             "temporal_pole"
-          ]
+          ],
+          "note": "Takes part in recognising people and linking meaning with feeling."
         },
         {
           "name": "Amygdala",
           "ids": [
             "amygdala"
-          ]
+          ],
+          "note": "Helps you learn what matters, both good and bad. It is not a fear centre."
         },
         {
           "name": "Anterior cingulate region",
           "ids": [
             "cingulate_gyrus_and_sulcus_middle_anterior_part"
-          ]
+          ],
+          "note": "Takes part in feelings, effort and choosing what to do next."
         },
         {
           "name": "Hippocampus",
           "ids": [
             "hippocampus"
-          ]
+          ],
+          "note": "Helps form new memories of events and places."
         }
       ],
       "edges": [
@@ -3527,28 +3560,32 @@
             "triangular_part_of_inferior_frontal_gyrus",
             "orbital_part_of_inferior_frontal_gyrus"
           ],
-          "side": "L"
+          "side": "L",
+          "note": "Helps put words together and plan speech, alongside other areas."
         },
         {
           "name": "Ventral premotor cortex",
           "ids": [
             "precentral_sulcus_inferior_part"
           ],
-          "side": "L"
+          "side": "L",
+          "note": "Helps plan the mouth movements for speech."
         },
         {
           "name": "Temporal plane (near area Spt)",
           "ids": [
             "temporal_plane"
           ],
-          "side": "L"
+          "side": "L",
+          "note": "Helps match the sounds you hear with the sounds you say."
         },
         {
           "name": "Superior temporal gyrus",
           "ids": [
             "superior_temporal_gyrus_lateral_part"
           ],
-          "side": "L"
+          "side": "L",
+          "note": "Works on the sounds of speech. Both sides of the brain take part."
         },
         {
           "name": "Middle temporal cortex",
@@ -3556,14 +3593,16 @@
             "middle_temporal_gyrus",
             "superior_temporal_sulcus"
           ],
-          "side": "L"
+          "side": "L",
+          "note": "Helps link words with their meanings."
         },
         {
           "name": "Temporal pole",
           "ids": [
             "temporal_pole"
           ],
-          "side": "L"
+          "side": "L",
+          "note": "May help combine words into larger meanings."
         }
       ],
       "edges": [
@@ -3598,7 +3637,8 @@
       ],
       "plain": "These areas, mostly on the left in most people, help you find words, build sentences and understand speech, writing or signing.",
       "settled": "A linked set of frontal and temporal areas, stronger on the left in most people, supports both understanding and producing language.",
-      "debated": "Researchers disagree on whether speech sounds, grammar and meaning are handled by one network or several nested ones, and on why the left side usually leads."
+      "debated": "Researchers disagree on whether speech sounds, grammar and meaning are handled by one network or several nested ones, and on why the left side usually leads.",
+      "help": "Call 999 if you or someone else suddenly has trouble speaking, a drooping face or a weak arm, even if it passes."
     }
   },
   "overviews": {
@@ -4356,6 +4396,11 @@
       "from": "nucleus_ambiguus",
       "to": "racing_heart",
       "label": "See how nerves change the heart's pace"
+    },
+    {
+      "from": "attention",
+      "to": "strength_first",
+      "label": "Does thinking about the muscle help it get stronger?"
     }
   ]
 }

@@ -77,7 +77,7 @@ for(const [id,links] of connections){
   }
 }
 // An estimated nerve may not cut through anything it does not supply or, in life, pass through.
-const pierced={greater_occipital_nerve:['trapezius','spinalis_capitis'],lateral_cord_of_brachial_plexus:['coracobrachialis','biceps_brachii']};
+const pierced={greater_occipital_nerve:['trapezius','spinalis_capitis'],lateral_cord_of_brachial_plexus:['coracobrachialis','biceps_brachii'],supraclavicular_nerves:['platysma'],transverse_cervical_nerve:['platysma']};
 const cuts=[];
 for(const {id,side,name,geo} of drawn){
   const related=new Set([...(connections.get(id)??[]),...(pierced[id]??[])]);

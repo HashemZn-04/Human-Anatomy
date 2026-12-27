@@ -2,7 +2,7 @@
 // muscles of one spinal level. Loaded on first use. derive() adds a view in the same shape as data/views.json.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { DATA, ancestors, topics } from './data.js';
+import { DATA, ancestors, resolveGuidance, topics } from './data.js';
 import { connections, linkNote, rootLevels, routed, LEVELS } from './connections.js';
 import { meshesOf, viewMeshes } from './app.js';
 import text from '../data/routes.json' with { type: 'json' };
@@ -52,12 +52,13 @@ function motorRoute(id) {
     ['lateral_corticospinal_tract', 'anterior_horn_of_spinal_cord', ...roots], [...way.flat(), ...trunks], [id]];
   const name = DATA[id].name.toLowerCase(), fill = s => s.replaceAll('{muscle}', name).replaceAll('{nerve}', nerves.map(n => DATA[n].name.toLowerCase()).join(' and ')).replaceAll('{levels}', levels[0] + (levels.length > 1 ? ' to ' + levels.at(-1) : ''));
   return {
-    kind:'route', name:'From the brain to the ' + name, plain:fill(text.motor.plain), side:'R',
-    steps:text.motor.steps.map((s, i) => ({ title:s.title, text:fill(s.text), detail:fill(s.detail), ids:ids[i], ...[{ wide:1.6 }, { wide:2.4 }, { frame:['~pyramid_of_medulla_oblongata', ...roots], wide:1.2 }][i] })),
+    kind:'route', name:'From the brain to the ' + name, short:'Route: ' + name, plain:fill(text.motor.plain), side:'R',
+    steps:text.motor.steps.map((s, i) => ({ title:s.title, text:fill(s.text), detail:fill(s.detail) + (lower && s.lower ? ' ' + s.lower : ''), ids:ids[i], ...[{ wide:1.6 }, { wide:2.4 }, { frame:['~pyramid_of_medulla_oblongata', ...roots], wide:1.2 }][i] })),
     // These run the length of the cord, so only the dashed line shows how far this route follows them.
     show:ids.flat().filter(ref => !CORD.includes(ref)), context:[...CORD, 'skull', 'vertebral_column', '~cerebral_white_matter', lower ? 'lower_limb_bones' : 'upper_limb_bones'],
     angles:[{ name:'Front', from:[.5, .08, 1] }, { name:'Side', from:[1, .05, .05] }, { name:'Back', from:[.6, .1, -1] }],
-    settled:text.motor.settled, debated:text.motor.debated, sources:text.motor.sources,
+    settled:text.motor.settled, debated:text.motor.debated, 
+    sources:[...text.motor.sources, ...text.motor.noteSources[id] ?? [], ...resolveGuidance(id, ['muscle']).anatomySources ?? []],
     limits:[text.motor.notes[id], text.motor.limits].filter(Boolean).join(' '),
     guide:side => guide(side ? [side] : ['L', 'R'], { levels, area, chain:[...(lower ? [['cauda_equina']] : [roots]), ...way, ...nerves.length > 1 ? [trunks] : lineage(nerves[0]).map(n => [n + '!']), [id]] }),
   };
@@ -76,7 +77,7 @@ function spinalLevel(level) {
       .map(([nerve, list]) => ({ name:DATA[nerve].name, items:list.map(id => ({ id, note:range(id) + (linkNote(id, nerve) ? '. ' + linkNote(id, nerve) : '') })) }))],
     show:[...root, ...[...groups.keys()].filter(Boolean).flatMap(lineage).map(n => n + '!'), ...muscles], context:['vertebral_column', lower ? 'lower_limb_bones' : 'upper_limb_bones'],
     angles:[{ name:'Front', from:[.4, .05, 1] }, { name:'Side', from:[1, .05, .1] }, { name:'Back', from:[.4, .05, -1] }],
-    limits:text.level.overlap + ' ' + text.level.numbering, sources:text.level.sources,
+    note:text.level.overlap, limits:[text.level.scope, text.level.missing[level], text.level.numbering].filter(Boolean).join(' '), sources:text.level.sources,
   };
 }
 
@@ -93,8 +94,13 @@ const vertices = (refs, side) => viewMeshes(refs, side).flatMap(m => {
   return Array.from({ length:Math.ceil(position.count / step) }, (_, i) => new THREE.Vector3().fromBufferAttribute(position, i * step).applyMatrix4(m.matrixWorld));
 });
 const mean = points => points.reduce((sum, p) => sum.add(p), new THREE.Vector3()).divideScalar(points.length);
+const nearest = (from, to) => {
+  let best = { d:Infinity };
+  for (const a of from) for (const b of to) { const d = a.distanceToSquared(b); if (d < best.d) best = { d, a, b }; }
+  return best;
+};
 function guide(sides, { levels, area, chain }) {
-  const tubes = [], box = new THREE.Box3(), lines = [];
+  const box = new THREE.Box3(), lines = [];
   for (const side of sides) {
     const x = side === 'L' ? 1 : -1;
     // The points down to the crossing are written for the left half of the brain and a right muscle, in millimetres.
@@ -119,23 +125,33 @@ function guide(sides, { levels, area, chain }) {
     for (const refs of chain.slice(1)) {
       const next = vertices(refs, side);
       if (!next.length || !last.length) continue;
-      let best = { d:Infinity };
-      for (const a of last) for (const b of next) { const d = a.distanceToSquared(b); if (d < best.d) best = { d, a, b }; }
-      if (best.d > .004 ** 2) lines.push([best.a, best.b]);
+      let best = nearest(last, next);
+      if (best.d > .004 ** 2) {
+        // The branches to the front of the thigh enter it high up. Without one drawn, do not join the low end just because it is near.
+        const y = mean(next).y, top = Math.max(...next.map(p => p.y));
+        if (area === 'hip' && refs === chain.at(-1) && best.b.y < y) best = nearest(last, next.filter(p => p.y > y && p.y < y + .6 * (top - y)));
+        lines.push([best.a, best.b]);
+      }
       last = next;
     }
   }
   for (const line of lines) box.expandByPoint(line[0]).expandByPoint(line.at(-1));
   const width = THREE.MathUtils.clamp(box.getSize(new THREE.Vector3()).length() * .002, .0008, .0018), dash = width * 6, up = new THREE.Vector3(0, 1, 0);
+  // Each dash has a dark edge, so it still shows over a yellow nerve. The edges are drawn first.
+  const edges = [], dashes = [], paint = (geometry, color) => geometry.setAttribute('color', new THREE.Float32BufferAttribute(Array(geometry.attributes.position.count).fill(new THREE.Color(color).toArray()).flat(), 3));
   for (const line of lines) {
     const curve = line.length > 2 ? new THREE.CatmullRomCurve3(line, false, 'centripetal') : new THREE.LineCurve3(...line);
     const n = Math.max(1, Math.round(curve.getLength() / dash)) | 1, points = curve.getSpacedPoints(n);
     for (let i = 0; i < n; i += 2) {
       const [a, b] = [points[i], points[i + 1]], along = b.clone().sub(a);
-      tubes.push(new THREE.CylinderGeometry(width, width, along.length(), 8).applyQuaternion(new THREE.Quaternion().setFromUnitVectors(up, along.normalize())).translate(...a.lerp(b, .5)));
+      const length = along.length(), turn = new THREE.Quaternion().setFromUnitVectors(up, along.normalize()), at = a.lerp(b, .5).toArray();
+      const tube = (radius, length, color) => paint(new THREE.CylinderGeometry(radius, radius, length, 8).applyQuaternion(turn).translate(...at), color);
+      edges.push(tube(width * 1.35, length + width * .7, '#1a1206'));
+      dashes.push(tube(width, length, '#efad47'));
     }
   }
-  const mesh = new THREE.Mesh(mergeGeometries(tubes), new THREE.MeshBasicMaterial({ color:'#efad47', depthTest:false, transparent:true, toneMapped:false }));
+  const tubes = [...edges, ...dashes];
+  const mesh = new THREE.Mesh(mergeGeometries(tubes), new THREE.MeshBasicMaterial({ vertexColors:true, depthTest:false, transparent:true, toneMapped:false }));
   mesh.name = 'Schematic route';
   mesh.renderOrder = 200;
   for (const t of tubes) t.dispose();

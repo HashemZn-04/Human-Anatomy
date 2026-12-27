@@ -5907,11 +5907,11 @@
   "sided": true
  },
  {
-  "id": "meningeal_branch_of_maxillary_nerve",
-  "name": "Meningeal branch of maxillary nerve",
+  "id": "auriculotemporal_nerve",
+  "name": "Auriculotemporal nerve",
   "part": "nervous-cranial-autonomic",
   "layer": 5,
-  "parent": "maxillary_nerve",
+  "parent": "mandibular_nerve",
   "sided": true
  },
  {

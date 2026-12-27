@@ -1032,10 +1032,11 @@
       "Eat unhurried meals. If reflux is a problem, avoid large meals close to bedtime."
     ],
     "resolution": [
-      "Ask a pharmacist about occasional indigestion. Seek assessment for recurring symptoms, weight loss or difficulty swallowing."
+      "Ask a pharmacist about occasional indigestion."
     ],
     "redFlags": [
-      "Get emergency care for sudden or severe abdominal pain, vomiting blood, black tarry stools or collapse."
+      "Get emergency care for sudden or severe abdominal pain, vomiting blood, black tarry stools or collapse.",
+      "See a GP if symptoms keep coming back or you lose weight without trying. Ask for an urgent GP appointment or contact NHS 111 for difficulty swallowing."
     ],
     "references": [
       "indigestion",

@@ -2,9 +2,9 @@
 import { connections, linkNote, routed, LEVELS } from './connections.js';
 import { DATA, PARTS, ancestors, descendants, resolveGuidance, topics, topicSources } from './data.js';
 import {
-  brain, setMode, setBrainView, setNetwork, refitBrain, refitBody, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
+  brain, setMode, setBrainView, setNetwork, refit, refitBody, LAYERS, PICK_MIN, state, clip, meshes, model, hooks, hud, canvas, pointer, labelOf, selectionOf, meshesOf, present, presentIdSet, environments, controls,
   compareWith, pickHub, indexMeshes, refresh, select, focusOn, toggleIsolate, hideSelected, unhideAll, resetCamera, view, goTo, setSex, updateClip, dropHiddenSelection, hitAt, pivotTo, schedule, invalidate, camera, setHover,
-  showTopic, showPart, frameTopic, switchSide, openView, plainId, aimClip, picture,
+  showTopic, showPart, frameTopic, backToView, reveal, switchSide, openView, plainId, aimClip, picture,
 } from './app.js';
 
 const $ = id => document.getElementById(id);
@@ -40,10 +40,10 @@ function measure() {
   const right = w - (!mobile.matches && inspecting ? drawer.offsetWidth : 0);
   const top = mobile.matches ? $('mobile-bar').offsetHeight : 0;
   const bottom = mobile.matches && inspecting ? drawer.offsetTop :
-    sheet.matches && panel.open ? Math.max($('panel').offsetTop, h * .4) : h - (mobile.matches ? 72 : 70);
+    sheet.matches && panel.open ? Math.max($('panel').offsetTop, h * .4) : h - (!mobile.matches ? 70 : $('mobile-questions').offsetHeight ? 114 : 72);
   viewport = { left, right, top, bottom, w, h };
-  if (brain) refitBrain();
-  else if (mobile.matches) refitBody();
+  if (brain || mobile.matches) refit();
+  if (mobile.matches) refitBody();
   const rail = document.querySelector('.rail-scroll');
   document.body.style.setProperty('--gutter', rail.offsetWidth - rail.clientWidth + 'px');
   document.body.style.setProperty('--center', (left + right) / 2 + 'px');
@@ -90,6 +90,7 @@ function initRails() {
   $('mobile-layers').onclick = () => panel.open ? arrange(false, false) : showControls();
   $('mobile-inspect').onclick = () => drawer.inert ? showInspector() : collapseInspector();
   $('mobile-search').onclick = openSearch;
+  $('mobile-questions').onclick = () => { showInspector(); $('everyday').previousElementSibling.scrollIntoView(); };
   mobile.addEventListener('change', () => {
     restorePanel = false;
     arrange(!mobile.matches && drawer.inert, !drawer.inert);
@@ -295,6 +296,7 @@ function syncCounts() {
   $('estimate').textContent = estimates.size + ' estimated reconstructions';
 }
 export function syncButtons() {
+  if (visited[here()]?.sel === state.sel) visited[here()].isolated = state.isolated;
   $('btn-focus').disabled = $('btn-isolate').disabled = $('d-isolate').disabled = !state.sel;
   const label = state.isolated ? 'Show all' : 'Isolate';
   setText($('btn-isolate'), label);
@@ -341,7 +343,7 @@ function motorSupply(d, sel, types) {
     const fact = d.layer === 2 && up.map(k => DATA[k].facts?.Innervation).find(Boolean);
     return fact ? section(title, `<p>${esc(fact)}</p><p class="note">The atlas has no separate mesh for this nerve supply.</p>`) : '';
   }
-  if (links.length > 14) return section(title, `<p>${links.length} ${d.layer === 2 ? 'nerves' : 'muscles'} are linked to this group. Choose a member to see its own.</p>`);
+  if (links.length > 14) return section(title, `<p>${links.length} ${d.layer === 2 ? 'nerves' : 'muscles'} are linked to this group. Choose a member to see its own.</p>` + routeLink(d.id, sel));
   const buttons = links.map(k => {
     const active = sel.partner === k, note = active ? 'Active pair (click to exit)' : linkNote(d.id, k);
     return `<button data-pair="${k}" aria-pressed="${active}"><span>${esc(DATA[k].name)}
@@ -352,7 +354,13 @@ function motorSupply(d, sel, types) {
       ? 'The nerve is yellow. The muscle is translucent.'
       : 'Select a link to isolate the pair. Only selected motor links are shown.'}</p>${routeLink(d.id, sel)}`);
 }
-const routeLink = (id, sel) => { const muscle = routed(id); return muscle ? `<button class="chip" data-problem="route:${muscle}" data-side="${sel.side || ''}">Route from the brain</button>` : ''; };
+const routeLink = (id, sel) => {
+  const muscle = routed(id);
+  if (muscle) return `<button class="chip" data-problem="route:${muscle}" data-side="${sel.side || ''}">Route from the brain</button>`;
+  if (DATA[id].layer !== 2) return '';
+  return [...descendants(id)].some(routed) ? '<p class="note">To see the route from the brain, choose a single muscle under Includes.</p>' :
+    connections.get(id)?.includes('accessory_nerve') ? '<p class="note">The route from the brain is drawn only for muscles with a limb nerve.</p>' : '';
+};
 const sourceLinks = sources => sources.map(({label, title, url}) =>
   /^https:\/\//i.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label || title)}</a>` : esc(label || title));
 function references(sources) {
@@ -368,8 +376,11 @@ function disclosure(title, body, key, open = false) {
 // One purpose statement, word for word the same here and in the README.
 const PURPOSE = 'Human Anatomy Explorer is an educational anatomy atlas. It shows where structures are and how they relate. It does not assess symptoms or recommend treatment.';
 const CREDIT = 'Model: Z-Anatomy, BodyParts3D and contributors, adapted. CC BY-SA 4.0.';
-const disclaimer = '<p class="disclaimer">For learning only. Training and recovery guidance is general. A clinician can assess your symptoms and advise on safe activity.</p>';
+const disclaimer = '<p class="disclaimer">Not yet reviewed by a clinician. For learning only. Training and recovery guidance is general. A clinician can assess your symptoms and advise on safe activity.</p>';
 const LEARNING = 'strength_first'; // the question that explains what training changes in the nervous system
+// An organ page borrows the lines about its nerves from the question about it, and leads there.
+const nerveNotes = id => listed('question').filter(t => t.about?.id === id).map(t => section('Nerves', t.about.steps.map(i => `<p>${esc(t.steps[i].text)}</p>`).join('') +
+  `<button class="chip" data-problem="${t.id}">${esc(t.name)}</button>`)).join('');
 function anatomyNotes(d, sel, types, metadata) {
   if (!d) return '<p>This mesh has no matching atlas entry. Its layer is estimated from its name.</p>';
   const guide = resolveGuidance(d.id, types);
@@ -388,6 +399,7 @@ function anatomyNotes(d, sel, types, metadata) {
     section('Explanation', `<p data-tier="${guide.tier}">${esc(guide.summary)}</p>` +
       (context ? `<p class="note">${esc(context)}</p>` : '')),
     motorSupply(d, sel, types),
+    sel.within ? '' : nerveNotes(d.id),
     // A common problem never leads on to exercises or self-care.
     sel.within ? '' : disclosure('How to train', bullets('training') + (guide.training?.length && types.includes('muscle') && topics.has(LEARNING)
       ? `<button class="chip" data-problem="${LEARNING}"><span>${esc(topics.get(LEARNING).name)}</span></button>` : ''), 'training', true),
@@ -406,7 +418,7 @@ function anatomyNotes(d, sel, types, metadata) {
 }
 /* Ready-made views of common problems */
 const helpLevels = { emergency:'Call 999 or go to A&E if', urgent:'Contact NHS 111 if', routine:'See a GP if' };
-const helpText = flags => Object.entries(helpLevels).filter(([k]) => flags[k]).map(([k, title]) =>
+const helpText = ({ calm, redFlags:flags }) => (calm ? `<p>${esc(calm)}</p>` : '') + Object.entries(helpLevels).filter(([k]) => flags[k]).map(([k, title]) =>
   `<h4>${esc(title)}</h4>${list(flags[k])}${k === 'emergency' ? '<p class="note">Do not drive yourself to A&amp;E. Ask someone to drive you, or call 999.</p>' : ''}`).join('') + '<p class="note">Outside the UK, use your local emergency or medical service.</p>';
 const reviewed = ({ reviewed:r }) => r ? `Reviewed by ${esc(r.name)}, ${esc(r.credentials)}, ${esc(r.date)}.` : 'Written from the sources listed. Not yet reviewed by a clinician.';
 const topicLegend = sel => {
@@ -420,8 +432,13 @@ const listed = kind => [...topics.values()].filter(t => !t.derived && (t.kind ??
 const partChip = (ref, note) => `<button type="button" class="chip" data-part="${ref}"><span>${esc(DATA[plainId(ref)].name)}${note ? ` <small>${esc(note)}</small>` : ''}</span></button>`;
 // Steps read in order. Opening one moves the camera to it.
 const stepList = t => `<div class="steps">${t.steps.map((s, i) => `<details name="step" data-step="${i}"><summary><b>${i + 1}</b><span><strong>${esc(s.title)}</strong>${esc(s.text)}</span></summary>
-  <div><p>${esc(s.detail)}</p>${light() ? '' : s.ids.map(ref => partChip(ref)).join('')}</div></details>`).join('')}</div>`;
-const certainty = p => p.settled ? disclosure('How sure is this?', `<h4>Well supported</h4><p>${esc(p.settled)}</p><h4>Still debated</h4><p>${esc(p.debated)}</p>`, 'certainty') : '';
+  <div><h4>In anatomical terms</h4><p>${esc(s.detail)}</p>${light() ? '' : s.ids.map(ref => partChip(ref)).join('')}</div></details>`).join('')}</div>`;
+const certainty = (p, open) => p.settled ? disclosure('How sure is this?', `<h4>Well supported</h4><p>${esc(p.settled)}</p><h4>Still debated</h4><p>${esc(p.debated)}</p>`, open ? 'networkCertainty' : 'certainty', open) : ''; // open from the start on a network, so its choice is kept apart
+// The open step and the chosen angle, wherever the view is drawn again.
+function markFrame({ angle = 0, step = null }) {
+  for (const b of document.querySelectorAll('[data-angle]')) setPressed(b, +b.dataset.angle === angle);
+  for (const d of document.querySelectorAll('[data-step]')) d.open = +d.dataset.step === step;
+}
 function openTopic(sel) {
   const t = topics.get(sel.topic), [trail, badge] = KINDS[t.kind ?? 'problem'], nerve = meshesOf(sel).some(m => m.userData.layer === 5);
   $('empty').hidden = true;
@@ -429,26 +446,28 @@ function openTopic(sel) {
   $('mobile-inspect').classList.add('selected');
   $('d-body').querySelector('.actions').hidden = light();
   $('d-name').textContent = t.name;
-  $('d-latin').textContent = $('d-warning').textContent = '';
-  $('d-path').textContent = trail;
+  $('d-latin').textContent = t.reviewed ? '' : 'Not yet reviewed by a clinician';
+  $('d-warning').textContent = '';
+  $('d-path').innerHTML = (sel.from?.id && DATA[sel.from.id] ? `<button data-go="${sel.from.id}" data-side="${sel.from.side || 'both'}">${esc(DATA[sel.from.id].name)}</button> <span>›</span> ` : '') + trail;
   const estimated = t.guide || meshesOf(sel).some(m => m.userData.source === 'schematic');
-  $('d-badges').innerHTML = dot(nerve ? 5 : 2) + `<span>${badge}</span>` + (estimated ? '<span class="estimated">Includes schematic parts</span>' : '');
+  $('d-badges').innerHTML = (t.kind === 'level' ? '' : dot(nerve ? 5 : 2) + `<span>${badge}</span>`) + (estimated ? '<span class="estimated">Includes schematic parts</span>' : '');
   $('d-side').innerHTML = t.side === 'both' ? '' : '<div class="seg laterality" role="group" aria-label="Side">' + Object.entries(sideNames).map(([k, name]) =>
     `<button data-problem="${t.id}" data-side="${k}" aria-pressed="${(sel.side || 'both') === k}">${name}</button>`).join('') + '</div>';
   if (light()) document.title = t.name + ' · Human Anatomy Explorer';
   $('notes').innerHTML = [
-    light() ? `<p>Drag the picture to turn it. ${topicLegend(sel)}</p>` : '',
-    `<section><p>${esc(t.plain)}</p></section>`,
+    light() ? `<p>Drag the picture to turn it. ${t.steps ? 'Press a step to see it in the picture. ' : ''}${topicLegend(sel)}</p>` : '',
+    `<section><p>${esc(t.plain)}</p>${t.note ? `<p class="note">${esc(t.note)}</p>` : ''}</section>`,
     '<div class="seg angles" role="group" aria-label="Viewpoint">' + t.angles.map((a, i) => `<button data-angle="${i}" aria-pressed="${!i}">${esc(a.name)}</button>`).join('') + '</div>',
     t.steps ? stepList(t) : t.groups ? t.groups.map(g => section(esc(g.name), g.items.map(p => partChip(p.id, p.note)).join(''))).join('') : light() ? `<p class="note">Parts shown, by their medical names: ${esc(t.show.map(id => DATA[id].name).join(', '))}.</p>` :
       section('In this view', t.show.map(ref => partChip(ref)).join('')),
     `<p class="note">${light() ? '' : topicLegend(sel) + ' '}${esc(t.limits)}</p>`,
-    t.more ? `<p>${esc(t.more)}</p>` : '', certainty(t),
-    t.redFlags ? disclosure('When to seek help', helpText(t.redFlags), 'redFlags', true) : '',
+    t.more ? t.more.replace(/^([^.?]+\?)? ?([^]*)$/, (_, title, body) => title ? section(esc(title), `<p>${esc(body)}</p>`) : `<p>${esc(body)}</p>`) : '', certainty(t),
+    t.redFlags ? disclosure('When to seek help', helpText(t), 'redFlags', true) : '',
     references(topicSources(t)),
     `<p class="disclaimer">${reviewed(t)} ${PURPOSE} A clinician can explain what applies to you.</p>`,
     light() ? `<a class="full" href="${location.pathname}?topic=${t.id}&amp;side=${sel.side || 'both'}">Open the full atlas (20 MB)</a><p class="note">${CREDIT}</p>` : '',
   ].join('');
+  markFrame(sel);
   showInspector();
   $('selection').scrollTop = 0;
   markTree(null);
@@ -464,11 +483,12 @@ function printHandout() {
   const page = $('handout');
   page.innerHTML = `<h1>${esc(t ? t.name : chosen.map(d => d.name).join(' and '))}</h1>${side ? `<p>${side} side</p>` : ''}
     <img alt="">
-    ${t ? `<p>${esc(t.plain)}</p>${t.steps ? `<ol>${t.steps.map(s => `<li><b>${esc(s.title)}.</b> ${esc(s.text)}</li>`).join('')}</ol>` : ''}<p>${topicLegend(sel)} ${esc(t.limits)}</p>` : guides.map(g => `<p>${esc(g.summary)}</p>`).join('')}
+    ${t ? `<p>${esc(t.plain)}</p>${t.steps ? `<ol>${t.steps.map(s => `<li><b>${esc(s.title)}.</b> ${esc(s.text)}${t.kind === 'route' ? ` <small>${esc(s.detail)}</small>` : ''}</li>`).join('')}</ol>` : ''}${t.note ? `<p>${esc(t.note)}</p>` : ''}${t.groups ? `<ul>${t.groups.filter(g => g.items[0].note).map(g => `<li><b>${esc(g.name)}:</b> ${esc(g.items.map(p => `${DATA[plainId(p.id)].name} (${p.note})`).join(', '))}</li>`).join('')}</ul>` : ''}
+      <p>${topicLegend(sel)} ${esc(t.limits)}</p>${t.more ? `<p>${esc(t.more)}</p>` : ''}${t.settled ? `<h2>How sure is this?</h2><p><b>Well supported:</b> ${esc(t.settled)}</p><p><b>Still debated:</b> ${esc(t.debated)}</p>` : ''}` : guides.map(g => `<p>${esc(g.summary)}</p>`).join('')}
     ${estimated ? '<p>Some parts are estimated reconstructions. Their position, thickness and course have not been clinically verified.</p>' : ''}
-    ${t && !t.redFlags ? '' : '<h2>When to seek help</h2>' + (t ? helpText(t.redFlags) : list([...new Set(guides.flatMap(g => g.redFlags))]))}
+    ${t && !t.redFlags ? '' : '<h2>When to seek help</h2>' + (t ? helpText(t) : list([...new Set(guides.flatMap(g => g.redFlags))]))}
     <h2>Sources</h2><ul>${sources.map(s => `<li>${esc(s.label)}: ${esc(s.url)}</li>`).join('')}</ul>
-    <p>${t ? reviewed(t) + ' ' : ''}${PURPOSE} A clinician can explain what applies to you.</p><p>${CREDIT}</p>`;
+    <p>${reviewed(t ?? {})} ${PURPOSE} A clinician can explain what applies to you.</p><p>${CREDIT}</p>`;
   const image = page.querySelector('img');
   image.src = picture(true).toDataURL();
   image.decode().then(() => print());
@@ -487,10 +507,10 @@ function savePicture() {
 }
 async function copyLink(url) {
   if (!url) return toast('A link can only open the bundled atlas, not a model from your computer.');
-  const here = /^(localhost|127\.|\[::1\])/.test(location.hostname);
+  const here = /^(localhost|127\.|\[::1\])/.test(location.hostname), full = url.includes('#view=') ? '' : ' It opens the full atlas, about 20 MB.';
   try {
     await navigator.clipboard.writeText(url);
-    toast(here ? 'Link copied. It works on this computer only, until the atlas is hosted online.' : 'Link copied.');
+    toast('Link copied.' + full + (here ? ' It works on this computer only, until the atlas is hosted online.' : ''));
   } catch { prompt('Copy this link', url); }
 }
 
@@ -555,7 +575,7 @@ function updateModeUI() {
     FEATURED.filter(id => presentIdSet().has(id)).map(chipFor).join('');
   indexSearch();
   restorePanel = false;
-  arrange(!mobile.matches,false);
+  arrange(active || !mobile.matches,false);
   $('panel').querySelector('.rail-scroll').scrollTop = 0;
 }
 function initBrain() {
@@ -570,7 +590,7 @@ function initBrain() {
     const b = e.target.closest('button');
     if (!b) return;
     const {brainView,profile,network,go:start} = b.dataset;
-    if (brainView) setBrainView(brainView);
+    if (brainView) { setBrainView(brainView); if (mobile.matches) showControls(); } // the list of networks comes first
     if (profile) goTo(profile);
     if (network) setNetwork(network);
     if (start) goTo(start);
@@ -616,12 +636,12 @@ function openBrainDrawer(sel) {
       const n = brain.system(key);
       return `<button class="chip" data-go="${esc(key)}"><span>${networkDot(n)}${esc(n.name)}</span></button>`;
     }).join('') + (p.links ? `<p class="note key"><i></i>${esc(p.linkNote)}</p>` : '')));
-    if (p.hubs) topics.push(section('Core hubs',`<div class="hubs">${p.hubs.map((h,i) => `<button data-hub="${i}" aria-pressed="false">${esc(h.name)}</button>`).join('')}</div>`));
+    if (p.hubs) topics.push(section('Core hubs',`<div class="hubs">${p.hubs.map((h,i) => `<button data-hub="${i}" aria-pressed="false"><span>${esc(h.name)}${h.note ? `<small>${esc(h.note)}</small>` : ''}</span></button>`).join('')}</div>`));
   }
   topics.push(section(network ? 'Primary function' : 'Function',para('function')));
   if (!network) topics.push(section('Structural anatomy',para('anatomy')));
-  else topics.push(disclosure('Cross-network dynamics',para('dynamics'),'dynamics',true));
-  topics.push(certainty(p));
+  else topics.push(disclosure('Cross-network dynamics',para('dynamics'),'dynamics'));
+  topics.push(certainty(p, network));
   const bridges = (brain.data.bridges || []).filter(b => b.from === id);
   if (bridges.length) topics.push(section('In the body',bridges.map(b => `<button class="chip" data-bridge="${esc(b.to)}">${esc(b.label)}</button>`).join('')));
   topics.push(disclosure('Research findings',para('research'),'research',!network || !p.settled),
@@ -630,8 +650,8 @@ function openBrainDrawer(sel) {
   const mapped = network ? p.hubs?.flatMap(h => h.ids) : p.ids.filter(key => key !== id);
   if (mapped?.length) topics.push(disclosure('Explore mapped structures',[...new Set(mapped)].map(brainChip).join(''),'mapped'));
   if (p.approximate && !p.marker) topics.push(`<p class="note">${esc(p.approximate)}</p>`);
-  if (network) topics.push('<p class="note">Curves show illustrative associations between regional centres. They do not measure signal flow or trace nerve fibres.</p>');
-  topics.push('<p class="disclaimer">'+esc(brain.data.disclaimer)+'</p>');
+  if (network && !p.links) topics.push('<p class="note">Curves show illustrative associations between regional centres. They do not measure signal flow or trace nerve fibres.</p>');
+  topics.push('<p class="disclaimer">'+esc(p.help ? p.help + ' ' + brain.data.disclaimer.replace(/Most people forget.*?memory\. /, '') : brain.data.disclaimer)+'</p>');
   $('notes').innerHTML = topics.join('');
   showInspector();
   $('selection').scrollTop = 0;
@@ -677,6 +697,9 @@ function openDrawer(sel) {
   if (sel.partner) $('notes').querySelector('[data-pair][aria-pressed=true]')?.scrollIntoView({ block:'nearest' });
   markTree(sel);
 }
+// Once the name has scrolled away, the header of the inspector carries it.
+let nameSeen = true;
+const showTitle = () => setText($('d-title'), nameSeen || $('selection').hidden ? 'Inspector' : topics.get(state.sel?.topic)?.short ?? $('d-name').textContent);
 function closeDrawer() {
   if (brain) markBrain(null);
   $('selection').hidden = $('d-close').hidden = true;
@@ -695,14 +718,18 @@ function go(e) {
   if (partner) { compareWith(partner); return; }
   const { problem, side:shown, part, angle, turn } = e.target.closest('[data-problem],[data-part],[data-angle],[data-turn]')?.dataset ?? {};
   if (turn != null) { switchSide(shown); return; }
-  if (problem) { showTopic(problem, shown); return; }
+  if (problem) { showTopic(problem, shown, e.currentTarget.id === 'd-body' ? state.sel : null); return; }
   if (part) { showPart(part); return; }
   if (angle) { frameTopic(state.sel, +angle); return; }
   const step = e.target.closest('[data-step] > summary')?.parentElement;
-  if (step) { e.preventDefault(); frameTopic(state.sel, 0, step.open ? null : +step.dataset.step); return; }
+  if (step) { e.preventDefault(); state.isolated = true; syncButtons(); frameTopic(state.sel, undefined, step.open ? null : +step.dataset.step); return; }
   const { hub, bridge } = e.target.closest('[data-hub],[data-bridge]')?.dataset ?? {};
   if (hub) { pickHub(brain.network, +hub); return; }
-  if (bridge) { setMode('body').then(() => showTopic(bridge)); return; } // from a brain region to where it reaches the body
+  if (bridge) { // from a brain region to where it reaches the body, past whatever was open there before
+    returning++; setMode('body'); returning--;
+    showTopic(bridge);
+    return;
+  }
   const b = e.target.closest('[data-go]');
   if (!b) return;
   e.preventDefault();
@@ -739,7 +766,10 @@ function markTree(sel) {
 
 // Normalize names once per model change. Prefer an exact anatomical name
 // (including literal Left/Right) before treating a word as a side qualifier.
-const normalize = s => s.trim().toLowerCase().replace(/['’]/g, '').replace(/[_\s]+/g, ' ');
+const normalize = s => s.trim().toLowerCase().replace(/['’]/g, '').replace(/[_\s]+/g, ' ').replace(/\b(plantar|dorsi) flex/g, '$1flex');
+// "Bend the knee" and "extending my hip" ask for the movement by its name.
+const MOVES = { bend:'flexion', flex:'flexion', straighten:'extension', extend:'extension', abduct:'abduction', adduct:'adduction', rotat:'rotation' };
+const movement = q => q.replace(/^(bend|flex|straighten|extend|abduct|adduct|rotat)(?:ing|e)? (?:the |my |your )?(left |right )?(\w+)$/, (_, move, side = '', joint) => side + joint + ' ' + MOVES[move]);
 let searchIndex = [], matches = [], active = -1;
 function indexSearch() {
   if (brain) {
@@ -762,14 +792,15 @@ function indexSearch() {
   searchIndex = views.concat(levels, Object.values(DATA).filter(d => presentIdSet().has(d.id)).map(d => {
     const parts = meshesOf({ id:d.id });
     // The action comes last, so "knee extension" finds the muscles that do it.
-    const keys = [d.name, d.id, d.latin, ...(d.aliases || []), d.layer === 2 && d.facts?.Action].filter(Boolean).map(normalize);
+    const keys = [d.name, d.id, d.latin, ...(d.aliases || []), d.layer === 2 && d.facts?.Action?.replace(/control of [^;]*/g, '')].filter(Boolean).map(normalize);
     const sides = new Set(parts.map(m => m.userData.side));
     return { d, keys, sides, schematic: parts.some(m => m.userData.id === d.id && m.userData.source === 'schematic') };
   // The attachment surfaces of a muscle come after the muscle itself.
   }).sort((a, b) => a.d.id.endsWith('_tendon_surface') - b.d.id.endsWith('_tendon_surface')));
 }
+const starts = (key, q) => { for (let i = key.indexOf(q); i >= 0; i = key.indexOf(q, i + 1)) if (!/[a-z\d]/.test(key[i - 1] ?? ' ')) return true; return false; };
 function lookup(query) {
-  let q = normalize(query), side;
+  let q = movement(normalize(query)), side;
   if (!q) return [];
   const prefix = q.match(/^(left|right|l|r|both) (.+)$/);
   const suffix = q.match(/^(.+?) (left|right|l|r|both)$/);
@@ -778,15 +809,17 @@ function lookup(query) {
     side = { left:'L', right:'R', l:'L', r:'R', both:'both' }[word];
     q = term;
   }
-  const ranks = [[], [], [], [], []];
+  const ranks = [[], [], [], [], []], inside = [];
   for (const item of searchIndex) {
     const { keys, sides } = item;
     if (side && side !== 'both' && !sides.has(side) && !sides.has(null) && !sides.has(undefined)) continue;
     const rank = keys[0] === q || keys[1] === q ? 0 : keys.includes(q) ? 1 :
-      keys[0].startsWith(q) ? 2 : keys.some(k => k.startsWith(q)) ? 3 : keys.some(k => k.includes(q)) ? 4 : -1;
+      keys[0].startsWith(q) ? 2 : keys.some(k => k.startsWith(q)) ? 3 : keys.some(k => starts(k, q)) ? 4 : -1;
     if (rank >= 0 && ranks[rank].length < 40) ranks[rank].push({ ...item, side });
+    else if (rank < 0 && keys[0].includes(q)) inside.push({ ...item, side });
   }
-  return ranks.flat().slice(0, 40);
+  // Letters inside a word of a name, as in "mastoid", count only when no word starts with them.
+  return (ranks.some(r => r.length) ? ranks.flat() : inside).slice(0, 40);
 }
 function closeSearch() {
   results.hidden = true;
@@ -816,7 +849,7 @@ function showResults() {
     return `<div role="option" id="match-${i}" data-match="${i}">
       ${dot(d.layer)}<span>${esc(d.name)}</span>${schematic ? '<small class="estimated">Schematic</small>' : topic ? '<small>View</small>' : ''}<small>${tag}</small>
     </div>`;
-  }).join('') || `<div class="no-match">${brain ? 'Nothing in Brain. Switch to Full body to search the rest.' : 'No matching structures'}</div>`;
+  }).join('') || `<div class="no-match">${brain ? 'Nothing in Brain. Switch to Full body to search the rest.' : 'No matching structures' + ($('mode-switch').hidden ? '' : '. Networks and everyday brain words are under Brain.')}</div>`;
   results.hidden = false;
   search.setAttribute('aria-expanded', 'true');
   search.removeAttribute('aria-activedescendant');
@@ -846,6 +879,32 @@ function initSearch() {
     const row = e.target.closest('[data-match]');
     if (row) runSearch(+row.dataset.match);
   };
+}
+
+/* ── The browser's Back button returns to what was on screen before. The address stays the same. ── */
+const visited = [{}], run = performance.timeOrigin; // stops from before a reload mean nothing
+const here = () => history.state?.run === run ? history.state.at : 0;
+let returning = 0; // how many moves through the history are still under way
+function remember(sel) {
+  if (returning || light()) return;
+  const at = here(), stop = { sel, brain:brain && [brain.view, brain.network], isolated:state.isolated };
+  const name = s => [s.brain, s.sel?.topic ?? s.sel?.id, s.sel?.partner].join();
+  // Only a press by the reader makes a new stop. What an address opens is the first one.
+  if (navigator.userActivation?.isActive === false || name(visited[at]) === name(stop)) { visited[at] = stop; return; }
+  visited.length = at + 1;
+  visited.push(stop);
+  history.pushState({ at:at + 1, run }, '');
+}
+async function goBack() {
+  if (history.state?.at && history.state.run !== run) return history.back();
+  const stop = visited[here()] ?? {}, { sel } = stop;
+  returning++;
+  try {
+    await setMode(stop.brain ? 'brain' : 'body', ...stop.brain || []);
+    if (stop.brain) { if (sel && stop.brain[0] === 'anatomy') goTo(sel.id, sel.side); }
+    else if (sel && meshesOf(sel).length) { if (!sel.topic && !sel.within) reveal(meshesOf(sel)); select(sel, true, stop.isolated); }
+    else { select(null); resetCamera(); }
+  } finally { returning--; }
 }
 
 /* ── Toast ── */
@@ -1007,7 +1066,7 @@ export function onModel() {
   const atlas = model.name === 'Z-Anatomy';
   $('btn-rig').disabled = atlas;
   $('mode-switch').hidden = !atlas || !meshes.some(m => m.userData.tissue === 'brain');
-  $('study').hidden = $('problem-menu').hidden = $('question-menu').hidden = $('common-problems').hidden = $('tissue-menu').hidden = $('origin').hidden = !atlas;
+  $('study').hidden = $('problem-menu').hidden = $('question-menu').hidden = $('common-problems').hidden = $('mobile-questions').hidden = $('tissue-menu').hidden = $('origin').hidden = !atlas;
   $('specimen').textContent = atlas ? 'Adult male reference' : model.name;
   syncCounts();
   syncLayerUI();
@@ -1028,18 +1087,21 @@ export function initUI({ loadFile, loadRig, link }) {
     }
   }
   hooks.select = sel => {
+    const from = document.activeElement, focused = drawer.contains(from) || $('panel').contains(from);
     if (brain && (sel || brain.view === 'networks')) openBrainDrawer(sel);
     else if (sel) openDrawer(sel);
     else closeDrawer();
+    showTitle();
+    if (focused && !$('selection').hidden && (!from.isConnected || !from.checkVisibility() || from.closest('[inert]'))) $('d-name').focus({ preventScroll:true }); // the button that had it was rebuilt
+    remember(sel);
   };
+  addEventListener('popstate', goBack);
+  if (!light()) history.replaceState({ at:0, run }, '');
   hooks.layers = syncLayerUI;
   hooks.buttons = syncButtons;
   hooks.clip = syncClipUI;
   hooks.sex = onModel;
-  hooks.framed = (angle, step) => {
-    for (const b of document.querySelectorAll('[data-angle]')) setPressed(b, step === null && +b.dataset.angle === angle);
-    for (const d of document.querySelectorAll('[data-step]')) d.open = +d.dataset.step === step;
-  };
+  hooks.framed = (angle, step) => markFrame({ angle, step });
   hooks.hover = m => {
     canvas.style.cursor = m ? 'pointer' : '';
     tip.hidden = !m;
@@ -1052,8 +1114,7 @@ export function initUI({ loadFile, loadRig, link }) {
   initSearch();
   initClip();
   initTools();
-  // Once the name has scrolled away, the header of the inspector carries it.
-  new IntersectionObserver(([e]) => setText($('d-title'), e.isIntersecting || $('selection').hidden ? 'Inspector' : $('d-name').textContent), { root:$('selection') }).observe($('d-name'));
+  new IntersectionObserver(seen => { nameSeen = seen.at(-1).isIntersecting; showTitle(); }, { root:$('selection') }).observe($('d-name'));
   $('structure-menu').ontoggle = buildTree;
   $('notes').addEventListener('toggle', e => sections.set(e.target.dataset.topic, e.target.open), true);
   for (const [kind, ...menus] of [['problem', 'problems', 'common'], ['question', 'questions', 'everyday']])
@@ -1109,7 +1170,7 @@ export function initUI({ loadFile, loadRig, link }) {
       .some(h => h && state.group.has(h.object))) return; // a near miss leaves a thin nerve selected
     else if (faded && !e.altKey) select(faded.object);
     else if (!state.isolated) clearSelection();
-    else if (open && open !== state.sel) select(open, false, true); // a stray click never ends an isolation, only steps back to an open view
+    else if (open && open !== state.sel) backToView(open); // a stray click never ends an isolation, only steps back to an open view
   });
   canvas.addEventListener('pointercancel', () => { downAt = null; });
   canvas.addEventListener('pointerleave', () => { pointer.in = pointer.dirty = false; setHover(null); });

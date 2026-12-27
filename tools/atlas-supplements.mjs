@@ -94,7 +94,7 @@ export function supplements(entries) {
     nerve('Ansa cervicalis',.59,[anchor('Hypoglossal nerve (XII)',27,1535,15),[25.8,1524,13],[26,1512,12.5],[25.5,1499,13],[24,1483,14.5],
       [23.3,1474,13.6],[22.4,1469,11.6],[22,1467.5,8.7],[22.4,1469.5,6],[23.2,1475,4.6],[24,1500,4],[25.5,1512,-4],[21,1518,-11]]);
     // Under the lower border of obliquus capitis inferior, then through trapezius to the scalp.
-    nerve('Greater occipital nerve',.78,[anchor('Spinal ganglion',12,1530,-30),[21.5,1521,-36],[24,1519,-43],[23.5,1527,-51],[22,1540,-58],[20,1555,-69],[22,1577,-84],[25,1601,-99],[28,1630,-104],[29,1657,-97]],/trapezius|spinalis capitis|occipitalis/i);
+    nerve('Greater occipital nerve',.78,[anchor('Spinal ganglion',12,1530,-30),[20.5,1514.5,-36],[24,1512.5,-43],[24,1521,-52],[22,1540,-58],[20,1555,-69],[22,1577,-84],[25,1601,-99],[28,1630,-104],[29,1657,-97]],/trapezius|spinalis capitis|occipitalis/i);
     nerve('Suboccipital nerve',.7,[[12,1546,-28],[19,1546,-36],anchor('Rectus posterior major capitis muscle',20,1548,-45)]);
     const sl=[24,1503,3];
     nerve('Superior laryngeal nerve',.7,[anchor('Vagus nerve (X)',26,1532,0),[25,1515,-2],sl]);

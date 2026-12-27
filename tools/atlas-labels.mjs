@@ -36,6 +36,8 @@ const titles={
   // Three source names do not match where their surfaces lie. The first sits on the outer surface below the
   // central sulcus, the second between the thalamus and the putamen, and the third inside the middle frontal gyrus.
   'Insula (Subcentral gyrus and ant. and post. sulci*)':'Subcentral gyrus','Lentiform nucleus':'Internal capsule','Paracentral sulcus':'Middle frontal sulcus',
+  // This nerve turns behind the neck of the jaw and climbs the temple beside the superficial temporal artery.
+  'Meningeal branch of maxillary nerve':'Auriculotemporal nerve',
   '????????':'Unidentified thoracic vein','?x':'Unidentified nasal artery','Bucinator':'Buccinator',
   'Lat_Fis-ant-Horizont':'Anterior horizontal ramus of lateral sulcus','Lat_Fis-ant-Vertical':'Anterior ascending ramus of lateral sulcus',
   'Lat_Fis-post':'Posterior ramus of lateral sulcus','Sulcus interm_prim-Jensen':'Intermediate sulcus of Jensen',
@@ -154,7 +156,7 @@ export const groups={
 const parents=[
   [/^levator_costae_brevis_/,'levatores_breves_costarum'],
   [/^(?:anterior_root_of_spinal_nerve|posterior_root_of_spinal_nerve|spinal_ganglion)_[ctl]\d+$/,id=>id.replace(/_[ctl]\d+$/,'')],
-  [/division_of_mandibular_nerve|^(inferior_alveolar|lingual|mental|buccal)_nerve$/,'mandibular_nerve'],
+  [/division_of_mandibular_nerve|^(inferior_alveolar|lingual|mental|buccal|auriculotemporal)_nerve$/,'mandibular_nerve'],
   [/^nerve_to_mylohyoid_muscle$/,'inferior_alveolar_nerve'],
   [/part_of_deltoid|head_of_deltoid/,'deltoid'],[/part_of_pectoralis_major|head_of_pectoralis_major/,'pectoralis_major'],
   [/^(upper|middle|lower)_trapezius/,'trapezius'],[/part_of_masseter/,'masseter'],[/head_of_lateral_pterygoid/,'lateral_pterygoid'],

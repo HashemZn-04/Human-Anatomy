@@ -14,7 +14,7 @@ Use a recent WebGL 2 browser, preferably Chrome or Edge. Opening the HTML file d
 
 1. Start in the combined view. Drag to rotate, right-drag to pan and scroll to zoom. On touchscreens, pinch to zoom and use two fingers to pan. Click a structure to inspect it. Choose **Layers** to return to the controls or **Inspector** to reopen the selection. The camera picks the side that shows a structure best and fades what covers it. Around a nerve, everything but the other nerves fades. Click faded tissue to select it, or move a layer's opacity slider to bring that layer back.
 2. Choose **Muscles** and search for **right biceps brachii**. Select **Musculocutaneous Nerve** under **Motor supply** to isolate the pair. The nerve is yellow and the muscle is translucent. Click the same name to return. Links also work from a nerve to a muscle. **Isolate** keeps the nearby bones faint for orientation, and a stray click leaves it alone. **Show all**, × or Esc ends it. Hide the Skeletal layer to see a structure alone. Changing side keeps the pair and the isolation, and the next search opens on the side you last used.
-3. Choose **Nerves** and search for **left brachial plexus** or **T8 dorsal root ganglion**. The skeleton is faint so you can see the nerve positions. Motor roots are orange, sensory roots and ganglia are cream, the brachial plexus is amber and other nerves are yellow. Dark bands across a nerve mark an estimated path. Use the side buttons to compare paired structures.
+3. Choose **Nerves** and search for **left brachial plexus** or **T8 dorsal root ganglion**. The skeleton is faint so you can see the nerve positions. Motor roots are orange, sensory roots and ganglia are cream, the brachial plexus is amber and other nerves are yellow. The nerves are fitted to the muscles and bones of this one body, with a thickness taken from published averages. Courses vary between people. Dark bands across a nerve mark an estimated path. Use the side buttons to compare paired structures.
 4. Try **Tendons** and search for **left Achilles tendon** or **pes anserinus**. Use **Deep muscle** to uncover deeper structures, or set **Peel away** yourself as described in step 6.
 5. Open **Tissue types** for individual tissue families including ligaments, fascia, aponeuroses, tendon sheaths, spinal roots and autonomic structures. Searching for a structure whose type is off shows that structure only. Clear **Include schematic additions** to exclude the extra reconstructions from both the model and search.
 6. Click a layer's name to show or hide it. Point at a layer for **Solo**, or press [**Adjust**](tools/previews/controls.png) to open opacity, solo and peel for every layer. The browser remembers that choice. With **Adjust** closed, a layer shows a value only when you have changed it. A tick marks 35% on each opacity slider. Below that mark, clicks pass through the layer.
@@ -109,18 +109,18 @@ Three alternating runs per version on this Windows machine gave the following me
 
 | Measurement | Previous release | Current release |
 | --- | ---: | ---: |
-| Downloaded on opening | 69.2 MB | 20.4 MB |
-| Navigation to viewer API ready | 993 ms | 980 ms |
-| Navigation to first complete drawing | 1,858 ms | 1,555 ms |
-| Memory for JavaScript objects and geometry | 165.5 MB | 146.5 MB |
-| Drawing the whole body once | 18.3 ms | 17.8 ms |
-| First whole-body cut, to the finished frame | 630 ms | 629 ms |
-| First fade of the muscle layer, to the finished frame | 349 ms | 138 ms |
+| Downloaded on opening | 69.2 MB | 19.5 MB |
+| Navigation to viewer API ready | 1,087 ms | 917 ms |
+| Navigation to first complete drawing | 1,879 ms | 1,469 ms |
+| Memory for JavaScript objects and geometry | 166.1 MB | 138.7 MB |
+| Drawing the whole body once | 17.4 ms | 17.6 ms |
+| First whole-body cut, to the finished frame | 623 ms | 614 ms |
+| First fade of the muscle layer, to the finished frame | 338 ms | 144 ms |
 | Redraws during 12 pointer moves over empty canvas | 0 | 0 |
-| First right biceps selection | 73 ms | 79 ms |
-| Right biceps selection, mean of five calls | 21.6 ms | 23.1 ms |
+| First right biceps selection | 69 ms | 68 ms |
+| Right biceps selection, mean of five calls | 20.9 ms | 22.8 ms |
 
-The first selection takes slightly longer because the smoother nerves have more triangles to index. Selection timings cover synchronous work and exclude the animation and subsequent GPU rendering. The first selection depends in part on how much indexing the browser can do in idle time.
+Repeat selections take about 2 ms longer than before. Selection timings cover synchronous work and exclude the animation and subsequent GPU rendering. The first selection depends in part on how much indexing the browser can do in idle time.
 
 One worker streams, unpacks and decodes the six layers while the page starts the 3D view. Three shader programs serve every tissue, and they compile while the layers load. The viewer draws opaque tissue from the outside in, which skips hidden pixels. It caches group membership and section bounds, tests spatial bounds before triangles, and builds picking indexes during idle time or when needed. Focus rays stop at the selected surface and stop testing directions that already have too many obstructions. The selection outline runs when camera movement settles. Search uses indexed names, and the structure tree is built on first opening.
 

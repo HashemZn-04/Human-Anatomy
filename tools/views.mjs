@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import coverage from '../models/coverage.json' with { type: 'json' };
 export default async function verify(ev,shot,send,delay,layers) {
  const go=async expression=>{await ev(expression+';anatomy.finishTween()');await delay(450);};
  const visible=()=>ev('anatomy.meshes.filter(m=>m.visible).length');
@@ -209,9 +210,10 @@ export default async function verify(ev,shot,send,delay,layers) {
  await send('Page.navigate',{url:new URL('../index.html?study=nerves&focus=phrenic_nerve&side=L&isolate=1&report=1',link).href});
  await delay(500);
  for(let i=0;i<100&&!await ev("!!document.getElementById('report')");i++)await delay(200);
+ assert.deepEqual(await ev("(({meshes,triangles})=>[meshes,triangles])(JSON.parse(document.getElementById('report').textContent))"),[coverage.surfaces,coverage.triangles]);
  await dom(()=>{
    const report=JSON.parse(document.getElementById('report').textContent);
-   return report.meshes===3710&&report.triangles===4567825&&!report.errors.length&&!report.selfTestFails.length
+   return !report.errors.length&&!report.selfTestFails.length
      &&anatomy.state.sel.side==='L'&&anatomy.state.isolated&&!!document.querySelector('#d-warning .caution');
  });
  console.log('Shared selection and JSON report passed');

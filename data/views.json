@@ -1053,7 +1053,11 @@
    "why pain changes",
    "why pain can last",
    "stress and pain",
-   "sleep and pain"
+   "sleep and pain",
+   "chronic pain",
+   "persistent pain",
+   "long-lasting pain",
+   "why do I hurt"
   ],
   "plain": "Pain is real, whatever its cause. Your body, spinal cord and brain work together to produce it, so its strength is not an exact measure of damage.",
   "steps": [
@@ -1259,7 +1263,9 @@
    "brain and gut",
    "gut and nerves",
    "worry and digestion",
-   "stress and my stomach"
+   "stress and my stomach",
+   "upset stomach",
+   "stomach upset"
   ],
   "plain": "Your brain and gut signal to each other through nerves and hormones. Under stress, those signals can change how your stomach moves and feels.",
   "steps": [
@@ -1413,7 +1419,14 @@
    "nhsStress"
   ],
   "side": "both",
-  "reviewed": null
+  "reviewed": null,
+  "about": {
+   "id": "stomach",
+   "steps": [
+    1
+   ]
+  },
+  "calm": "A stomach ache is not always a sign of anything serious, and some go away after a few days. A pharmacist can also help."
  },
  {
   "id": "strength_first",
@@ -1466,7 +1479,7 @@
    },
    {
     "title": "Motor neurons work harder",
-    "text": "These cord cells drive the muscle. In a four-week study, they joined in sooner and fired faster after training, so existing muscle was driven harder.",
+    "text": "These cord cells drive the muscle. In a four-week study of a shin muscle, they joined in sooner and fired faster after training, so existing muscle was driven harder.",
     "detail": "Anterior horn motor neurons, roots C5 and C6 for biceps. The study tracked motor units in tibialis anterior.",
     "ids": [
      "anterior_horn_of_spinal_cord",
@@ -1604,7 +1617,12 @@
    "adrenaline rush",
    "resting heart rate",
    "heart and nerves",
-   "heart rate and stress"
+   "heart rate and stress",
+   "heart racing",
+   "racing heart",
+   "heartbeat",
+   "fast heart rate",
+   "heart beating fast", "palpitations"
   ],
   "plain": "Your heart makes its own beat, and nerves speed it up or slow it down. Effort and strong feelings shift the balance towards faster.",
   "steps": [
@@ -1619,7 +1637,7 @@
    },
    {
     "title": "The vagus slows it",
-    "text": "The vagus nerve belongs to the parasympathetic side, which supports rest and digestion. At rest it holds the heart below its own rhythm.",
+    "text": "The vagus nerve belongs to the parasympathetic side, which supports rest and digestion. At rest it keeps the heart beating more slowly than it would on its own.",
     "detail": "Cardiac vagal fibres start in the nucleus ambiguus and dorsal motor nucleus. They reach the sinoatrial and atrioventricular nodes.",
     "ids": [
      "vagus_nerve",
@@ -1734,9 +1752,9 @@
     "you had palpitations with chest pain, shortness of breath or feeling faint, and they have now stopped"
    ],
    "routine": [
-    "your palpitations keep coming back or are happening more often",
-    "your palpitations last longer than a few minutes",
-    "you have palpitations and a heart condition, or a history of heart problems in your family"
+    "you have had palpitations, feel well now, and they keep coming back or are happening more often",
+    "you have had palpitations, feel well now, and they lasted longer than a few minutes",
+    "you have had palpitations, feel well now, and have a heart condition or a history of heart problems in your family"
    ]
   },
   "sources": [
@@ -1751,6 +1769,13 @@
    "nhsPalpitations"
   ],
   "side": "both",
-  "reviewed": null
+  "reviewed": null,
+  "about": {
+   "id": "heart",
+   "steps": [
+    1,
+    3
+   ]
+  }
  }
 ]

@@ -71,7 +71,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   transition: background var(--hover-time), border-color var(--hover-time), color var(--hover-time);
 }
 .viewer button:hover:enabled { background: var(--hover); color: var(--text); border-color: #343c4a; }
-.viewer button:is([aria-pressed=true], [aria-expanded=true]) { background: var(--active); border-color: var(--accent); color: var(--text); }
+.viewer button:is([aria-pressed=true], [aria-expanded=true]):is(:hover, *) { background: var(--active); border-color: var(--accent); color: var(--text); }
 .viewer button:disabled { cursor: default; color: var(--muted); }
 .viewer button:is(#d-hide, #d-close, .clear):hover:enabled { color: var(--red); }
 .viewer :is(kbd, code, .count, output, .fold > summary span, #layer-status, #btn-unhide b) {
@@ -130,7 +130,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 #inspector-tools { right: 16px; display: flex; gap: 6px; }
 #inspector-tools button, #open-panel { background: var(--panel); min-height: 32px; padding: 0 10px; }
 #inspector-tools :disabled, .viewer:has(#panel:not([inert])) #open-panel, .viewer:has(#drawer:not(.closed)) #inspector-tools,
-#mobile-bar { display: none; }
+#mobile-bar, #mobile-questions { display: none; }
 
 /* Search */
 #search-form { height: 58px; padding: 12px var(--pad); position: relative; }
@@ -140,6 +140,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   background: var(--input); border: 1px solid var(--line);
 }
 #search::placeholder { color: var(--muted); }
+#search:placeholder-shown { text-overflow: ellipsis; }
 #search:focus { border-color: var(--accent); }
 #search-form > svg { position: absolute; top: 50%; transform: translateY(-50%); pointer-events: none; left: calc(var(--pad) + 9px); color: var(--secondary); width: 15px; }
 #parts, .popover {
@@ -159,7 +160,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 
 /* Dissection controls */
 #study { padding: 0 var(--end) 16px var(--pad); }
-#presets { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); }
+#presets { grid-auto-flow: row; grid-template-columns: repeat(3, auto); }
 .layers-section { margin: 0 var(--end) 0 var(--pad); padding-bottom: 14px; border-bottom: 1px solid var(--line); }
 .layers-section h2 { margin: 0 !important; }
 .layers-section > .row { justify-content: flex-start; min-height: 24px; margin-bottom: 4px; }
@@ -263,7 +264,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 /* Structure inspector */
 .rail-head { gap: 8px; }
 #d-title { overflow: hidden; text-overflow: ellipsis; }
-.rail-head button { background: transparent; border-color: transparent; padding: 0; width: 30px; }
+.rail-head button { flex: none; background: transparent; border-color: transparent; padding: 0; width: 30px; }
 #collapse-drawer { margin-left: -6px; }
 #d-close { margin-left: auto; margin-right: -6px; }
 #selection, #empty { overflow: auto; overscroll-behavior: contain; padding: 18px var(--pad) 24px; overflow-wrap: anywhere; }
@@ -280,6 +281,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 #d-badges span:last-child:not(:only-of-type) { margin-left: auto; text-align: right; flex-shrink: 0; max-width: 60%; }
 .laterality, .actions { margin-top: 14px; }
 .actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.actions button { padding: 0 4px; white-space: nowrap; }
 .viewer .actions button[aria-pressed=false], .actions button:not([aria-pressed]) { border-color: transparent; }
 #d-warning .caution {
   margin-top: 12px; border-left: 2px solid var(--amber); padding: 8px 10px;
@@ -294,6 +296,8 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 #notes li::marker { color: var(--muted); font-size: 10px; }
 #notes .note, #notes .disclaimer { font-size: 11.5px; }
 #notes .note { margin-top: 8px; }
+#notes .note + p:not(.note, .disclaimer) { margin-top: 14px; }
+#notes section > p + p:not(.note) { margin-top: 8px; }
 #notes h3 small { font-weight: 400; letter-spacing: 0; text-transform: none; }
 .facts { display: grid; grid-template-columns: minmax(0, 34%) minmax(0, 1fr); }
 .facts dt, .facts dd { border-bottom: 1px solid var(--divider); padding: 7px 0; }
@@ -304,6 +308,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   font-size: 12.5px; line-height: 1.35; color: var(--text); font-weight: 400;
 }
 #drawer .chip { background: none; border: 0; border-radius: 0; border-bottom: 1px solid var(--divider); padding-left: 0; }
+#drawer :is(section, .steps div) > .chip:last-child { border-bottom: 0; }
 #drawer .chip:enabled:hover { color: var(--accent-hover); }
 #drawer .chip:disabled { color: var(--muted); }
 #drawer .chip:disabled::after { display: none; }
@@ -316,7 +321,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 /* Ready-made views: a list in the rail, a viewpoint switch in the inspector */
 #problems button, #questions button { width: 100%; justify-content: flex-start; background: none; border-color: transparent; font-weight: 400; min-height: 28px; margin-left: -8px; white-space: normal; text-align: left; }
 #common, #everyday { display: flex; flex-wrap: wrap; gap: 6px; }
-#everyday { margin-bottom: 20px; }
+:is(#common, #everyday) { margin-bottom: 20px; }
 #everyday button { white-space: normal; text-align: left; }
 :is(#common, #everyday) button { font-weight: 400; font-size: 12px; padding: 0 10px; }
 .angles { margin-top: 14px; }
@@ -325,9 +330,12 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 .steps { margin-top: 14px; border-top: 1px solid var(--divider); }
 .steps details { border-bottom: 1px solid var(--divider); }
 .steps summary { display: flex; gap: 10px; padding: 9px 0; }
+.steps summary > span { max-width: 52ch; }
+.steps summary::after { margin: 5px 4px 0 auto; }
 .steps summary > b { flex: none; width: 14px; color: var(--muted); font-weight: 500; }
 .viewer .steps strong { display: block; color: var(--text); white-space: normal; }
-.steps summary:hover strong, .steps details[open] strong { color: var(--accent-hover); }
+.steps summary:hover strong { color: var(--accent-hover); }
+#notes .steps h4 { margin-top: 0; }
 .steps details > div { padding: 0 0 8px 24px; }
 .steps p { font-size: 12px; }
 #drawer .chip small { color: var(--secondary); font-size: 11.5px; }
@@ -343,6 +351,8 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 .light #drawer h2 { font-size: 22px; }
 .light #notes, .light #notes :is(p, li, .full) { font-size: 15px; }
 .light #notes :is(.note, .disclaimer), .light .reading summary { font-size: 13.5px; }
+.light .steps strong { font-size: 15px; }
+.light #notes { padding-top: 14px; }
 #notes .full { display: block; margin-top: 16px; color: #91bce9; text-decoration: underline; text-underline-offset: 3px; }
 
 /* Viewport tools */
@@ -436,7 +446,12 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   #mobile-bar svg { width: 19px; height: 19px; }
   #open-panel, .viewer:has(#btn-isolate:disabled) #inspector-tools,
   .viewer:has(aside:not([inert])) :is(#camera-tools, #inspector-tools) { display: none; }
-  /* With the sheet closed, a selection keeps its main actions within reach. */
+  /* With the sheets closed and nothing selected, one press leads to something to read. */
+  .viewer:not(.light, .brain-mode):has(#btn-isolate:disabled):not(:has(aside:not([inert]))) #mobile-questions {
+    display: inline-flex; position: fixed; z-index: 3; left: 50%; transform: translateX(-50%);
+    bottom: calc(max(10px,env(safe-area-inset-bottom)) + 56px); min-height: 40px; padding: 0 14px; background: var(--panel);
+  }
+  /* A selection keeps its main actions within reach. */
   #inspector-tools { inset: auto auto calc(max(10px,env(safe-area-inset-bottom)) + 58px) 16px; }
   #panel { top: 48px; }
   #panel-details > summary h1 { font-size: 0; }
@@ -510,11 +525,11 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   display: flex; justify-content: space-between; align-items: center; gap: 12px;
   min-height: 38px; padding: 6px 0; color: var(--text); font-size: 12.5px; font-weight: 500;
 }
-.reading summary::after {
+:is(.reading, .steps) summary::after {
   content: ""; width: 6px; height: 6px; border: solid var(--secondary); border-width: 0 1.5px 1.5px 0;
   flex: none; transform: rotate(-45deg); margin-right: 4px;
 }
-.reading[open] summary::after { transform: rotate(45deg); }
+.reading[open] summary::after, .steps [open] > summary::after { transform: rotate(45deg); }
 .reading summary:hover { color: #90b9ea; }
 .reading > div { padding-bottom: 14px; }
 .reading[data-topic=redFlags] summary { color: #e0b467; }
@@ -571,6 +586,8 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
 /* Hubs: press a name to find its dot, or a dot to find its name. */
 .hubs { display: grid; gap: 2px; margin-inline: -8px; }
 .hubs button { justify-content: flex-start; text-align: left; padding: 4px 8px; font-weight: 400; background: none; border-color: transparent; color: var(--text); }
+.hubs small { display: none; margin-top: 2px; color: var(--secondary); font-size: 12px; }
+.hubs [aria-pressed=true] small { display: block; }
 #notes .key { display: flex; gap: 10px; align-items: baseline; }
 .key i { flex: none; width: 18px; height: 2px; background: #e6edf5; transform: translateY(-3px); }
 #notes .lead { margin-top: 12px; color: var(--text); font-size: 14px; }
@@ -622,6 +639,7 @@ html:has(.viewer), .viewer { width: 100dvw; height: 100dvh; margin: 0; overflow:
   #handout :is(h1, h2, h4, p, li) { color: #000; max-width: none; }
   #handout h1 { font-size: 20pt; }
   #handout h2 { font-size: 13pt; margin: 12pt 0 3pt; }
+  #handout small { font-size: 9.5pt; }
   #handout h4 { font-size: 11pt; margin: 6pt 0 2pt; }
   #handout p { font-size: 11pt; margin: 6pt 0; }
   #handout ul { margin: 0; padding-left: 16pt; }

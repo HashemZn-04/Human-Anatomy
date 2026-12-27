@@ -18,7 +18,7 @@ export const PARTS = [
 export const DATA = {};
 // Ready-made views of common problems: several structures, a faint setting and plain text.
 export const topics = new Map(views.map(v => [v.id, v]));
-export const topicSources = v => v.sources.map(key => references[key]);
+export const topicSources = v => v.sources.map(key => references[key] ?? key);
 
 export async function loadData() {
   const catalogue = fetch('models/catalog.json');

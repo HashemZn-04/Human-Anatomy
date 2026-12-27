@@ -116,6 +116,7 @@ export function validateBrain(data, byId, error) {
     }
     const hubs = network.hubs, groups = new Set();
     for (const [i, hub] of hubs.entries()) {
+      if (!text(hub.note) || hub.note.split(' ').length > 16) error(id + '.hubs.' + i, 'expected one short plain sentence');
       if (!text(hub?.name)) error(id, 'missing name for hub ' + i);
       const members = keys(id + '.hubs.' + i, hub?.ids, key => sides.has(key));
       if (hub.side !== undefined && (!['L','R'].includes(hub.side) || members.some(key => !sides.get(key)?.has(hub.side)))) error(id, 'hub ' + i + ' has no mesh on its side');

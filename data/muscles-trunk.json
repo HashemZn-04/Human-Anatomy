@@ -74,7 +74,10 @@
    "intestines"
   ],
   "sided": true,
-  "depth": 1
+  "depth": 1,
+  "facts": {
+   "Action": "Trunk flexion; helps control the position of the pelvis"
+  }
  },
  {
   "id": "serratus_anterior",

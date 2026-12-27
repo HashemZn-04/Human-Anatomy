@@ -198,8 +198,12 @@ try{
   if(errors.length)throw Error(errors.join(', '));
 }finally{
   clearTimeout(timer);
-  if(chrome.exitCode===null)chrome.kill();
+  if(chrome.exitCode===null){const gone=new Promise(done=>chrome.once('exit',done));chrome.kill();await gone;}
   server.close();
-  await delay(350);
-  rmSync(dir,{recursive:true,force:true,maxRetries:5,retryDelay:100});
+  // Windows can hold the browser's files for a few seconds after it has gone.
+  for(let i=0;;i++){
+    await delay(300);
+    try{rmSync(dir,{recursive:true,force:true});break;}
+    catch(error){if(i>=30){console.log('Could not remove '+dir+': '+error.message);break;}}
+  }
 }

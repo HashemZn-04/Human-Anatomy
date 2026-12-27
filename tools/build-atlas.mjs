@@ -6,6 +6,7 @@ import { pack } from './atlas-pack.mjs';
 import { gridOf } from '../js/atlas-format.js';
 import { identify,tissueOf,layerOf,groups,parentOf } from './atlas-labels.mjs';
 import { supplements } from './atlas-supplements.mjs';
+import { layNerves } from './atlas-nerves.mjs';
 
 const data=new Map();
 for(const file of readdirSync('data').filter(f=>f.endsWith('.json') && !['brain-research.json','views.json','routes.json'].includes(f))){
@@ -46,8 +47,15 @@ function depth(id,tissue) {
   if(/extensor_digitorum$|extensor_carpi|extensor_digiti_minimi|pectoralis_major|deltoid|trapezius|^external_|gastrocnemius|calcaneal/.test(id))return 1;
   return 2;
 }
-const entries=await sources();
-for(const src of [...entries,...supplements(entries)]){
+// A structure's own id, then every group it belongs to.
+const lineage=e=>{
+  const out=[];
+  for(let p=identify({...e,zone:'body'},data).id;p&&!out.includes(p);p=data.get(p)?.parent??parentOf(p,'muscle'))out.push(p);
+  return out;
+};
+const entries=await sources(), everything=[...entries,...supplements(entries)];
+layNerves(everything,lineage);
+for(const src of everything){
   for (const e of prepare(src)){
     let {id,name}=identify(e,data);
     const tissue=tissueOf(e,id), layer=layerOf[tissue];
@@ -80,7 +88,7 @@ for(const src of [...entries,...supplements(entries)]){
     const side=id.endsWith('_lobe_of_left_lung')?'L':id.endsWith('_lobe_of_right_lung')?'R':id==='cricopharyngeus'?null:e.baseName==='Lateral temporomandibular ligament'?(e.side==='L'?'R':'L'):e.side;
     const source=e.source||(['coverings','skin'].includes(e.layer)?'lab':'live');
     if(extra.has(id)&&side)extra.get(id).sided=true;
-    if(['nerve','root','autonomic'].includes(tissue))e.geo=nerveSurface(e.geo,source!=='schematic');
+    if(['nerve','root','autonomic'].includes(tissue))e.geo=nerveSurface(e.geo,!src.laid);
     const item={id,side,tissue,layer,source,originalName:e.originalName,geo:e.geo};
     if(['tendon','ligament','aponeurosis','abdominalSheet'].includes(tissue))item.grain=grainOf(e.geo.attributes.position);
     parts.push(item);
