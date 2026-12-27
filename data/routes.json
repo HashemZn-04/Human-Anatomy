@@ -162,9 +162,9 @@
     "missing": {
       "L2": "Psoas major is not listed, because the atlas has no link to its nerve.",
       "L3": "Psoas major is not listed, because the atlas has no link to its nerve.",
-      "L5": "Most small muscles of the foot are not listed, because the atlas records no level for them.",
-      "S1": "Most small muscles of the foot are not listed, because the atlas records no level for them.",
-      "S2": "Most small muscles of the foot are not listed, because the atlas records no level for them."
+      "L5": "The small muscles of the foot are not listed, because the atlas records no level for them.",
+      "S1": "The small muscles of the foot are not listed, because the atlas records no level for them.",
+      "S2": "The small muscles of the foot are not listed, because the atlas records no level for them."
     },
     "scope": "Deep muscles of the neck and back are not listed."
   }

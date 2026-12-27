@@ -107,7 +107,7 @@ export default async function verify(ev, shot, send, delay, layers) {
   await shot('level');
   // The caution comes before the list, gaps are named, and the printed page carries the whole list.
   await ev("window.print = () => {}; anatomy.showTopic('level:l5', 'L'); $('#share-print').disabled = false; $('#share-print').click(); 0"); await delay(300);
-  await ok("/^Nerve fibres[^]*vary between people[^]*Cauda equina/.test($('#notes').textContent) && $('#notes').textContent.includes('small muscles of the foot are not listed')", 'Cautions on a level page');
+  await ok("/^Nerve fibres[^]*vary between people[^]*Cauda equina/.test($('#notes').textContent) && $('#notes').textContent.includes('The small muscles of the foot are not listed')", 'Cautions on a level page');
   await ok("$$('#notes [data-part] small').length > 15 && $$('#notes [data-part]').every(b => !b.querySelector('small') || $('#handout').textContent.includes(b.querySelector('span').firstChild.textContent.trim()))", 'The printed list of a level');
   for (const [text, id] of [['knee extension', /quadriceps|rectus_femoris|vastus/], ['extend the knee', /quadriceps|rectus_femoris|vastus/], ['knee flexion', /hamstrings|biceps_femoris/], ['bending my left knee', /hamstrings|biceps_femoris/], ['trunk flexion', /rectus_abdominis/], ['plantar flexion', /leg|gastrocnemius|soleus/], ['shoulder abduction', /deltoid/],
     ['heart racing', /racing_heart/], ['upset stomach', /stress_stomach/], ['chronic pain', /how_pain_works/], ['drop foot', /sciatic|fibular/]]) assert.match(await search(text), id, 'Search for ' + text);
